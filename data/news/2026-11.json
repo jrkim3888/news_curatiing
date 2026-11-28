@@ -3,6 +3,346 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "09e2599e0a76cc0cb169",
+      "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
+      "title": "Musk Wants AI in Space. It's About Money, Not Mars",
+      "original_title": "Musk Wants AI in Space. It's About Money, Not Mars",
+      "published_at": "2026-11-28T21:54:08+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
+          "title": "Musk Wants AI in Space. It's About Money, Not Mars",
+          "discussion_url": "https://news.ycombinator.com/item?id=50682501"
+        }
+      ]
+    },
+    {
+      "id": "3cc9cfaa920b735245e8",
+      "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+      "title": "Los Angeles schools block Google's AI features, consider dropping products",
+      "original_title": "Los Angeles schools block Google's AI features, consider dropping products",
+      "published_at": "2026-11-28T21:24:12+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+          "title": "Los Angeles schools block Google's AI features, consider dropping products",
+          "discussion_url": "https://news.ycombinator.com/item?id=50682205"
+        }
+      ]
+    },
+    {
+      "id": "ac95856970d5301ba713",
+      "url": "https://deepwissen.com/articles/why-i-built-preflight",
+      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "original_title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "published_at": "2026-11-28T21:17:54+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://deepwissen.com/articles/why-i-built-preflight",
+          "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+          "discussion_url": "https://news.ycombinator.com/item?id=50682134"
+        }
+      ]
+    },
+    {
+      "id": "2af49dfd9704840b118c",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
+        }
+      ]
+    },
+    {
+      "id": "e065f99367a232346a54",
+      "url": "https://inkdraft.org/",
+      "title": "InkDraft – an iPad notebook that ChatGPT and Claude can read on request",
+      "original_title": "InkDraft – an iPad notebook that ChatGPT and Claude can read on request",
+      "published_at": "2026-11-28T20:44:13+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://inkdraft.org/",
+          "title": "InkDraft – an iPad notebook that ChatGPT and Claude can read on request",
+          "discussion_url": "https://news.ycombinator.com/item?id=50681844"
+        }
+      ]
+    },
+    {
+      "id": "f9a713fb9a5a6d5671cb",
+      "url": "https://x.com/i/trending/2126384772712648849",
+      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
+      "original_title": "The NYT's new AI columnist was paid by an Anthropic investor",
+      "published_at": "2026-11-28T20:42:10+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://x.com/i/trending/2126384772712648849",
+          "title": "The NYT's new AI columnist was paid by an Anthropic investor",
+          "discussion_url": "https://news.ycombinator.com/item?id=50681817"
+        }
+      ]
+    },
+    {
+      "id": "e6cf79cdc22f361d1a2d",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "original_title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "published_at": "2026-11-28T20:34:50+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.nature.com/articles/d41586-026-03875-6",
+          "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+          "discussion_url": "https://news.ycombinator.com/item?id=50681753"
+        }
+      ]
+    },
+    {
+      "id": "f652a03a8dc8b07cd4e4",
+      "url": "https://floxolab.com/blog/build-free-ai-interview-assistant",
+      "title": "Show HN: I built an open-source AI interview assistant for Windows",
+      "original_title": "Show HN: I built an open-source AI interview assistant for Windows",
+      "published_at": "2026-11-28T20:21:17+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://floxolab.com/blog/build-free-ai-interview-assistant",
+          "title": "Show HN: I built an open-source AI interview assistant for Windows",
+          "discussion_url": "https://news.ycombinator.com/item?id=50681630"
+        }
+      ]
+    },
+    {
+      "id": "92300fc6e19ed822f8d4",
+      "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+      "original_title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+      "published_at": "2026-11-28T19:30:01+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days befo…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+          "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+          "discussion_url": "https://www.techmeme.com/261128/p9"
+        }
+      ]
+    },
+    {
+      "id": "7c875fdd7738d5e8023f",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "original_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "published_at": "2026-11-28T17:46:47+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+        }
+      ]
+    },
+    {
+      "id": "e9d4642a1f7c3555a5a6",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title": "코드 기반 AI 일러스트레이션, 전용 이미지 모델보다 유용하다는 분석",
+      "original_title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "published_at": "2026-11-28T17:45:40+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. …",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+        }
+      ],
+      "summary": "2026년 하반기 프런티어 LLM들이 시각적 추론과 창의적 디자인에서 이전보다 크게 향상되면서, 코드로 이미지를 생성하는 방식이 주목받고 있다. SVG나 HTML, Blender 스크립트 등 코드로 정의된 이미지는 텍스트로 수정하거나 Inkscape 같은 도구에서 직접 편집할 수 있어 반복 작업이 쉽다. 반면 비트맵을 직접 출력하는 전용 이미지 모델은 세부 결함, 텍스트 일관성 부족, 레이어 직접 조작 불가 등의 한계가 있다고 필자는 지적한다.",
+      "why_it_matters": "이미지 생성의 경쟁축이 전용 모델의 화질에서 코드 생성형 LLM의 편집 가능성과 통합성으로 이동할 수 있음을 시사한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-11-28T22:02:36+00:00",
+        "input_hash": "abe976eca7cb4e027a5708da869d269f3a862476dc69cd1466307d9ea2f5982c",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "1a3d9eca4d764e1ebcb0",
+      "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0",
+      "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+      "original_title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+      "published_at": "2026-11-28T16:15:03+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data ce…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0",
+          "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261128/p7"
+        }
+      ]
+    },
+    {
+      "id": "8a7bedc20d3b6ed3ea23",
+      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
+      "title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+      "original_title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+      "published_at": "2026-11-28T14:40:01+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Joel Khalili / Wired : Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, an…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
+          "title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+          "discussion_url": "https://www.techmeme.com/261128/p6"
+        }
+      ]
+    },
+    {
+      "id": "98fac43ccce1825fdb8f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+      "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+      "original_title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+      "published_at": "2026-11-28T14:05:00+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다.과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'이 열렸다고 밝혔다. 이날 착공식은 이재명 대통령을 비롯해 배경훈 부총리 겸 과기정…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+          "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽"
+        }
+      ]
+    },
+    {
+      "id": "3b601806e50ea4100b90",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "original_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
+        }
+      ]
+    },
+    {
+      "id": "ec94ec2daa476602b24b",
+      "url": "https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440",
+      "title": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)",
+      "original_title": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)",
+      "published_at": "2026-11-28T12:40:01+00:00",
+      "collected_at": "2026-11-28T22:02:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Martha Muir / Financial Times : Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440",
+          "title": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261128/p5"
+        }
+      ]
+    },
+    {
       "id": "ac1ff23395fe5868e875",
       "url": "https://taoofmac.com/space/blog/2026/11/28/1108",
       "title": "Apple Nukes Open Minis, Shoots Itself on Foot, Agentic Edition",
@@ -834,6 +1174,12 @@
           "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4",
           "title": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)",
           "discussion_url": "https://www.techmeme.com/261127/p12"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4",
+          "title": "OpenAI countersues Apple for stealing trade secrets",
+          "discussion_url": "https://news.ycombinator.com/item?id=50682363"
         }
       ]
     },
