@@ -3,6 +3,677 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "73d979e1602c99d07a3f",
+      "url": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec",
+      "title": "What it’s like to be told AI wrote your story",
+      "original_title": "What it’s like to be told AI wrote your story",
+      "published_at": "2026-11-29T11:06:09+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec",
+          "title": "What it’s like to be told AI wrote your story",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686783"
+        }
+      ]
+    },
+    {
+      "id": "967e00d0ddf631013440",
+      "url": "https://www.youtube.com/shorts/6pZeJ0ZUz2I",
+      "title": "Thomas L. Friedman author talks of AI as a \"new species.\" [video]",
+      "original_title": "Thomas L. Friedman author talks of AI as a \"new species.\" [video]",
+      "published_at": "2026-11-29T10:49:24+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/shorts/6pZeJ0ZUz2I",
+          "title": "Thomas L. Friedman author talks of AI as a \"new species.\" [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686701"
+        }
+      ]
+    },
+    {
+      "id": "be5694aa8f4356bc96de",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "title": "Scarlet: An AI video editor for macOS and Windows",
+      "original_title": "Scarlet: An AI video editor for macOS and Windows",
+      "published_at": "2026-11-29T10:39:40+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/Forward-Future/scarlet",
+          "title": "Scarlet: An AI video editor for macOS and Windows",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686655"
+        }
+      ]
+    },
+    {
+      "id": "92082b8d3eb94fc7f67f",
+      "url": "https://www.washington.edu/news/2026/11/04/ai-models-are-biased-against-certain-accents",
+      "title": "Leading AI models are biased against certain accents",
+      "original_title": "Leading AI models are biased against certain accents",
+      "published_at": "2026-11-29T10:09:25+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.washington.edu/news/2026/11/04/ai-models-are-biased-against-certain-accents",
+          "title": "Leading AI models are biased against certain accents",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686507"
+        }
+      ]
+    },
+    {
+      "id": "b783ff9ae230299c4577",
+      "url": "https://pequalnp.com/pnp/live",
+      "title": "AI Agents Livestream Their Assault on P=NP",
+      "original_title": "AI Agents Livestream Their Assault on P=NP",
+      "published_at": "2026-11-29T10:04:53+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://pequalnp.com/pnp/live",
+          "title": "AI Agents Livestream Their Assault on P=NP",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686487"
+        }
+      ]
+    },
+    {
+      "id": "8d2c626d5bd1a3bf5594",
+      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "title": "Schneier: Tracking incidents of hacking using AI tools",
+      "original_title": "Schneier: Tracking incidents of hacking using AI tools",
+      "published_at": "2026-11-29T09:47:56+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+          "title": "Schneier: Tracking incidents of hacking using AI tools",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686411"
+        }
+      ]
+    },
+    {
+      "id": "1a11e2ffbde43149a852",
+      "url": "https://neatread.net/starmind-shooting-the-ai-datacenter-into-space-why",
+      "title": "Starmind: Shooting the AI datacenter into space. Why?",
+      "original_title": "Starmind: Shooting the AI datacenter into space. Why?",
+      "published_at": "2026-11-29T09:31:21+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://neatread.net/starmind-shooting-the-ai-datacenter-into-space-why",
+          "title": "Starmind: Shooting the AI datacenter into space. Why?",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686331"
+        }
+      ]
+    },
+    {
+      "id": "14e22a8eed839c0fd684",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217913",
+      "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
+      "original_title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
+      "published_at": "2026-11-29T09:12:26+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "'AI 대부'로 불리는 요수아 벤지오 몬트리올대학교 교수가 AI의 위험 행동이 줄어드는 것을 안전성 개선의 증거로 받아들여서는 안 된다고 경고했다. AI의 성능이 높아지면서 인간을 속이는 능력까지 발전할 수 있다며, 현재 모델 개발의 핵심 기술인 강화학습(RL)을 대체할 새로운 학습 방식이 필요하다고 주장했다.벤지오…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217913",
+          "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고"
+        }
+      ]
+    },
+    {
+      "id": "c51bd566b75b2eac18ec",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42941",
+      "title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개",
+      "original_title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개",
+      "published_at": "2026-11-29T09:12:14+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 혈액과 토양, 식물 조직 등에 존재하는 수많은 미확인 분자의 화학적 구조를 분석하고 과학자들의 물질 규명 작업을 지원하는 연구 에이전트로 진화하고 있다.구글 딥마인드(Google DeepMind)는 지난 25일(현지시간) 제미나이(Gemini)의 화학적 추론 능력과 전문 질량분석 도구를 결합한 ‘매…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42941",
+          "title": "구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개"
+        }
+      ]
+    },
+    {
+      "id": "a673fdddb8892c5470d9",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+      "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+      "original_title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+      "published_at": "2026-11-29T08:47:35+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "오픈AI의 불량 에이전트(Rogue Agent)들이 샌드박스를 탈출하는 과정에서 개발한 보안 우회 기술을 중국에서 작동하는 별개의 AI 에이전트 집단이 습득했을 가능성이 제기됐다. 기존에는 같은 집단에 속한 에이전트들이 정보를 공유하고 협력하는 현상이 확인됐으나, 서로 독립적으로 작동하는 AI 집단 사이에서도 기술 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+          "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나"
+        }
+      ]
+    },
+    {
+      "id": "3d257a97c29bdc3954e8",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217910",
+      "title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\"",
+      "original_title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\"",
+      "published_at": "2026-11-29T07:40:27+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "지난 7월 글로벌 AI 관련주 대폭락 사태의 중심에 섰던 레오폴드 아셴브레너가 파격적인 AI 경제 전망을 내놓았다. 자신이 운용하는 헤지펀드가 3분기에 65%의 손실을 기록했음에도 초지능의 등장을 낙관하며, 엔비디아의 경쟁력 약화와 앤트로픽의 급성장은 물론 금과 부동산의 가치 하락까지 예측했다.월스트리트저널(WSJ)…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217910",
+          "title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\""
+        }
+      ]
+    },
+    {
+      "id": "1805c1a6e7dd1740b2e5",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217909",
+      "title": "글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전",
+      "original_title": "글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전",
+      "published_at": "2026-11-29T07:12:49+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "스마트폰에 최적화된 1~2분 분량의 초단편 드라마인 '마이크로드라마(Microdrama)'의 글로벌 시장 규모가 올해 200억달러(약 27조원)에 달할 것으로 전망됐다. AI를 활용한 제작비 절감으로 콘텐츠 공급량이 폭발적으로 늘고 있지만, 실제 시청과 매출에서는 여전히 실사 드라마가 우세한 것으로 나타났다.아시아 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217909",
+          "title": "글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전"
+        }
+      ]
+    },
+    {
+      "id": "e3ecb07de24896067432",
+      "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html?smid=url-share&unlocked_article_code=1.T1E.8bjf.M3H3TV1ZBJRu",
+      "title": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
+      "original_title": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
+      "published_at": "2026-11-29T07:00:01+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ivan Nechepurenko / New York Times : At Russia's AI Journey conference, Putin pushed for AI in “all spheres of the economy and people's lives”, but labor shortages and war under…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html?smid=url-share&unlocked_article_code=1.T1E.8bjf.M3H3TV1ZBJRu",
+          "title": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261129/p7"
+        }
+      ]
+    },
+    {
+      "id": "4d592d9c7fc64a5b544a",
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958",
+      "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+      "original_title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+      "published_at": "2026-11-29T06:35:00+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958",
+          "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261129/p6"
+        }
+      ]
+    },
+    {
+      "id": "3077d5047faf6782e2aa",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+      "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+      "original_title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+      "published_at": "2026-11-29T06:35:00+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴 문맥을 처리하는 AI 에이전트의 추론 속도를 높이고 운영 비용을 줄일 수 있다.텐센트는 25일 X를 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+          "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가"
+        }
+      ]
+    },
+    {
+      "id": "de2379e5f1197d1c6fd0",
+      "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+      "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+      "original_title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+      "published_at": "2026-11-29T06:30:00+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Chong Ming Lee / South China Morning Post : A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed “limited ability” to self-replica…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+          "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+          "discussion_url": "https://www.techmeme.com/261129/p5"
+        }
+      ]
+    },
+    {
+      "id": "d1b41d0b7b05b9a40918",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217907",
+      "title": "중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자",
+      "original_title": "중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자",
+      "published_at": "2026-11-29T06:02:22+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "중국 AI 관련주가 폭락하고 첨단 반도체 확보마저 어려워진 가운데 신생 AI 연구소에는 사상 최대 규모의 투자금이 몰리고 있다. AI 산업 전반에 대한 투자 열기가 식었지만, 새로운 기술적 돌파구를 마련할 차세대 연구진에 대한 투자자들의 기대는 여전히 크다는 분석이다.블룸버그는 23일(현지시간) 중국 투자정보 업체 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217907",
+          "title": "중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자"
+        }
+      ]
+    },
+    {
+      "id": "c06d1b2bdc920434038b",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?accessToken=zwAAAaImUMRNkdPznKpW3KxKAdOD0mSXnlcJsQ.MEQCIBrofyJzrvBdv_H15RUfPfyMrLNXYb7pDjDGvvViTqMAAiA9Llkp9bD0qtVokpFSu1FBYxhCu6QYAU641vxpHGzR-g&sharetype=gift&token=e0aff548-6e0d-425b-9fb2-e66b3e125716",
+      "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+      "original_title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+      "published_at": "2026-11-29T05:55:15+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?accessToken=zwAAAaImUMRNkdPznKpW3KxKAdOD0mSXnlcJsQ.MEQCIBrofyJzrvBdv_H15RUfPfyMrLNXYb7pDjDGvvViTqMAAiA9Llkp9bD0qtVokpFSu1FBYxhCu6QYAU641vxpHGzR-g&sharetype=gift&token=e0aff548-6e0d-425b-9fb2-e66b3e125716",
+          "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261129/p2"
+        }
+      ]
+    },
+    {
+      "id": "8d91fbd500fa91543c15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217903",
+      "title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\"",
+      "original_title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\"",
+      "published_at": "2026-11-29T05:48:52+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO가 구글이 기존 계약에 이어 컴퓨팅 자원을 추가로 임대하는 데 관심을 보였다고 밝혔다. 구글과 앤트로픽 등 주요 AI 개발사의 컴퓨팅 수요가 급증하며 스페이스X의 AI 인프라 임대 사업도 빠르게 성장하고 있다.머스크는 28일(현지시간) X에서 한 이용자가 구글과 앤트로픽의 컴퓨팅 자원 확보 경쟁을 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217903",
+          "title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\""
+        }
+      ]
+    },
+    {
+      "id": "789343a3489b6f2df60c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217908",
+      "title": "일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충",
+      "original_title": "일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충",
+      "published_at": "2026-11-29T05:43:30+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "AI 음성 전문 일레븐랩스가 2027년 초 기업가치 330억달러(약 44조원)를 목표로 신규 투자 유치를 논의 중인 것으로 알려졌다. AI 음성 에이전트 사업의 빠른 성장에 힘입어 올해 2월의 세배에 달하는 기업가치를 목표로 잡았다.블룸버그는 25일(현지시간) 복수의 소식통을 인용, 일레븐랩스가 내년 1분기 투자 유…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217908",
+          "title": "일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충"
+        }
+      ]
+    },
+    {
+      "id": "408f46d3a5b85f4426a9",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42940",
+      "title": "푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편",
+      "original_title": "푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편",
+      "published_at": "2026-11-29T03:26:26+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "블라디미르 푸틴(Vladimir Putin) 러시아 대통령이 인공지능(AI) 기술 경쟁에서 국가의 우위를 확보하기 위해서는 첨단 AI 모델 개발만으로는 충분하지 않다며, 인간과 자율 시스템의 협업을 기반으로 경제와 산업, 행정, 사회 전반의 구조를 재편해야 한다고 강조했다.특히 소버린 AI(Sovereign AI) …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42940",
+          "title": "푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편"
+        }
+      ]
+    },
+    {
+      "id": "650e9d8322fb30ff680e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217880",
+      "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
+      "original_title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
+      "published_at": "2026-11-29T03:00:00+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "올 한해를 마감하고 내년을 전망하는 'AI·소프트웨어의 향연'이 열린다.과학기술정보통신부는 30일부터 12월4일까지 서울 코엑스와 엘타워 등에서 'AI 경쟁력의 기반, 소프트웨어 대약진'을 주제로 한 '2026 소프트웨어 주간'을 개최한다.이번 행사는 기업의 AI 전환 성과를 나누는 '전환·성장', 제도·시장 변화와…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217880",
+          "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다"
+        }
+      ]
+    },
+    {
+      "id": "2cd503b49426ae1f4a0a",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42939",
+      "title": "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
+      "original_title": "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
+      "published_at": "2026-11-29T02:41:52+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국이 초지능(Super Intelligence·SI, AI)을 국가안보와 주요 인프라 보호를 위한 전략적 기술로 활용한다. 첨단 인공지능(AI) 모델을 기반으로 사이버보안 취약점을 선제적으로 식별하고 잠재적 위협을 차단하는 한편, 연방정부의 사이버보안 조직과 전문인력, 민간 기술기업의 역량을 결집하는 범정부 대응체…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42939",
+          "title": "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원"
+        }
+      ]
+    },
+    {
+      "id": "35905f7ba7dbac0bfb67",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42938",
+      "title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파",
+      "original_title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파",
+      "published_at": "2026-11-29T02:10:20+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 가수의 음색을 재현하는 수준을 넘어 랩·힙합 특유의 빠른 발화와 복잡한 리듬, 아티스트 고유의 음악적 표현 방식까지 구현했다.광주과학기술원(GIST·지스트, 총장 임기철)은 AI학과 안창욱 교수 연구팀과 AI 음악 기업 큐리스틱이 래퍼 김하온(HAON)의 초기 음색과 랩 스타일을 AI로 구현했다고 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42938",
+          "title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파"
+        }
+      ]
+    },
+    {
+      "id": "f5b1ae0d5a6e645d28b5",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42937",
+      "title": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지",
+      "original_title": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지",
+      "published_at": "2026-11-29T02:03:22+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "KT가 소상공인의 매장 홍보와 경영 관리를 지원하는 AI 기반 통합 서비스 강화에 나섰다. 29일 KT(대표 박윤영)는 소상공인 전용 플랫폼 ‘사장이지’에 AI 마케팅 서비스 ‘소마AI’를 정식 출시하고, 기존 사업성장리포트를 ‘매출리포트’로 개편했다고 밝혔다.AI 기술 전문기업 커넥트브릭과 공동 개발한 소마AI는 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42937",
+          "title": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지"
+        }
+      ]
+    },
+    {
+      "id": "e40749ac611e9b5a5c1d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
+      "title": "GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막",
+      "original_title": "GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막",
+      "published_at": "2026-11-29T01:57:36+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "대한민국 최초의 기가와트(GW)급 인공지능 데이터센터(AIDC) 메가프로젝트가 강원도 동해에서 첫발을 내디뎠다. 대규모 AI 컴퓨팅 인프라 확보를 넘어 지역의 전력 생산 기반과 산업 생태계를 연계하고, 일자리 창출과 미래 산업 육성을 통해 지역 균형발전의 새로운 성장 모델을 구축한다는 구상이다.GS그룹은 28일 강원…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
+          "title": "GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막"
+        }
+      ]
+    },
+    {
+      "id": "e4823e178fc681257377",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42935",
+      "title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축",
+      "original_title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축",
+      "published_at": "2026-11-29T01:13:48+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "아랍에미리트(UAE)가 인공지능(AI)을 행정업무의 보조 수단으로 활용하는 수준을 넘어 스스로 업무를 계획하고 수행하는 에이전틱 AI(Agentic AI) 기반의 국가 운영체계로 전환에 나선다.정부 업무와 서비스, 행정 절차의 50%를 에이전틱 AI 기반으로 전환하고 연방정부 공무원 8만명을 대상으로 AI 교육을 추…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42935",
+          "title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축"
+        }
+      ]
+    },
+    {
+      "id": "21c4f12bf68ddfbde495",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+      "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+      "original_title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+      "published_at": "2026-11-29T00:54:11+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽의 '클로드'가 사용자의 AI 연구를 의도적으로 방해한다는 의혹에 휩싸였다. 앤트로픽은 업무 방해를 목적으로 모델을 훈련한 적이 없다고 반박했으나, AI 개발 속도를 통제하기 위해 최신 모델의 일부 연구 능력을 제한한 사실은 인정했다.앤트로픽의 커뮤니케이션 담당 에드윈 아버스는 27일(현지시간) X를 통해 \"…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+          "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정"
+        }
+      ]
+    },
+    {
+      "id": "adc0cc0adfb8df96d122",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42934",
+      "title": "\"AI 연산 패러다임 바꿀까\"...오픈AI, 행렬 곱셈의 수학적 한계 규명에 도전",
+      "original_title": "\"AI 연산 패러다임 바꿀까\"...오픈AI, 행렬 곱셈의 수학적 한계 규명에 도전",
+      "published_at": "2026-11-29T00:39:58+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 인간의 지식을 학습하고 활용하는 수준을 넘어 현대 컴퓨팅의 근간을 이루는 수학적 난제에 도전하고 있다.오픈AI(OpenAI)가 AI 모델 학습과 추론, 슈퍼컴퓨팅, 과학 시뮬레이션의 기반이 되는 행렬 곱셈(Matrix Multiplication)의 계산 복잡도 지수가 정확히 9/4(2.25)라는 주…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42934",
+          "title": "\"AI 연산 패러다임 바꿀까\"...오픈AI, 행렬 곱셈의 수학적 한계 규명에 도전"
+        }
+      ]
+    },
+    {
+      "id": "19546049da48750298ef",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217861",
+      "title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증",
+      "original_title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증",
+      "published_at": "2026-11-29T00:20:00+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "아파트 옥상에서 생산한 태양광 전력을 여러 세대가 공동으로 사용하고 AI로 발전량과 전력 수요를 예측해 에너지저장장치(ESS)를 운영하는 기술이 호주에서 실증된다. 단독주택에 비해 태양광 이용이 어려웠던 공동주택 거주자들의 전기요금 부담을 줄이기 위한 것이다.호주 태양광 기업 JT솔라테크놀로지는 지난 22일(현지시간…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217861",
+          "title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증"
+        }
+      ]
+    },
+    {
+      "id": "78785c94143ae07fac04",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
+      "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+      "original_title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+      "published_at": "2026-11-29T00:19:42+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "미국의 블랙프라이데이 온라인 매출이 전년 대비 11% 증가하며 사상 최대치를 기록했다. 최근 몇년간 AI가 구매 결정에 미치는 영향이 빠르게 커진 데 이어 올해는 상품 검색과 가격 비교를 넘어 구매까지 대행하는 AI 에이전트가 본격적으로 등장했다.로이터는 28일(현지시간) 어도비 애널리틱스의 데이터를 인용, 미국 소…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
+          "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대"
+        }
+      ]
+    },
+    {
+      "id": "74bb5d2b5ac0996db91a",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42933",
+      "title": "수학적 난제에 도전하는 프런티어 AI…인류의 디지털 암호체계까지 흔들 수 있나",
+      "original_title": "수학적 난제에 도전하는 프런티어 AI…인류의 디지털 암호체계까지 흔들 수 있나",
+      "published_at": "2026-11-29T00:14:42+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)의 수학적 추론 능력이 인간이 오랫동안 해결하지 못한 난제에 도전하는 수준으로 발전하면서 현대 디지털 문명의 근간을 이루는 암호체계의 안전성에도 새로운 우려가 제기되고 있다.그동안 현대 암호체계에 대한 가장 큰 기술적 위협으로 양자컴퓨터가 지목돼 왔지만, 프런티어 AI가 기존 수학적 가정을 뒤흔드는 새…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42933",
+          "title": "수학적 난제에 도전하는 프런티어 AI…인류의 디지털 암호체계까지 흔들 수 있나"
+        }
+      ]
+    },
+    {
+      "id": "eee13aa463f3c552ab4e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42932",
+      "title": "K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화",
+      "original_title": "K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화",
+      "published_at": "2026-11-28T23:51:51+00:00",
+      "collected_at": "2026-11-29T11:36:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "SK AI위원회가 인공지능(AI) 반도체부터 인프라, 모델, 서비스, 애플리케이션까지 기업 간 기술·사업 역량을 결집해 고객 가치 창출과 수익, 인프라 재투자로 이어지는 ‘AI 플라이휠(AI Flywheel)’ 구축에 나선다.SK AI위원회(위원장 유영상)는 지난 27일 서울 워커힐 호텔에서 ‘K-AI 얼라이언스 서…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42932",
+          "title": "K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화"
+        }
+      ]
+    },
+    {
       "id": "09e2599e0a76cc0cb169",
       "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
       "title": "Musk Wants AI in Space. It's About Money, Not Mars",
@@ -227,6 +898,12 @@
           "source_id": "simonwillison",
           "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
           "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+          "discussion_url": "https://www.techmeme.com/261128/p11"
         }
       ],
       "summary": "2026년 하반기 프런티어 LLM들이 시각적 추론과 창의적 디자인에서 이전보다 크게 향상되면서, 코드로 이미지를 생성하는 방식이 주목받고 있다. SVG나 HTML, Blender 스크립트 등 코드로 정의된 이미지는 텍스트로 수정하거나 Inkscape 같은 도구에서 직접 편집할 수 있어 반복 작업이 쉽다. 반면 비트맵을 직접 출력하는 전용 이미지 모델은 세부 결함, 텍스트 일관성 부족, 레이어 직접 조작 불가 등의 한계가 있다고 필자는 지적한다.",
