@@ -3,6 +3,359 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "d2345af55acc03718b7d",
+      "url": "https://github.com/PooyaEimandar/PR3",
+      "title": "A Portable Private Personal AI by Rust",
+      "original_title": "A Portable Private Personal AI by Rust",
+      "published_at": "2026-11-29T22:01:39+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/PooyaEimandar/PR3",
+          "title": "A Portable Private Personal AI by Rust",
+          "discussion_url": "https://news.ycombinator.com/item?id=50692733"
+        }
+      ]
+    },
+    {
+      "id": "a3fee5fc8afbd7315b29",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "original_title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "published_at": "2026-11-29T21:54:57+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+        }
+      ]
+    },
+    {
+      "id": "46d90d666bcaba4fce21",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "original_title": "The End of Robot Learning and the Last Research Agenda",
+      "published_at": "2026-11-29T21:48:10+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://vedder.io/misc/end_of_robot_learning.html",
+          "title": "The End of Robot Learning and the Last Research Agenda",
+          "discussion_url": "https://news.ycombinator.com/item?id=50692592"
+        }
+      ]
+    },
+    {
+      "id": "22889601925107a2b53b",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "original_title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "published_at": "2026-11-29T21:46:02+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "discussion_url": "https://news.ycombinator.com/item?id=50692564"
+        }
+      ]
+    },
+    {
+      "id": "8e4bba6cb4448b8e0e4d",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "original_title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "published_at": "2026-11-29T21:29:31+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates"
+        }
+      ]
+    },
+    {
+      "id": "f35ff5e088e869d0715e",
+      "url": "https://www.euronews.com/2026/11/18/europe-cannot-sleep-through-the-ai-revolution-tech-leaders-urge-eu-to-take-action",
+      "title": "Europe cannot 'sleep through the AI revolution'",
+      "original_title": "Europe cannot 'sleep through the AI revolution'",
+      "published_at": "2026-11-29T21:12:51+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.euronews.com/2026/11/18/europe-cannot-sleep-through-the-ai-revolution-tech-leaders-urge-eu-to-take-action",
+          "title": "Europe cannot 'sleep through the AI revolution'",
+          "discussion_url": "https://news.ycombinator.com/item?id=50692197"
+        }
+      ]
+    },
+    {
+      "id": "7a33d573d4b7183a0b8e",
+      "url": "https://hamporaai.com/",
+      "title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+      "original_title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+      "published_at": "2026-11-29T21:08:18+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://hamporaai.com/",
+          "title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50692156"
+        }
+      ]
+    },
+    {
+      "id": "bbe2b5650bc672b56294",
+      "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+      "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+      "original_title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+      "published_at": "2026-11-29T21:05:26+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+          "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50692129"
+        }
+      ]
+    },
+    {
+      "id": "0cc52a550b3b88dcb9de",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217912",
+      "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+      "original_title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+      "published_at": "2026-11-29T20:51:13+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI타임스와 이스트에이드의 11월 넷째 주(11월20일~26일) 이슈 분석 결과, 조희대 대법원장 탄핵 추진과 코스피 급락, 수능 부정행위 논란 등이 상위권을 차지했다.이번 주 검색량 1위는 '조희대 대법원장 탄핵(6.97%)'이 차지했다. 대법원이 한덕수 전 국무총리의 내란 사건 2심 판결을 일부 무죄 취지로 파기…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217912",
+          "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁"
+        }
+      ]
+    },
+    {
+      "id": "93e29622de354b925320",
+      "url": "https://anasmalas.com/7999",
+      "title": "Winning Comma AI's PCB Golf Contest, Defending the Crown",
+      "original_title": "Winning Comma AI's PCB Golf Contest, Defending the Crown",
+      "published_at": "2026-11-29T20:40:56+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://anasmalas.com/7999",
+          "title": "Winning Comma AI's PCB Golf Contest, Defending the Crown",
+          "discussion_url": "https://news.ycombinator.com/item?id=50691902"
+        }
+      ]
+    },
+    {
+      "id": "dea24e8dd36b963d5e1e",
+      "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+      "title": "Claude may be putting a negative weight on solutions that are too correct",
+      "original_title": "Claude may be putting a negative weight on solutions that are too correct",
+      "published_at": "2026-11-29T20:39:57+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+          "title": "Claude may be putting a negative weight on solutions that are too correct",
+          "discussion_url": "https://news.ycombinator.com/item?id=50691895"
+        }
+      ]
+    },
+    {
+      "id": "93ad51ef1f9fcff276de",
+      "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "original_title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "published_at": "2026-11-29T20:31:02+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+          "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+          "discussion_url": "https://news.ycombinator.com/item?id=50691796"
+        }
+      ]
+    },
+    {
+      "id": "7fec19f435c74546cd3c",
+      "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?smid=nytcore-ios-share&unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1",
+      "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
+      "original_title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
+      "published_at": "2026-11-29T18:50:01+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflam…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?smid=nytcore-ios-share&unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1",
+          "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261129/p12"
+        }
+      ]
+    },
+    {
+      "id": "682aeab42485781a6ff4",
+      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+      "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+      "original_title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+      "published_at": "2026-11-29T18:10:00+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The Information : Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs lat…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+          "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+          "discussion_url": "https://www.techmeme.com/261129/p11"
+        }
+      ]
+    },
+    {
+      "id": "3af6df8e0e39f57590db",
+      "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11",
+      "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+      "original_title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+      "published_at": "2026-11-29T17:35:01+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI er…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11",
+          "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+          "discussion_url": "https://www.techmeme.com/261129/p10"
+        }
+      ]
+    },
+    {
+      "id": "357dfc9cdadffc92dfd9",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "original_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "published_at": "2026-11-29T15:36:00+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+        }
+      ]
+    },
+    {
+      "id": "805e3b7bf685efb5e24c",
+      "url": "https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085",
+      "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+      "original_title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+      "published_at": "2026-11-29T12:01:38+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the m…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/da45883c-6612-4071-b363-a826c6edb085",
+          "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261129/p8"
+        }
+      ]
+    },
+    {
       "id": "73d979e1602c99d07a3f",
       "url": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec",
       "title": "What it’s like to be told AI wrote your story",
@@ -2623,6 +2976,26 @@
           "source_id": "aitimes_kr",
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=42924",
           "title": "中, 6G 넘어 AI 에이전트 연결하는 국가 지능형 네트워크 구축…2030년 차세대 통신망 실행계획 발표"
+        }
+      ]
+    },
+    {
+      "id": "40efe059d5e5b3f591eb",
+      "url": "https://byline.network/2026/11/27-709",
+      "title": "[기고] AI 시대 스토리지 선택 기준, 용량 넘어 ‘데이터 활용과 보호’",
+      "original_title": "[기고] AI 시대 스토리지 선택 기준, 용량 넘어 ‘데이터 활용과 보호’",
+      "published_at": "2026-11-27T05:34:40+00:00",
+      "collected_at": "2026-11-29T22:02:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 도입이 본격화되면서 기업의 데이터 관리에도 새로운 기준이 요구되고 있다. 영상과 이미지, 문서, 센서 로그 등 비정형 데이터가 빠르게 늘고 있지만 방대한 데이터를 저장하는 것만으로는 AI 경쟁력을 확보하기 어렵다. 필요한 데이터를 적시에 활용할 수 있어야 하며, 랜섬웨어 등 사이버 위협으로부터 안전하게 보호하는…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/11/27-709",
+          "title": "[기고] AI 시대 스토리지 선택 기준, 용량 넘어 ‘데이터 활용과 보호’"
         }
       ]
     },
