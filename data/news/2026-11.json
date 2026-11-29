@@ -284,14 +284,14 @@
     {
       "id": "98fac43ccce1825fdb8f",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217901",
-      "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+      "title": "동해 GS AI 데이터센터 착공, 1.2GW 1단계 시작",
       "original_title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
       "published_at": "2026-11-28T14:05:00+00:00",
       "collected_at": "2026-11-28T22:02:10+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다.과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'이 열렸다고 밝혔다. 이날 착공식은 이재명 대통령을 비롯해 배경훈 부총리 겸 과기정…",
       "sources": [
         {
@@ -299,7 +299,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=217901",
           "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽"
         }
-      ]
+      ],
+      "summary": "과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 동해 GS AI 데이터센터 착공식이 열렸다고 밝혔다. 이번 착공은 GS가 지난 6월 발표한 2.4GW 구축계획 중 1단계인 1.2GW 구축의 시작이며, 1단계 데이터센터는 2028년부터 순차 완공돼 2029년 준공·가동이 목표다.",
+      "why_it_matters": "국가 AI 인프라의 첫 기가와트급 착공으로, 전력과 입지, 지역 고용이 연계된 장기 사업의 출발점이다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-11-29T02:31:12+00:00",
+        "briefing_day": "2026-11-29",
+        "input_hash": "0e3168edb5863b5958817a1a45cc255ad7c89c51abd9aae32dde40f1e6f00481",
+        "evidence_verified": true
+      }
     },
     {
       "id": "3b601806e50ea4100b90",
@@ -471,14 +481,14 @@
     {
       "id": "58aa63d0b84f8fe5b89a",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217900",
-      "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
+      "title": "유발 하라리, AI 최대 위협으로 집단적 치매 경고",
       "original_title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
       "published_at": "2026-11-28T09:31:30+00:00",
       "collected_at": "2026-11-28T11:26:05+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "세계적인 역사학자 유발 하라리가 AI 발전이 초래할 가장 큰 위협으로 인류가 세상을 이해하는 능력을 잃는 '집단적 치매(Collective dementia)'를 꼽았다. 앞으로 5~20년 사이 금융과 정치, 과학 등 현대 문명을 움직이는 핵심 시스템이 인간의 지적 능력을 넘어서는 수준으로 발전, 인류가 무슨 일이 벌…",
       "sources": [
         {
@@ -486,7 +496,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=217900",
           "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\""
         }
-      ]
+      ],
+      "summary": "유발 하라리는 '휴머니스트 리뷰 오브 AI' 대담에서 AI 발전의 가장 큰 위협으로 인류가 세상을 이해하는 능력을 잃는 집단적 치매를 꼽았다. 그는 핵무기가 인류를 물리적으로 파괴할 가능성을 열었다면 AI는 인류를 정신적으로 파괴할 수 있다고 경고하며, AI가 단순한 도구가 아닌 에이전트라는 점을 강조했다.",
+      "why_it_matters": "AI를 도구가 아닌 자율 행위자로 보는 관점은 규제와 통제 논의의 전제를 바꿀 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-11-29T02:31:12+00:00",
+        "briefing_day": "2026-11-29",
+        "input_hash": "9394b4b5387c2595ec5ac1683cdee0ac95292bdbc873220f09425fcb20571e52",
+        "evidence_verified": true
+      }
     },
     {
       "id": "a34910ac96adbad087c1",
@@ -533,14 +553,14 @@
     {
       "id": "c3b2da65fba872b9f9fb",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217899",
-      "title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화",
+      "title": "샤오펑, 휴머노이드 아이언 가격 전기차 수준으로",
       "original_title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화",
       "published_at": "2026-11-28T09:02:58+00:00",
       "collected_at": "2026-11-28T11:26:05+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "중국 전기차 업체 샤오펑이 내년 출시할 휴머노이드 로봇의 가격을 전기차 수준으로 책정할 계획이라고 밝혔다. 자동차 사업의 AI 기술과 부품 공급망, 양산 노하우를 활용해 로봇 생산 비용을 낮추고 소프트웨어 구독을 결합해 자동차 사업을 뛰어넘는 수익성을 확보한다는 구상이다.구훙디 샤오펑 부회장 겸 공동대표는 26일 블…",
       "sources": [
         {
@@ -548,7 +568,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=217899",
           "title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화"
         }
-      ]
+      ],
+      "summary": "샤오펑은 내년 출시할 휴머노이드 로봇 아이언의 가격을 전기차 판매 가격의 중간값과 비슷한 수준으로 책정할 계획이라고 밝혔다. 내년 1월 양산을 시작해 1분기 중 자체 자동차 판매 매장에 배치하고, 2분기에는 외부 기업 고객을 대상으로 출시할 계획이다.",
+      "why_it_matters": "자동차 양산 역량을 로봇에 전용해 가격을 낮추려는 시도로, 휴머노이드 상용화 경쟁의 비용 구조에 영향을 줄 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-11-29T02:31:12+00:00",
+        "briefing_day": "2026-11-29",
+        "input_hash": "c1d3ddbe77c256aef54cb549b2505a002861eb082c7626ac7942d0c3a48d7a78",
+        "evidence_verified": true
+      }
     },
     {
       "id": "61e22e75d3ab3de9e880",
@@ -826,14 +856,14 @@
     {
       "id": "47df1505e43bc8221396",
       "url": "https://byline.network/2026/11/27_2918273",
-      "title": "한 달 새 40만명 쓴 AI 에이전트 ‘피클’…고민 깊어지는 플랫폼 기업들",
+      "title": "AI 비서 피클 한 달 40만명, 플랫폼 기업 고민",
       "original_title": "한 달 새 40만명 쓴 AI 에이전트 ‘피클’…고민 깊어지는 플랫폼 기업들",
       "published_at": "2026-11-27T23:52:30+00:00",
       "collected_at": "2026-11-28T11:26:05+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 ‘피클(Pickle)’이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 그간 사람이 직접 서비스를 이용하는 것을 전제로 사업을 해 온 플랫폼 기업들…",
       "sources": [
         {
@@ -841,7 +871,17 @@
           "url": "https://byline.network/2026/11/27_2918273",
           "title": "한 달 새 40만명 쓴 AI 에이전트 ‘피클’…고민 깊어지는 플랫폼 기업들"
         }
-      ]
+      ],
+      "summary": "피클AI의 개인형 범용 에이전트 피클이 국내 출시 한 달 만에 월간활성이용자 약 40만명 수준에 이르렀다. 피클은 AI가 가상 브라우저를 띄워 사람처럼 화면을 보고 클릭하는 컴퓨터 유즈 에이전트 방식으로 구동되며, 이용자가 직접 허용한 계정 권한과 요청 범위 내에서만 웹 작업을 수행한다고 밝혔다.",
+      "why_it_matters": "사람 대신 플랫폼을 이용하는 AI 에이전트가 늘면서, 서비스 사업자는 이용 주체 구분과 보안 대응을 새로 설계해야 한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-11-29T02:31:12+00:00",
+        "briefing_day": "2026-11-29",
+        "input_hash": "e9645653f7bc2dee55e9189317397b88c054d43ad0ae48e9430a83002c059668",
+        "evidence_verified": true
+      }
     },
     {
       "id": "fb7265593817876f5cf8",
