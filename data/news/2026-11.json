@@ -3,6 +3,964 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "a4d39acccb23486d2735",
+      "url": "https://weights-as-code.pages.dev/",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "original_title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "published_at": "2026-11-30T13:00:19+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://weights-as-code.pages.dev/",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50699217"
+        }
+      ]
+    },
+    {
+      "id": "01e28322f70070feefe0",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "title": "AI is Now Smarter than Me",
+      "original_title": "AI is Now Smarter than Me",
+      "published_at": "2026-11-30T12:56:40+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+          "title": "AI is Now Smarter than Me",
+          "discussion_url": "https://news.ycombinator.com/item?id=50699176"
+        }
+      ]
+    },
+    {
+      "id": "24952915483d87fe006a",
+      "url": "https://books.opendb.app/",
+      "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+      "original_title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+      "published_at": "2026-11-30T12:53:12+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://books.opendb.app/",
+          "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+          "discussion_url": "https://news.ycombinator.com/item?id=50699148"
+        }
+      ]
+    },
+    {
+      "id": "b9477c4ad31df1d6f06b",
+      "url": "https://www.npr.org/2026/11/25/nx-s1-6045833/ai-political-ads-deepfake-voters-data-campaigns",
+      "title": "AI-generated political ads didn't sway voters but they're not going anywhere",
+      "original_title": "AI-generated political ads didn't sway voters but they're not going anywhere",
+      "published_at": "2026-11-30T12:51:55+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.npr.org/2026/11/25/nx-s1-6045833/ai-political-ads-deepfake-voters-data-campaigns",
+          "title": "AI-generated political ads didn't sway voters but they're not going anywhere",
+          "discussion_url": "https://news.ycombinator.com/item?id=50699136"
+        }
+      ]
+    },
+    {
+      "id": "1b66191a4861c84666e6",
+      "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+      "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+      "original_title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+      "published_at": "2026-11-30T12:47:10+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+          "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+          "discussion_url": "https://news.ycombinator.com/item?id=50699091"
+        }
+      ]
+    },
+    {
+      "id": "89c6e977eaa3134596fc",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "original_title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "published_at": "2026-11-30T12:39:54+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations",
+          "title": "AI-powered React2Keys campaign steals secrets from 400 organizations"
+        }
+      ]
+    },
+    {
+      "id": "efffbf538a75c26c5984",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42961",
+      "title": "랩큐, 피지컬 AI까지 토큰 최적화…AI 성능 유지하며 추론 비용 72% 절감",
+      "original_title": "랩큐, 피지컬 AI까지 토큰 최적화…AI 성능 유지하며 추론 비용 72% 절감",
+      "published_at": "2026-11-30T12:31:05+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI) 에이전트와 피지컬 AI(Physical AI)의 확산으로 기업의 AI 연산 수요와 토큰 사용 비용이 증가하는 가운데, 작업 특성에 따라 적합한 AI 모델을 자동으로 선택하고 GPU 메모리 사용량까지 최적화하는 국내 기술이 등장했다.생성형 AI 응용서비스 전문기업 랩큐(LABQ, 대표 김한수)는 대형언…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42961",
+          "title": "랩큐, 피지컬 AI까지 토큰 최적화…AI 성능 유지하며 추론 비용 72% 절감"
+        }
+      ]
+    },
+    {
+      "id": "918248dfb72bd3daa77a",
+      "url": "https://aiforcontentmarketing.ai/refresh-old-content-with-ai",
+      "title": "Keeping old blog posts current with a GitHub repo of Claude skills",
+      "original_title": "Keeping old blog posts current with a GitHub repo of Claude skills",
+      "published_at": "2026-11-30T12:26:12+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://aiforcontentmarketing.ai/refresh-old-content-with-ai",
+          "title": "Keeping old blog posts current with a GitHub repo of Claude skills",
+          "discussion_url": "https://news.ycombinator.com/item?id=50698911"
+        }
+      ]
+    },
+    {
+      "id": "99be8297ddca2e4651c1",
+      "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47",
+      "title": "Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday (Financial Times)",
+      "original_title": "Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday (Financial Times)",
+      "published_at": "2026-11-30T12:25:01+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday — Ch…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47",
+          "title": "Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261130/p16"
+        }
+      ]
+    },
+    {
+      "id": "d4afb9e7ceab0894fce3",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "original_title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "published_at": "2026-11-30T12:24:47+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "discussion_url": "https://news.ycombinator.com/item?id=50698903"
+        }
+      ]
+    },
+    {
+      "id": "250b6c877f56e41c98cd",
+      "url": "https://www.reuters.com/world/china/wanted-nvidia-compliance-officer-willing-stand-up-boss-2026-11-30",
+      "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+      "original_title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+      "published_at": "2026-11-30T12:14:36+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reuters.com/world/china/wanted-nvidia-compliance-officer-willing-stand-up-boss-2026-11-30",
+          "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+          "discussion_url": "https://news.ycombinator.com/item?id=50698829"
+        }
+      ]
+    },
+    {
+      "id": "dfa1881e3ffedc85ea15",
+      "url": "https://x.com/kaepora/status/2127356379153211694",
+      "title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not concern RSA\" (Nadim Kobeissi/@kaepora)",
+      "original_title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not concern RSA\" (Nadim Kobeissi/@kaepora)",
+      "published_at": "2026-11-30T12:10:01+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Nadim Kobeissi / @kaepora : A cryptographer says he “obtained a copy of the cryptanalytic result that Anthropic plans to publish this week” and “the result does not concern RSA”…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/kaepora/status/2127356379153211694",
+          "title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not concern RSA\" (Nadim Kobeissi/@kaepora)",
+          "discussion_url": "https://www.techmeme.com/261130/p15"
+        }
+      ]
+    },
+    {
+      "id": "a181ded160f8f4e6c2d0",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "original_title": "People report Claude sabotages any ML-related projects/tasks",
+      "published_at": "2026-11-30T12:09:28+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "discussion_url": "https://news.ycombinator.com/item?id=50698797"
+        }
+      ]
+    },
+    {
+      "id": "7a6e5005133ce8ef5377",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
+      "original_title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
+      "published_at": "2026-11-30T11:40:01+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Andy Greenberg / Wired : Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+          "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
+          "discussion_url": "https://www.techmeme.com/261130/p13"
+        }
+      ]
+    },
+    {
+      "id": "6852b0c2f6764cdd54ca",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Edge AI in wonderland",
+      "original_title": "Edge AI in wonderland",
+      "published_at": "2026-11-30T11:16:32+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "title": "Edge AI in wonderland"
+        }
+      ]
+    },
+    {
+      "id": "a28dfb89cb3687e1d375",
+      "url": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation",
+      "title": "UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total funding to $250M+ (Mike Wheatley/SiliconANGLE)",
+      "original_title": "UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total funding to $250M+ (Mike Wheatley/SiliconANGLE)",
+      "published_at": "2026-11-30T10:55:02+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Mike Wheatley / SiliconANGLE : UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total funding to…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation",
+          "title": "UK-based quantum error correction startup Riverlane raised a $140M Series D led by Planet First at a $1.2B+ valuation, taking its total funding to $250M+ (Mike Wheatley/SiliconANGLE)",
+          "discussion_url": "https://www.techmeme.com/261130/p9"
+        }
+      ]
+    },
+    {
+      "id": "222c6e6ef673e10461d3",
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides",
+      "title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)",
+      "original_title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)",
+      "published_at": "2026-11-30T10:45:01+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Todd Bishop / GeekWire : AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and G…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides",
+          "title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)",
+          "discussion_url": "https://www.techmeme.com/261130/p8"
+        }
+      ]
+    },
+    {
+      "id": "65a4f581de5484b8b68e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42960",
+      "title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐",
+      "original_title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐",
+      "published_at": "2026-11-30T10:42:50+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국의 체화형 인공지능(Embodied AI, EAI) 로봇 전문기업 FF EAI 로보틱스 에코시스템(FF EAI Robotics Ecosystem, 나스닥 FFR)이 자체 개발한 피지컬 AI(Physical AI) 두뇌 ‘FF 옴니마인드(FF OmniMind)’가 글로벌 로봇 AI 벤치마크에서 오픈AI와 앤트로픽 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42960",
+          "title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐"
+        }
+      ]
+    },
+    {
+      "id": "32acd558ed59a5256c94",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42959",
+      "title": "하이크비전, AI 영상보안·출입통제·경보 시스템 하나로 연결…중소기업 통합 보안 가이드북 공개",
+      "original_title": "하이크비전, AI 영상보안·출입통제·경보 시스템 하나로 연결…중소기업 통합 보안 가이드북 공개",
+      "published_at": "2026-11-30T10:12:47+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "개별 보안 장비가 독립적으로 작동하는 방식에서 벗어나 인공지능(AI) 영상 분석과 출입통제, 침입 감지, 경보 시스템 등이 상호 연동해 위험 상황에 대응하는 통합 보안 기술이 중소기업 시장으로 확대되고 있다.중국 영상보안 솔루션 기업 하이크비전(Hikvision)은 에이에스매그닷컴과 공동으로 중소기업(SMB)의 통합…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42959",
+          "title": "하이크비전, AI 영상보안·출입통제·경보 시스템 하나로 연결…중소기업 통합 보안 가이드북 공개"
+        }
+      ]
+    },
+    {
+      "id": "852e9ed99ae452ab27e4",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42958",
+      "title": "제5회 과학기술네트워크, KAIST서 개최…신약개발부터 수술 지원까지 ‘과학·AI 융합’ 모색",
+      "original_title": "제5회 과학기술네트워크, KAIST서 개최…신약개발부터 수술 지원까지 ‘과학·AI 융합’ 모색",
+      "published_at": "2026-11-30T10:08:11+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "신약개발과 진단, 수술 지원 현장의 연구자와 개발자가 모여 인공지능(AI) 활용 해법을 논의하는 ‘제5회 과학기술네트워크’가 오는 12월 11일부터 이틀간 대전 KAIST 문지캠퍼스 SUPEX Hall에서 열린다. 행사는 과학기술네트워크가 주최하고 인포보스, 서울대 식물유전체육종연구소, KAIST 글로벌디지털혁신대학…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42958",
+          "title": "제5회 과학기술네트워크, KAIST서 개최…신약개발부터 수술 지원까지 ‘과학·AI 융합’ 모색"
+        }
+      ]
+    },
+    {
+      "id": "97f1d83c37bcdcc04a16",
+      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "title": "A look at Amazon's decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B (Matt Day/Bloomberg)",
+      "original_title": "A look at Amazon's decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B (Matt Day/Bloomberg)",
+      "published_at": "2026-11-30T09:45:01+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Matt Day / Bloomberg : A look at Amazon's decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+          "title": "A look at Amazon's decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B (Matt Day/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261130/p7"
+        }
+      ]
+    },
+    {
+      "id": "03951bb4964bcf36dfd2",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "title": "The AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skilled labor (Jonathan Vanian/CNBC)",
+      "original_title": "The AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skilled labor (Jonathan Vanian/CNBC)",
+      "published_at": "2026-11-30T09:35:30+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jonathan Vanian / CNBC : The AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skill…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+          "title": "The AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skilled labor (Jonathan Vanian/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261130/p6"
+        }
+      ]
+    },
+    {
+      "id": "c5ea977afc173b7175f4",
+      "url": "https://byline.network/2026/11/30-637",
+      "title": "[주간 리포트] GTA6에 요동치는 세계 게임시장",
+      "original_title": "[주간 리포트] GTA6에 요동치는 세계 게임시장",
+      "published_at": "2026-11-30T09:34:08+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "바이라인 주간 프리미엄 트렌드 리포트 497호가 발간됐습니다. 이번 호 딥다이브에서는 ‘GTA6에 요동치는 세계 게임시장’을 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스 물류 ▲디지털 금융 ▲인공지능 ▲엔터프라이즈 IT 등 분야별 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/11/30-637",
+          "title": "[주간 리포트] GTA6에 요동치는 세계 게임시장"
+        }
+      ]
+    },
+    {
+      "id": "7196b7f9d15c5ad3c13d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42957",
+      "title": "텐센트, 전문가용 3D 생성 AI ‘하이3D 3.6’ 공개…게임·영화·3D 프린팅 제작 혁신",
+      "original_title": "텐센트, 전문가용 3D 생성 AI ‘하이3D 3.6’ 공개…게임·영화·3D 프린팅 제작 혁신",
+      "published_at": "2026-11-30T09:27:42+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성형 인공지능(AI)을 활용한 3D 콘텐츠 제작 기술이 시각적으로 완성도 높은 모델을 생성하는 수준을 넘어 게임과 영화, 산업 디자인 등 전문 제작 환경에서 활용할 수 있는 디지털 자산 생성 기술로 진화하고 있다.중국 텐센트(Tencent)는 전문 3D 콘텐츠 제작 워크플로에 최적화된 차세대 3D 생성 AI 모델 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42957",
+          "title": "텐센트, 전문가용 3D 생성 AI ‘하이3D 3.6’ 공개…게임·영화·3D 프린팅 제작 혁신"
+        }
+      ]
+    },
+    {
+      "id": "0a7d112f01607de99034",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+      "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+      "original_title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+      "published_at": "2026-11-30T09:07:57+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "중국에서도 첨단 AI 모델의 안전성을 개발사 밖 전문기관이 검증하는 사례가 이어지고 있다. 딥시크가 외부기관에 위험 평가를 의뢰하고 결과에 개입하지 않도록 하면서, 미국 주요 AI 기업들이 활용해 온 제3자 검증 방식이 중국에서도 나타나고 있다.중국 AI 안전 연구기관 콩코디아 AI는 25일 딥시크의 오픈웨이트 모델…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+          "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개"
+        }
+      ]
+    },
+    {
+      "id": "92082a3b44342a524942",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42956",
+      "title": "부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축",
+      "original_title": "부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축",
+      "published_at": "2026-11-30T09:01:37+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "부산·울산·경남의 대학과 혁신기관 9곳이 지역별로 분산된 인공지능(AI) 연구 역량과 산업 현장의 기술 수요를 연결해 동남권 주력산업의 인공지능 전환(AX)을 추진한다.울산과학기술원(UNIST, 총장 박종래)은 30일 대학본부 경동홀에서 정부·산학연 관계자 250여 명이 참석한 가운데 ‘부울경 AI대전환 포럼’ 출범…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42956",
+          "title": "부울경 9개 대학·혁신기관, 산업 AI 대전환에 힘 모은다…초광역 산업협력 플랫폼 구축"
+        }
+      ]
+    },
+    {
+      "id": "d5e291709ae452356bd6",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42955",
+      "title": "전자정부 표준프레임워크 5.1 공개…NIA, AI 코딩 에이전트 지원·보안 강화",
+      "original_title": "전자정부 표준프레임워크 5.1 공개…NIA, AI 코딩 에이전트 지원·보안 강화",
+      "published_at": "2026-11-30T08:51:03+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "한국지능정보사회진흥원(NIA, 원장 김형철)이 인공지능(AI) 코딩 에이전트 활용과 소프트웨어 보안성을 강화한 전자정부 표준프레임워크 신규 버전(v5.1)을 30일 온라인 발표회를 통해 공개했다.신규 버전에는 AI 코딩 에이전트 활용을 지원하는 모델 컨텍스트 프로토콜(Model Context Protocol, MCP…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42955",
+          "title": "전자정부 표준프레임워크 5.1 공개…NIA, AI 코딩 에이전트 지원·보안 강화"
+        }
+      ]
+    },
+    {
+      "id": "f15f2e70d9df0060aaf7",
+      "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084",
+      "title": "Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year (Financial Times)",
+      "original_title": "Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year (Financial Times)",
+      "published_at": "2026-11-30T08:47:52+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Financial Times : Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year — H…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084",
+          "title": "Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261130/p4"
+        }
+      ]
+    },
+    {
+      "id": "6a2b6c793c7c85e2f942",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217934",
+      "title": "네이처 “알파폴드 긴장하라”…범용 AI의 생물학 능력 주목",
+      "original_title": "네이처 “알파폴드 긴장하라”…범용 AI의 생물학 능력 주목",
+      "published_at": "2026-11-30T08:45:00+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "국제학술지 네이처가 클로드와 챗GPT의 생물학 연구 능력에 주목하며 범용 AI와 전문 AI의 경쟁을 조명했다. 논문을 요약하거나 전문 도구를 실행하는 데 쓰이던 언어모델이 단백질 예측과 설계를 직접 수행하면서, 생물학 AI의 개발 방향을 둘러싼 논쟁이 시작됐다는 것이다.네이처는 24일(현지시간) ‘알파폴드, 긴장하라…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217934",
+          "title": "네이처 “알파폴드 긴장하라”…범용 AI의 생물학 능력 주목"
+        }
+      ]
+    },
+    {
+      "id": "29a865fa0f6499b9e40c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217947",
+      "title": "리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선",
+      "original_title": "리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선",
+      "published_at": "2026-11-30T08:39:49+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "리퀴드 AI가 고객 문의 분류와 문서 정보 추출 등 반복적인 판단 업무에 특화한 ‘d1.3 울트라(d1.3-ultra)’를 출시했다. 아티피셜 애널리시스(AA)의 의사결정 모델 평가에서 1위에 올랐으며, 해당 평가 작업 기준 100만건당 평균 비용은 약 133달러(약 18만 원)로 집계됐다.리퀴드 AI는 27일(현지…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217947",
+          "title": "리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선"
+        }
+      ]
+    },
+    {
+      "id": "9fedce484481a8c7e759",
+      "url": "https://byline.network/2026/11/30-632",
+      "title": "AI발 대해킹 시대, 전문가들이 꼽은 2027년 보안 과제",
+      "original_title": "AI발 대해킹 시대, 전문가들이 꼽은 2027년 보안 과제",
+      "published_at": "2026-11-30T08:35:27+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "잇따른 해킹과 개인정보 유출로 국가의 보안 대응 역량이 시험대에 올랐다. AI가 공격 대상을 찾고 취약점을 분석하는 시간을 급속히 줄이면서 사이버 위협은 더욱 커지고 있다. 여기에 기업 내부에서는 직접 일하는 AI 에이전트까지 늘어나 보호해야 할 대상과 통제해야 할 권한도 복잡해졌다. 국내 보안 전문가 5명은 한국인…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/11/30-632",
+          "title": "AI발 대해킹 시대, 전문가들이 꼽은 2027년 보안 과제"
+        }
+      ]
+    },
+    {
+      "id": "5f23eda1259d3297797f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217917",
+      "title": "날씨 따라 달라지는 신고배 과당 농도…전남대 AI, 예측 오차 36% 줄여",
+      "original_title": "날씨 따라 달라지는 신고배 과당 농도…전남대 AI, 예측 오차 36% 줄여",
+      "published_at": "2026-11-30T08:17:51+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "전남대학교 연구팀이 배의 생육 과정과 기상 조건, 당 성분 변화를 반영하는 AI 모델을 개발해 신고배의 과당 농도 예측 오차를 기상·생육정보만 활용한 기준 모델 대비 36.1% 줄였다. 중국과 브라질에서도 영상 데이터와 생육기간의 기상정보를 결합해 과일의 품질을 예측하는 AI 연구가 진행되고 있다.전남대는 지난 27…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217917",
+          "title": "날씨 따라 달라지는 신고배 과당 농도…전남대 AI, 예측 오차 36% 줄여"
+        }
+      ]
+    },
+    {
+      "id": "83cfc0c8a02e6bcac3e6",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217954",
+      "title": "구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호",
+      "original_title": "구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호",
+      "published_at": "2026-11-30T08:10:00+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "구글 제미나이팀이 짧은 지침 파일로 AI 코딩 에이전트의 조사 능력을 높이는 실험적 ‘딥 리서치 스킬(Deep Research Skill)’을 공개했다. 여러 하위 에이전트가 주제를 나눠 조사하고 원본 출처를 검증하도록 하면서, 작업이 불필요하게 길어지지 않도록 한도를 설정한 것이 특징이다.필립 슈미트 구글 딥마인드…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217954",
+          "title": "구글, 코딩 AI용 ‘16줄 리서치 스킬’ 공개…자체 평가서 90% 넘게 선호"
+        }
+      ]
+    },
+    {
+      "id": "0a238c50b7c786aa9e08",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217953",
+      "title": "라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개",
+      "original_title": "라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개",
+      "published_at": "2026-11-30T08:08:36+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "라마인덱스가 GPU 없이 일반 CPU에서 문자의 인식부터 표와 문서 구조 복원까지 처리하는 초소형 모델을 공개했다. 전체 매개변수는 810만개로, 대량의 문서를 AI가 활용할 수 있는 형태로 바꾸는 비용과 실행 부담을 줄이는 데 초점을 맞췄다.라마인덱스는 23일(현지시간) 공식 블로그를 통해 ‘OCRia-나노-1(O…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217953",
+          "title": "라마인덱스, CPU서 구동하는 810만 매개변수 OCR 모델 공개"
+        }
+      ]
+    },
+    {
+      "id": "08494ceeb497c6502235",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217949",
+      "title": "[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 '포스' 출시 등 단신",
+      "original_title": "[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 '포스' 출시 등 단신",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "■ 엔젤로보틱스(대표 공경철)는 로봇 물리지능 플랫폼 '포스(phorce)'를 출시했다고 밝혔다. 포스는 여러 액추에이터 모듈을 묶어 로봇 전체 움직임을 제어하는 플랫폼으로 구동부와 제어기를 따로 개발하지 않고도 제어 알고리즘이나 AI 모델을 실제 로봇에서 바로 검증할 수 있다. 소프트웨어 도구 '스튜디오(studi…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217949",
+          "title": "[게시판] 엔젤로보틱스, 로봇 물리지능 플랫폼 '포스' 출시 등 단신"
+        }
+      ]
+    },
+    {
+      "id": "9682dca84fe6825f3caa",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217918",
+      "title": "한전KPS, 광양 발전소에 AI 정비로봇 실증 추진한다",
+      "original_title": "한전KPS, 광양 발전소에 AI 정비로봇 실증 추진한다",
+      "published_at": "2026-11-30T07:58:37+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "한전KPS가 전남광주 광양 바이오매스 발전소에서 4족 보행 로봇과 AI 안경을 활용한 정비지원 기술 실증을 추진한다. 올해 울산과 나주에서 작업자 추종, 공구 자동 운반, 정비 보고서 작성 등 피지컬 AI 기술을 세 차례 시연했으며, 광양에서는 실제 발전정비 현장에 적용할 수 있는지 시험할 계획이다.한전KPS는 지난…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217918",
+          "title": "한전KPS, 광양 발전소에 AI 정비로봇 실증 추진한다"
+        }
+      ]
+    },
+    {
+      "id": "59ad2b61c1977172dab1",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217925",
+      "title": "화학사고 대응정보 AI로 찾는다…여수는 방재자원·대피정보 공유체계 구축",
+      "original_title": "화학사고 대응정보 AI로 찾는다…여수는 방재자원·대피정보 공유체계 구축",
+      "published_at": "2026-11-30T07:43:59+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "화학사고가 발생했을 때 주변 방제장비와 대피장소 등을 찾아주는 AI 서비스가 전국 243개 지방정부를 대상으로 시범운영되고 있다. 전남 여수에서는 주민에게 화학물질 안전정보를 제공하는 시스템이 운영되고 있으며, 여수산단 기업들은 사고 대응에 필요한 방재자원을 공동으로 지원하는 협력체계를 마련했다.기후에너지환경부 소속…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217925",
+          "title": "화학사고 대응정보 AI로 찾는다…여수는 방재자원·대피정보 공유체계 구축"
+        }
+      ]
+    },
+    {
+      "id": "3cfd2168b6205819dcea",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217951",
+      "title": "AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다",
+      "original_title": "AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다",
+      "published_at": "2026-11-30T07:25:00+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 데이터센터의 전력 수요가 급증하면서 센서와 소프트웨어로 기존 송전선에 더 많은 전기를 보내는 기술이 주목받고 있다. 새 송전선 건설을 기다리는 동안 날씨에 맞춰 송전 한도를 조정하거나 여유 있는 경로로 전기를 보내, 전력 공급 대기 시간과 투자 비용을 줄이려는 시도다.파이낸셜타임스(FT)는 27일(현지시간) 전…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217951",
+          "title": "AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다"
+        }
+      ]
+    },
+    {
+      "id": "058ef1f0d556abc78cbc",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217932",
+      "title": "스마트 안경 직장 내 사용 제한 잇따라...기밀 유출·몰래 촬영 문제",
+      "original_title": "스마트 안경 직장 내 사용 제한 잇따라...기밀 유출·몰래 촬영 문제",
+      "published_at": "2026-11-30T07:15:25+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "스마트 안경이 업무 현장으로 들어오면서 기업들이 새로운 보안 대책 마련에 나섰다. 일반 안경과 구별하기 어려운 데다 주변 사람 모르게 업무 현장을 촬영하거나 대화를 녹음할 수 있어 기존 보안 규정만으로는 대응하기 어렵다는 지적이다.월스트리트저널(WSJ)은 28일(현지시간) 카메라와 마이크, AI 비서를 탑재한 안경의…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217932",
+          "title": "스마트 안경 직장 내 사용 제한 잇따라...기밀 유출·몰래 촬영 문제"
+        }
+      ]
+    },
+    {
+      "id": "96a9aabed6f9323fad24",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217948",
+      "title": "소비자 AI 역량 첫 진단… '10명 중 7명 거래과정 문제 경험'",
+      "original_title": "소비자 AI 역량 첫 진단… '10명 중 7명 거래과정 문제 경험'",
+      "published_at": "2026-11-30T07:08:28+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 서비스 이용이 일상화됐지만 AI가 제공하는 정보를 제대로 판단하거나 이용 중 생긴 문제에 대응하는 소비자 역량은 충분하지 않은 것으로 나타났다.30일 한국소비자원과 공정거래위원회는 최근 1년 안에 AI 제품·서비스를 이용한 전국 성인 소비자 2000명을 실시한 소비자 AI 역량 진단 조사' 결과를 발표했다. 이…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217948",
+          "title": "소비자 AI 역량 첫 진단… '10명 중 7명 거래과정 문제 경험'"
+        }
+      ]
+    },
+    {
+      "id": "77047de0a84c00f02cf4",
+      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html?unlocked_article_code=1",
+      "title": "Savills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its best year since 2000 (Jane Margolies/New York Times)",
+      "original_title": "Savills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its best year since 2000 (Jane Margolies/New York Times)",
+      "published_at": "2026-11-30T06:35:25+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jane Margolies / New York Times : Savills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its best …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html?unlocked_article_code=1",
+          "title": "Savills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its best year since 2000 (Jane Margolies/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261130/p3"
+        }
+      ]
+    },
+    {
+      "id": "b6bff0b31b9a23d12d6d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42954",
+      "title": "티쓰리큐, 데이터·AI 통합 플랫폼 EDPP V5.0 GS인증 1등급 획득",
+      "original_title": "티쓰리큐, 데이터·AI 통합 플랫폼 EDPP V5.0 GS인증 1등급 획득",
+      "published_at": "2026-11-30T06:06:20+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능·빅데이터 플랫폼 전문기업 티쓰리큐(T3Q, 대표 박병훈)는 데이터 기반 디지털 전환(DX)·인공지능 전환(AX) 통합 플랫폼 ‘T3Q.EDPP V5.0’이 지난 25일 한국산업기술시험원(KTL)으로부터 소프트웨어 품질인증 최고등급인 GS(Good Software)인증 1등급을 획득했다고 30일 밝혔다.티쓰리…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42954",
+          "title": "티쓰리큐, 데이터·AI 통합 플랫폼 EDPP V5.0 GS인증 1등급 획득"
+        }
+      ]
+    },
+    {
+      "id": "621a623ff99a639b404e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42952",
+      "title": "국민성장펀드, AI 산업 생태계에 대규모 정책금융 공급…첨단산업 5개 사업에 4.3조원 지원",
+      "original_title": "국민성장펀드, AI 산업 생태계에 대규모 정책금융 공급…첨단산업 5개 사업에 4.3조원 지원",
+      "published_at": "2026-11-30T04:29:42+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "정부가 현대자동차그룹의 피지컬 AI(Physical AI) 경쟁력 확보를 위한 대규모 인공지능(AI) 연산 인프라 구축에 정책금융을 투입한다. AI 반도체 소재부터 자율비행, 데이터센터 전력 공급과 연계되는 수소연료전지까지 첨단산업 전반으로 금융지원을 확대한다.금융위원회는 지난 26일 개최된 국민성장펀드 기금운용심의…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42952",
+          "title": "국민성장펀드, AI 산업 생태계에 대규모 정책금융 공급…첨단산업 5개 사업에 4.3조원 지원"
+        }
+      ]
+    },
+    {
+      "id": "a4aeadcd6b33a738315d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42951",
+      "title": "법제처, 777만 건 법령정보 AI에 개방…생성형 AI가 직접 검색·활용",
+      "original_title": "법제처, 777만 건 법령정보 AI에 개방…생성형 AI가 직접 검색·활용",
+      "published_at": "2026-11-30T04:05:22+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "법제처(처장 조원철)가 생성형 인공지능(AI)이 국가법령정보센터의 방대한 법령정보를 직접 검색하고 활용할 수 있도록 데이터 개방 체계를 확대한다.법제처는 30일부터 국가법령정보센터에 데이터 연결 표준 기술인 모델 컨텍스트 프로토콜(Model Context Protocol, MCP)을 적용하고, 법령정보를 마크다운(M…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42951",
+          "title": "법제처, 777만 건 법령정보 AI에 개방…생성형 AI가 직접 검색·활용"
+        }
+      ]
+    },
+    {
+      "id": "93e35d13fb64d117f51f",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42949",
+      "title": "화학 자율실험실의 난제 AI로 푼다…화학연·KAIST, 미지 물질 원자구조 스스로 찾아내는 AI 개발",
+      "original_title": "화학 자율실험실의 난제 AI로 푼다…화학연·KAIST, 미지 물질 원자구조 스스로 찾아내는 AI 개발",
+      "published_at": "2026-11-30T03:18:06+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "인공지능이 새롭게 합성된 물질의 분석 데이터만으로 원자구조를 스스로 찾아내고 물성까지 예측할 수 있는 기술이 국내 연구진에 의해 개발됐다. 물질 합성과 분석, 물성예측, 후속 실험 설계로 이어지는 화학 자율실험실(Self-Driving Laboratory)의 기술적 병목을 해소할 수 있는 연구 성과다.한국화학연구원(…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42949",
+          "title": "화학 자율실험실의 난제 AI로 푼다…화학연·KAIST, 미지 물질 원자구조 스스로 찾아내는 AI 개발"
+        }
+      ]
+    },
+    {
+      "id": "bbcb7a4c97f57386ed4d",
+      "url": "https://byline.network/2026/11/1127-9",
+      "title": "네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환",
+      "original_title": "네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환",
+      "published_at": "2026-11-30T02:04:11+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "네이버클라우드가 내년부터 새로 구축하는 모든 데이터센터 서버실에 직접액체냉각(DLC)을 기본 적용한다. GPU 서버의 전력 소비와 발열량이 증가함에 따라 냉각 방식뿐 아니라 서버실 설계와 전력·하중 관리 체계도 바꾼다. 각 세종에서 축적한 DLC 검증 경험을 바탕으로 2027년 55MW, 2028년 200MW, 20…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/11/1127-9",
+          "title": "네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환"
+        }
+      ]
+    },
+    {
+      "id": "43b6a093a8eb860fe1eb",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=42948",
+      "title": "AI 데이터센터 반도체 시장 커진다…마이크로칩, 데이터센터 솔루션 사업 독립·기업공개 추진",
+      "original_title": "AI 데이터센터 반도체 시장 커진다…마이크로칩, 데이터센터 솔루션 사업 독립·기업공개 추진",
+      "published_at": "2026-11-30T01:44:18+00:00",
+      "collected_at": "2026-11-30T13:01:44+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능 데이터센터(AIDC) 시장의 경쟁이 AI 가속기를 넘어 고속 데이터 전송과 서버 연결, 저장장치 제어 등 인프라 반도체 전반으로 확대되는 가운데 미국 반도체 기업 마이크로칩이 데이터센터 사업의 독립과 기업공개(IPO)를 추진한다.마이크로칩 테크놀로지(Microchip Technology)는 29일(현지시간)…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42948",
+          "title": "AI 데이터센터 반도체 시장 커진다…마이크로칩, 데이터센터 솔루션 사업 독립·기업공개 추진"
+        }
+      ]
+    },
+    {
       "id": "d2345af55acc03718b7d",
       "url": "https://github.com/PooyaEimandar/PR3",
       "title": "A Portable Private Personal AI by Rust",
