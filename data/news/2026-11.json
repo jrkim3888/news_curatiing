@@ -45,14 +45,14 @@
     {
       "id": "08fba4038b5b168c1126",
       "url": "https://huggingface.co/blog/nvidia/autofa",
-      "title": "AutoFA: Towards Targeted AI Improvement",
+      "title": "엔비디아, 실패 원인 분석 오픈소스 도구 AutoFA 공개",
       "original_title": "AutoFA: Towards Targeted AI Improvement",
       "published_at": "2026-11-30T13:56:10+00:00",
       "collected_at": "2026-12-01T05:34:13+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -60,7 +60,17 @@
           "url": "https://huggingface.co/blog/nvidia/autofa",
           "title": "AutoFA: Towards Targeted AI Improvement"
         }
-      ]
+      ],
+      "summary": "엔비디아 연구진이 평가 점수가 모델이 왜 실패했는지 알려주지 않는다는 문제의식에서 실패 분석 오픈소스 도구 AutoFA를 소개했다. 집계 지표와 정적 분류 체계를 넘어 모델이 어떻게, 왜 실패하는지 체계적으로 이해하는 것을 목표로 한다. 실패 모드는 단일 오답이 아니라 궤적과 벤치마크를 가로질러 반복되는 실패 패턴을 뜻한다.",
+      "why_it_matters": "모델 개선에는 점수뿐 아니라 실패 원인을 분류하고 진단하는 도구가 필요하다는 문제의식이 커지고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-01T10:08:32+00:00",
+        "briefing_day": "2026-12-01",
+        "input_hash": "a32d8af116d946a991661e4024bbecc08233a62e3bfd6ec6e0699f74b23b95d0",
+        "evidence_verified": true
+      }
     },
     {
       "id": "85e8ca34c90fa0366f76",
@@ -210,14 +220,14 @@
     {
       "id": "efffbf538a75c26c5984",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=42961",
-      "title": "랩큐, 피지컬 AI까지 토큰 최적화…AI 성능 유지하며 추론 비용 72% 절감",
+      "title": "랩큐, 피지컬 AI까지 지원하는 토큰 최적화 서비스 출시",
       "original_title": "랩큐, 피지컬 AI까지 토큰 최적화…AI 성능 유지하며 추론 비용 72% 절감",
       "published_at": "2026-11-30T12:31:05+00:00",
       "collected_at": "2026-11-30T13:01:44+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "인공지능(AI) 에이전트와 피지컬 AI(Physical AI)의 확산으로 기업의 AI 연산 수요와 토큰 사용 비용이 증가하는 가운데, 작업 특성에 따라 적합한 AI 모델을 자동으로 선택하고 GPU 메모리 사용량까지 최적화하는 국내 기술이 등장했다.생성형 AI 응용서비스 전문기업 랩큐(LABQ, 대표 김한수)는 대형언…",
       "sources": [
         {
@@ -225,7 +235,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=42961",
           "title": "랩큐, 피지컬 AI까지 토큰 최적화…AI 성능 유지하며 추론 비용 72% 절감"
         }
-      ]
+      ],
+      "summary": "랩큐가 대형언어모델부터 피지컬 AI에 쓰이는 비전언어모델까지 통합 지원하는 토큰 최적화 서비스 파레토 플러스를 출시했다. 작업 유형과 분야, 난이도에 따라 적합한 모델을 자동 선택하고 프롬프트 압축과 그래픽처리장치 메모리 최적화를 결합했다. 내부 평가에서 요청 1000건당 비용을 약 72% 줄이면서 성능 점수는 소폭 낮아지는 데 그쳤다고 회사는 밝혔다.",
+      "why_it_matters": "AI 활용이 늘수록 모델 선택과 연산자원 배분이 비용을 좌우하는 운영 과제가 되고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-01T10:08:32+00:00",
+        "briefing_day": "2026-12-01",
+        "input_hash": "60ae1eb35760dabba3c87b7fd9d34736d6217dc92c238ab559c7952e159e0cbc",
+        "evidence_verified": true
+      }
     },
     {
       "id": "918248dfb72bd3daa77a",
@@ -439,14 +459,14 @@
     {
       "id": "65a4f581de5484b8b68e",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=42960",
-      "title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐",
+      "title": "미국 FFR, 피지컬 AI 두뇌 옴니마인드 로봇 벤치마크 1위",
       "original_title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐",
       "published_at": "2026-11-30T10:42:50+00:00",
       "collected_at": "2026-11-30T13:01:44+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "미국의 체화형 인공지능(Embodied AI, EAI) 로봇 전문기업 FF EAI 로보틱스 에코시스템(FF EAI Robotics Ecosystem, 나스닥 FFR)이 자체 개발한 피지컬 AI(Physical AI) 두뇌 ‘FF 옴니마인드(FF OmniMind)’가 글로벌 로봇 AI 벤치마크에서 오픈AI와 앤트로픽 …",
       "sources": [
         {
@@ -454,7 +474,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=42960",
           "title": "美 FFR, 피지컬 AI 두뇌 ‘옴니마인드’ 글로벌 로봇 벤치마크 1위…오픈AI·앤트로픽 모델 제쳐"
         }
-      ]
+      ],
+      "summary": "미국 FF EAI 로보틱스 에코시스템이 자체 개발한 피지컬 AI 두뇌 옴니마인드가 글로벌 체화형 AI 벤치마크 로보콜로세움 시즌 2에서 GPT-6.2 아스트라와 클로드 페이블 5.2 등 16개 경쟁 모델을 앞서 종합 1위를 차지했다고 밝혔다. 손 조작과 정밀 물체 조작, 전신 협응 등 4개 분야에서 평가했으며, 회사는 하나의 AI 두뇌를 다양한 로봇에 적용하는 전략을 강조했다.",
+      "why_it_matters": "다양한 로봇 하드웨어에 통합 AI 두뇌를 적용하는 기술이 피지컬 AI 상용화의 관건으로 떠오르고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-01T10:08:32+00:00",
+        "briefing_day": "2026-12-01",
+        "input_hash": "9d4df7d6e0e4e3a1dcf438a94cba05ff352968e141648cede5125418b52b75a2",
+        "evidence_verified": true
+      }
     },
     {
       "id": "32acd558ed59a5256c94",
@@ -581,14 +611,14 @@
     {
       "id": "0a7d112f01607de99034",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
-      "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+      "title": "딥시크, 외부기관 독립 안전성 평가 결과 공개",
       "original_title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
       "published_at": "2026-11-30T09:07:57+00:00",
       "collected_at": "2026-11-30T13:01:44+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "정책·사회",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "중국에서도 첨단 AI 모델의 안전성을 개발사 밖 전문기관이 검증하는 사례가 이어지고 있다. 딥시크가 외부기관에 위험 평가를 의뢰하고 결과에 개입하지 않도록 하면서, 미국 주요 AI 기업들이 활용해 온 제3자 검증 방식이 중국에서도 나타나고 있다.중국 AI 안전 연구기관 콩코디아 AI는 25일 딥시크의 오픈웨이트 모델…",
       "sources": [
         {
@@ -596,7 +626,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
           "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개"
         }
-      ]
+      ],
+      "summary": "중국 AI 안전 연구기관 콩코디아 AI가 딥시크의 오픈웨이트 모델 V4 프로 0813에 대한 안전성 평가 보고서를 공개했다. 딥시크의 의뢰를 받았지만 테스트 설계와 실행, 결과 해석은 독립적으로 진행했고 딥시크에는 결과를 사전 검토하거나 수정·거부할 권한이 없었다. 평가에서는 전반적 안전성이 개선됐지만 적응형 탈옥 실험에서 위험 영역별 점수가 크게 하락하는 등 취약성이 남는 것으로 나타났다.",
+      "why_it_matters": "개발사 자체 설명에 의존하지 않는 제3자 안전성 검증이 중국에서도 나타나고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-01T10:08:32+00:00",
+        "briefing_day": "2026-12-01",
+        "input_hash": "c58a79e52b3c2d2fa4503ecd06f41ff6756363c6a8d4d368db805a8302e5169c",
+        "evidence_verified": true
+      }
     },
     {
       "id": "92082a3b44342a524942",
@@ -702,14 +742,14 @@
     {
       "id": "9fedce484481a8c7e759",
       "url": "https://byline.network/2026/11/30-632",
-      "title": "AI발 대해킹 시대, 전문가들이 꼽은 2027년 보안 과제",
+      "title": "전문가들이 꼽은 2027년 보안 과제, AI 공격 대응과 에이전트 권한 관리",
       "original_title": "AI발 대해킹 시대, 전문가들이 꼽은 2027년 보안 과제",
       "published_at": "2026-11-30T08:35:27+00:00",
       "collected_at": "2026-11-30T13:01:44+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "잇따른 해킹과 개인정보 유출로 국가의 보안 대응 역량이 시험대에 올랐다. AI가 공격 대상을 찾고 취약점을 분석하는 시간을 급속히 줄이면서 사이버 위협은 더욱 커지고 있다. 여기에 기업 내부에서는 직접 일하는 AI 에이전트까지 늘어나 보호해야 할 대상과 통제해야 할 권한도 복잡해졌다. 국내 보안 전문가 5명은 한국인…",
       "sources": [
         {
@@ -717,7 +757,17 @@
           "url": "https://byline.network/2026/11/30-632",
           "title": "AI발 대해킹 시대, 전문가들이 꼽은 2027년 보안 과제"
         }
-      ]
+      ],
+      "summary": "국내 보안 전문가 5명은 한국인터넷진흥원이 발간한 KISA 인사이트에서 2027년 주요 보안 과제로 AI 공격에 대응하는 상시 점검과 AI 에이전트 권한 관리를 꼽았다. AI가 정찰과 취약점 분석, 공격 도구 실행을 빠르게 연결하면서 방어 시간이 줄어들고, 에이전트가 쓰는 접속 토큰과 서비스 계정도 공격 대상이 된다는 것이다. 전문가들은 에이전트마다 별도 신원을 부여하고 최소 권한을 짧게 부",
+      "why_it_matters": "AI가 공격 속도를 높이고 에이전트가 내부 시스템에 접속하면서 권한 관리가 보안의 기본 요건이 되고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-01T10:08:32+00:00",
+        "briefing_day": "2026-12-01",
+        "input_hash": "79115b51ab7b40233a7c85d4fd2d0f6b121bac984120df1627f13b4e8ef4ea32",
+        "evidence_verified": true
+      }
     },
     {
       "id": "5f23eda1259d3297797f",
@@ -1032,14 +1082,14 @@
     {
       "id": "bbcb7a4c97f57386ed4d",
       "url": "https://byline.network/2026/11/1127-9",
-      "title": "네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환",
+      "title": "네이버클라우드, 신규 데이터센터에 직접액체냉각 기본 적용",
       "original_title": "네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환",
       "published_at": "2026-11-30T02:04:11+00:00",
       "collected_at": "2026-11-30T13:01:44+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "네이버클라우드가 내년부터 새로 구축하는 모든 데이터센터 서버실에 직접액체냉각(DLC)을 기본 적용한다. GPU 서버의 전력 소비와 발열량이 증가함에 따라 냉각 방식뿐 아니라 서버실 설계와 전력·하중 관리 체계도 바꾼다. 각 세종에서 축적한 DLC 검증 경험을 바탕으로 2027년 55MW, 2028년 200MW, 20…",
       "sources": [
         {
@@ -1047,7 +1097,17 @@
           "url": "https://byline.network/2026/11/1127-9",
           "title": "네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환"
         }
-      ]
+      ],
+      "summary": "네이버클라우드가 내년부터 새로 구축하는 모든 데이터센터 서버실에 직접액체냉각(DLC) 방식을 기본 적용한다. 차세대 GPU 서버의 발열이 공랭식으로 감당하기 어려워지면서 냉각수로 칩을 직접 식히는 방식으로 전환하는 것이다. 회사는 DLC 도입으로 GPU 1008장을 수용하는 서버실 면적이 기존 약 260평에서 약 45평으로 줄어들 것으로 보고 있다.",
+      "why_it_matters": "AI 연산 인프라의 전력·냉각 설계가 성능과 운영비를 좌우하는 핵심 변수로 부상하고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-01T10:08:32+00:00",
+        "briefing_day": "2026-12-01",
+        "input_hash": "935cac717ddfa8b1be0f9d0a2d27f632ce61c1006badccc85ba17d530c94a3f1",
+        "evidence_verified": true
+      }
     },
     {
       "id": "43b6a093a8eb860fe1eb",
@@ -1072,14 +1132,14 @@
     {
       "id": "ed36a6f663ddfbb00cf6",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
+      "title": "오픈AI, 초지능 시대 인간 통제 유지 위한 두 원칙 제안",
       "original_title": "People must remain in control of the future",
       "published_at": "2026-11-30T00:00:00+00:00",
       "collected_at": "2026-12-01T05:34:13+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.…",
       "sources": [
         {
@@ -1087,7 +1147,17 @@
           "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
           "title": "People must remain in control of the future"
         }
-      ]
+      ],
+      "summary": "오픈AI의 샘 올트먼과 그렉 브록만 등은 AI가 인간의 권한과 미래 통제권을 극대화해야 한다는 핵심 신념을 밝혔다. 상업적·국가적·인간적 관점에서 AI 개발을 바라보며, 초지능이 사람보다 얼마나 뛰어날지에 대한 진화하는 한계를 두고 능력 임계값을 넘어서려면 충분한 안전장치를 입증해야 한다는 두 원칙을 제안했다.",
+      "why_it_matters": "초지능 개발 방향과 안전 기준을 둘러싼 논의가 주요 AI 기업의 공식 입장으로 제시됐다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-01T10:08:32+00:00",
+        "briefing_day": "2026-12-01",
+        "input_hash": "2236c58d108e425cc16fc94e2ac8e5f11b3fa921d4b0b4bc253db6b58903da9e",
+        "evidence_verified": true
+      }
     },
     {
       "id": "a435f3dde9cf1dba2e55",
