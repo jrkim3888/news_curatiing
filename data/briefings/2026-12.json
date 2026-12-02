@@ -3,6 +3,324 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-02",
+      "day": "2026-12-02",
+      "scheduled_at": "2026-12-01T21:30:00+00:00",
+      "generated_at": "2026-12-02T16:59:20+00:00",
+      "window_start": "2026-11-30T21:00:00+00:00",
+      "window_end": "2026-12-01T21:00:00+00:00",
+      "status": "published",
+      "headline": "AI 코드 검증과 운영, 그리고 데이터 확보 경쟁",
+      "takeaway": "오늘의 한 줄: AI가 만든 결과를 실제 서비스와 산업에 쓰려면 검증과 데이터 확보, 운영 지원이 함께 따라야 합니다.",
+      "overview": [
+        {
+          "text": "아마존웹서비스가 리인벤트 2026에서 AI가 작성한 코드의 결함을 수학적 검증으로 찾아내는 프로젝트 C2와 코드 배포·운영을 단순화한 새 앰플리파이를 공개했습니다. 두 도구 모두 코드 생성 이후의 검증과 운영이라는 단계에 초점을 맞추며, AI가 만든 결과를 실제 서비스로 옮기는 과정의 신뢰성과 편의성을 겨냥합니다.",
+          "issue_ids": [
+            "issue-1",
+            "issue-2"
+          ]
+        },
+        {
+          "text": "애플은 시리 AI 답변 품질을 높이기 위해 AP통신과 BBC 등 주요 언론사와 콘텐츠 제휴를 맺고 실시간 뉴스와 과거 보도를 출처 링크와 함께 활용하기로 했습니다. 앤트로픽 등 AI 기업들은 신약 개발 데이터를 확보하려 했지만, 독점 데이터를 넘기면 경쟁자를 키울 수 있다는 바이오 업계의 반발에 부딪혔습니다.",
+          "issue_ids": [
+            "issue-3",
+            "issue-4"
+          ]
+        },
+        {
+          "text": "보건복지부는 중소 화장품 기업의 해외 진출을 돕는 AI 플랫폼 코스뷰에이아이를 가동해 22개국의 규제와 시장 정보를 제공합니다. AI가 산업 현장에 들어가면서 데이터 확보와 검증, 공공 지원 방식이 함께 달라지고 있습니다.",
+          "issue_ids": [
+            "issue-5"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "AWS, AI 코드 검증에 수학적 추론 결합한 '프로젝트 C2' 공개",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "아마존웹서비스(AWS)가 리인벤트 2026 개발자 기조연설에서 생성형 AI 추론과 수학적 자동 추론을 결합해 소프트웨어 결함을 찾는 '프로젝트 코드 컨피던스(프로젝트 C2)'를 공개했다.",
+              "article_ids": [
+                "97ff515b909f18c6c1a9"
+              ],
+              "links": [
+                {
+                  "text": "자동 추론",
+                  "article_id": "97ff515b909f18c6c1a9"
+                },
+                {
+                  "text": "프로젝트 코드 컨피던스",
+                  "article_id": "97ff515b909f18c6c1a9"
+                }
+              ]
+            },
+            {
+              "text": "AWS는 이 방식을 오픈소스 소프트웨어 22개에 적용해 경쟁 상태와 스레드 안전성 문제 등 800개 이상의 버그를 찾아냈고, 아마존 오로라와 다이나모DB 등 자사 서비스에도 적용하고 있다.",
+              "article_ids": [
+                "97ff515b909f18c6c1a9"
+              ],
+              "links": [
+                {
+                  "text": "800개 이상의 버그",
+                  "article_id": "97ff515b909f18c6c1a9"
+                },
+                {
+                  "text": "아마존 오로라",
+                  "article_id": "97ff515b909f18c6c1a9"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI가 만든 코드의 신뢰성을 수학적 검증으로 보완하려는 시도로, 개발 현장의 품질 관리 방식에 영향을 줄 수 있다.",
+          "article_ids": [
+            "97ff515b909f18c6c1a9"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "AWS, 코딩 이후 운영까지 겨냥한 새 'AWS 앰플리파이' 공개",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "AWS가 리인벤트 2026에서 새로워진 AWS 앰플리파이를 공개했다. 개발자가 명령어 하나로 관리형 호스팅과 백엔드를 구성하고 작성한 코드를 1분 이내에 실제 서비스로 배포할 수 있도록 지원한다.",
+              "article_ids": [
+                "74ced87f3990d4e40bde"
+              ],
+              "links": [
+                {
+                  "text": "AWS 앰플리파이",
+                  "article_id": "74ced87f3990d4e40bde"
+                },
+                {
+                  "text": "1분 이내",
+                  "article_id": "74ced87f3990d4e40bde"
+                }
+              ]
+            },
+            {
+              "text": "마크 브루커 AWS 부사장은 에이전트가 코드 작성 장벽을 낮췄지만 작동하는 코드를 실제 서비스로 만드는 일은 여전히 어렵다며, 앰플리파이가 그 과정을 단순화한다고 설명했다.",
+              "article_ids": [
+                "74ced87f3990d4e40bde"
+              ],
+              "links": [
+                {
+                  "text": "마크 브루커",
+                  "article_id": "74ced87f3990d4e40bde"
+                },
+                {
+                  "text": "실제 서비스",
+                  "article_id": "74ced87f3990d4e40bde"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "코드 생성 도구 확산 이후 운영 단계의 복잡성을 줄이려는 시도로, 개발자의 인프라 관리 부담에 영향을 줄 수 있다.",
+          "article_ids": [
+            "74ced87f3990d4e40bde"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "애플이 AP통신과 BBC, CNN, 가디언, 워싱턴포스트 등 주요 언론사와 상업적 파트너십을 체결했으며, 국내에서는 조선일보가 초기 제휴 매체에 포함됐다.",
+              "article_ids": [
+                "6efed56603a3a4d9a263"
+              ],
+              "links": [
+                {
+                  "text": "상업적 파트너십",
+                  "article_id": "6efed56603a3a4d9a263"
+                },
+                {
+                  "text": "조선일보",
+                  "article_id": "6efed56603a3a4d9a263"
+                }
+              ]
+            },
+            {
+              "text": "시리 AI는 사용자 질문에 답할 때 각 매체의 과거 보도와 실시간 뉴스를 활용하고 출처 링크를 포함하며, 현재 한국어와 영어, 일본어 등 6개 언어를 지원한다.",
+              "article_ids": [
+                "6efed56603a3a4d9a263"
+              ],
+              "links": [
+                {
+                  "text": "출처 링크",
+                  "article_id": "6efed56603a3a4d9a263"
+                },
+                {
+                  "text": "6개 언어",
+                  "article_id": "6efed56603a3a4d9a263"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 요약으로 언론사 트래픽이 줄어드는 상황에서 콘텐츠 제휴가 뉴스 생태계의 수익 구조에 영향을 줄 수 있다.",
+          "article_ids": [
+            "6efed56603a3a4d9a263"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "앤트로픽, 신약 개발 데이터 확보에 바이오 업계 반발",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "앤트로픽과 오픈AI, 구글 딥마인드 등이 신약 개발 데이터를 확보하기 위해 바이오 기업들과 협상 중이지만, 상당수 기업이 독점 데이터 제공을 거부하고 있다고 디 인포메이션이 보도했다.",
+              "article_ids": [
+                "3e1030c81e5b5f6382b8"
+              ],
+              "links": [
+                {
+                  "text": "앤트로픽",
+                  "article_id": "3e1030c81e5b5f6382b8"
+                },
+                {
+                  "text": "디 인포메이션",
+                  "article_id": "3e1030c81e5b5f6382b8"
+                }
+              ]
+            },
+            {
+              "text": "바이오 기업들은 제공한 데이터로 AI 모델 성능이 높아지면 AI 기업이 신약 개발 모델을 제약사에 직접 판매해 자신들의 시장을 잠식할 수 있다고 우려한다.",
+              "article_ids": [
+                "3e1030c81e5b5f6382b8"
+              ],
+              "links": [
+                {
+                  "text": "시장을 잠식",
+                  "article_id": "3e1030c81e5b5f6382b8"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 기업의 과학 연구 확장이 데이터 보유 기업과의 이해관계 충돌로 이어질 수 있음을 보여준다.",
+          "article_ids": [
+            "3e1030c81e5b5f6382b8"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "복지부, 화장품 수출 지원 AI 플랫폼 '코스뷰에이아이' 가동",
+          "category": "정책·사회",
+          "facts": [
+            {
+              "text": "보건복지부가 중소 화장품 기업의 해외 진출을 지원하기 위해 AI 기반 수출 통합정보 플랫폼 '코스뷰에이아이'를 1일부터 운영한다.",
+              "article_ids": [
+                "09152ba35d14e46a7b9f"
+              ],
+              "links": [
+                {
+                  "text": "코스뷰에이아이",
+                  "article_id": "09152ba35d14e46a7b9f"
+                }
+              ]
+            },
+            {
+              "text": "코스뷰에이아이는 유럽연합과 미국, 중국 등 22개국의 시장 동향과 인허가, 통관 정보를 제공하고, AI 도우미와 AI 에이전트가 처방 규제 검토와 시장 트렌드 분석 등을 지원한다.",
+              "article_ids": [
+                "09152ba35d14e46a7b9f"
+              ],
+              "links": [
+                {
+                  "text": "22개국",
+                  "article_id": "09152ba35d14e46a7b9f"
+                },
+                {
+                  "text": "AI 도우미",
+                  "article_id": "09152ba35d14e46a7b9f"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "공공 부문이 AI로 중소기업의 규제 대응 부담을 줄이려는 사례로, 수출 지원 방식의 변화를 보여준다.",
+          "article_ids": [
+            "09152ba35d14e46a7b9f"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "74ced87f3990d4e40bde",
+          "title": "AI가 낮춘 코딩 문턱, AWS는 코드 다음을 노린다",
+          "published_at": "2026-12-01T14:35:17+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/30-643",
+              "title": "AI가 낮춘 코딩 문턱, AWS는 코드 다음을 노린다",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "97ff515b909f18c6c1a9",
+          "title": "AI 코드 전성시대, AWS의 버그 찾기 비결 “뉴로심볼릭 AI”",
+          "published_at": "2026-12-01T13:48:23+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/30-641",
+              "title": "AI 코드 전성시대, AWS의 버그 찾기 비결 “뉴로심볼릭 AI”",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "09152ba35d14e46a7b9f",
+          "title": "K-뷰티 수출, AI가 돕는다…복지부, 화장품 수출 통합정보 플랫폼 ‘코스뷰에이아이’ 가동",
+          "published_at": "2026-12-01T10:36:19+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=42979",
+              "title": "K-뷰티 수출, AI가 돕는다…복지부, 화장품 수출 통합정보 플랫폼 ‘코스뷰에이아이’ 가동",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "3e1030c81e5b5f6382b8",
+          "title": "앤트로픽, 신약 개발 데이터 확보에 난항...바이오 기업들 제공 거부",
+          "published_at": "2026-12-01T05:00:58+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=217981",
+              "title": "앤트로픽, 신약 개발 데이터 확보에 난항...바이오 기업들 제공 거부",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "6efed56603a3a4d9a263",
+          "title": "애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴",
+          "published_at": "2026-12-01T04:50:53+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=217984",
+              "title": "애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "b7751d65b3dd1f0b81c36adb1b7e972655e33aeb6087061771d9c73859bccc65"
+    },
+    {
       "id": "2026-12-01",
       "day": "2026-12-01",
       "scheduled_at": "2026-11-30T21:30:00+00:00",
