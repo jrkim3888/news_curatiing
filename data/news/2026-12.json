@@ -1369,14 +1369,14 @@
     {
       "id": "b63be8ae138dbd99f726",
       "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "title": "AI2, 강화학습 기반 웹 에이전트 '몰모웹 2' 공개",
       "original_title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "published_at": "2026-12-02T15:59:23+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -1384,19 +1384,29 @@
           "url": "https://huggingface.co/blog/allenai/molmoweb2",
           "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
         }
-      ]
+      ],
+      "summary": "AI2는 장시간 브라우징 작업을 처리하는 시각적 웹 에이전트 제품군 '몰모웹 2'를 공개하고 4B부터 27B까지 세 가지 크기의 모델 가중치와 학습 데이터를 공개했다. 평가에서 27B 모델은 복잡한 브라우징 작업을 46.0% 완벽 수행해 클로드 오푸스 4.6의 44.5%를 앞섰고, 유해 요청의 95.5%를 거부했다.",
+      "why_it_matters": "웹 에이전트 대부분이 비공개인 상황에서 학습 데이터와 가중치를 공개해 연구·개발 재현성을 높였다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "b4db78ec906209777053a053921b4caef49604d2805712e0c6b13ad2c8a86ac0",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c304407594bd76da7368",
       "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
-      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "title": "엔비디아, 양자 오류 정정용 '그로크 3 LPX' 공개",
       "original_title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
       "published_at": "2026-12-02T15:10:00+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding.... Designed for l…",
       "sources": [
         {
@@ -1404,7 +1414,17 @@
           "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
           "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX"
         }
-      ]
+      ],
+      "summary": "엔비디아는 저지연 AI 추론용으로 설계된 언어처리장치(LPU)를 양자 오류 정정(QEC) 디코딩에 적용한 랙 시스템 '엔비디아 그로크 3 LPX'를 소개했다. 이 시스템은 256개의 그로크 3 LPU를 담았고, 실시간 디코딩에 필요한 약 10마이크로초 수준의 응답 시간을 겨냥해 CPU·GPU·FPGA 디코더와 정확도·지연을 비교했다.",
+      "why_it_matters": "내결함성 양자컴퓨터 구현의 핵심인 실시간 오류 정정에 AI 추론용 하드웨어를 투입하는 시도다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "392ff2f7927ff6650a91434fe589f92882f3460537ca6184d14d3c7e21966c53",
+        "evidence_verified": true
+      }
     },
     {
       "id": "8d911eb36001a8ea18e1",
@@ -1538,14 +1558,14 @@
     {
       "id": "50af988c0f57755a4625",
       "url": "https://byline.network/2026/12/2-514",
-      "title": "세일포인트 “AI 에이전트의 신원과 권한, 책임질 사람과 연결해야”",
+      "title": "세일포인트, AI 에이전트 신원을 담당자와 연결",
       "original_title": "세일포인트 “AI 에이전트의 신원과 권한, 책임질 사람과 연결해야”",
       "published_at": "2026-12-02T10:58:56+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "“AI 에이전트의 아이덴티티는 사람과 연결해 관리해야 합니다. 에이전트는 사람이 만들고, 사람이 승인한 권한으로 움직입니다. 따라서 사람과 에이전트의 아이덴티티 보안은 별개의 문제가 아닙니다.” 첸 위 보이(Chern-Yue Boey) 세일포인트 아시아태평양 지역 총괄 사장은 2일 서울 여의도 하나증권빌딩에서 열린 …",
       "sources": [
         {
@@ -1553,7 +1573,17 @@
           "url": "https://byline.network/2026/12/2-514",
           "title": "세일포인트 “AI 에이전트의 신원과 권한, 책임질 사람과 연결해야”"
         }
-      ]
+      ],
+      "summary": "세일포인트는 AI 에이전트의 권한과 활동 이력을 이를 만들고 승인한 사람의 신원에 연결해 접근 경로와 관리 책임을 추적해야 한다고 강조했다. 회사는 사람을 관리하는 '휴먼 패브릭'과 에이전트·비인간 아이덴티티를 관리하는 '에이전틱 패브릭'을 공통 플랫폼 '아틀라스'에서 연결했다고 밝혔다.",
+      "why_it_matters": "담당자 퇴사 후에도 남는 에이전트 권한을 관리하지 못하면 보안·감사 리스크가 커질 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "9caca0d2f29aad6db51c3a9c60f79a7da2afaa44d619b4c789e718b7e54edc49",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c60db176cf064897089d",
@@ -1578,14 +1608,14 @@
     {
       "id": "5bd1befd09e03063d77c",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "title": "Joint statement on transition to post-quantum cryptography",
+      "title": "아마존·구글·오픈AI 등, 양자내성암호 전환 공동성명",
       "original_title": "Joint statement on transition to post-quantum cryptography",
       "published_at": "2026-12-02T08:00:00+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.…",
       "sources": [
         {
@@ -1593,19 +1623,29 @@
           "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
           "title": "Joint statement on transition to post-quantum cryptography"
         }
-      ]
+      ],
+      "summary": "아마존, 앤스로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, 오픈AI, 오라클은 미국 정부가 권고한 국가표준기술연구소(NIST) 양자내성암호 표준으로의 전환을 지지하는 공동성명을 발표했다. 이들은 조직과 정부가 인터넷 전반에서 이 전환을 구현하도록 지원하기 위해 노력하고 있다고 밝혔다.",
+      "why_it_matters": "양자컴퓨터 시대를 앞두고 주요 기술기업들이 암호 전환에 공동 대응하는 신호로, 인터넷 보안 체계 개편이 본격화될 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "6c77da704fed8fc794e3989c3e853a0767c58e2263b55de681049bbc2d4ab5db",
+        "evidence_verified": true
+      }
     },
     {
       "id": "fa3e8e67d68d59de6fcd",
       "url": "https://byline.network/2026/12/2-504",
-      "title": "전국민 AI 서비스 ‘모두의 AI’ 15일 출시…“KTX 예매도 이용 가능”",
+      "title": "'모두의 AI' 15일 출시, KTX 예매도 AI로",
       "original_title": "전국민 AI 서비스 ‘모두의 AI’ 15일 출시…“KTX 예매도 이용 가능”",
       "published_at": "2026-12-02T06:46:43+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "정부가 추진하는 대국민 인공지능(AI) 서비스 ‘모두의 AI’가 조만간 정식 출시된다. 모두의 AI는 SKT·카카오·KT 3개 컨소시엄이 자체 AI 모델을 바탕으로 개발해 선보이는 대국민 AI 서비스로, ‘모두의 AI’라는 공동 브랜드로 오는 15일 선보인다. 모두의 AI 서비스에서는 KTX 등 철도 승차권을 예매할…",
       "sources": [
         {
@@ -1613,7 +1653,17 @@
           "url": "https://byline.network/2026/12/2-504",
           "title": "전국민 AI 서비스 ‘모두의 AI’ 15일 출시…“KTX 예매도 이용 가능”"
         }
-      ]
+      ],
+      "summary": "과학기술정보통신부는 SKT·카카오·KT 3개 컨소시엄의 대국민 AI 서비스를 '모두의 AI' 공동 브랜드로 15일 출시한다고 밝혔다. 과기정통부는 코레일과 협약을 맺고 3개 컨소시엄에 승차권 예매 API를 개방해 KTX 조회와 예약·결제·발권을 AI 서비스에서 처리하도록 연동 기능을 개발한다.",
+      "why_it_matters": "공공 서비스와 민간 AI를 결합한 첫 대규모 시도로, 실제 편의성과 개인정보 처리 방식이 관건이 된다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "44647eb45e32c6b9b7bb58412f3968391d8551f341e9952c69ac613d0f8e5499",
+        "evidence_verified": true
+      }
     },
     {
       "id": "b9a8c9c8202eb0bcc5e6",
@@ -1639,14 +1689,14 @@
     {
       "id": "6804143d3ebef297bab0",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=42993",
-      "title": "엔비디아·스페이스X, 우주 데이터센터 시대 연다…베라 루빈 기반 ‘스페이스 컴퓨팅 플랫폼’ 공개",
+      "title": "엔비디아·스페이스X, 궤도 데이터센터용 AI 인프라 공개",
       "original_title": "엔비디아·스페이스X, 우주 데이터센터 시대 연다…베라 루빈 기반 ‘스페이스 컴퓨팅 플랫폼’ 공개",
       "published_at": "2026-12-02T06:18:02+00:00",
       "collected_at": "2026-12-02T06:37:18+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "엔비디아(NVIDIA)가 스페이스X(SpaceX)와 손잡고 인공지능(AI) 가속 컴퓨팅 인프라를 지구 밖으로 확장한다. 우주 궤도에서 대규모 AI 추론을 수행하고 위성 데이터를 현장에서 분석하는 새로운 컴퓨팅 생태계 구축에 나선다.엔비디아는 1일(현지시간) 궤도 데이터센터용 AI 인프라 ‘카이버 갤럭시(Kyber G…",
       "sources": [
         {
@@ -1654,7 +1704,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=42993",
           "title": "엔비디아·스페이스X, 우주 데이터센터 시대 연다…베라 루빈 기반 ‘스페이스 컴퓨팅 플랫폼’ 공개"
         }
-      ]
+      ],
+      "summary": "엔비디아는 스페이스X와 공동 설계한 궤도 데이터센터용 AI 인프라 '카이버 갤럭시'를 기반으로 한 '엔비디아 스페이스 컴퓨팅'을 발표했다. 카이버 갤럭시는 베라 루빈 NVL72 아키텍처 기반으로 72개 루빈 GPU와 36개 베라 CPU를 엔비링크로 연결했고, 100% 태양광으로 구동되는 스페이스X 위성에 통합돼 지구 저궤도에 배치될 예정이다.",
+      "why_it_matters": "지상 데이터센터의 전력·냉각 한계를 우주로 우회하려는 시도로, AI 인프라 경쟁의 새 축이 될 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "ac1579a41f8ad405f2125aca72a7200f5eb3d36ee4129ee10f067364a5938ff9",
+        "evidence_verified": true
+      }
     },
     {
       "id": "7bce1397dde4e9dceae9",
@@ -1680,14 +1740,14 @@
     {
       "id": "e2582b60c36610ee42d7",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=42992",
-      "title": "엔비디아, 에이전틱 AI부터 피지컬 AI까지 오픈 모델 생태계 확장…산업별 AI 혁신 가속",
+      "title": "엔비디아, 네모트론 4 슈퍼 등 오픈 모델 생태계 확대",
       "original_title": "엔비디아, 에이전틱 AI부터 피지컬 AI까지 오픈 모델 생태계 확장…산업별 AI 혁신 가속",
       "published_at": "2026-12-02T06:14:54+00:00",
       "collected_at": "2026-12-02T06:37:18+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "엔비디아(NVIDIA)가 기업용 AI 에이전트부터 정밀의학, 금융, 로보틱스, 산업용 자율주행에 이르는 개방형 인공지능(AI) 모델 생태계를 대폭 확대한다. 기업이 자체 데이터를 활용해 모델을 맞춤화하고 선호하는 인프라에서 실행할 수 있도록 지원함으로써 산업별 AI 전환과 기술 자율성 확보에 나선다.엔비디아는 1일(…",
       "sources": [
         {
@@ -1695,7 +1755,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=42992",
           "title": "엔비디아, 에이전틱 AI부터 피지컬 AI까지 오픈 모델 생태계 확장…산업별 AI 혁신 가속"
         }
-      ]
+      ],
+      "summary": "엔비디아는 2027년 초 출시 예정인 프런티어 멀티모달 모델 '네모트론 4 슈퍼'를 비롯해 산업별 특화 AI 모델과 안전성 평가 도구를 발표했다. 피지컬 AI 분야에서는 코스모스 기반 월드 액션 모델 '그루트 2'를 공개했고, 추론 에이전트를 결합한 로봇이 장난감 조립 작업에서 97% 이상의 성공률을 기록했다고 밝혔다.",
+      "why_it_matters": "기업이 자체 데이터로 모델을 조정해 원하는 인프라에서 실행하는 개방형 전략은 산업별 AI 도입 속도에 영향을 준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "c52841bf848a3efe7727bbe05aa3df6341db0a6802aae380891b76ffbef9e08c",
+        "evidence_verified": true
+      }
     },
     {
       "id": "967834a7431cdfa500ee",
@@ -1872,14 +1942,14 @@
     {
       "id": "d6e4606f6c3de0b09242",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218023",
-      "title": "AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출",
+      "title": "AI 사이버 공격에 캐나다 정부 데이터 유출",
       "original_title": "AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출",
       "published_at": "2026-12-02T05:13:00+00:00",
       "collected_at": "2026-12-02T06:37:18+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "AI를 활용한 사이버 공격으로 각국 정부와 국가 핵심 인프라의 피해가 잇따르고 있다. 최근 영국과 스위스 등에서 관련 피해가 보고된 데 이어 캐나다에서도 정부 데이터가 유출됐으며, AI를 활용한 영국 정부의 자체 보안 점검에서는 1300건 이상의 취약점이 발견됐다.로이터는 1일(현지시간) 캐나다 정부가 AI 도구를 …",
       "sources": [
         {
@@ -1887,7 +1957,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218023",
           "title": "AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출"
         }
-      ]
+      ],
+      "summary": "캐나다 외교부는 온라인 수출 허가 시스템 침입을 확인하고 서비스를 중단했으며, 12만5000건의 문서와 4600여 개인·기관이 영향을 받은 것으로 파악됐다. 영국은 AI 기반 보안 점검 시범사업으로 18개 부처에서 1300건 이상의 취약점을 발견했고, AI 기반 방어 확대에 2400만파운드를 추가 투입하기로 했다.",
+      "why_it_matters": "AI가 공격과 방어 양쪽에 쓰이면서 정부와 핵심 인프라의 보안 대응 속도가 중요해지고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-03T21:08:39+00:00",
+        "briefing_day": "2026-12-03",
+        "input_hash": "b2e07b88cbe34ec9bdf035824d9a7e4ca19dda5a96aa5b14c4f934cf75818430",
+        "evidence_verified": true
+      }
     },
     {
       "id": "00b29de2672ddd47ad29",
