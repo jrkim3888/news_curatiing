@@ -397,14 +397,14 @@
     {
       "id": "6852b0c2f6764cdd54ca",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "title": "Edge AI in wonderland",
+      "title": "Arm, 온디바이스 실시간 번역 파이프라인과 Arm AI Portal 소개",
       "original_title": "Edge AI in wonderland",
       "published_at": "2026-11-30T11:16:32+00:00",
       "collected_at": "2026-11-30T13:01:44+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -412,7 +412,16 @@
           "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
           "title": "Edge AI in wonderland"
         }
-      ]
+      ],
+      "summary": "Arm의 Gian Marco Iodice가 Arm Create in Shenzhen에서 온디바이스 실시간 번역 애플리케이션을 선보였다. 이 애플리케이션은 Silero VAD, Parakeet TDT 0.6B, Hy-MT2 1.8B, Qwen3-TTS 또는 Phonon-31M 등 여러 특화 모델을 조합한 4단계 파이프라인으로 구성되며, Arm AI Portal과 Arm Hugging Face space에서 Arm에 최적화된 수백 개의 모델을 제공한다고 밝혔다.",
+      "why_it_matters": "클라우드 연결 없이도 여러 소형 모델을 조합해 실시간 번역 같은 복합 AI 경험을 구현할 수 있다는 점은, 네트워크가 불안정한 환경에서도 지능형 기능을 유지하려는 온디바이스 AI 흐름을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-03T11:02:26+00:00",
+        "input_hash": "8f134ed07b529d39cf500e04ea6f0334ecdf078665c43cfad37bf4ce35ac2f1b",
+        "evidence_verified": true
+      }
     },
     {
       "id": "a28dfb89cb3687e1d375",
