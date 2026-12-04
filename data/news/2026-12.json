@@ -1061,14 +1061,14 @@
     {
       "id": "a11283ddd7a5ae0d467e",
       "url": "https://byline.network/2026/12/3-495",
-      "title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면",
+      "title": "한국 피지컬 AI, 기술 시연에서 산업 현장 배포로",
       "original_title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면",
       "published_at": "2026-12-03T18:27:55+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "피지컬 AI는 다음 시대의 전세계 AI 트렌드를 한국에서 주도할 수 있는 분야로 주목된다. 실제로 많은 한국의 피지컬 AI 스타트업이 나타나 전세계적으로 주목받는 기술을 선보이고 있다. 지금까지 기술의 가능성을 보여주는 단계에서 선두권을 형성했던 한국 스타트업은 이제 실질적인 경제적 가치를 증명해야 하는 단계로 접어…",
       "sources": [
         {
@@ -1076,7 +1076,17 @@
           "url": "https://byline.network/2026/12/3-495",
           "title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면"
         }
-      ]
+      ],
+      "summary": "AWS 리인벤트 2026 기간 열린 간담회에서 국내 피지컬 AI 기업 관계자들은 경쟁 구도가 기술 개발에서 실제 산업 현장 배포로 옮겨가고 있다고 말했다. 이들은 내년을 배포의 원년으로 보고 생산성, 안정성, 비용 경쟁력과 투자수익률을 입증해야 한다고 강조했다.",
+      "why_it_matters": "피지컬 AI의 평가 기준이 모델 성능에서 현장 생산성과 총소유비용으로 이동하고 있음을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-04T10:46:58+00:00",
+        "briefing_day": "2026-12-04",
+        "input_hash": "3c9ab987264019d04ddcd7d564add1b2213776bb2aa223b078c2e55d023d53ef",
+        "evidence_verified": true
+      }
     },
     {
       "id": "7fb88366096936502558",
@@ -1101,14 +1111,14 @@
     {
       "id": "4346a676d698d15a2edc",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "title": "구글, 대화 중 시스템 지시 변경하는 Gemini API 공개",
       "original_title": "Introducing mid-conversation instructions in the Gemini API",
       "published_at": "2026-12-03T18:00:00+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.…",
       "sources": [
         {
@@ -1116,7 +1126,17 @@
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
           "title": "Introducing mid-conversation instructions in the Gemini API"
         }
-      ]
+      ],
+      "summary": "구글이 Gemini API의 Interactions API를 통해 대화 중간에 시스템 지시나 도구를 변경하는 기능을 프리뷰로 제공한다고 밝혔다. 기존에는 시스템 지시를 바꾸면 프롬프트 캐시가 무효화돼 전체 대화를 다시 처리해야 했지만, 새 기능은 이전 턴을 캐시에 유지한다.",
+      "why_it_matters": "장시간 실행되는 에이전트의 규칙 변경 비용과 지연을 줄이는 기능은 에이전트 운영 방식에 영향을 줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-04T10:46:58+00:00",
+        "briefing_day": "2026-12-04",
+        "input_hash": "785374db84f7a02ce4bda551b8a6cf57588c66de5c2996d2f2b37984201a80e0",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c67e06cdec4ecc769a32",
@@ -1230,14 +1250,14 @@
     {
       "id": "f90fef456d4479fa84cd",
       "url": "https://byline.network/2026/12/3-493",
-      "title": "AWS는 왜 오피스 소프트웨어를 만드는가",
+      "title": "AWS, AI 에이전트 협업 겨냥한 오피스 도구 공개",
       "original_title": "AWS는 왜 오피스 소프트웨어를 만드는가",
       "published_at": "2026-12-03T16:31:58+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "“지금까지 우리가 사용해 온 생산성 도구들은 오래 전에 만들어졌다. 데스크톱에서 사용하기 위해 만들어졌고, 이후 클라우드로 이동했으며, 협업 기능이 추가됐다. 그리고 이제 AI 시대에 도달했다. 우리의 질문은 이것이다. AI 시대에 기존 도구들이 과연 적합한가? 우리가 네이티브 문서, 스프레드시트, 프레젠테이션 도구…",
       "sources": [
         {
@@ -1245,7 +1265,17 @@
           "url": "https://byline.network/2026/12/3-493",
           "title": "AWS는 왜 오피스 소프트웨어를 만드는가"
         }
-      ]
+      ],
+      "summary": "아마존웹서비스가 리인벤트 2026에서 AI 업무 플랫폼 AWS 퀵에 퀵 독스, 퀵 시트, 퀵 슬라이드를 추가한다고 발표했다. 퀵 독스는 이달 중 프리뷰로, 나머지는 내년 초 공개될 예정이며, AWS는 AI 에이전트까지 협업 주체로 고려한 디지털 업무 공간을 강조했다.",
+      "why_it_matters": "AI 에이전트가 문서 작업의 주체로 들어오면 기업용 생산성 도구의 경쟁 기준이 달라질 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-04T10:46:58+00:00",
+        "briefing_day": "2026-12-04",
+        "input_hash": "fd92f9bcf6760a3012ae114600cdf7738061b6a9547d0cc8ce665fa2690ec470",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c16eeda0ca66cec8a294",
@@ -1270,14 +1300,14 @@
     {
       "id": "c86dc9c84cf7f4909bc1",
       "url": "https://huggingface.co/blog/allenai/molmo3",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "title": "AI2, 3D 이해와 공간 추론 갖춘 오픈 모델 Molmo 3 공개",
       "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "published_at": "2026-12-03T15:55:32+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -1285,7 +1315,17 @@
           "url": "https://huggingface.co/blog/allenai/molmo3",
           "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
         }
-      ]
+      ],
+      "summary": "AI2가 장면 기하 이해와 3D 그라운딩, 공간·신체화 추론을 결합한 오픈 가중치 비전언어 모델 Molmo 3를 공개했다. Molmo 3는 물체까지의 거리 추정과 여러 카메라 시점에서 같은 지점 찾기 등을 수행하며, 평가에서 일부 폐쇄형 모델을 앞선다고 밝혔다.",
+      "why_it_matters": "3D 이해를 갖춘 오픈 모델은 로봇과 증강현실 같은 공간 인식 응용의 접근성을 높일 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-04T10:46:58+00:00",
+        "briefing_day": "2026-12-04",
+        "input_hash": "ea83beaed62c888a38b1126e84e109419af54f29bcff3d026d34c1a723dbf5ca",
+        "evidence_verified": true
+      }
     },
     {
       "id": "b40d859905b8dd26f792",
@@ -1497,14 +1537,14 @@
     {
       "id": "945434b71ed25cba0649",
       "url": "https://openai.com/index/how-we-measure-alignment",
-      "title": "How we measure alignment",
+      "title": "오픈AI, 정렬 측정 세 가지 접근법과 한계 설명",
       "original_title": "How we measure alignment",
       "published_at": "2026-12-03T12:00:00+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short…",
       "sources": [
         {
@@ -1512,7 +1552,17 @@
           "url": "https://openai.com/index/how-we-measure-alignment",
           "title": "How we measure alignment"
         }
-      ]
+      ],
+      "summary": "오픈AI가 정렬 진행을 측정하는 세 가지 접근법으로 정적 평가, 실제 배포 환경 관찰, AI 에이전트를 활용한 적대적 오정렬 유도를 제시했다. 각 접근법은 한계가 있지만 함께 쓰면 어느 하나보다 강한 정렬 증거를 제공한다고 설명했다.",
+      "why_it_matters": "정렬을 측정 가능한 문제로 다루는 시도는 모델 신뢰성 판단 기준을 넓힙니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-04T10:46:58+00:00",
+        "briefing_day": "2026-12-04",
+        "input_hash": "916e1a630ff180dd0a400990646a4ceb202c023405e4b6447d59b0944019bc7e",
+        "evidence_verified": true
+      }
     },
     {
       "id": "7f98e9fb985bb0d7ca25",
@@ -1871,14 +1921,14 @@
     {
       "id": "b8d468bd2e0f6eecf783",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43026",
-      "title": "메멘토AI, 스마트폰 직접 조작하는 AI 에이전트 ‘클릭’ 공개…전화·메시지·주문까지 대신 수행",
+      "title": "메멘토AI, 스마트폰 직접 조작하는 AI 에이전트 클릭 공개",
       "original_title": "메멘토AI, 스마트폰 직접 조작하는 AI 에이전트 ‘클릭’ 공개…전화·메시지·주문까지 대신 수행",
       "published_at": "2026-12-03T09:18:17+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "스마트폰 화면을 직접 조작해 택시 호출부터 음식 주문, 쇼핑, 메시지 발송까지 일상 업무를 대신 수행하는 인공지능(AI) 에이전트가 등장했다. AI 스타트업 메멘토AI(대표 김지산)는 독자 개발한 모바일 유즈(Mobile Use) 기술 기반의 AI 에이전트 서비스 ‘클릭(Click)’을 3일 공개했다.클릭은 별도의 …",
       "sources": [
         {
@@ -1886,7 +1936,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43026",
           "title": "메멘토AI, 스마트폰 직접 조작하는 AI 에이전트 ‘클릭’ 공개…전화·메시지·주문까지 대신 수행"
         }
-      ]
+      ],
+      "summary": "메멘토AI가 모바일 유즈 기술 기반 AI 에이전트 클릭을 공개했다. 클릭은 사용자 스마트폰 화면을 직접 조작하고 이미 로그인된 앱을 활용하며, 금융·증권 앱 2차 인증과 쇼핑 결제는 사용자가 직접 승인하도록 했다.",
+      "why_it_matters": "스마트폰 조작형 에이전트는 편의성과 함께 결제·인증 권한을 어디까지 맡길지 판단을 요구합니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-04T10:46:58+00:00",
+        "briefing_day": "2026-12-04",
+        "input_hash": "cca570ec99ecbd95e4e9ef09fa2bb0c953e4d9d636e44b997dff4b0c92889c7a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "d9066cb0bbfd58f4f64a",
@@ -1912,14 +1972,14 @@
     {
       "id": "b08ba302d6a7c1d58abc",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
-      "title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
+      "title": "중국 암시장 엔비디아 B300 서버 가격 40억원까지",
       "original_title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
       "published_at": "2026-12-03T09:08:17+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "미국의 AI 반도체 수출 규제가 강화되면서 중국 암시장에서 엔비디아의 최신 AI 서버 가격이 수개월 만에 50% 가까이 급등했다. 해외 데이터센터를 통한 첨단 GPU 이용까지 제한되자 서버 한 대의 가격이 미국의 최대 4배인 40억원까지 치솟았다.사우스차이나모닝포스트(SCMP)는 2일 중국 내 엔비디아 반도체 판매업…",
       "sources": [
         {
@@ -1927,7 +1987,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
           "title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배"
         }
-      ]
+      ],
+      "summary": "중국 내 엔비디아 반도체 판매업자들에 따르면 B300 GPU 8개를 탑재한 AI 서버 가격이 최근 약 300만달러 수준을 유지하고 있다. 미국의 수출 규제 강화와 해외 데이터센터 원격 접근 제한으로 중국 빅테크는 자체 칩과 중국산 구매를 검토하고 있다.",
+      "why_it_matters": "규제가 첨단 반도체의 지역 간 가격 격차와 중국 기업의 자체 칩 전환 압력을 키우고 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-04T10:46:58+00:00",
+        "briefing_day": "2026-12-04",
+        "input_hash": "f2e208b5e2af448333a65877ecd73035a1165071888fed59de0a39a8f3338fdd",
+        "evidence_verified": true
+      }
     },
     {
       "id": "aac5580ec1e4fd972628",

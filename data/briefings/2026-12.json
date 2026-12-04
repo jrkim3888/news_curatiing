@@ -3,6 +3,290 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-04",
+      "day": "2026-12-04",
+      "scheduled_at": "2026-12-03T21:30:00+00:00",
+      "generated_at": "2026-12-04T10:46:58+00:00",
+      "window_start": "2026-12-02T21:00:00+00:00",
+      "window_end": "2026-12-03T21:00:00+00:00",
+      "status": "published",
+      "headline": "에이전트가 문서와 스마트폰으로 들어온다",
+      "takeaway": "오늘의 한 줄: AI 에이전트가 업무 도구와 일상 기기로 확장될수록 권한 통제와 비용 관리가 함께 설계돼야 합니다.",
+      "overview": [
+        {
+          "text": "아마존웹서비스가 리인벤트 2026에서 문서·스프레드시트·프레젠테이션 도구를 갖춘 AI 업무 플랫폼을 발표하며 기존 오피스와 다른 접근을 내세웠습니다. 이 도구는 AI 에이전트까지 협업 주체로 고려하고 기업 데이터와 업무 시스템을 연결하는 데 초점을 맞춰, 생산성 소프트웨어 경쟁의 기준이 문서 작성에서 에이전트 협업으로 옮겨갈 수 있음을 보여줍니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "중국 암시장에서 엔비디아 B300 서버 가격이 미국의 최대 네 배 수준까지 오르는 등 수출 규제의 여파가 가격에 나타나고 있습니다. 미국이 해외 데이터센터를 통한 원격 접근까지 제한하면서 중국 빅테크는 자체 칩과 중국산 구매로 예산을 돌리는 방안을 추진하고 있지만, 생산 능력과 소프트웨어 생태계 대체가 쉽지 않다는 점이 확인됩니다.",
+          "issue_ids": [
+            "issue-2"
+          ]
+        },
+        {
+          "text": "메멘토AI는 스마트폰 화면을 직접 조작해 전화·메시지·주문을 대신하는 AI 에이전트를 공개했고, 구글은 대화 중 시스템 지시를 바꿔도 캐시를 유지하는 Gemini API 기능을 내놨습니다. 두 발표는 에이전트가 실제 기기와 긴 대화에서 작동할 때 권한 통제와 비용·지연 관리가 함께 설계돼야 한다는 과제를 드러냅니다.",
+          "issue_ids": [
+            "issue-3",
+            "issue-4"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "AWS, AI 에이전트를 협업 주체로 삼은 오피스 도구 공개",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "아마존웹서비스(AWS)가 라스베이거스에서 열린 리인벤트 2026에서 AI 업무 플랫폼 'AWS 퀵'에 문서 도구 '퀵 독스', 스프레드시트 도구 '퀵 시트', 프레젠테이션 도구 '퀵 슬라이드'를 추가한다고 발표했다.",
+              "article_ids": [
+                "f90fef456d4479fa84cd"
+              ],
+              "links": [
+                {
+                  "text": "AWS 퀵",
+                  "article_id": "f90fef456d4479fa84cd"
+                },
+                {
+                  "text": "퀵 독스",
+                  "article_id": "f90fef456d4479fa84cd"
+                }
+              ]
+            },
+            {
+              "text": "퀵 독스는 이달 중 프리뷰로 제공되고 퀵 시트와 퀵 슬라이드는 내년 초 공개될 예정이며, AWS는 AI를 중심으로 기업 데이터와 업무 시스템을 연결하고 인간과 AI 에이전트 간 협업하는 디지털 업무 공간을 구축하는 데 초점을 맞췄다고 밝혔다.",
+              "article_ids": [
+                "f90fef456d4479fa84cd"
+              ],
+              "links": [
+                {
+                  "text": "퀵 시트",
+                  "article_id": "f90fef456d4479fa84cd"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 에이전트가 문서 작성의 주체로 등장하면 기업용 생산성 도구 경쟁과 업무 방식이 함께 바뀔 수 있습니다.",
+          "article_ids": [
+            "f90fef456d4479fa84cd"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "중국 암시장서 엔비디아 B300 서버 가격 급등",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "사우스차이나모닝포스트는 중국 내 엔비디아 반도체 판매업자 3명을 인용해 B300 GPU 8개를 탑재한 AI 서버 한 대 가격이 최근 몇 주간 약 300만달러(약 40억원) 수준을 유지하고 있다고 보도했다.",
+              "article_ids": [
+                "b08ba302d6a7c1d58abc"
+              ],
+              "links": [
+                {
+                  "text": "B300 GPU",
+                  "article_id": "b08ba302d6a7c1d58abc"
+                }
+              ]
+            },
+            {
+              "text": "미국 정부는 지난달 19일부터 해외 데이터센터를 통한 중국 기업의 첨단 AI 반도체 원격 접근까지 제한했고, 이에 텐센트와 알리바바, 바이트댄스 등 중국 빅테크는 내년 엔비디아 관련 예산 일부를 중국산 칩 구매와 자체 반도체 개발에 투입하는 방안을 추진하고 있다.",
+              "article_ids": [
+                "b08ba302d6a7c1d58abc"
+              ],
+              "links": [
+                {
+                  "text": "원격 접근",
+                  "article_id": "b08ba302d6a7c1d58abc"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "수출 규제가 첨단 반도체의 지역 간 가격 격차와 중국 빅테크의 자체 칩 전환 압력을 키우고 있습니다.",
+          "article_ids": [
+            "b08ba302d6a7c1d58abc"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "메멘토AI, 스마트폰을 직접 조작하는 AI 에이전트 공개",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "메멘토AI는 독자 개발한 모바일 유즈 기술 기반 AI 에이전트 서비스 '클릭'을 공개했으며, 클릭은 별도 클라우드 가상 컴퓨터가 아닌 사용자 스마트폰 화면을 직접 조작하고 이미 로그인된 앱을 활용해 작업을 수행한다.",
+              "article_ids": [
+                "b8d468bd2e0f6eecf783"
+              ],
+              "links": []
+            },
+            {
+              "text": "클릭은 사전에 설정한 업무 범위와 승인된 작업에 한해 스마트폰을 조작하며 금융·증권 앱의 2차 인증과 쇼핑 앱의 최종 결제는 사용자가 직접 인증하거나 승인해야 하고, 연내 구글 플레이스토어를 통해 정식 출시될 예정이다.",
+              "article_ids": [
+                "b8d468bd2e0f6eecf783"
+              ],
+              "links": [
+                {
+                  "text": "2차 인증",
+                  "article_id": "b8d468bd2e0f6eecf783"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "스마트폰 조작형 에이전트는 편의성과 함께 결제·인증 권한을 어디까지 맡길지에 대한 판단을 요구합니다.",
+          "article_ids": [
+            "b8d468bd2e0f6eecf783"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "구글, 대화 중 시스템 지시 변경하는 Gemini API 기능 공개",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "구글은 Gemini API의 Interactions API를 통해 대화 중간에 시스템 지시나 도구를 변경하는 기능을 프리뷰로 제공한다고 발표했으며, 이는 프롬프트 캐시를 유지한 채 새 규칙과 도구에 적응하게 한다.",
+              "article_ids": [
+                "4346a676d698d15a2edc"
+              ],
+              "links": [
+                {
+                  "text": "Interactions API",
+                  "article_id": "4346a676d698d15a2edc"
+                }
+              ]
+            },
+            {
+              "text": "기존에는 캐시를 유지하려면 새 시스템 지시를 사용자 메시지로 보내거나 시스템 지시와 도구를 다시 작성해야 했고, 후자는 프롬프트 캐시를 무효화해 전체 대화 이력을 재처리하며 비용과 지연을 늘렸다.",
+              "article_ids": [
+                "4346a676d698d15a2edc"
+              ],
+              "links": [
+                {
+                  "text": "프롬프트 캐시",
+                  "article_id": "4346a676d698d15a2edc"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "장시간 실행되는 에이전트의 규칙 변경 비용을 줄이는 기능은 에이전트 운영 방식과 비용 구조에 영향을 줍니다.",
+          "article_ids": [
+            "4346a676d698d15a2edc"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "오픈AI, 정렬 측정 접근법과 한계 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "오픈AI는 정렬 진행 상황을 주장하려면 측정이 필요하다며, 모든 상황을 테스트할 수 없어 제한된 환경의 평가와 관찰을 대리 지표로 활용하고 이 측정이 낯선 상황에 얼마나 일반화되는지가 핵심 연구 질문이라고 밝혔다.",
+              "article_ids": [
+                "945434b71ed25cba0649"
+              ],
+              "links": [
+                {
+                  "text": "대리 지표",
+                  "article_id": "945434b71ed25cba0649"
+                }
+              ]
+            },
+            {
+              "text": "오픈AI는 정적 평가, 실제 배포 환경 관찰, AI 에이전트를 활용한 적대적 오정렬 유도라는 세 가지 접근법을 제시하며 각각 한계가 있지만 함께 쓰면 어느 하나보다 강한 정렬 증거를 제공한다고 설명했다.",
+              "article_ids": [
+                "945434b71ed25cba0649"
+              ],
+              "links": [
+                {
+                  "text": "정적 평가",
+                  "article_id": "945434b71ed25cba0649"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "정렬을 측정 가능한 문제로 다루려는 시도는 모델 신뢰성 판단 기준을 평가에서 배포 관찰로 넓힙니다.",
+          "article_ids": [
+            "945434b71ed25cba0649"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "4346a676d698d15a2edc",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "published_at": "2026-12-03T18:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "google_ai",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+              "title": "Introducing mid-conversation instructions in the Gemini API",
+              "name": "Google The Keyword / AI",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "f90fef456d4479fa84cd",
+          "title": "AWS는 왜 오피스 소프트웨어를 만드는가",
+          "published_at": "2026-12-03T16:31:58+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/3-493",
+              "title": "AWS는 왜 오피스 소프트웨어를 만드는가",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "945434b71ed25cba0649",
+          "title": "How we measure alignment",
+          "published_at": "2026-12-03T12:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "openai",
+              "url": "https://openai.com/index/how-we-measure-alignment",
+              "title": "How we measure alignment",
+              "name": "OpenAI News",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "b8d468bd2e0f6eecf783",
+          "title": "메멘토AI, 스마트폰 직접 조작하는 AI 에이전트 ‘클릭’ 공개…전화·메시지·주문까지 대신 수행",
+          "published_at": "2026-12-03T09:18:17+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43026",
+              "title": "메멘토AI, 스마트폰 직접 조작하는 AI 에이전트 ‘클릭’ 공개…전화·메시지·주문까지 대신 수행",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "b08ba302d6a7c1d58abc",
+          "title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
+          "published_at": "2026-12-03T09:08:17+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
+              "title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "141a66ed955e8dfa3fac588355178bcc8c132a06b8fbc2a7aba66991c86557d1"
+    },
+    {
       "id": "2026-12-03",
       "day": "2026-12-03",
       "scheduled_at": "2026-12-02T21:30:00+00:00",
