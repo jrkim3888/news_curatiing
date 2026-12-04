@@ -3,6 +3,693 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "b1566ad18b2e5e2ecc16",
+      "url": "https://arxiv.org/abs/2612.02638",
+      "title": "AI Agents Enable Mass Profiling [pdf]",
+      "original_title": "AI Agents Enable Mass Profiling [pdf]",
+      "published_at": "2026-12-04T17:43:01+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arxiv.org/abs/2612.02638",
+          "title": "AI Agents Enable Mass Profiling [pdf]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50764146"
+        }
+      ]
+    },
+    {
+      "id": "da9f2613d4a5de7f375b",
+      "url": "https://ai.bl0ggers.com/",
+      "title": "Show HN: AI News Daily – What shipped in AI today. Every morning, 6am Pacific",
+      "original_title": "Show HN: AI News Daily – What shipped in AI today. Every morning, 6am Pacific",
+      "published_at": "2026-12-04T17:39:52+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://ai.bl0ggers.com/",
+          "title": "Show HN: AI News Daily – What shipped in AI today. Every morning, 6am Pacific",
+          "discussion_url": "https://news.ycombinator.com/item?id=50764102"
+        }
+      ]
+    },
+    {
+      "id": "76dc6452f7bd4c03e2c7",
+      "url": "https://orchestrahq.app/wrapped",
+      "title": "AI Wrapped: Your Year with Claude Code, Codex, Cursor and ChatGPT",
+      "original_title": "AI Wrapped: Your Year with Claude Code, Codex, Cursor and ChatGPT",
+      "published_at": "2026-12-04T17:38:58+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://orchestrahq.app/wrapped",
+          "title": "AI Wrapped: Your Year with Claude Code, Codex, Cursor and ChatGPT",
+          "discussion_url": "https://news.ycombinator.com/item?id=50764085"
+        }
+      ]
+    },
+    {
+      "id": "8cf35cd622966cb91982",
+      "url": "https://coralhub.dev/blog/agentic-memory-is-not-recall-it-is-recovery.html",
+      "title": "Agentic Memory Is Not Recall, It Is Recovery",
+      "original_title": "Agentic Memory Is Not Recall, It Is Recovery",
+      "published_at": "2026-12-04T17:38:35+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://coralhub.dev/blog/agentic-memory-is-not-recall-it-is-recovery.html",
+          "title": "Agentic Memory Is Not Recall, It Is Recovery",
+          "discussion_url": "https://news.ycombinator.com/item?id=50764080"
+        }
+      ]
+    },
+    {
+      "id": "7f3538e9fe7fa5c4b266",
+      "url": "https://twitter.com/kesvelt/status/2100238200207716488",
+      "title": "We should be talking more about biosecurity and AI",
+      "original_title": "We should be talking more about biosecurity and AI",
+      "published_at": "2026-12-04T17:37:12+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/kesvelt/status/2100238200207716488",
+          "title": "We should be talking more about biosecurity and AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50764058"
+        }
+      ]
+    },
+    {
+      "id": "97967ca8bd35e929c1c8",
+      "url": "https://qedcodex.org/",
+      "title": "Show HN: QED Codex – index of human and AI informalizations of Lean proofs",
+      "original_title": "Show HN: QED Codex – index of human and AI informalizations of Lean proofs",
+      "published_at": "2026-12-04T17:36:27+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://qedcodex.org/",
+          "title": "Show HN: QED Codex – index of human and AI informalizations of Lean proofs",
+          "discussion_url": "https://news.ycombinator.com/item?id=50764042"
+        }
+      ]
+    },
+    {
+      "id": "f1aaf711c08ca5ef6636",
+      "url": "https://decrypt.co/347196/arxiv-blocks-ai-generated-survey-papers-flood-trashy-submissions",
+      "title": "ArXiv Blocks AI Survey Papers After 'Flood' of Trashy Submissions (2025)",
+      "original_title": "ArXiv Blocks AI Survey Papers After 'Flood' of Trashy Submissions (2025)",
+      "published_at": "2026-12-04T17:32:59+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://decrypt.co/347196/arxiv-blocks-ai-generated-survey-papers-flood-trashy-submissions",
+          "title": "ArXiv Blocks AI Survey Papers After 'Flood' of Trashy Submissions (2025)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50763989"
+        }
+      ]
+    },
+    {
+      "id": "1f9ff36ccb1a413167c6",
+      "url": "https://github.com/taylorancapital/nothing-threw",
+      "title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
+      "original_title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
+      "published_at": "2026-12-04T17:21:32+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/taylorancapital/nothing-threw",
+          "title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
+          "discussion_url": "https://news.ycombinator.com/item?id=50763825"
+        }
+      ]
+    },
+    {
+      "id": "a4d73514dae42f469291",
+      "url": "https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai",
+      "title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
+      "original_title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
+      "published_at": "2026-12-04T17:16:39+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai",
+          "title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50763746"
+        }
+      ]
+    },
+    {
+      "id": "2cfcf89443fe1d782cbe",
+      "url": "https://otari.ai/",
+      "title": "Otari by Mozilla AI: open-source AI gateway for any model",
+      "original_title": "Otari by Mozilla AI: open-source AI gateway for any model",
+      "published_at": "2026-12-04T17:13:07+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://otari.ai/",
+          "title": "Otari by Mozilla AI: open-source AI gateway for any model",
+          "discussion_url": "https://news.ycombinator.com/item?id=50763697"
+        }
+      ]
+    },
+    {
+      "id": "fc9031e273c2f4229853",
+      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+      "title": "Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ (Rohan Goswami/Semafor)",
+      "original_title": "Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ (Rohan Goswami/Semafor)",
+      "published_at": "2026-12-04T17:10:04+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Rohan Goswami / Semafor : Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA f…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+          "title": "Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ (Rohan Goswami/Semafor)",
+          "discussion_url": "https://www.techmeme.com/261204/p22"
+        }
+      ]
+    },
+    {
+      "id": "c1a9aa4a4992c1601915",
+      "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military",
+      "title": "Investigation: VSTECS, a self-described Nvidia \"core strategic partner\" in SE Asia, is part-owned by China, has military links, and works with blacklisted firms (Josh Boswell/CBS News)",
+      "original_title": "Investigation: VSTECS, a self-described Nvidia \"core strategic partner\" in SE Asia, is part-owned by China, has military links, and works with blacklisted firms (Josh Boswell/CBS News)",
+      "published_at": "2026-12-04T17:05:37+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Josh Boswell / CBS News : Investigation: VSTECS, a self-described Nvidia “core strategic partner” in SE Asia, is part-owned by China, has military links, and works with blacklis…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military",
+          "title": "Investigation: VSTECS, a self-described Nvidia \"core strategic partner\" in SE Asia, is part-owned by China, has military links, and works with blacklisted firms (Josh Boswell/CBS News)",
+          "discussion_url": "https://www.techmeme.com/261204/p21"
+        }
+      ]
+    },
+    {
+      "id": "2cb7272e98d452d462e1",
+      "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04",
+      "title": "King Charles and tech giants set out principles for human-centred AI",
+      "original_title": "King Charles and tech giants set out principles for human-centred AI",
+      "published_at": "2026-12-04T17:05:33+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04",
+          "title": "King Charles and tech giants set out principles for human-centred AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50763591"
+        }
+      ]
+    },
+    {
+      "id": "ed56743b0a9a18ff5f34",
+      "url": "https://brandonwooding.com/blog/navigating-partnership-with-ai-agents",
+      "title": "Navigating partnership with AI agents and assistants",
+      "original_title": "Navigating partnership with AI agents and assistants",
+      "published_at": "2026-12-04T17:03:41+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://brandonwooding.com/blog/navigating-partnership-with-ai-agents",
+          "title": "Navigating partnership with AI agents and assistants",
+          "discussion_url": "https://news.ycombinator.com/item?id=50763566"
+        }
+      ]
+    },
+    {
+      "id": "d468bc9f4b51526f7b6b",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+      "title": "NVIDIA, GPU 텔레메트리 기반 Tensor Flop Utilization(TFU) 공개",
+      "original_title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at... In LLM training,…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization"
+        }
+      ],
+      "summary": "NVIDIA가 대규모 GPU 플릿에서 MFU(Model FLOPs Utilization)를 대체할 수 있는 Tensor Flop Utilization(TFU)을 소개했다. TFU는 GPU 텔레메트리에서 Tensor Core 활동과 SM 클럭을 수집해 계산하며, 6,144대 GB200 GPU에서 약 30일간 진행된 MoE 하이브리드 Mamba-Transformer 혼합 정밀도 사전 학습에서 애플리케이션 보고 MFU와 평균 1%포인트 이내 차이를 보였고 174개 작업 간 상관관계는 0.98이었다고 회사는 밝혔다.",
+      "why_it_matters": "TFU는 모델별 FLOPs 공식 없이 GPU 텔레메트리만으로 효율을 측정할 수 있어, 대규모 플릿에서 작업별 효율 모니터링과 이상 징후 탐지에 활용될 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T17:46:15+00:00",
+        "input_hash": "a14d95637770875efe6fd74e4aeafb59cdd0166515717d4e175736bc6f152c6b",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "7dd96501f27b5a89d487",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "OpenAI, 캘리포니아 주·지방 정부에 AI 도구 제공 협약 발표",
+      "original_title": "Expanding AI access for California’s public servants",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "summarized",
+      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "title": "Expanding AI access for California’s public servants"
+        }
+      ],
+      "summary": "OpenAI for Government가 캘리포니아 주정부와 협력해 주 및 지방 정부 공무원에게 AI 도구를 제공하는 주 전체 협약을 발표했다. 이 협약으로 공무원들은 행정 업무 시간을 줄이고 주민 서비스 개선에 더 많은 시간을 쓸 수 있을 것으로 기대된다. 캘리포니아 주 및 지방 정부 기관은 월별 플랫폼 이용료 없이 ChatGPT Enterprise를 사용하고 사용량 50% 할인을 받을 수 있다.",
+      "why_it_matters": "공공 부문의 AI 도입이 확대되면서 행정 효율성과 주민 서비스 접근성에 영향을 줄 수 있다. 다만 실제 효과는 각 기관의 활용 방식에 달려 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T17:46:13+00:00",
+        "input_hash": "be67716eb9a631dff4550e043ff8849a39af810881178e78c71a904257210639",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "949d4bf3bd6edff96b40",
+      "url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04",
+      "title": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
+      "original_title": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
+      "published_at": "2026-12-04T15:50:21+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining — Chinese …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04",
+          "title": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261204/p18"
+        }
+      ]
+    },
+    {
+      "id": "4d233fcb8e8623e42c81",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: 엣지용으로 개발된 피지컬 AI 모델, π0.5 대비 크기 60% 줄이고 성능 향상",
+      "original_title": "Ash: a leading Physical AI model built for the edge",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "title": "Ash: a leading Physical AI model built for the edge"
+        }
+      ],
+      "summary": "Multiverse Computing이 CompactifAI 기술을 로봇 모델 π0.5에 적용해 Ash-Droid와 Ash-Libero를 공개했다. 회사 측은 두 모델이 원본보다 약 60% 작고, 공개 벤치마크에서 더 높은 점수를 기록하며, 40-50% 적은 시간과 절반의 메모리로 실행된다고 발표했다. 특히 8GB Jetson Orin Nano Super에서 원본은 메모리 부족으로 실행되지 않지만 Ash 모델은 실행 가능하다고 주장했다.",
+      "why_it_matters": "로봇에 내장되는 AI 모델의 경량화는 클라우드 연결 없이 실시간 제어를 가능하게 할 수 있다. 다만 성능 수치는 회사 자체 측정 결과이므로 독립적인 검증이 필요하다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T17:46:10+00:00",
+        "input_hash": "60a6997f6fea17e2cc9da2120eab497c716953216502be200dc8a32836626777",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "c355c2b1b8b00d88adbd",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony",
+      "title": "Trump says he saw \"nothing criminal\" in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is \"up largely to the senators\" (Bloomberg)",
+      "original_title": "Trump says he saw \"nothing criminal\" in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is \"up largely to the senators\" (Bloomberg)",
+      "published_at": "2026-12-04T15:10:06+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Trump says he saw “nothing criminal” in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is “up largely to the senators” — Pres…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony",
+          "title": "Trump says he saw \"nothing criminal\" in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is \"up largely to the senators\" (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261204/p17"
+        }
+      ]
+    },
+    {
+      "id": "82f8fde5f5f1bca83aad",
+      "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind",
+      "title": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
+      "original_title": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
+      "published_at": "2026-12-04T14:40:03+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Politico : King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development — The principles ar…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind",
+          "title": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
+          "discussion_url": "https://www.techmeme.com/261204/p16"
+        }
+      ]
+    },
+    {
+      "id": "3b67ab4f57314bd3adcc",
+      "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04",
+      "title": "Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses (Reuters)",
+      "original_title": "Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses (Reuters)",
+      "published_at": "2026-12-04T13:30:01+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses — Washin…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04",
+          "title": "Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261204/p13"
+        }
+      ]
+    },
+    {
+      "id": "30e0eea084593d8f9b85",
+      "url": "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos",
+      "title": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
+      "original_title": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
+      "published_at": "2026-12-04T13:24:25+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Claire chatted to David Garzón Ramos from University College Dublin about optimising individual robot behaviour to make useful robot swarms. David Garzón Ramos is Assistant Prof…",
+      "sources": [
+        {
+          "source_id": "robohub",
+          "url": "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos",
+          "title": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos"
+        }
+      ]
+    },
+    {
+      "id": "91c030a889a00c542ad2",
+      "url": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
+      "title": "As some Republicans turn on Trump over Nvidia, some Trump allies fear he has tied his fate to Huang's credibility and some GOP senators may back his impeachment (Axios)",
+      "original_title": "As some Republicans turn on Trump over Nvidia, some Trump allies fear he has tied his fate to Huang's credibility and some GOP senators may back his impeachment (Axios)",
+      "published_at": "2026-12-04T13:01:51+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Axios : As some Republicans turn on Trump over Nvidia, some Trump allies fear he has tied his fate to Huang's credibility and some GOP senators may back his impeachment — Republ…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
+          "title": "As some Republicans turn on Trump over Nvidia, some Trump allies fear he has tied his fate to Huang's credibility and some GOP senators may back his impeachment (Axios)",
+          "discussion_url": "https://www.techmeme.com/261204/p11"
+        }
+      ]
+    },
+    {
+      "id": "01048bd8d003bebf80b5",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "original_title": "The biggest obstacle to runaway AI is paying for compute",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+          "title": "The biggest obstacle to runaway AI is paying for compute"
+        }
+      ]
+    },
+    {
+      "id": "7dbd7341070bdb9713c4",
+      "url": "https://www.reuters.com/world/china/under-fire-washington-nvidias-huang-finds-sympathy-china-2026-12-04",
+      "title": "Jensen Huang's grilling from US lawmakers draws sympathy from China, where it is seen as politically motivated punishment for doing business with the country (Reuters)",
+      "original_title": "Jensen Huang's grilling from US lawmakers draws sympathy from China, where it is seen as politically motivated punishment for doing business with the country (Reuters)",
+      "published_at": "2026-12-04T11:10:02+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : Jensen Huang's grilling from US lawmakers draws sympathy from China, where it is seen as politically motivated punishment for doing business with the country — Nvidia …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/world/china/under-fire-washington-nvidias-huang-finds-sympathy-china-2026-12-04",
+          "title": "Jensen Huang's grilling from US lawmakers draws sympathy from China, where it is seen as politically motivated punishment for doing business with the country (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261204/p8"
+        }
+      ]
+    },
+    {
+      "id": "7214305229b6576e0970",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43049",
+      "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
+      "original_title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
+      "published_at": "2026-12-04T11:00:17+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "카카오(대표 정신아)가 외부 오디오 인코더의 구조나 사전학습 가중치에 의존하지 않고 자체 개발한 음성 이해 기술을 공개하며 멀티모달 인공지능(AI) 생태계 확장에 나섰다.카카오는 자체 오디오 인코더 ‘카나나2 오디오 인코더(Kanana-2-audio-encoder)’ 2종을 허깅페이스(Hugging Face)에 오픈…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43049",
+          "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰"
+        }
+      ]
+    },
+    {
+      "id": "0fe95fc226c8fe5cf672",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43048",
+      "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
+      "original_title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
+      "published_at": "2026-12-04T09:30:32+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "전 세계적으로 과학 논문이 빠르게 증가하면서 연구자들이 방대한 문헌을 검토하고 새로운 과학적 근거를 종합하는 데 어려움을 겪고 있는 가운데, 인공지능(AI)을 활용해 과학 문헌 검토에 필요한 시간을 획기적으로 줄일 수 있다는 연구 결과가 나왔다.영국 옥스퍼드대학교(University of Oxford)와 임페리얼 칼…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43048",
+          "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화"
+        }
+      ]
+    },
+    {
+      "id": "f909e29c24263a326d3b",
+      "url": "https://byline.network/2026/12/zungwon-2",
+      "title": "정원엔시스, 김태권 대표 선임…AI·로봇 사업 강화",
+      "original_title": "정원엔시스, 김태권 대표 선임…AI·로봇 사업 강화",
+      "published_at": "2026-12-04T09:09:39+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "정원엔시스가 김태권 이사회 의장을 대표이사로 선임했다고 4일 밝혔다. 정원엔시스는 김 대표 취임을 계기로 인공지능(AI)과 로봇 중심의 성장 전략을 강화할 방침이다. 이에 따라 정원엔시스는 각자 대표 체제로 운영된다. 김 대표는 AI 인프라·솔루션, 피지컬 AI 등 신규 사업과 전사 전략기획을 총괄한다. 한덕희 대표…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/zungwon-2",
+          "title": "정원엔시스, 김태권 대표 선임…AI·로봇 사업 강화"
+        }
+      ]
+    },
+    {
+      "id": "366f48cefb58e881b0fc",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43047",
+      "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
+      "original_title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
+      "published_at": "2026-12-04T09:02:49+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "유럽 금융산업에서 인공지능(AI) 활용이 사실상 보편화된 가운데 소수의 글로벌 AI 기술 공급업체에 대한 의존도 심화가 새로운 금융산업의 위험 요인으로 부상하고 있다. AI 모델부터 클라우드, 연산 인프라에 이르기까지 기술 공급망 전반에서 특정 기업에 대한 의존이 확대되면서 금융기관의 기술적 자율성과 운영 안정성 확…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43047",
+          "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고"
+        }
+      ]
+    },
+    {
+      "id": "502c9ac231d3cb951017",
+      "url": "https://byline.network/2026/12/03_cjlogistics-2",
+      "title": "AI 비용이 몇 배로 늘었는데…CJ대한통운 “AI 더 쓰겠다”",
+      "original_title": "AI 비용이 몇 배로 늘었는데…CJ대한통운 “AI 더 쓰겠다”",
+      "published_at": "2026-12-04T09:00:01+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "물류기업의 수익성을 개선하는 방법은 크게 두 가지입니다. 물류 서비스를 제공하고 받는 돈을 늘리거나, 서비스를 제공하는 데 드는 비용을 줄이는 것이지요. 그런데 인건비와 유류비는 계속 오르는 반면 이를 서비스 가격에 반영하기는 쉽지 않습니다. CJ대한통운의 주요 사업 중 하나인 택배도 마찬가지입니다. 이런 상황에서 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/03_cjlogistics-2",
+          "title": "AI 비용이 몇 배로 늘었는데…CJ대한통운 “AI 더 쓰겠다”"
+        }
+      ]
+    },
+    {
+      "id": "73f4347cda78713382d3",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+      "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+      "original_title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+      "published_at": "2026-12-04T08:49:43+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽이 '클로드'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다. 한 AI가 생산한 새로운 지식이 다른 AI의 후속 연구에 활용되며 과학적 발견을 가속할 가능성을 보여준 사례다.앤트로픽은 2일(현지시간) 깃허브를 통해 'ℓ² 공간의 불변 부분공간 문제에 대한 반례'라는 논문을 공개했다.1930년…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+          "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시"
+        }
+      ]
+    },
+    {
+      "id": "be939bafd8220907c83b",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+      "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "original_title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "published_at": "2026-12-04T08:25:37+00:00",
+      "collected_at": "2026-12-04T17:45:26+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "네이버·쿠팡·무신사 등 국내 대형 플랫폼 기업들이 AI 에이전트 '피클'의 접근을 제한하는 사례가 잇따르고 있다. 오는 15일 대국민 AI 서비스 '모두의 AI' 출시를 앞둔 정부도 피클 접속 허용 여부를 놓고 고심 중인 것으로 알려졌다.피클은 이용자 대신 웹사이트나 앱에 접속해 식당 예약, 고객센터 문의 등을 처리…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+          "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한"
+        }
+      ]
+    },
+    {
       "id": "d89d7306ab869bae5c8e",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218100",
       "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
@@ -1091,14 +1778,14 @@
     {
       "id": "7fb88366096936502558",
       "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
-      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "title": "NVIDIA CUDA 13.5, 타일 커널에서 SIMT 라이브러리 직접 호출 지원 미리보기 공개",
       "original_title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
       "published_at": "2026-12-03T18:00:00+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result.... NVIDIA CUDA T…",
       "sources": [
         {
@@ -1106,7 +1793,16 @@
           "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
           "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile"
         }
-      ]
+      ],
+      "summary": "NVIDIA가 CUDA 13.5에서 타일 커널이 지원되는 NVIDIA SIMT 라이브러리의 디바이스 함수를 직접 호출할 수 있는 Tile/SIMT 상호운용성 미리보기를 공개했다. 기존에는 타일 코드 사이에 라이브러리 연산이 필요하면 별도 커널로 나눠 전역 메모리로 중간 결과를 주고받아야 했지만, 이제 컴파일러가 tilelib 정보를 바탕으로 구현을 선택해 단일 커널로 연결한다. MathDx Tile 0.5.0, NVSHMEM 3.9.0, Warp 1.20.0 등이 tilelib을 제공하거나 제공할 예정이라고 회사는 밝혔다.",
+      "why_it_matters": "타일 코드와 SIMT 라이브러리를 한 커널로 합치면 전역 메모리를 거치는 중간 교환이 줄어들 수 있어, GPU 커널 구성 방식에 영향을 줄 수 있는 변화다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T17:46:02+00:00",
+        "input_hash": "b2f0a29300cc240d62845ad2ba7a90ced3aa64cfb792637a3f509642b5c1b3f6",
+        "evidence_verified": true
+      }
     },
     {
       "id": "4346a676d698d15a2edc",
@@ -1141,14 +1837,14 @@
     {
       "id": "c67e06cdec4ecc769a32",
       "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
-      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "title": "엔비디아, 하드웨어 없이 AI 팩토리 소프트웨어 스택 검증하는 Mokka와 DSX Air 소개",
       "original_title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
       "published_at": "2026-12-03T17:56:44+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most... Test the GPU s…",
       "sources": [
         {
@@ -1156,7 +1852,16 @@
           "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
           "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery"
         }
-      ]
+      ],
+      "summary": "엔비디아가 GPU 하드웨어 없이 쿠버네티스 GPU 스택을 테스트할 수 있는 오픈소스 프로젝트 Mokka와 이를 DSX Air 시뮬레이션 플랫폼에서 실행하는 방법을 블로그에서 설명했다. Mokka는 CPU 노드에서 GPU 인터페이스를 시뮬레이션해 GPU 소프트웨어가 수정 없이 동작하도록 하며, DSX Air는 네트워크 토폴로지와 서버 이미지를 모델링해 실제와 유사한 환경을 제공한다고 한다. 엔비디아는 이 조합으로 하드웨어 배송 전에 브링업, 구성 검증, 장애 처리 등을 리허설할 수 있다고 밝혔다.",
+      "why_it_matters": "AI 팩토리 구축 전 소프트웨어 스택을 미리 검증하면 문제를 조기에 발견해 비용과 시간을 줄일 수 있다는 점에서 주목된다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T17:45:56+00:00",
+        "input_hash": "fb3c0acdb6eb77df4ab01ec01bb5653f44c3b089205ba45b0fe0c3e3eb8a0a75",
+        "evidence_verified": true
+      }
     },
     {
       "id": "991d19fe20c17a434130",
