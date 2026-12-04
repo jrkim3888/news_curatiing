@@ -3,6 +3,1518 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "d89d7306ab869bae5c8e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+      "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+      "original_title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+      "published_at": "2026-12-04T08:21:05+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을 통해 엔비디아 GPU를 사용하는 경쟁 모델을 뛰어넘는 처리 효율을 구현했다고 밝혔다.미니맥스는 3일(현지시간) 공식 블…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+          "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수"
+        }
+      ]
+    },
+    {
+      "id": "c7658797d543453f7643",
+      "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+      "title": "Sans AI – The machine resistant font",
+      "original_title": "Sans AI – The machine resistant font",
+      "published_at": "2026-12-04T08:09:44+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+          "title": "Sans AI – The machine resistant font",
+          "discussion_url": "https://news.ycombinator.com/item?id=50757864"
+        }
+      ]
+    },
+    {
+      "id": "cf27c7bcd659e076241c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+      "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+      "original_title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+      "published_at": "2026-12-04T08:08:13+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Tran…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+          "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개"
+        }
+      ]
+    },
+    {
+      "id": "31015fe50bf724953d88",
+      "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d",
+      "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
+      "original_title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
+      "published_at": "2026-12-04T07:59:31+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d",
+          "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
+          "discussion_url": "https://news.ycombinator.com/item?id=50757781"
+        }
+      ]
+    },
+    {
+      "id": "312e6580f19d6fee6f51",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+      "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+      "original_title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+      "published_at": "2026-12-04T07:58:57+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "구글이 AI를 활용해 2D·3D 게임을 제작하고 다른 이용자와 함께 발전시킬 수 있는 도구를 선보였다. 코딩 지식 없이 게임을 제작하는 것은 물론, 게임 화면에 직접 그림을 그려 수정 사항을 전달할 수 있는 것이 특징이다.구글은 3일(현지시간) 공식 블로그를 통해 실험용 AI 게임 제작 도구 '필로우포트(Pillow…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+          "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개"
+        }
+      ]
+    },
+    {
+      "id": "5d0dbb55e91cfe42b1b8",
+      "url": "https://twitter.com/fedesimio/status/2128535157896622356",
+      "title": "Bending Spoons: AI coding spend is down 90%",
+      "original_title": "Bending Spoons: AI coding spend is down 90%",
+      "published_at": "2026-12-04T07:57:56+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/fedesimio/status/2128535157896622356",
+          "title": "Bending Spoons: AI coding spend is down 90%",
+          "discussion_url": "https://news.ycombinator.com/item?id=50757763"
+        }
+      ]
+    },
+    {
+      "id": "aa44fa8c119724d37f6d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+      "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+      "original_title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+      "published_at": "2026-12-04T07:52:16+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 환자 기록 분석과 임상 지침 검색 등 의료진의 진료 업무를 지원하는 에이전트 기능을 강화한 의료 업무 지원 AI 모델을 공개했다. 특히 소형 모델은 인터넷 연결 없이 스마트폰에서도 구동할 수 있도록 설계했다.구글은 3일(현지시간) 공식 블로그를 통해 오픈 모델 '메드젬마 2(MedGemma 2)'를 공개했다.…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+          "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동"
+        }
+      ]
+    },
+    {
+      "id": "be656c5defb2f5dd66a8",
+      "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
+      "title": "People spot AI-gen. images from recent models 54% of the time, close to chance",
+      "original_title": "People spot AI-gen. images from recent models 54% of the time, close to chance",
+      "published_at": "2026-12-04T07:46:55+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
+          "title": "People spot AI-gen. images from recent models 54% of the time, close to chance",
+          "discussion_url": "https://news.ycombinator.com/item?id=50757665"
+        }
+      ]
+    },
+    {
+      "id": "6f1b817d819a67120539",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+      "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+      "original_title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+      "published_at": "2026-12-04T07:45:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+          "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개"
+        }
+      ]
+    },
+    {
+      "id": "9142a8f6b9d8e5137e4a",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "title": "Intellectual Debt After Generative AI",
+      "original_title": "Intellectual Debt After Generative AI",
+      "published_at": "2026-12-04T07:24:44+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+          "title": "Intellectual Debt After Generative AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50757517"
+        }
+      ]
+    },
+    {
+      "id": "e72a4038bba43e404930",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218113",
+      "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+      "original_title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+      "published_at": "2026-12-04T07:20:52+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미스트랄 AI가 자동차 충돌 시 차량의 구조적 변형을 수초 만에 예측하는 모델을 선보였다. 특히 대형언어모델(LLM)에서 확인된 스케일링 법칙이 물리 시뮬레이션에도 적용된다는 연구 결과를 바탕으로 피지컬 AI 시장으로 사업 영역을 넓히고 있다.미스트랄은 3일(현지시간) 공식 블로그를 통해 물리 시뮬레이션 특화 모델 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218113",
+          "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대"
+        }
+      ]
+    },
+    {
+      "id": "8003334f0c51348608e5",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+      "title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+      "original_title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+      "published_at": "2026-12-04T07:10:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI를 얼마나 많이 사용하는지보다는 어떤 목적을 가지고 사용하는지가 삶의 만족도와 관련이 있다는 연구 결과가 나왔다. 특히 18~24세 이용자는 6개월 사이 자신의 능력에 대한 자신감이 다른 연령대에 비해 크게 떨어진 것으로 나타났다.앤트로픽은 2일(현지시간) 클로드 이용자 2192명을 대상으로 실시한 'AI 사용과…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+          "title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\""
+        }
+      ]
+    },
+    {
+      "id": "f7e40d4c639152bbff31",
+      "url": "https://aimodelcalendar.com/",
+      "title": "Show HN: AI Model Calendar – Official deprecation dates across 5 providers",
+      "original_title": "Show HN: AI Model Calendar – Official deprecation dates across 5 providers",
+      "published_at": "2026-12-04T07:09:54+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://aimodelcalendar.com/",
+          "title": "Show HN: AI Model Calendar – Official deprecation dates across 5 providers",
+          "discussion_url": "https://news.ycombinator.com/item?id=50757430"
+        }
+      ]
+    },
+    {
+      "id": "5279d020334f483115cf",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218125",
+      "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만",
+      "original_title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만",
+      "published_at": "2026-12-04T07:06:08+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "블랙프라이데이 기간 AI를 활용한 상품 검색이 크게 늘었지만, AI 에이전트가 직접 결제한 거래의 비중은 1%에도 미치지 못한 것으로 나타났다. 빅테크가 차세대 수익원으로 주목하는 '에이전틱 커머스'가 아직 초기 단계에 머물러 있다는 것을 보여준다.CNBC는 3일(현지시간) 결제·유통업계의 집계 자료를 통해 소비자들…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218125",
+          "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만"
+        }
+      ]
+    },
+    {
+      "id": "672660651f40d3ce446d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218122",
+      "title": "파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진",
+      "original_title": "파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진",
+      "published_at": "2026-12-04T06:56:59+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "파도의 움직임으로 전기를 생산해 바다에서 직접 AI 연산을 수행하는 프로젝트가 실증을 앞두고 있다. AI 데이터센터의 전력 확보와 부지 부족 문제를 해결하기 위한 새로운 방식으로, 내년 상용화를 목표로 하고 있다.월스트리트저널(WSJ)은 3일(현지시간) 미국 스타트업 판탈라사(Panthalassa)가 해상 발전·컴퓨…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218122",
+          "title": "파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진"
+        }
+      ]
+    },
+    {
+      "id": "57884914fb2983d8ed98",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43046",
+      "title": "佛 마크롱 대통령, “미국·중국 AI의 소비자로 남을 수 없다”…유럽 기술 주권 확보와 산업계 AI 도입 가속 촉구",
+      "original_title": "佛 마크롱 대통령, “미국·중국 AI의 소비자로 남을 수 없다”…유럽 기술 주권 확보와 산업계 AI 도입 가속 촉구",
+      "published_at": "2026-12-04T06:53:03+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "에마뉘엘 마크롱(Emmanuel Macron) 프랑스 대통령이 유럽의 인공지능(AI) 기술 주권 확보와 산업계의 AI 도입 가속화를 미래 경제 성장의 주요 과제로 제시했다. 미국과 중국의 AI 기술을 소비하는 데 머무르지 않고 독자적인 기술과 산업 생태계를 구축하는 동시에 AI 혁신의 혜택을 인간과 사회의 발전으로 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43046",
+          "title": "佛 마크롱 대통령, “미국·중국 AI의 소비자로 남을 수 없다”…유럽 기술 주권 확보와 산업계 AI 도입 가속 촉구"
+        }
+      ]
+    },
+    {
+      "id": "a540cae577a12d283ad8",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218123",
+      "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+      "original_title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+      "published_at": "2026-12-04T06:41:40+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "오픈AI의 연환산 매출이 두달째 사실상 제자리걸음을 하며 내부 전망치를 크게 밑돈 것으로 알려졌다. 최신 모델인 'GPT-6.2'의 시장 반응이 기대에 미치지 못한 데다 최근 투자 유치 목표까지 축소, 내년 기업공개(IPO)를 앞두고 재무 부담이 커지고 있다.월스트리트저널(WSJ)은 3일(현지시간) 소식통을 인용, …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218123",
+          "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회"
+        }
+      ]
+    },
+    {
+      "id": "39aa126e5f22541adfed",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43045",
+      "title": "KT, 2027년 조직개편 및 임원인사 단행...통신 본업 경쟁력 강화·AX 성과 창출에 역량 집중",
+      "original_title": "KT, 2027년 조직개편 및 임원인사 단행...통신 본업 경쟁력 강화·AX 성과 창출에 역량 집중",
+      "published_at": "2026-12-04T06:32:17+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "KT(대표 박윤영)가 통신 본업의 경쟁력을 강화하고 인공지능 전환(AX)을 실질적인 성장으로 연결하기 위해 사업·기술 조직을 재편하고 성과와 전문성 중심의 리더십 혁신에 나선다.KT는 2027년을 ‘반등과 도약’의 해로 삼고 AX 사업 성과 창출과 실행력 강화, 젊은 리더 중심의 세대교체에 초점을 맞춘 조직개편 및 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43045",
+          "title": "KT, 2027년 조직개편 및 임원인사 단행...통신 본업 경쟁력 강화·AX 성과 창출에 역량 집중"
+        }
+      ]
+    },
+    {
+      "id": "a24a0e5aa2c3d1312d1e",
+      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+      "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+      "original_title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+      "published_at": "2026-12-04T06:30:03+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ryan McMorrow / Financial Times : Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthro…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+          "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261204/p4"
+        }
+      ]
+    },
+    {
+      "id": "7254990b119447b5247a",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218119",
+      "title": "중국, 인간과 로봇의 정서적 관계까지 규제 추진",
+      "original_title": "중국, 인간과 로봇의 정서적 관계까지 규제 추진",
+      "published_at": "2026-12-04T06:21:34+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "중국이 휴머노이드 로봇에 대한 과도한 애착과 정서적 의존을 막기 위해 윤리 설계 기준을 마련한다. AI 챗봇에 이어 실제 신체를 가진 로봇까지 정서적 의존 방지 규제의 대상에 포함하겠다는 것이다.중국 공업정보화부는 2일(현지시간) '휴머노이드 로봇 윤리 설계 요건'을 포함한 9건의 강제성 국가표준 제정·개정 계획을 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218119",
+          "title": "중국, 인간과 로봇의 정서적 관계까지 규제 추진"
+        }
+      ]
+    },
+    {
+      "id": "2a7498992c8c969ffbe3",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218107",
+      "title": "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승",
+      "original_title": "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승",
+      "published_at": "2026-12-04T05:59:46+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI 코딩 에이전트 '데빈(Devin)' 개발사 코그니션의 기업가치가 3개월 만에 63% 상승하며 780억달러(약 103조원)에 달했다. 같은 기간 연환산 매출도 50% 이상 증가하는 등 빠른 성장세를 보이고 있다.코그니션은 3일(현지시간) 공식 블로그를 통해 780억달러의 기업가치로 30억달러(약 4조원) 이상의 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218107",
+          "title": "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승"
+        }
+      ]
+    },
+    {
+      "id": "d09fdfabc7f0af93c5c2",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+      "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
+      "original_title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
+      "published_at": "2026-12-04T05:45:01+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Maggie Eastland / Bloomberg : Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass de…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+          "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261204/p2"
+        }
+      ]
+    },
+    {
+      "id": "0b4aa4cc4b43eb5e57a8",
+      "url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw",
+      "title": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
+      "original_title": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
+      "published_at": "2026-12-04T05:02:06+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jennifer Hiller / Wall Street Journal : A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw",
+          "title": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261204/p1"
+        }
+      ]
+    },
+    {
+      "id": "c73bb0c0eb6e3b415241",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv",
+      "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
+      "original_title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
+      "published_at": "2026-12-04T03:25:05+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Wall Street Journal : Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the qua…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv",
+          "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261203/p70"
+        }
+      ]
+    },
+    {
+      "id": "1ad28cd9c65fab43bf73",
+      "url": "https://byline.network/2026/12/4-508",
+      "title": "AI스페라, AI 기반 취약점 분석 솔루션 ‘크리미널 IP SBOM’ 개발 추진",
+      "original_title": "AI스페라, AI 기반 취약점 분석 솔루션 ‘크리미널 IP SBOM’ 개발 추진",
+      "published_at": "2026-12-04T03:18:37+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI스페라(대표 강병탁)가 인공지능(AI)을 활용해 소프트웨어 취약점이 실제 서비스에 미치는 영향을 분석하고 보안 패치 우선순위를 정하는 솔루션을 개발하고 있다. AI스페라(대표 강병탁)는 지난 3일 서울 종로구 KT 광화문빌딩에서 열린 ‘AI 데이터센터(AIDC) 사이버회복력 강화 기술 워크숍’에서 ‘크리미널 IP…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/4-508",
+          "title": "AI스페라, AI 기반 취약점 분석 솔루션 ‘크리미널 IP SBOM’ 개발 추진"
+        }
+      ]
+    },
+    {
+      "id": "4e8a9e838341aa688a00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+      "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+      "original_title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+      "published_at": "2026-12-04T03:10:01+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Natalie Lung / Bloomberg : DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were ac…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+          "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261203/p69"
+        }
+      ]
+    },
+    {
+      "id": "a111375191f28ad51d08",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+      "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
+      "original_title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
+      "published_at": "2026-12-04T02:45:03+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Shikhar Gupta / CNBC : Nvidia says Jensen Huang's Thursday testimony demonstrates the company's “broad commitment” to “promote national security and American technology leadersh…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+          "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261203/p68"
+        }
+      ]
+    },
+    {
+      "id": "8c43fa2b0e33c5460639",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43044",
+      "title": "\"AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증\"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개",
+      "original_title": "\"AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증\"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개",
+      "published_at": "2026-12-04T02:30:08+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성형 인공지능(AI)이 소프트웨어 개발 속도를 높이는 가운데 기업의 복잡한 업무 흐름에서 발생하는 보안 취약점을 AI가 직접 찾아내고 검증하는 기술이 등장했다. 개별 코드의 취약점을 분석하는 수준을 넘어 여러 애플리케이션과 서비스에 걸쳐 발생하는 보안 문제를 기업의 업무 규칙과 연결해 분석하는 방식이다.오픈AI(O…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43044",
+          "title": "\"AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증\"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개"
+        }
+      ]
+    },
+    {
+      "id": "933591cf63c57d2721be",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+      "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
+      "original_title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
+      "published_at": "2026-12-04T02:25:02+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Lu Wang / Bloomberg : Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+          "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261203/p67"
+        }
+      ]
+    },
+    {
+      "id": "d6b125a1c103b7546e18",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43043",
+      "title": "네트워크가 스스로 판단하고 장애까지 복구한다…HPE, 에이전틱 AI 기반 자율 네트워크 공개",
+      "original_title": "네트워크가 스스로 판단하고 장애까지 복구한다…HPE, 에이전틱 AI 기반 자율 네트워크 공개",
+      "published_at": "2026-12-04T02:18:58+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "기업 네트워크가 관리자의 개입을 기다리지 않고 스스로 장애 원인을 분석하고 복구 작업을 수행하는 자율 운영 체계로 진화하고 있다. 네트워크 장비 자체에 인공지능(AI) 모델을 탑재해 보안 위협과 이상 행동을 실시간으로 분석하는 등 에이전틱 AI(Agentic AI)의 적용 범위도 네트워크 인프라 전반으로 확대되고 있…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43043",
+          "title": "네트워크가 스스로 판단하고 장애까지 복구한다…HPE, 에이전틱 AI 기반 자율 네트워크 공개"
+        }
+      ]
+    },
+    {
+      "id": "2c7df5776f8550933682",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43042",
+      "title": "클라우드 밖으로 나온 프런티어 AI…AWS·앤트로픽, 기업 자체 데이터센터에 ‘클로드’ 공급",
+      "original_title": "클라우드 밖으로 나온 프런티어 AI…AWS·앤트로픽, 기업 자체 데이터센터에 ‘클로드’ 공급",
+      "published_at": "2026-12-04T02:12:43+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "폐쇄형 프런티어 인공지능(AI) 모델을 활용하기 위해 외부 클라우드에 데이터를 전송해야 했던 기업들이 자체 데이터센터에서도 고성능 AI를 구동할 수 있게 됐다. 글로벌 AI 기업의 모델 공급 방식이 퍼블릭 클라우드를 넘어 고객의 물리적 인프라로 확대되면서 데이터 주권과 보안을 중시하는 규제 산업의 AI 도입에도 변화…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43042",
+          "title": "클라우드 밖으로 나온 프런티어 AI…AWS·앤트로픽, 기업 자체 데이터센터에 ‘클로드’ 공급"
+        }
+      ]
+    },
+    {
+      "id": "4caf0812fab22f00aa2b",
+      "url": "https://byline.network/2026/12/3-498",
+      "title": "AI 시대, AWS 파트너의 변신",
+      "original_title": "AI 시대, AWS 파트너의 변신",
+      "published_at": "2026-12-04T02:11:21+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "AI는 기업의 IT 시스템 구축과 운영 방식을 바꾼다. 이에 IT 서비스 산업의 사업 모델도 근본적인 변화를 맞고 있다. 투입 인력과 시간에 비례해 매출을 창출하던 사업 구조는 결과물과 비즈니스 성과에 기반한 형태로 이동하고 있다. IT 서비스 기업이 축적한 산업별 전문성과 업무 지식은 재사용 가능한 AI 에이전트와…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/3-498",
+          "title": "AI 시대, AWS 파트너의 변신"
+        }
+      ]
+    },
+    {
+      "id": "10c87d54c167f0d42111",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43041",
+      "title": "보고 듣고 스스로 판단해 말한다…구글, 0.39초 응답 능동형 멀티모달 AI ‘제미나이 4 라이브’ 공개",
+      "original_title": "보고 듣고 스스로 판단해 말한다…구글, 0.39초 응답 능동형 멀티모달 AI ‘제미나이 4 라이브’ 공개",
+      "published_at": "2026-12-04T01:54:20+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "음성 인공지능(AI)이 사용자의 질문에 답하는 수동적 대화 방식에서 벗어나 주변 환경을 실시간으로 인식하고 필요한 정보를 먼저 전달하는 능동형 AI로 진화하고 있다. 응답 속도와 상황 이해 능력은 물론 복잡한 업무 수행과 실시간 통역 기능까지 강화되면서 인간과 AI의 상호작용 방식에도 변화가 예상된다.구글 딥마인드(…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43041",
+          "title": "보고 듣고 스스로 판단해 말한다…구글, 0.39초 응답 능동형 멀티모달 AI ‘제미나이 4 라이브’ 공개"
+        }
+      ]
+    },
+    {
+      "id": "b14211468ca6b6137140",
+      "url": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
+      "title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)",
+      "original_title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)",
+      "published_at": "2026-12-04T01:45:01+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Rohan Goswami / Semafor : Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
+          "title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)",
+          "discussion_url": "https://www.techmeme.com/261203/p66"
+        }
+      ]
+    },
+    {
+      "id": "cdcd4eb7304aa1c612c2",
+      "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+      "title": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
+      "original_title": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
+      "published_at": "2026-12-04T01:20:05+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Ashley Gold / Semafor : Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external au…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+          "title": "Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
+          "discussion_url": "https://www.techmeme.com/261203/p65"
+        }
+      ]
+    },
+    {
+      "id": "c20089040829fbed2036",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43040",
+      "title": "네이버, AI 광고 솔루션 ‘애드부스트 쇼핑’ 효과 입증…광고 전환 매출 125% 증가",
+      "original_title": "네이버, AI 광고 솔루션 ‘애드부스트 쇼핑’ 효과 입증…광고 전환 매출 125% 증가",
+      "published_at": "2026-12-04T01:19:59+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "네이버의 인공지능(AI) 기반 광고 자동화 기술이 쇼핑 사업자의 광고 운영 부담을 줄이는 동시에 매출 성장과 비용 효율 개선에도 기여하는 것으로 나타났다.네이버(대표 최수연)는 연세대학교 이승우 교수·건국대학교 이명구 교수 연구진과 공동으로 수행한 ‘네이버 애드부스트 쇼핑 효과성 리포트 2026’을 발간했다고 4일 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43040",
+          "title": "네이버, AI 광고 솔루션 ‘애드부스트 쇼핑’ 효과 입증…광고 전환 매출 125% 증가"
+        }
+      ]
+    },
+    {
+      "id": "ae7d46e3ca1b62a041a2",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43039",
+      "title": "한컴, AI 직원 채용해 회사 운영하는 ‘노마디안’…15일 미국 베타 출시",
+      "original_title": "한컴, AI 직원 채용해 회사 운영하는 ‘노마디안’…15일 미국 베타 출시",
+      "published_at": "2026-12-04T01:10:33+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "한글과컴퓨터(이하 한컴)가 개별 인공지능(AI) 비서를 넘어 직무별 AI 에이전트가 하나의 조직으로 협업하는 AI 워크포스 플랫폼 ‘노마디안(Nomadian)’을 앞세워 글로벌 시장 공략에 나선다. 한컴은 오는 15일 노마디안의 미국 베타 출시를 앞두고 10일부터 14일까지 직무별 AI 직원 5명을 숏폼 영상으로 순…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43039",
+          "title": "한컴, AI 직원 채용해 회사 운영하는 ‘노마디안’…15일 미국 베타 출시"
+        }
+      ]
+    },
+    {
+      "id": "31511d391d9f2540c81a",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "original_title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "published_at": "2026-12-04T01:08:48+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+          "title": "DoorDash discloses data breach caused by AI-powered cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "16a7b3faf31d4fd95432",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43038",
+      "title": "AI도 복제하기 어려운 ‘숨은 지문’…KAIST, 열과 시간으로 진품 가려내는 액체금속 보안 기술 개발",
+      "original_title": "AI도 복제하기 어려운 ‘숨은 지문’…KAIST, 열과 시간으로 진품 가려내는 액체금속 보안 기술 개발",
+      "published_at": "2026-12-04T01:04:55+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "제품의 외형을 정교하게 복제하더라도 내부 소재의 열 반응까지 재현하기는 어렵다. 국내 연구진이 이러한 물리적 특성을 활용해 정해진 온도 조건과 시간에만 고유한 인증 정보가 나타나고, 인공지능(AI)을 이용한 디지털 복제 시도까지 방해하는 새로운 보안 소재를 개발했다.KAIST 전기및전자공학부 정재웅·송영민 교수 공동…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43038",
+          "title": "AI도 복제하기 어려운 ‘숨은 지문’…KAIST, 열과 시간으로 진품 가려내는 액체금속 보안 기술 개발"
+        }
+      ]
+    },
+    {
+      "id": "cc2b04bff32fdacedc46",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "original_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "published_at": "2026-12-04T00:35:52+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former M…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+        }
+      ]
+    },
+    {
+      "id": "08079924da705d9ecc1b",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43037",
+      "title": "기존 평가도구 뛰어넘는 AI…흉부 엑스레이 한 장으로 10년 내 골다공증 골절 위험 예측",
+      "original_title": "기존 평가도구 뛰어넘는 AI…흉부 엑스레이 한 장으로 10년 내 골다공증 골절 위험 예측",
+      "published_at": "2026-12-04T00:30:08+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "건강검진이나 폐질환 검사에 흔히 활용되는 흉부 엑스레이(X선) 사진 한 장으로 향후 10년 이내 주요 골다공증 골절 발생 위험을 예측하는 인공지능(AI) 기술이 개발됐다. 별도의 영상 촬영 없이 기존 의료영상 데이터를 활용해 골절 고위험군을 선별할 수 있으며, 특히 골밀도가 정상이거나 골감소증으로 분류된 환자에서 기…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43037",
+          "title": "기존 평가도구 뛰어넘는 AI…흉부 엑스레이 한 장으로 10년 내 골다공증 골절 위험 예측"
+        }
+      ]
+    },
+    {
+      "id": "7d90f4cce3eee6f5aa96",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "original_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "published_at": "2026-12-04T00:14:12+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+        }
+      ]
+    },
+    {
+      "id": "e464a630a98cfad858b0",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43036",
+      "title": "ETRI, 피지컬 AI부터 테라헤르츠 이미징까지…산업현장 문제 해결할 유망기술 38개 공개",
+      "original_title": "ETRI, 피지컬 AI부터 테라헤르츠 이미징까지…산업현장 문제 해결할 유망기술 38개 공개",
+      "published_at": "2026-12-04T00:00:34+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "한국전자통신연구원(ETRI)이 산업현장의 문제 해결과 기업의 신규 사업 발굴을 지원하기 위해 피지컬 인공지능(Physical AI), 테라헤르츠 이미징 등 38개 유망기술과 사업화 기회를 담은 ‘2026 이-테크 프리뷰(e-Tech Preview)’를 발간했다고 4일 밝혔다.올해는 연구개발 기술의 성능과 차별성을 소…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43036",
+          "title": "ETRI, 피지컬 AI부터 테라헤르츠 이미징까지…산업현장 문제 해결할 유망기술 38개 공개"
+        }
+      ]
+    },
+    {
+      "id": "5eca8860eaebf67e9975",
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "original_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/qwen4",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+        }
+      ]
+    },
+    {
+      "id": "5798baf5dab440867e42",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43035",
+      "title": "KAIST, AI 시대 글로벌 불평등 해법 모색…기술 혁신의 혜택을 더 많은 국가와 공동체로",
+      "original_title": "KAIST, AI 시대 글로벌 불평등 해법 모색…기술 혁신의 혜택을 더 많은 국가와 공동체로",
+      "published_at": "2026-12-03T23:52:31+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)의 급속한 발전이 국가와 계층 간 격차를 확대하는 가운데 기술 혁신의 혜택을 개발도상국과 소외계층으로 확산하기 위해 국제사회가 머리를 맞댔다.KAIST(총장 배충식)는 과학기술과 글로벌발전 연구센터(G-CODEs, Global Center for Development and Strategy) 주최로 지…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43035",
+          "title": "KAIST, AI 시대 글로벌 불평등 해법 모색…기술 혁신의 혜택을 더 많은 국가와 공동체로"
+        }
+      ]
+    },
+    {
+      "id": "ec480dd3fe952179cbfa",
+      "url": "https://byline.network/2026/12/3-497",
+      "title": "“AI 에이전트 고객 서비스의 목표는 응대 아닌 신뢰”",
+      "original_title": "“AI 에이전트 고객 서비스의 목표는 응대 아닌 신뢰”",
+      "published_at": "2026-12-03T23:12:14+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "“고객 서비스 업계는 오랫동안 고객을 상담원에게 연결하고, 가능한 한 빨리 통화를 끝내거나 다른 곳으로 돌리는 데 집중했다. 이는 좋은 고객 서비스를 제공하는 방법도, 기업에 도움이 되는 방법도 아니다. 고객서비스는 이제 AI를 활용해 더 나은 고객 경험을 훨씬 더 낮은 비용으로 제공할 수 있게 됐다.” -파스칼 드…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/3-497",
+          "title": "“AI 에이전트 고객 서비스의 목표는 응대 아닌 신뢰”"
+        }
+      ]
+    },
+    {
+      "id": "bae8c5d393d9e9077e0c",
+      "url": "https://byline.network/2026/12/3-496",
+      "title": "AI에 맞춰 클라우드의 모든 것을 재설계하는 AWS",
+      "original_title": "AI에 맞춰 클라우드의 모든 것을 재설계하는 AWS",
+      "published_at": "2026-12-03T23:11:31+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AWS는 AI 에이전트 시대에 맞춰 클라우드 인프라 전반을 재설계하고 있다. 데이터센터 건설에 소프트웨어 엔지니어링 방법론을 적용해 인프라 공급 속도를 높였다. 자체 AI 반도체와 AI 모델의 공동 설계로 연산 성능과 비용 효율을 개선했다. 데이터센터 네트워크와 스토리지의 기본 아키텍처도 바꿨다. AI 에이전트의 행…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/3-496",
+          "title": "AI에 맞춰 클라우드의 모든 것을 재설계하는 AWS"
+        }
+      ]
+    },
+    {
+      "id": "b82114f988d20d62b538",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout",
+      "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
+      "original_title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
+      "published_at": "2026-12-03T22:55:01+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak — Nvidia Corp.…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout",
+          "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261203/p64"
+        }
+      ]
+    },
+    {
+      "id": "adf2b8351cf17f13e3d8",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "original_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom"
+        }
+      ]
+    },
+    {
+      "id": "61a159ed73a3d2da674b",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "original_title": "American Bar Association battles AI-powered cyberattack",
+      "published_at": "2026-12-03T21:39:06+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a w…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack",
+          "title": "American Bar Association battles AI-powered cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "954a5cab6888cd47b95a",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "original_title": "The most important indicator in AI hasn’t turned red yet",
+      "published_at": "2026-12-03T19:59:55+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+          "title": "The most important indicator in AI hasn’t turned red yet"
+        }
+      ]
+    },
+    {
+      "id": "29eed7593d93fa8426fa",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "original_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+        }
+      ]
+    },
+    {
+      "id": "a11283ddd7a5ae0d467e",
+      "url": "https://byline.network/2026/12/3-495",
+      "title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면",
+      "original_title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면",
+      "published_at": "2026-12-03T18:27:55+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "피지컬 AI는 다음 시대의 전세계 AI 트렌드를 한국에서 주도할 수 있는 분야로 주목된다. 실제로 많은 한국의 피지컬 AI 스타트업이 나타나 전세계적으로 주목받는 기술을 선보이고 있다. 지금까지 기술의 가능성을 보여주는 단계에서 선두권을 형성했던 한국 스타트업은 이제 실질적인 경제적 가치를 증명해야 하는 단계로 접어…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/3-495",
+          "title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면"
+        }
+      ]
+    },
+    {
+      "id": "7fb88366096936502558",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "original_title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result.... NVIDIA CUDA T…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile"
+        }
+      ]
+    },
+    {
+      "id": "4346a676d698d15a2edc",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "original_title": "Introducing mid-conversation instructions in the Gemini API",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "title": "Introducing mid-conversation instructions in the Gemini API"
+        }
+      ]
+    },
+    {
+      "id": "c67e06cdec4ecc769a32",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "original_title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "published_at": "2026-12-03T17:56:44+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most... Test the GPU s…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+          "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery"
+        }
+      ]
+    },
+    {
+      "id": "991d19fe20c17a434130",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "original_title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "published_at": "2026-12-03T17:36:34+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+          "title": "‘The board did not ask me to leave,’ Jensen Huang says"
+        }
+      ]
+    },
+    {
+      "id": "b609acd62fea23332e1a",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "title": "구글이 2026년 11월 발표한 주요 AI 업데이트 정리",
+      "original_title": "The latest AI news we announced in November 2026",
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "Here are Google’s latest AI updates from November 2026…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "title": "The latest AI news we announced in November 2026"
+        }
+      ],
+      "summary": "구글은 2026년 11월 한 달간의 AI 발표를 정리하며 Gemini 4 시리즈(Neon, Carbon, Hydrogen)를 공개했다고 밝혔다. 또한 Genie 4, Gemini Omni 1.2 Flash, AlphaGenome 2, 8세대 TPU 라인업 확장 등을 발표했다. 이 글은 구글 블로그에 게시된 자체 발표 내용을 요약한 것이다.",
+      "why_it_matters": "구글이 모델, 도구, 인프라, 과학 연구 전반에 걸쳐 AI 제품군을 확장하고 있음을 보여주는 자체 발표 모음이다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:39+00:00",
+        "input_hash": "79781c7f0e1ba3d1c157b50e93b7857aac496b56538e814dd10cfcebf5d4a20e",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "b7f83423de0198877d4a",
+      "url": "https://byline.network/2026/12/3-494",
+      "title": "“AI로 영화 만든다고, 스필버그가 많아지는 건 아니다”",
+      "original_title": "“AI로 영화 만든다고, 스필버그가 많아지는 건 아니다”",
+      "published_at": "2026-12-03T16:57:20+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "“15개 영화학교를 찾아가 졸업 작품을 본 뒤 생성형 AI가 더 많은 스티븐 스필버그를 만들어냈는지 물어보라. 답은 아니다. 그런 사람들은 여전히 희소하며 이전보다 훨씬 더 가치 있는 존재가 된다. 그들은 더욱 두드러진 존재가 될 것이다. 우리가 고민해야 할 것은 그런 재능을 가진 사람들에게 무엇을 제공해야 그들의 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/3-494",
+          "title": "“AI로 영화 만든다고, 스필버그가 많아지는 건 아니다”"
+        }
+      ]
+    },
+    {
+      "id": "47c21b4c33ee9ca78e1e",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "original_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "published_at": "2026-12-03T16:40:08+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+          "title": "Huang explains why Nvidia banned Megaspeed in June 2025"
+        }
+      ]
+    },
+    {
+      "id": "f90fef456d4479fa84cd",
+      "url": "https://byline.network/2026/12/3-493",
+      "title": "AWS는 왜 오피스 소프트웨어를 만드는가",
+      "original_title": "AWS는 왜 오피스 소프트웨어를 만드는가",
+      "published_at": "2026-12-03T16:31:58+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "“지금까지 우리가 사용해 온 생산성 도구들은 오래 전에 만들어졌다. 데스크톱에서 사용하기 위해 만들어졌고, 이후 클라우드로 이동했으며, 협업 기능이 추가됐다. 그리고 이제 AI 시대에 도달했다. 우리의 질문은 이것이다. AI 시대에 기존 도구들이 과연 적합한가? 우리가 네이티브 문서, 스프레드시트, 프레젠테이션 도구…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/3-493",
+          "title": "AWS는 왜 오피스 소프트웨어를 만드는가"
+        }
+      ]
+    },
+    {
+      "id": "c16eeda0ca66cec8a294",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "original_title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "published_at": "2026-12-03T16:27:49+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Aikido's revenue has grown 400% in 10 months to about $100 million.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+          "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
+        }
+      ]
+    },
+    {
+      "id": "c86dc9c84cf7f4909bc1",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "published_at": "2026-12-03T15:55:32+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+        }
+      ]
+    },
+    {
+      "id": "b40d859905b8dd26f792",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "original_title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "published_at": "2026-12-03T15:48:02+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a nationa…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+          "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+        }
+      ]
+    },
+    {
+      "id": "27c75adeb8cb30022276",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "original_title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "published_at": "2026-12-03T15:17:42+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+          "title": "Dew’s new web browser is an Arc alternative with AI agents"
+        }
+      ]
+    },
+    {
+      "id": "6b895a8431436e588ac2",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+      "title": "NVIDIA, Alpamayo 2 Edge 로봇공학용 모델 공개… 휴머노이드·오프로드 주행 확장",
+      "original_title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and... As robots take on…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+          "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo"
+        }
+      ],
+      "summary": "NVIDIA가 자율주행 모델 Alpamayo 2 Edge를 휴머노이드, 산업용 차량, AMR, 사족보행 로봇 등으로 확장한 'Alpamayo 2 Edge for robotics'를 발표했다. 이 모델은 20억 파라미터 규모의 추론형 비전-언어-행동(VLA) 모델로, 카메라 관측과 자연어 지시로부터 웨이포인트(x, y, yaw)를 예측한다. NVIDIA는 로봇공학용 SFT 레시피와 MoE 학습 레시피도 함께 공개했으며, 휴머노이드 내비게이션과 오프로드 주행에 적용하는 방법을 제시했다.",
+      "why_it_matters": "NVIDIA가 자율주행용 모델을 다양한 로봇 형태로 확장하며 범용 추론 기반 자율성 스택을 향한 첫 단계를 제시했다. 로봇 내비게이션 분야에서 모델 재사용과 적응을 위한 레시피 공개는 개발 접근성을 높일 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:34+00:00",
+        "input_hash": "c3bd0d72bef201bc0a61acf90cb3347a74dc0ca14661715b560a7e77bf231cb7",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "368912ce04ef6d830d7c",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "original_title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "published_at": "2026-12-03T14:20:33+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+          "title": "Amid reorganization, Automattic buys an AI design tool for WordPress"
+        }
+      ]
+    },
+    {
+      "id": "f80e03863b79e614c75e",
+      "url": "https://byline.network/2026/12/03_ax",
+      "title": "2+1 행사인데 왜 하나만 살까, AI에게 묻는 편의점 MD",
+      "original_title": "2+1 행사인데 왜 하나만 살까, AI에게 묻는 편의점 MD",
+      "published_at": "2026-12-03T14:13:40+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "편의점에서 두유 행사를 기획하는 상품기획자(MD)는 어떤 고민을 할까요? 1+1과 2+1 중 어떤 행사를 진행하는 게 좋을지, 오피스 상권에서 잘 팔리는지 아니면 아파트 앞에서 잘 팔리는지 고객이 평소 두유를 몇개씩 사고 얼마나 편의점을 자주 찾아 두유를 사는지 등 따져볼 게 많습니다. MD 입장에서는 꼬리에 꼬리를…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/03_ax",
+          "title": "2+1 행사인데 왜 하나만 살까, AI에게 묻는 편의점 MD"
+        }
+      ]
+    },
+    {
+      "id": "f72d1d40936600152823",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "title": "구글, 제미나이 앱 홀리데이 사용 트렌드 3가지 공개",
+      "original_title": "3 Gemini holiday trends — and prompts to try",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+          "title": "3 Gemini holiday trends — and prompts to try"
+        }
+      ],
+      "summary": "구글이 지난 한 달간 미국 내 제미나이 앱의 집계·비식별 데이터를 분석해 홀리데이 시즌 사용 트렌드를 발표했다. 선물 쇼핑, 여행 계획, 요리 중 재료 대체라는 세 가지 테마가 두드러졌으며, 구글은 각 테마별 인기 항목과 함께 사용해볼 수 있는 프롬프트 예시를 제시했다.",
+      "why_it_matters": "생성형 AI가 연말 선물·여행·요리 같은 일상 과업 관리 도구로 자리 잡는 흐름을 보여주는 사례로, 구글이 공개한 집계 데이터에 기반한 사용 양상이다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:29+00:00",
+        "input_hash": "7c21c180fad3e483887f93f90be52381af117cf0bebf905468f76d92ab2dad97",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "4cb875fa8c036c79f5f0",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit와 OpenAI, 복잡한 워크플로 보안 위한 NightFalcon 공동 개발",
+      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+        }
+      ],
+      "summary": "Intuit와 OpenAI가 복잡한 비즈니스 워크플로의 보안 취약점을 찾기 위해 AI 기반 보안 검토 시스템 NightFalcon을 공동 개발했다. Intuit에 따르면 NightFalcon의 발견 사항 중 87%가 확인된 취약점으로 수정되었고 나머지는 양성으로 평가됐다. Intuit는 이 시스템을 오픈소스로 공개해 다른 보안 팀이 활용할 수 있도록 했다.",
+      "why_it_matters": "AI가 코드 생산을 가속화하면서 보안 검토 부담이 커지는 가운데, 여러 서비스에 걸친 워크플로 취약점을 자동으로 추적하려는 시도가 구체화되고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:26+00:00",
+        "input_hash": "2810b891c500c37aaec3551e90943ec3847722b31bab1e11c5d81ef31d8c1b95",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "56d93eee69d604c2f55f",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "original_title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "published_at": "2026-12-03T13:30:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information fro…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+          "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft"
+        }
+      ]
+    },
+    {
+      "id": "6c4c9949234ab1a5f81b",
+      "url": "https://byline.network/2026/12/1203-10",
+      "title": "에버퓨어 “AI 데이터센터, 규모보다 전력 효율이 중요”",
+      "original_title": "에버퓨어 “AI 데이터센터, 규모보다 전력 효율이 중요”",
+      "published_at": "2026-12-03T12:23:17+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "에버퓨어는 AI 전력 수요 증가로 데이터센터 구축 기준이 규모 중심에서 전력 효율 중심으로 바뀔 것으로 전망했다. 전력 확보가 어려워지면서 데이터센터가 수도권에서 지방으로 분산되고, 수도권은 추론, 지방은 학습 중심으로 운영되는 구조가 형성될 것으로 내다봤다. 특히 기업들이 전력 1와트당 AI 결과물 생성량을 나타내…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/1203-10",
+          "title": "에버퓨어 “AI 데이터센터, 규모보다 전력 효율이 중요”"
+        }
+      ]
+    },
+    {
+      "id": "945434b71ed25cba0649",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "original_title": "How we measure alignment",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "title": "How we measure alignment"
+        }
+      ]
+    },
+    {
       "id": "7f98e9fb985bb0d7ca25",
       "url": "https://cactorial.com/",
       "title": "Show HN: Cactorial, a Mac app that lets your AI agent make updatable tutorials",
@@ -558,6 +2070,35 @@
       ]
     },
     {
+      "id": "3e66faa090f5761e701a",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "title": "Pillsbury, ChatGPT Enterprise로 축적된 법률 지식 접근성 재고",
+      "original_title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "collected_at": "2026-12-04T08:42:51+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge"
+        }
+      ],
+      "summary": "Pillsbury의 최고 AI 책임자 오즈 베남람은 ChatGPT Enterprise를 활용해 변호사들이 과거 M&A 거래에서 특정 조항이 어떻게 작성됐는지 찾아 비교할 수 있는 방안을 설명했다. 그는 AI가 답변을 출처에 근거하게 함으로써 변호사가 정보를 확인하고 법적 판단을 직접 내릴 수 있도록 돕는 것이 중요하다고 말했다.",
+      "why_it_matters": "로펌이 생성형 AI를 내부 지식 검색과 비교에 활용하려는 시도는 변호사의 판단을 대체하기보다 과거 업무를 참고자료로 제공하는 방향으로 전개될 수 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:21+00:00",
+        "input_hash": "9bf264b2ff09cabdc4bcc0c240be76d95a5d68975d2bec5b955d2a1df9dbf322",
+        "evidence_verified": true
+      }
+    },
+    {
       "id": "b15911bc5a43329ad427",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218063",
       "title": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질",
@@ -865,14 +2406,14 @@
     {
       "id": "cbe7fe7c43bf2c4248c7",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "title": "Tether AI, 온디바이스용 서브-1B 멀티모달 모델 VisionPsy2 공개",
       "original_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "published_at": "2026-12-03T05:01:31+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -880,7 +2421,16 @@
           "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
           "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
         }
-      ]
+      ],
+      "summary": "Tether AI Research가 온디바이스 실행을 겨냥한 초경량 비전-언어 모델 VisionPsy2-850M과 VisionPsy2-490M을 발표했다. 회사 측은 850M 모델이 26개 멀티모달 벤치마크에서 평균 69.30점을 기록해 평가한 4B 이하 VLM 중 최고 점수라고 주장했으며, 490M 모델은 60.98점으로 원본 Qwen3.5-0.8B(59.70)를 앞선다고 밝혔다. 두 모델 모두 Apache 2.0 라이선스로 safetensors와 GGUF 형식의 오픈 웨이트로 공개됐다.",
+      "why_it_matters": "클라우드 전송 없이 기기 내에서 이미지와 문서를 처리하려는 수요가 커지는 가운데, 서브-1B 모델의 성능 한계를 겨냥한 시도라는 점에서 주목된다. 다만 성능 수치는 발표 주체의 자체 평가이므로 독립 검증이 필요하다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:18+00:00",
+        "input_hash": "98b614d3e50b864ae50ffd197a15b637579434a6932d2060299f419fff5a5074",
+        "evidence_verified": true
+      }
     },
     {
       "id": "9c6197e4a415ff7ccb55",
@@ -1229,14 +2779,14 @@
     {
       "id": "cb268dfcb2ffdabc133d",
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "title": "OpenAI 고객사례: Leave a Nest CIO, AI 에이전트 '닷'으로 오래된 슬라이드 발견",
       "original_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
       "published_at": "2026-12-02T20:00:00+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.…",
       "sources": [
         {
@@ -1244,19 +2794,28 @@
           "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "title": "How Leave a Nest’s CIO caught an outdated slide with his dot"
         }
-      ]
+      ],
+      "summary": "OpenAI가 공개한 고객 사례에 따르면, 일본 기업 Leave a Nest의 CIO 조지 요시다는 2026년 11월 Salesforce World Tour Tokyo 워크숍 전날 자신의 AI 에이전트 '닷'이 Google Slides 37번 슬라이드의 오래된 설명을 발견하고 수정 문구를 제안했다고 밝혔다. 요시다는 닷을 Slack, Gmail, Google Calendar, Salesforce에 연결해 사용하며, 직원들의 ChatGPT 사용 한도 변경 요청과 승인을 하나의 Slack 스레드에서 처리하고 있다고 전했다. 회사 측은 2026년 11월 10일 기준 그룹 전체에서 44개의 활성 닷이 사용 중이라고 밝혔다.",
+      "why_it_matters": "AI 에이전트가 단순 작업을 넘어 사용자가 요청하지 않은 문서 오류를 먼저 발견하고 조직 내 승인 흐름까지 처리하는 사례로, 기업용 AI 활용 범위가 확장되는 모습을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:16+00:00",
+        "input_hash": "5c5ccc5f783c2d2ec585ed53f1cbdd1782ed8686451542d0b4743ccb762240bd",
+        "evidence_verified": true
+      }
     },
     {
       "id": "b29cd02dde08de0185eb",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "title": "The demand for frontier intelligence",
+      "title": "OpenAI 경제 연구: 비즈니스 사용자의 프런티어 모델 요청 7개월간 3배 증가",
       "original_title": "The demand for frontier intelligence",
       "published_at": "2026-12-02T20:00:00+00:00",
       "collected_at": "2026-12-03T11:02:06+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.…",
       "sources": [
         {
@@ -1264,7 +2823,16 @@
           "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
           "title": "The demand for frontier intelligence"
         }
-      ]
+      ],
+      "summary": "OpenAI 경제 연구 보고서에 따르면 비즈니스 사용자가 대형 추론 모델에 보내는 요청이 7개월 전보다 3배 늘었다. 2026년 4월 20일부터 11월 22일 사이 활성 비즈니스 사용자당 주간 프런티어 모델 요청은 3.5배, 전체 요청은 1.4배 증가했으며, 엔지니어링·IT 등 기술 분야 사용자가 다른 분야보다 프런티어 모델을 더 자주 사용하는 것으로 나타났다.",
+      "why_it_matters": "기업들이 더 어려운 작업에 추론 모델을 채택하는 속도가 전체 모델 사용 증가보다 빠르다는 신호로, 벤치마크 성능 향상이 실제 업무 사용 확대로 이어지는 경향을 시사한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-04T08:43:12+00:00",
+        "input_hash": "06fe1969f43dae4c2102f9a0907fca2fa6c5abdbf145934629a96efb730912a8",
+        "evidence_verified": true
+      }
     },
     {
       "id": "2623085bb4cab07d7822",
