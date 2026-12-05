@@ -3,6 +3,316 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-05",
+      "day": "2026-12-05",
+      "scheduled_at": "2026-12-04T21:30:00+00:00",
+      "generated_at": "2026-12-05T03:00:20+00:00",
+      "window_start": "2026-12-03T21:00:00+00:00",
+      "window_end": "2026-12-04T21:00:00+00:00",
+      "status": "published",
+      "headline": "AI, 수학 난제 도전과 산업 확산 사이",
+      "takeaway": "오늘의 한 줄: AI가 연구와 행정의 효율을 높이는 사례가 늘었지만, 검증과 공급망 의존이라는 과제도 함께 드러났습니다.",
+      "overview": [
+        {
+          "text": "앤트로픽이 클로드를 활용해 약 90년간 해결되지 않은 수학 난제인 불변 부분공간 문제에 반례를 제시했다. 클로드는 오픈AI의 기존 수학 연구를 바탕으로 새로운 접근법을 택해 증명을 완성했고, 린 4로 작성한 형식 증명 코드도 공개했다. 다만 수학계의 독립 검증은 아직 남아 있어 난제 해결 여부는 추가 확인이 필요하다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "카카오는 자체 개발한 오디오 인코더 2종을 오픈소스로 공개하며 한국어 음성 인식 오류율을 크게 낮췄다. 옥스퍼드대와 임페리얼 칼리지 런던 연구진은 AI로 체계적 문헌 검토 시간을 약 94.8% 줄일 수 있다는 평가 도구를 내놨다. 두 사례 모두 AI가 특정 영역의 반복 작업을 줄이고 성능을 높일 수 있음을 보여주지만, 검증과 전문가 감독의 필요성도 함께 드러냈다.",
+          "issue_ids": [
+            "issue-2",
+            "issue-3"
+          ]
+        },
+        {
+          "text": "유럽은행감독청은 유럽 은행의 AI 활용률이 99%에 달하지만 소수 공급업체 의존이 새로운 위험으로 부상한다고 경고했다. 오픈AI는 캘리포니아주와 협약을 맺고 주 및 지방 공무원에게 AI 도구를 제공하기로 했다. AI가 금융과 공공 행정으로 확산하면서 기술 의존과 운영 안정성을 함께 살펴야 한다는 과제가 커지고 있다.",
+          "issue_ids": [
+            "issue-4",
+            "issue-5"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "앤트로픽 클로드, 90년 수학 난제에 반례 제시",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "앤트로픽이 클로드를 활용해 약 90년간 해결되지 않은 ℓ² 공간의 불변 부분공간 문제에 대한 반례 논문을 깃허브에 공개했다.",
+              "article_ids": [
+                "73f4347cda78713382d3"
+              ],
+              "links": [
+                {
+                  "text": "클로드",
+                  "article_id": "73f4347cda78713382d3"
+                },
+                {
+                  "text": "불변 부분공간 문제",
+                  "article_id": "73f4347cda78713382d3"
+                }
+              ]
+            },
+            {
+              "text": "클로드는 오픈AI의 기존 수학 연구를 활용해 11월 14일 반례 증명을 완성했고, 린 4로 작성한 약 3700줄의 형식 증명 코드도 공개했다.",
+              "article_ids": [
+                "73f4347cda78713382d3"
+              ],
+              "links": [
+                {
+                  "text": "오픈AI",
+                  "article_id": "73f4347cda78713382d3"
+                },
+                {
+                  "text": "린 4",
+                  "article_id": "73f4347cda78713382d3"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI가 기존 연구를 바탕으로 새 수학적 기법을 고안할 수 있음을 보여주지만, 수학계의 독립 검증은 아직 남아 있다.",
+          "article_ids": [
+            "73f4347cda78713382d3"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "카카오, 자체 오디오 인코더 2종 오픈소스 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "카카오가 자체 개발한 오디오 인코더 카나나2 오디오 인코더 2종을 허깅페이스에 오픈소스로 공개했으며, 약 6억 파라미터 미디엄 플러스와 약 1억2000만 파라미터 타이니로 구성된다.",
+              "article_ids": [
+                "7214305229b6576e0970"
+              ],
+              "links": [
+                {
+                  "text": "카나나2 오디오 인코더",
+                  "article_id": "7214305229b6576e0970"
+                },
+                {
+                  "text": "허깅페이스",
+                  "article_id": "7214305229b6576e0970"
+                }
+              ]
+            },
+            {
+              "text": "80밀리초 단위 실시간 음성 인식 평가에서 두 모델은 한국어 평균 문자 오류율 6.52%와 7.69%를 기록했고, 미디엄 플러스는 엔비디아 네모트론 3.5보다 오류율이 약 68% 낮았다.",
+              "article_ids": [
+                "7214305229b6576e0970"
+              ],
+              "links": [
+                {
+                  "text": "문자 오류율",
+                  "article_id": "7214305229b6576e0970"
+                },
+                {
+                  "text": "네모트론 3.5",
+                  "article_id": "7214305229b6576e0970"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "한국어 음성 인식 성능을 높인 자체 인코더를 공개해 멀티모달 AI 생태계 확장에 기여할 수 있다.",
+          "article_ids": [
+            "7214305229b6576e0970"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "옥스퍼드대·임페리얼, AI로 문헌 검토 시간 94.8% 단축",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "옥스퍼드대와 임페리얼 칼리지 런던 공동연구진이 체계적 문헌 검토 과정에서 AI 모델의 연구 수행 능력을 평가하는 오픈소스 도구 에이전트SLR을 개발했다.",
+              "article_ids": [
+                "0fe95fc226c8fe5cf672"
+              ],
+              "links": [
+                {
+                  "text": "에이전트SLR",
+                  "article_id": "0fe95fc226c8fe5cf672"
+                }
+              ]
+            },
+            {
+              "text": "연구진은 기존 방식으로 약 385시간 걸리는 체계적 문헌 검토를 AI 활용 시 약 20시간으로 단축해 전체 작업시간을 약 94.8% 절감할 수 있다고 추산했다.",
+              "article_ids": [
+                "0fe95fc226c8fe5cf672"
+              ],
+              "links": [
+                {
+                  "text": "385시간",
+                  "article_id": "0fe95fc226c8fe5cf672"
+                },
+                {
+                  "text": "94.8%",
+                  "article_id": "0fe95fc226c8fe5cf672"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI가 반복적 문헌 검토 부담을 줄일 수 있지만, 정보 추출 정확성에는 여전히 전문가 감독이 필요하다.",
+          "article_ids": [
+            "0fe95fc226c8fe5cf672"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "유럽은행감독청, 은행 AI 활용률 99%와 공급업체 의존 경고",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "유럽은행감독청 보고서에 따르면 조사 대상 유럽 은행의 AI 활용률은 2023년 73%에서 올해 99%로 증가했고, 범용 AI 활용률은 25%에서 92%로 상승했다.",
+              "article_ids": [
+                "366f48cefb58e881b0fc"
+              ],
+              "links": [
+                {
+                  "text": "유럽은행감독청",
+                  "article_id": "366f48cefb58e881b0fc"
+                },
+                {
+                  "text": "범용 AI",
+                  "article_id": "366f48cefb58e881b0fc"
+                }
+              ]
+            },
+            {
+              "text": "86개 금융기관 조사에서 응답 기관의 72% 이상이 동일한 AI 모델 개발업체의 모델을 사용했고, 44% 이상이 개발업체와 직접 거래 관계를 맺은 것으로 나타났다.",
+              "article_ids": [
+                "366f48cefb58e881b0fc"
+              ],
+              "links": [
+                {
+                  "text": "AI 모델 개발업체",
+                  "article_id": "366f48cefb58e881b0fc"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 활용이 보편화될수록 소수 공급업체 의존이 금융기관의 기술 자율성과 운영 안정성을 위협할 수 있다.",
+          "article_ids": [
+            "366f48cefb58e881b0fc"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "오픈AI, 캘리포니아 주·지방 공무원에 AI 도구 제공",
+          "category": "정책·사회",
+          "facts": [
+            {
+              "text": "오픈AI가 캘리포니아주와 협력해 주 및 지방 정부 공무원이 AI 도구를 활용할 수 있도록 하는 주 전체 협약을 발표했다.",
+              "article_ids": [
+                "7dd96501f27b5a89d487"
+              ],
+              "links": [
+                {
+                  "text": "캘리포니아주",
+                  "article_id": "7dd96501f27b5a89d487"
+                }
+              ]
+            },
+            {
+              "text": "이 협약으로 공무원은 행정 업무 시간을 줄이고 복잡한 문서 검토와 예산 관리 등에 AI를 활용할 수 있게 된다.",
+              "article_ids": [
+                "7dd96501f27b5a89d487"
+              ],
+              "links": [
+                {
+                  "text": "행정 업무",
+                  "article_id": "7dd96501f27b5a89d487"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "공공 부문에 AI 도구가 도입되면 행정 서비스 처리 속도와 접근성이 개선될 수 있다.",
+          "article_ids": [
+            "7dd96501f27b5a89d487"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "7dd96501f27b5a89d487",
+          "title": "Expanding AI access for California’s public servants",
+          "published_at": "2026-12-04T16:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "openai",
+              "url": "https://openai.com/index/expanding-ai-access-california-government",
+              "title": "Expanding AI access for California’s public servants",
+              "name": "OpenAI News",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "7214305229b6576e0970",
+          "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
+          "published_at": "2026-12-04T11:00:17+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43049",
+              "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "0fe95fc226c8fe5cf672",
+          "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
+          "published_at": "2026-12-04T09:30:32+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43048",
+              "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "366f48cefb58e881b0fc",
+          "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
+          "published_at": "2026-12-04T09:02:49+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43047",
+              "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "73f4347cda78713382d3",
+          "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+          "published_at": "2026-12-04T08:49:43+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+              "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "df3b314ba06e073f2a1e99de71db5bb70627f59cc0a52a5233e4c35c727effdb"
+    },
+    {
       "id": "2026-12-04",
       "day": "2026-12-04",
       "scheduled_at": "2026-12-03T21:30:00+00:00",

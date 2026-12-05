@@ -827,14 +827,14 @@
     {
       "id": "173dc41b4f6961ff07dd",
       "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
-      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "title": "엔비디아 NIM 튜닝, 오픈 모델 처리량 2배 향상",
       "original_title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
       "published_at": "2026-12-04T17:49:23+00:00",
       "collected_at": "2026-12-05T02:47:15+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,... When a new open model…",
       "sources": [
         {
@@ -842,7 +842,17 @@
           "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
           "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models"
         }
-      ]
+      ],
+      "summary": "엔비디아가 NIM 마이크로서비스의 자동 튜닝으로 동일 모델의 기본 오픈소스 엔진 대비 GPU당 출력 토큰 처리량을 최대 2배 높였다고 밝혔다. 이 튜닝은 모델 가중치와 정밀도, GPU 유형과 수, 문맥 길이를 고정한 채 런타임 최적화만 수행한다.",
+      "why_it_matters": "오픈 모델을 운영하는 팀이 별도 튜닝 없이 처리량을 높일 수 있는 가능성을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-05T03:00:20+00:00",
+        "briefing_day": "2026-12-05",
+        "input_hash": "28c4ce33c7a21616fd8938b5bec669b4f713e4902a53c7c78c8af0b3e4e688a1",
+        "evidence_verified": true
+      }
     },
     {
       "id": "b1566ad18b2e5e2ecc16",
@@ -1394,14 +1404,14 @@
     {
       "id": "7214305229b6576e0970",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43049",
-      "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
+      "title": "카카오, 오디오 인코더 2종 오픈소스 공개",
       "original_title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
       "published_at": "2026-12-04T11:00:17+00:00",
       "collected_at": "2026-12-04T17:45:26+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "카카오(대표 정신아)가 외부 오디오 인코더의 구조나 사전학습 가중치에 의존하지 않고 자체 개발한 음성 이해 기술을 공개하며 멀티모달 인공지능(AI) 생태계 확장에 나섰다.카카오는 자체 오디오 인코더 ‘카나나2 오디오 인코더(Kanana-2-audio-encoder)’ 2종을 허깅페이스(Hugging Face)에 오픈…",
       "sources": [
         {
@@ -1409,19 +1419,29 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43049",
           "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰"
         }
-      ]
+      ],
+      "summary": "카카오가 자체 개발한 오디오 인코더 카나나2 오디오 인코더 2종을 허깅페이스에 오픈소스로 공개했다. 80밀리초 단위 실시간 음성 인식 평가에서 한국어 평균 문자 오류율 6.52%와 7.69%를 기록했고, 미디엄 플러스는 엔비디아 네모트론 3.5보다 오류율이 약 68% 낮았다.",
+      "why_it_matters": "한국어 음성 인식 성능을 높인 자체 인코더 공개로 멀티모달 AI 생태계 확장이 기대된다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-05T03:00:20+00:00",
+        "briefing_day": "2026-12-05",
+        "input_hash": "9f1ae60bab14d4de02bb4d2b1e346f89a158a94bb5a623b5ac60c7285a668e8a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "0fe95fc226c8fe5cf672",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43048",
-      "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
+      "title": "옥스퍼드대·임페리얼, AI 문헌 검토 도구 공개",
       "original_title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
       "published_at": "2026-12-04T09:30:32+00:00",
       "collected_at": "2026-12-04T17:45:26+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "전 세계적으로 과학 논문이 빠르게 증가하면서 연구자들이 방대한 문헌을 검토하고 새로운 과학적 근거를 종합하는 데 어려움을 겪고 있는 가운데, 인공지능(AI)을 활용해 과학 문헌 검토에 필요한 시간을 획기적으로 줄일 수 있다는 연구 결과가 나왔다.영국 옥스퍼드대학교(University of Oxford)와 임페리얼 칼…",
       "sources": [
         {
@@ -1429,7 +1449,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43048",
           "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화"
         }
-      ]
+      ],
+      "summary": "옥스퍼드대와 임페리얼 칼리지 런던 공동연구진이 체계적 문헌 검토에서 AI 모델의 연구 수행 능력을 평가하는 오픈소스 도구 에이전트SLR을 개발했다. 연구진은 기존 방식으로 약 385시간 걸리는 작업을 AI 활용 시 약 20시간으로 줄여 약 94.8% 절감할 수 있다고 추산했다.",
+      "why_it_matters": "AI가 문헌 검토 부담을 크게 줄일 수 있지만 정보 추출에는 전문가 감독이 필요하다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-05T03:00:20+00:00",
+        "briefing_day": "2026-12-05",
+        "input_hash": "cd7fb31002e0f0f5106b71152302277cfa0558fe0a7e5637f9ef5d0c7a505107",
+        "evidence_verified": true
+      }
     },
     {
       "id": "f909e29c24263a326d3b",
@@ -1454,14 +1484,14 @@
     {
       "id": "366f48cefb58e881b0fc",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43047",
-      "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
+      "title": "유럽은행감독청, 은행 AI 활용률 99%와 공급업체 의존 경고",
       "original_title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
       "published_at": "2026-12-04T09:02:49+00:00",
       "collected_at": "2026-12-04T17:45:26+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "유럽 금융산업에서 인공지능(AI) 활용이 사실상 보편화된 가운데 소수의 글로벌 AI 기술 공급업체에 대한 의존도 심화가 새로운 금융산업의 위험 요인으로 부상하고 있다. AI 모델부터 클라우드, 연산 인프라에 이르기까지 기술 공급망 전반에서 특정 기업에 대한 의존이 확대되면서 금융기관의 기술적 자율성과 운영 안정성 확…",
       "sources": [
         {
@@ -1469,7 +1499,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43047",
           "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고"
         }
-      ]
+      ],
+      "summary": "유럽은행감독청 보고서에 따르면 조사 대상 유럽 은행의 AI 활용률은 2023년 73%에서 올해 99%로 증가했고, 범용 AI 활용률은 25%에서 92%로 상승했다. 86개 금융기관 조사에서는 응답 기관의 72% 이상이 동일한 AI 모델 개발업체의 모델을 사용하는 것으로 나타났다.",
+      "why_it_matters": "AI 활용이 보편화될수록 소수 공급업체 의존이 금융기관의 기술 자율성을 위협할 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-05T03:00:20+00:00",
+        "briefing_day": "2026-12-05",
+        "input_hash": "2af05a419018d31823e701e2dd9d04e893db01a783a905bbcbebef33caada1a9",
+        "evidence_verified": true
+      }
     },
     {
       "id": "502c9ac231d3cb951017",
@@ -1494,14 +1534,14 @@
     {
       "id": "73f4347cda78713382d3",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
-      "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+      "title": "클로드, 90년 수학 난제에 반례 제시",
       "original_title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
       "published_at": "2026-12-04T08:49:43+00:00",
       "collected_at": "2026-12-04T17:45:26+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "앤트로픽이 '클로드'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다. 한 AI가 생산한 새로운 지식이 다른 AI의 후속 연구에 활용되며 과학적 발견을 가속할 가능성을 보여준 사례다.앤트로픽은 2일(현지시간) 깃허브를 통해 'ℓ² 공간의 불변 부분공간 문제에 대한 반례'라는 논문을 공개했다.1930년…",
       "sources": [
         {
@@ -1509,7 +1549,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218102",
           "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시"
         }
-      ]
+      ],
+      "summary": "앤트로픽이 클로드를 활용해 약 90년간 해결되지 않은 불변 부분공간 문제에 대한 반례 논문을 공개했다. 클로드는 오픈AI의 기존 수학 연구를 활용해 증명을 완성했고, 린 4로 작성한 약 3700줄의 형식 증명 코드도 함께 공개했다.",
+      "why_it_matters": "AI가 기존 연구를 바탕으로 새로운 수학적 기법을 고안할 수 있음을 보여주는 사례다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-05T03:00:20+00:00",
+        "briefing_day": "2026-12-05",
+        "input_hash": "a9405f578ea33913404a413be13f82d877e00ef249a7fcbf4f7ba22790c148a1",
+        "evidence_verified": true
+      }
     },
     {
       "id": "be939bafd8220907c83b",
@@ -2438,14 +2488,14 @@
     {
       "id": "5eca8860eaebf67e9975",
       "url": "https://huggingface.co/blog/qwen4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "title": "알리바바, 온디바이스 겨냥 Qwen4-35B-A3B 공개",
       "original_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "published_at": "2026-12-04T00:00:00+00:00",
       "collected_at": "2026-12-04T08:42:51+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -2453,7 +2503,17 @@
           "url": "https://huggingface.co/blog/qwen4",
           "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
         }
-      ]
+      ],
+      "summary": "알리바바 Qwen 팀이 허깅페이스에 Qwen4-35B-A3B를 공개했다. 이 모델은 약 35B 메인 파라미터와 토큰당 약 3.8B 활성 파라미터를 가진 네이티브 멀티모달 전문가 혼합 모델로, 100만 토큰 문맥 창과 아파치 2.0 라이선스를 지원한다.",
+      "why_it_matters": "온디바이스 환경을 겨냥한 대규모 멀티모달 모델의 생태계 지원이 확대되고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-05T03:00:20+00:00",
+        "briefing_day": "2026-12-05",
+        "input_hash": "ec04b169cdebe4eaa9d3456332686784c253cf0d28647272fee1db93d5add91b",
+        "evidence_verified": true
+      }
     },
     {
       "id": "5798baf5dab440867e42",
