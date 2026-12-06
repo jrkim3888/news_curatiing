@@ -387,14 +387,14 @@
     {
       "id": "3425938562c314ce6777",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43056",
-      "title": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬 기반 무료 모니터링 도구 ‘에이전트캣’ 공개",
+      "title": "트라피스트, AI 코딩 에이전트 모니터링 도구 에이전트캣 공개",
       "original_title": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬 기반 무료 모니터링 도구 ‘에이전트캣’ 공개",
       "published_at": "2026-12-05T11:39:05+00:00",
       "collected_at": "2026-12-05T22:11:30+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "소프트웨어 개발 현장에서 여러 인공지능(AI) 코딩 에이전트를 병행하는 개발자가 늘어나면서 서비스별 사용 한도와 계정 관리, 개발 데이터의 보안 문제를 동시에 해결할 수 있는 도구가 등장했다.국내 소프트웨어 개발기업 트라피스트(Trappist, 대표 김석용)는 다양한 AI 코딩 에이전트의 사용량과 호출 한도, 초기화…",
       "sources": [
         {
@@ -402,7 +402,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43056",
           "title": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬 기반 무료 모니터링 도구 ‘에이전트캣’ 공개"
         }
-      ]
+      ],
+      "summary": "국내 개발기업 트라피스트가 클로드 코드, 코덱스, 제미나이 CLI 등 여러 AI 코딩 에이전트의 사용량과 호출 한도, 초기화 시점을 통합 관리하는 로컬 기반 무료 도구 에이전트캣을 공개했다. 회사 측은 프롬프트와 응답, 소스 코드 원문을 외부 서버로 전송하지 않는다고 설명했다.",
+      "why_it_matters": "여러 AI 코딩 도구를 병행하는 개발자가 사용 한도와 데이터 보안을 함께 관리할 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-06T02:38:07+00:00",
+        "briefing_day": "2026-12-06",
+        "input_hash": "8d5a3f959fac64bd53f37de474ac095b2e9a62c575c7648a148929b919650b28",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c7ba930002828afd9833",
@@ -512,14 +522,14 @@
     {
       "id": "8b8cae42aa5d2e35c215",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43055",
-      "title": "유럽중앙은행 부이치치 부총재, “AI 기술 주권 확보와 신속한 도입 병행해야”…누가 AI 모델과 연산 인프라를 통제하는가",
+      "title": "ECB 부총재, 유럽 AI 기술 주권과 신속한 도입 병행 강조",
       "original_title": "유럽중앙은행 부이치치 부총재, “AI 기술 주권 확보와 신속한 도입 병행해야”…누가 AI 모델과 연산 인프라를 통제하는가",
       "published_at": "2026-12-05T10:47:52+00:00",
       "collected_at": "2026-12-05T11:34:12+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "인공지능(AI)이 경제성장과 생산성 향상을 이끄는 기반 기술로 자리 잡으면서 AI 모델과 연산 인프라에 대한 통제권 문제가 중앙은행의 통화정책과 금융 안정성, 국가 경제주권을 둘러싼 주요 의제로 부상하고 있다.특히 글로벌 고성능 AI 연산 역량의 약 75%를 미국이 보유한 반면 유럽의 비중은 5%에도 미치지 못하는 …",
       "sources": [
         {
@@ -527,7 +537,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43055",
           "title": "유럽중앙은행 부이치치 부총재, “AI 기술 주권 확보와 신속한 도입 병행해야”…누가 AI 모델과 연산 인프라를 통제하는가"
         }
-      ]
+      ],
+      "summary": "보리스 부이치치 유럽중앙은행 부총재는 파리 어돕트 AI 국제 정상회의에서 유럽이 AI 모델과 연산 인프라에 대한 기술적 자율성을 확보하면서 AI 도입도 가속해야 한다고 강조했다. 그는 세계 고성능 AI 연산 역량에서 유럽 비중이 5% 미만이라며, 신속한 도입 시 향후 10년간 연간 생산성 증가율을 0.3~0.4%포인트 높일 수 있다고 밝혔다.",
+      "why_it_matters": "AI 인프라 통제권이 경제 주권과 통화정책 환경에 영향을 줄 수 있다는 논의가 유럽에서 커지고 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-06T02:38:07+00:00",
+        "briefing_day": "2026-12-06",
+        "input_hash": "4957ba6a4237f2821b80686fee70fd0ddc355ae6f46f5bf06d4501df933a613d",
+        "evidence_verified": true
+      }
     },
     {
       "id": "4502647b9a5ef3c8811f",
@@ -616,14 +636,14 @@
     {
       "id": "7924a3f4146f1df32edf",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
-      "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+      "title": "구글·모질라, P-256 인증서 교체와 양자내성암호 전환 추진",
       "original_title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
       "published_at": "2026-12-05T09:36:44+00:00",
       "collected_at": "2026-12-05T11:34:12+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식…",
       "sources": [
         {
@@ -631,7 +651,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
           "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고"
         }
-      ]
+      ],
+      "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계 위험을 경고하자 구글과 모질라가 인증서 암호 기술 교체에 나섰다. 구글은 2027년 3월 15일부터 P-256 기반 인증기관 신뢰를 중단하고 크롬에 보안 경고를 표시할 계획이며, 모질라는 양자내성암호 도입 일정을 앞당긴다고 밝혔다.",
+      "why_it_matters": "웹사이트 운영자는 인증서 검증 경로를 점검하고 기한 전에 대체 인증서를 준비해야 합니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-06T02:38:07+00:00",
+        "briefing_day": "2026-12-06",
+        "input_hash": "1c2ec9080c50661cdac00d06d9f57b7ba4491ee90f42e8703209ef23370934cd",
+        "evidence_verified": true
+      }
     },
     {
       "id": "2be1071b75385afba491",
@@ -657,14 +687,14 @@
     {
       "id": "a923e3c0e946ecc399c4",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
-      "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+      "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 인수 협상",
       "original_title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
       "published_at": "2026-12-05T09:05:00+00:00",
       "collected_at": "2026-12-05T11:34:12+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "산업·비즈니스",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다. 지난해 독일 플랙트그룹을 인수한 데 이어 미국 데이터센터 냉각업체 인수를 추진하며 공조 사업을 확대하고 있다.블룸버그는 4일(현지시간) 소식통을 인용, 삼성전자가 모덱서스를 현금으로 인수하는 거래의 마무리…",
       "sources": [
         {
@@ -672,7 +702,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
           "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상"
         }
-      ]
+      ],
+      "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 현금으로 인수하는 막바지 협상을 진행 중이며 이르면 다음 주 발표될 수 있다고 블룸버그가 보도했다. 모덱서스는 초대형 데이터센터용 냉각 시스템을 공급하며 올해 7~9월 데이터센터 부문 매출이 전년 동기 대비 95% 증가했다.",
+      "why_it_matters": "AI 데이터센터 냉각 수요가 커지는 가운데 삼성전자의 공조 사업 확장 여부가 주목됩니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-06T02:38:07+00:00",
+        "briefing_day": "2026-12-06",
+        "input_hash": "f62822e270fa03fd8242215df4ad82e20a86729139a6bf3c7330ce9ef7bd9c62",
+        "evidence_verified": true
+      }
     },
     {
       "id": "4f74d0be62886077cb1d",
@@ -706,14 +746,14 @@
     {
       "id": "1e51a580cf1e2381040e",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218142",
-      "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+      "title": "MS AI CEO와 MIRI 소장, AI 재귀적 자기개선과 초지능 시점 경고",
       "original_title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
       "published_at": "2026-12-05T08:49:01+00:00",
       "collected_at": "2026-12-05T11:34:12+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 AI의 재귀적 자기개선(RSI)이 이미 시작됐으며, 앞으로 12개월 동안의 결정이 인류의 미래를 좌우할 것이라고 밝혔다. AI가 자체 연구개발에 본격적으로 활용되면 기존의 지수적 성장을 넘어 성능 개선 속도 자체가 급격하게 빨라질 수 있다는 전망도 나왔다.술레이먼…",
       "sources": [
         {
@@ -721,7 +761,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218142",
           "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성"
         }
-      ]
+      ],
+      "summary": "무스타파 술레이먼 마이크로소프트 AI CEO는 AI의 재귀적 자기개선이 이미 시작됐다며 앞으로 12개월의 결정이 인류 미래를 좌우할 것이라고 밝혔다. 네이트 소어스 MIRI 소장은 최근 발전 추세를 근거로 이르면 6~18개월 안에 초지능으로 이어질 수 있는 급격한 자기개선 가능성을 제기했다.",
+      "why_it_matters": "AI 자기개선 속도가 빨라질수록 안전장치와 규제 논의의 시급성이 커진다는 지적입니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-06T02:38:07+00:00",
+        "briefing_day": "2026-12-06",
+        "input_hash": "fe65206a36f2392531f290eb5044499f8acfc3623202035034054fd11ffccd2b",
+        "evidence_verified": true
+      }
     },
     {
       "id": "6f908686d66695901dcc",
@@ -939,14 +989,14 @@
     {
       "id": "095ce5f83a8eb0745b6f",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43054",
-      "title": "\"초지능의 통제권에서 국가 기술패권까지\"…글로벌 AI 수장들이 제시한 인공지능의 미래",
+      "title": "글로벌 AI 수장들, 초지능 통제와 국가 기술패권 논의",
       "original_title": "\"초지능의 통제권에서 국가 기술패권까지\"…글로벌 AI 수장들이 제시한 인공지능의 미래",
       "published_at": "2026-12-05T03:15:30+00:00",
       "collected_at": "2026-12-05T11:34:12+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "최근 며칠 사이 글로벌 인공지능(AI) 산업을 이끄는 주요 기업 수장들이 잇따라 AI의 미래와 인류가 직면할 기술적·사회적 과제에 대한 견해를 내놓았다.AI의 재귀적 자기개선 속도 제한과 초지능의 지능 상한 설정부터 인간의 통제권 확보, 첨단 반도체 우선권과 국가 기술패권에 이르기까지 논의의 범위도 한층 확대되고 있…",
       "sources": [
         {
@@ -954,7 +1004,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43054",
           "title": "\"초지능의 통제권에서 국가 기술패권까지\"…글로벌 AI 수장들이 제시한 인공지능의 미래"
         }
-      ]
+      ],
+      "summary": "다리오 아모데이 앤트로픽 CEO는 AI 재귀적 자기개선에 속도 제한을 도입하는 방안을 포함한 5대 입법 원칙을 제안했고, 샘 올트먼 오픈AI CEO는 초지능의 지능 상한을 설정하고 인간 통제 범위에서 단계적으로 확대하는 접근을 제시했다. 젠슨 황 엔비디아 CEO는 미국 상원 서면 증언에서 국가안보와 경제 번영을 위한 AI 기술 리더십 확보를 강조했다.",
+      "why_it_matters": "AI 경쟁이 성능을 넘어 통제와 국가 주권 문제로 확장되고 있음을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-06T02:38:07+00:00",
+        "briefing_day": "2026-12-06",
+        "input_hash": "879e7047f1da8de9bb96b7a3f23c1fdbf4a9650b115d76f68a3c85545f7a8ebe",
+        "evidence_verified": true
+      }
     },
     {
       "id": "24d6f56a07075624780a",
