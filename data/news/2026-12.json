@@ -3,6 +3,462 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "f3f9fb82b187e1a91777",
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
+      "original_title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
+      "published_at": "2026-12-06T22:10:01+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Satya Nadella / sn scratchpad : AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+          "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
+          "discussion_url": "https://www.techmeme.com/261206/p13"
+        }
+      ]
+    },
+    {
+      "id": "a91ef0b170222c1ce7f5",
+      "url": "https://www.drawox.online/",
+      "title": "DrawOx – AI-powered construction management platform",
+      "original_title": "DrawOx – AI-powered construction management platform",
+      "published_at": "2026-12-06T22:01:52+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.drawox.online/",
+          "title": "DrawOx – AI-powered construction management platform",
+          "discussion_url": "https://news.ycombinator.com/item?id=50788286"
+        }
+      ]
+    },
+    {
+      "id": "04cd45b7db7774b5b523",
+      "url": "https://www.youtube.com/watch?v=P4FNZNYs4v0",
+      "title": "When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography and Being Human [video]",
+      "original_title": "When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography and Being Human [video]",
+      "published_at": "2026-12-06T21:58:37+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=P4FNZNYs4v0",
+          "title": "When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography and Being Human [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50788255"
+        }
+      ]
+    },
+    {
+      "id": "ada9c56cad5a09a248aa",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+        }
+      ]
+    },
+    {
+      "id": "3ac0eaf1f4fc781cf992",
+      "url": "https://medium.com/the-pipeline-ai-ml-and-cloud/thinkrail-cmux-herdr-organize-your-ai-development-f56409009f57",
+      "title": "Organize your AI sessions with cmux, herdr, or thinkrail",
+      "original_title": "Organize your AI sessions with cmux, herdr, or thinkrail",
+      "published_at": "2026-12-06T21:42:31+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://medium.com/the-pipeline-ai-ml-and-cloud/thinkrail-cmux-herdr-organize-your-ai-development-f56409009f57",
+          "title": "Organize your AI sessions with cmux, herdr, or thinkrail",
+          "discussion_url": "https://news.ycombinator.com/item?id=50788113"
+        }
+      ]
+    },
+    {
+      "id": "b7db315819e26481f40a",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "original_title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "published_at": "2026-12-06T21:27:55+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's e…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
+          "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers"
+        }
+      ]
+    },
+    {
+      "id": "1e729d9fc1c995caccdc",
+      "url": "https://bastian.rieck.me/blog/2026/further",
+      "title": "Further, Not Faster: Advice for Early-Career Scientists in the Age of AI",
+      "original_title": "Further, Not Faster: Advice for Early-Career Scientists in the Age of AI",
+      "published_at": "2026-12-06T21:04:23+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://bastian.rieck.me/blog/2026/further",
+          "title": "Further, Not Faster: Advice for Early-Career Scientists in the Age of AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787732"
+        }
+      ]
+    },
+    {
+      "id": "a8642312561aa06311d2",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "original_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "This was probably inevitable.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+        }
+      ]
+    },
+    {
+      "id": "d9f3aba65c6551ebcbfe",
+      "url": "https://studybolt.ai/",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "original_title": "StudyBolt – Every AI study tool combined into one platform",
+      "published_at": "2026-12-06T20:59:31+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://studybolt.ai/",
+          "title": "StudyBolt – Every AI study tool combined into one platform",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787683"
+        }
+      ]
+    },
+    {
+      "id": "61c15cebbd7f630f3626",
+      "url": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1",
+      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "original_title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "published_at": "2026-12-06T20:44:44+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1",
+          "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787527"
+        }
+      ]
+    },
+    {
+      "id": "7f1bf5dc9e1fb48ed829",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
+      "original_title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
+      "published_at": "2026-12-06T20:40:01+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Raphael Satter / Reuters : Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+          "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
+          "discussion_url": "https://www.techmeme.com/261206/p12"
+        }
+      ]
+    },
+    {
+      "id": "5e42d6048fc412306396",
+      "url": "https://www.washingtonpost.com/technology/2026/12/05/jensen-huang-return-may-accelerate-race-compete-with-nvidia",
+      "title": "Is Nvidia \"too big to fail\"?",
+      "original_title": "Is Nvidia \"too big to fail\"?",
+      "published_at": "2026-12-06T20:36:17+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.washingtonpost.com/technology/2026/12/05/jensen-huang-return-may-accelerate-race-compete-with-nvidia",
+          "title": "Is Nvidia \"too big to fail\"?",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787476"
+        }
+      ]
+    },
+    {
+      "id": "bcf93cc86cb13ca32c39",
+      "url": "https://www.ibtimes.co.uk/ai-smartphone-body-shape-heart-failure-risk-1836991",
+      "title": "Could Your Smartphone Assess Heart Failure Risk? New AI Studies Body Shape",
+      "original_title": "Could Your Smartphone Assess Heart Failure Risk? New AI Studies Body Shape",
+      "published_at": "2026-12-06T20:32:49+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.ibtimes.co.uk/ai-smartphone-body-shape-heart-failure-risk-1836991",
+          "title": "Could Your Smartphone Assess Heart Failure Risk? New AI Studies Body Shape",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787444"
+        }
+      ]
+    },
+    {
+      "id": "506897dade422ccdb2ee",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "original_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+        }
+      ]
+    },
+    {
+      "id": "0e283d4f43420aaa9125",
+      "url": "https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley",
+      "title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
+      "original_title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
+      "published_at": "2026-12-06T19:35:36+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Emily Shugerman / The San Francisco Standard : A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party v…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley",
+          "title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
+          "discussion_url": "https://www.techmeme.com/261206/p11"
+        }
+      ]
+    },
+    {
+      "id": "37552de4b7390d74e9cd",
+      "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+      "original_title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+      "published_at": "2026-12-06T18:35:22+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jim VandeHei / Axios : Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model re…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+          "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+          "discussion_url": "https://www.techmeme.com/261206/p10"
+        }
+      ]
+    },
+    {
+      "id": "a5880913866622542e98",
+      "url": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?smid=nytcore-ios-share&unlocked_article_code=1.VlE.vZWC.1XlFfS9UC-KB",
+      "title": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+      "original_title": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+      "published_at": "2026-12-06T18:20:27+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Zeynep Tufekci / New York Times : AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobbl…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?smid=nytcore-ios-share&unlocked_article_code=1.VlE.vZWC.1XlFfS9UC-KB",
+          "title": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261206/p9"
+        }
+      ]
+    },
+    {
+      "id": "d969c555f3b1bf5a2dde",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "original_title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "published_at": "2026-12-06T17:23:14+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defende…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+          "title": "FBI urges automated defenses against AI-powered cyberattacks"
+        }
+      ]
+    },
+    {
+      "id": "49bafcd74f2a11b823e4",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+      "original_title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+      "published_at": "2026-12-06T17:10:01+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to fr…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+          "title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+          "discussion_url": "https://www.techmeme.com/261206/p8"
+        }
+      ]
+    },
+    {
+      "id": "4a2e47593504bf011e4e",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "published_at": "2026-12-06T16:32:36+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+        }
+      ]
+    },
+    {
+      "id": "67b711822347f766a426",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM",
+      "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+      "original_title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+      "published_at": "2026-12-06T16:20:16+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Mark Gurman / Bloomberg : Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built arou…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM",
+          "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261206/p7"
+        }
+      ]
+    },
+    {
+      "id": "0b6bcbfab2152abcbefd",
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI5NjI1OSwiZXhwIjoxNzk2OTAxMDU5LCJhcnRpY2xlSWQiOiJUUEdEWTNLSVVQU0UwMCIsImJjb25uZWN0SWQiOiI1RTgwNzAzQzhERTM0N0Q4QTY4RkNGM0EwQUZGQjFCQiJ9.g6WuAfRjxrd31qdDKD9mQboML5jefP8K-Xzbj9oCims&leadSource=article-gifting",
+      "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+      "original_title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+      "published_at": "2026-12-06T12:05:00+00:00",
+      "collected_at": "2026-12-06T22:16:26+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Bloomberg : How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI5NjI1OSwiZXhwIjoxNzk2OTAxMDU5LCJhcnRpY2xlSWQiOiJUUEdEWTNLSVVQU0UwMCIsImJjb25uZWN0SWQiOiI1RTgwNzAzQzhERTM0N0Q4QTY4RkNGM0EwQUZGQjFCQiJ9.g6WuAfRjxrd31qdDKD9mQboML5jefP8K-Xzbj9oCims&leadSource=article-gifting",
+          "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261206/p6"
+        }
+      ]
+    },
+    {
       "id": "78d65622266df0eed6f8",
       "url": "https://news.bloomberglaw.com/artificial-intelligence/why-growing-ai-adoption-raises-alarms-about-privacy-explainer",
       "title": "Why Growing AI Adoption Raises Alarms About Privacy",
