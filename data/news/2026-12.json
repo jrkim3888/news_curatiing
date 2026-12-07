@@ -3,6 +3,944 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "6fd0f64cb36541ba6b30",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+      "title": "Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August (Bloomberg)",
+      "original_title": "Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August (Bloomberg)",
+      "published_at": "2026-12-07T12:40:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August — Higgsf…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+          "title": "Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261207/p34"
+        }
+      ]
+    },
+    {
+      "id": "376c7d15e088cfcb8840",
+      "url": "https://geekyants.com/blog/25-questions-to-ask-an-ai-product-engineering-partner-before-sharing-your-code-data-or-roadmap",
+      "title": "Questions to ask an AI engineering partner before sharing code or data",
+      "original_title": "Questions to ask an AI engineering partner before sharing code or data",
+      "published_at": "2026-12-07T12:35:07+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://geekyants.com/blog/25-questions-to-ask-an-ai-product-engineering-partner-before-sharing-your-code-data-or-roadmap",
+          "title": "Questions to ask an AI engineering partner before sharing code or data",
+          "discussion_url": "https://news.ycombinator.com/item?id=50794489"
+        }
+      ]
+    },
+    {
+      "id": "2c1de391e403ea68e730",
+      "url": "https://minividcut.vercel.app/",
+      "title": "Show HN: MiniVidCut – AI turns long videos into shorts, runs locally",
+      "original_title": "Show HN: MiniVidCut – AI turns long videos into shorts, runs locally",
+      "published_at": "2026-12-07T12:32:20+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://minividcut.vercel.app/",
+          "title": "Show HN: MiniVidCut – AI turns long videos into shorts, runs locally",
+          "discussion_url": "https://news.ycombinator.com/item?id=50794464"
+        }
+      ]
+    },
+    {
+      "id": "3416392fc927c3478f5d",
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html?smid=url-share&unlocked_article_code=1.WFE.6aXr.DdMidT3O2bVm",
+      "title": "Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times)",
+      "original_title": "Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times)",
+      "published_at": "2026-12-07T12:25:01+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "New York Times : Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients — …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html?smid=url-share&unlocked_article_code=1.WFE.6aXr.DdMidT3O2bVm",
+          "title": "Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times)",
+          "discussion_url": "https://www.techmeme.com/261207/p33"
+        }
+      ]
+    },
+    {
+      "id": "74d52bd446cd96b6355d",
+      "url": "https://tornikeo.com/13-days-of-agent-hosting",
+      "title": "13 days of logs from a free web host for AI agents (129 HTTP writes vs. 1 MCP)",
+      "original_title": "13 days of logs from a free web host for AI agents (129 HTTP writes vs. 1 MCP)",
+      "published_at": "2026-12-07T12:21:47+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://tornikeo.com/13-days-of-agent-hosting",
+          "title": "13 days of logs from a free web host for AI agents (129 HTTP writes vs. 1 MCP)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50794379"
+        }
+      ]
+    },
+    {
+      "id": "282957dce9e41720bb39",
+      "url": "https://cheyx.net/?from=fable",
+      "title": "Show HN: CheyX – six AI models answer the same question and grade each other",
+      "original_title": "Show HN: CheyX – six AI models answer the same question and grade each other",
+      "published_at": "2026-12-07T12:19:42+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://cheyx.net/?from=fable",
+          "title": "Show HN: CheyX – six AI models answer the same question and grade each other",
+          "discussion_url": "https://news.ycombinator.com/item?id=50794352"
+        }
+      ]
+    },
+    {
+      "id": "82d49d5d7bbe4a9f5c4f",
+      "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?reflink=desktopwebshare_permalink&st=HLT5qp",
+      "title": "WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal)",
+      "original_title": "WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal)",
+      "published_at": "2026-12-07T12:15:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Megan Graham / Wall Street Journal : WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 t…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?reflink=desktopwebshare_permalink&st=HLT5qp",
+          "title": "WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261207/p32"
+        }
+      ]
+    },
+    {
+      "id": "bcab4c791b6487c92aec",
+      "url": "https://twitter.com/AdamHoltererer/status/2129742733514588472",
+      "title": "AI can almost read a clock now",
+      "original_title": "AI can almost read a clock now",
+      "published_at": "2026-12-07T12:09:42+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/AdamHoltererer/status/2129742733514588472",
+          "title": "AI can almost read a clock now",
+          "discussion_url": "https://news.ycombinator.com/item?id=50794271"
+        }
+      ]
+    },
+    {
+      "id": "f67ae0da41fff294ca52",
+      "url": "https://www.youtube.com/watch?v=4mS7UvCFc6c",
+      "title": "Hax: An AI coding agent as a lightweight Unix tool – Ubuntu Summit 26.10 [video]",
+      "original_title": "Hax: An AI coding agent as a lightweight Unix tool – Ubuntu Summit 26.10 [video]",
+      "published_at": "2026-12-07T12:07:09+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=4mS7UvCFc6c",
+          "title": "Hax: An AI coding agent as a lightweight Unix tool – Ubuntu Summit 26.10 [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50794252"
+        }
+      ]
+    },
+    {
+      "id": "4e2e8648217af33665c3",
+      "url": "https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html",
+      "title": "How to read a paper using AI",
+      "original_title": "How to read a paper using AI",
+      "published_at": "2026-12-07T12:02:43+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html",
+          "title": "How to read a paper using AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50794209"
+        }
+      ]
+    },
+    {
+      "id": "4a4c1be78d5aa4c4ee54",
+      "url": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07",
+      "title": "Datology, which curates and generates AI training data inside customers' private clouds to cut compute needs, raised a $100M Series B at a $1B valuation (Reuters)",
+      "original_title": "Datology, which curates and generates AI training data inside customers' private clouds to cut compute needs, raised a $100M Series B at a $1B valuation (Reuters)",
+      "published_at": "2026-12-07T11:50:08+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : Datology, which curates and generates AI training data inside customers' private clouds to cut compute needs, raised a $100M Series B at a $1B valuation — DatologyAI, …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07",
+          "title": "Datology, which curates and generates AI training data inside customers' private clouds to cut compute needs, raised a $100M Series B at a $1B valuation (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261207/p30"
+        }
+      ]
+    },
+    {
+      "id": "f85eddacbbdf35c466b5",
+      "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "title": "Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products (Rebecca Chao/New York Times)",
+      "original_title": "Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products (Rebecca Chao/New York Times)",
+      "published_at": "2026-12-07T11:30:04+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Rebecca Chao / New York Times : Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebrandi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+          "title": "Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products (Rebecca Chao/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261207/p28"
+        }
+      ]
+    },
+    {
+      "id": "24973fa53e3368187edf",
+      "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3",
+      "title": "Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B (Rafe Rosner-Uddin/Financial Times)",
+      "original_title": "Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B (Rafe Rosner-Uddin/Financial Times)",
+      "published_at": "2026-12-07T10:40:01+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Rafe Rosner-Uddin / Financial Times : Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3",
+          "title": "Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B (Rafe Rosner-Uddin/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261207/p25"
+        }
+      ]
+    },
+    {
+      "id": "94d7a958e39eae7c269b",
+      "url": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a",
+      "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+      "original_title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+      "published_at": "2026-12-07T09:45:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Daniel Thomas / Financial Times : The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery fr…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a",
+          "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261207/p24"
+        }
+      ]
+    },
+    {
+      "id": "300fcfc6bb1502d58b86",
+      "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a",
+      "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+      "original_title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+      "published_at": "2026-12-07T09:30:01+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Sarah Neville / Financial Times : Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a",
+          "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261207/p23"
+        }
+      ]
+    },
+    {
+      "id": "240cdcb51cbb877abf8f",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+      "title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)",
+      "original_title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)",
+      "published_at": "2026-12-07T09:20:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints — American A…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+          "title": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261207/p22"
+        }
+      ]
+    },
+    {
+      "id": "a3922359152a0f56f489",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43073",
+      "title": "사티아 나델라 CEO, “AI 지능은 경제성장의 투입 요소일 뿐, 척도가 아니다”…AI 경제적 가치 창출의 새로운 패러다임 제시",
+      "original_title": "사티아 나델라 CEO, “AI 지능은 경제성장의 투입 요소일 뿐, 척도가 아니다”…AI 경제적 가치 창출의 새로운 패러다임 제시",
+      "published_at": "2026-12-07T09:17:40+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "글로벌 인공지능(AI) 경쟁이 모델의 지능과 성능을 높이는 기술적 경쟁을 넘어 실제 경제적 성과를 얼마나 효율적으로 창출할 수 있는지를 겨루는 새로운 단계로 접어들고 있다.사티아 나델라(Satya Nadella) 마이크로소프트 CEO는 6일(한국시간) 자신의 소셜미디어 엑스(X)를 통해 ‘지능의 두 가지 프런티어(T…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43073",
+          "title": "사티아 나델라 CEO, “AI 지능은 경제성장의 투입 요소일 뿐, 척도가 아니다”…AI 경제적 가치 창출의 새로운 패러다임 제시"
+        }
+      ]
+    },
+    {
+      "id": "6edd87700d5e5b8511af",
+      "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?reflink=article_copyURL_share&st=3Tng9t",
+      "title": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)",
+      "original_title": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)",
+      "published_at": "2026-12-07T09:10:01+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jonathan Weil / Wall Street Journal : The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?reflink=article_copyURL_share&st=3Tng9t",
+          "title": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261207/p21"
+        }
+      ]
+    },
+    {
+      "id": "9d81f398602cc5391857",
+      "url": "https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1",
+      "title": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users (Steve Johnson/Financial Times)",
+      "original_title": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users (Steve Johnson/Financial Times)",
+      "published_at": "2026-12-07T09:00:48+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Steve Johnson / Financial Times : Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1",
+          "title": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users (Steve Johnson/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261207/p20"
+        }
+      ]
+    },
+    {
+      "id": "485203c7214413786937",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218188",
+      "title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
+      "original_title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
+      "published_at": "2026-12-07T08:55:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI가 막대한 부를 창출하는 시대에도 대다수 인간은 빈곤에 시달릴 수 있다는 경고가 나왔다. AI를 소유한 소수에게 부가 집중되면 경제가 급성장하더라도 대부분의 인간은 부유층을 위한 서비스 노동에 종사하는 '집사 경제(Butler economy)'가 등장할 수 있다는 것이다.알렉스 이마스 구글 딥마인드 AGI 경제학…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218188",
+          "title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\""
+        }
+      ]
+    },
+    {
+      "id": "abd9be14eeb9a909b992",
+      "url": "https://byline.network/2026/12/7-542",
+      "title": "오픈AI·앤트로픽, AI로 암호 약점 발견…PQC 전환 가속 움직임",
+      "original_title": "오픈AI·앤트로픽, AI로 암호 약점 발견…PQC 전환 가속 움직임",
+      "published_at": "2026-12-07T08:54:07+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI와 앤트로픽이 미출시 인공지능(AI) 모델을 활용해 인터넷 보안에 사용되는 일부 암호 기술의 수학적 약점을 발견했다고 밝히면서 글로벌 암호체계 전환 움직임이 빨라지고 있다. 양사는 암호 취약점 발견 사실을 미국 정부에 사전 보고하고, 자사 시스템의 양자내성암호(PQC) 전환 일정을 2027년 상반기로 앞당기기…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/7-542",
+          "title": "오픈AI·앤트로픽, AI로 암호 약점 발견…PQC 전환 가속 움직임"
+        }
+      ]
+    },
+    {
+      "id": "1643940c9732b64257a6",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43072",
+      "title": "김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?”",
+      "original_title": "김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?”",
+      "published_at": "2026-12-07T08:51:15+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 주변 환경을 인식하고 판단해 로봇을 움직이는 피지컬 AI가 제조와 물류 현장에 들어서고 있다. BMW는 2025년 미국 스파턴버그 공장에서 휴머노이드 로봇 ‘피겨 02(Figure 02)’를 생산라인에 시범 투입했다. 로봇은 약 1250시간 동안 판금 부품 9만 개 이상을 옮겨 용접용 고정 장치에 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43072",
+          "title": "김용덕 변리사, “피지컬 AI 시대, 로봇은 어떻게 경험을 쌓는가?”"
+        }
+      ]
+    },
+    {
+      "id": "9e9e6b94081226feb92d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218185",
+      "title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식",
+      "original_title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식",
+      "published_at": "2026-12-07T08:50:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "막대한 개발 비용과 안전 문제에도 불구하고 AI 기업들이 경쟁을 멈추지 못하는 이유로 '재귀적 자기개선(RSI)'의 승자독식 효과가 지목됐다. AI가 스스로 더 뛰어난 AI를 개발하는 단계에 들어서면 불과 몇달의 기술 격차가 경쟁사들이 따라잡기 어려운 지능 격차로 이어질 수 있다는 것이다. 먼저 도달한 기업이 AI …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218185",
+          "title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식"
+        }
+      ]
+    },
+    {
+      "id": "6be8b35526bd5efc8d9f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218183",
+      "title": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서",
+      "original_title": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서",
+      "published_at": "2026-12-07T08:50:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI 에이전트에 엔비디아 H100 GPU 16개와 24시간을 주고 언어모델 개발을 맡겼더니, 일부 인간 개발 모델보다 적은 학습 연산으로 더 높은 평가 점수를 냈다. 연구진은 AI가 후속 모델을 만들고 그 모델이 다시 다음 모델을 개선하는 ‘재귀적 자기개선(RSI)’의 진전을 추적하기 위해, 우선 사전학습을 어디까지…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218183",
+          "title": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서"
+        }
+      ]
+    },
+    {
+      "id": "5d1bed5ecb29b0293007",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+      "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+      "original_title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+      "published_at": "2026-12-07T08:50:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "귀가 중 차에서 낮게 울리는 소리를 들은 운전자가 주행 소음을 2분간 녹음해 앤트로픽의 ‘클로드’에 분석을 맡겼다. 클로드는 녹음과 주행 속도를 바탕으로 뒷바퀴 베어링을 원인으로 지목했으며, 차주는 이튿날 정비소에서도 같은 진단을 받았다고 밝혔다.레딧 이용자 ‘u/poetry_in_shm’은 클로드 커뮤니티 ‘r/C…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+          "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”"
+        }
+      ]
+    },
+    {
+      "id": "a64c4049418ee0f70d84",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218191",
+      "title": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원",
+      "original_title": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원",
+      "published_at": "2026-12-07T08:35:28+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글과 오픈AI, 앤트로픽의 월 200달러대 최고급 AI 구독 상품을 비교한 결과, 구글의 ‘AI 울트라’에서 예상 작업량이 가장 많았다. 비교 대상 가운데 에이전트 아레나 지수 최고점은 앤트로픽의 ‘클로드 페이블 5.2’가 기록했다.AI 평가기관 아레나는 4일(현지시간) 에이전트 아레나 데이터와 세미애널리시스의 추…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218191",
+          "title": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원"
+        }
+      ]
+    },
+    {
+      "id": "bf5fee82751b8df90dcb",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218192",
+      "title": "KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다",
+      "original_title": "KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다",
+      "published_at": "2026-12-07T07:50:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "건설 현장의 위험 탐지용 지능형(AI) CCTV를 위한 전용 성능평가 기준이 마련된다.한국인터넷진흥원(KISA)은 국토안전관리원, 서울특별시와 건설 현장 지능형 CCTV 성능 향상을 위한 업무협약을 체결했다고 7일 밝혔다. 지능형 CCTV는 AI로 영상을 분석해 위험 상황 등을 자동 탐지하는 제품이다.이번 협약은 작…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218192",
+          "title": "KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다"
+        }
+      ]
+    },
+    {
+      "id": "bb9f2319c1d8c577f55d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218194",
+      "title": "아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영",
+      "original_title": "아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영",
+      "published_at": "2026-12-07T07:45:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "아마존이 과거 판매량이나 전력 사용량에 휴일·개점 일정 등을 설명한 문장을 더해 수요를 예측하는 AI 모델 ‘크로노스-3(Chronos-3)’를 공개했다. 아마존 자체 평가에서 이 모델에 텍스트 정보를 제공하자, 같은 모델이 수치 데이터만으로 예측했을 때보다 오차가 평균 약 30% 줄었다.아마존은 4일(현지시간) 시…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218194",
+          "title": "아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영"
+        }
+      ]
+    },
+    {
+      "id": "5c41849b111484811fde",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218190",
+      "title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러",
+      "original_title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러",
+      "published_at": "2026-12-07T07:20:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "마이크로소프트(MS) 산하 깃허브의 ‘코파일럿 퓨전’이 아티피셜 애널리시스의 코딩 에이전트 평가에서 1위를 차지했다. 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작업당 4.13달러였다.아티피셜 애널리시스는 4일(현지시간) 11월 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218190",
+          "title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러"
+        }
+      ]
+    },
+    {
+      "id": "d93f6103991fcd975f1c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218159",
+      "title": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑",
+      "original_title": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑",
+      "published_at": "2026-12-07T07:16:57+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 자율주행 배달로봇 기업 서브 로보틱스가 보행자가 많은 곳에서 로봇의 주행을 개선하는 AI 모델을 공개했다. 회사는 초기 적용 결과 혼잡 구간의 주행 속도가 50% 이상 빨라졌고, 원격 감독자의 개입 횟수는 약 3분의 1 줄었다고 밝혔다.서브 로보틱스는 2일(현지시간) ‘서브 공유 공간 파운데이션 모델(Serve…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218159",
+          "title": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑"
+        }
+      ]
+    },
+    {
+      "id": "0473bff184d76d8b7c4f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218181",
+      "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
+      "original_title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
+      "published_at": "2026-12-07T07:09:55+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "애플이 AI 에이전트용 앱스토어 구축을 내부적으로 논의했다고 블룸버그가 6일(현지시간) 보도했다. 아이폰 앱을 내려받으면 해당 앱과 연동된 에이전트도 함께 설치하는 방안이 거론됐다.앱을 설치하면 아이메시지(iMessage) 확장 기능을 함께 쓸 수 있는 것과 비슷한 방식이다. 앞서 디 인포메이션도 지난 5월 애플이 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218181",
+          "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까"
+        }
+      ]
+    },
+    {
+      "id": "b810cdb42151d9fd2a6b",
+      "url": "https://byline.network/2026/12/7-536",
+      "title": "AWS의 수직・수평 전방위 AI 인프라 전략 해부",
+      "original_title": "AWS의 수직・수평 전방위 AI 인프라 전략 해부",
+      "published_at": "2026-12-07T06:54:28+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 데이터센터의 경쟁 구도는 AI 에이전트의 실행 환경으로 옮겨가고 있다. 얼마나 GPU를 많이 가졌느냐의 문제가 아니다. CPU와 AI 가속기, 메모리, 네트워크, 스토리지, 가상화 등 시스템 전체의 최적화의 문제다. AI 에이전트의 자율적인 행동을 통제하는 문제도 데이터센터 인프라의 영역으로 들어오고 있다. 이…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/7-536",
+          "title": "AWS의 수직・수평 전방위 AI 인프라 전략 해부"
+        }
+      ]
+    },
+    {
+      "id": "dd52e93239402ac0e63e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+      "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+      "original_title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+      "published_at": "2026-12-07T06:40:00+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국 AI 칩 기업 무어스레드가 단일 AI 컴퓨팅 클러스터용으로 자체 GPU ‘MTT S5000’ 2만개를 공급하며 대규모 클러스터 상용화 단계에 진입했다.무어스레드는 6일 상하이증권거래소 공시를 통해 단일 AI 클러스터에 MTT S5000 2만개를 납품했으며, 고객사 확인 기준 설치와 전원 가동까지 마쳤다고 밝혔다…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+          "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모"
+        }
+      ]
+    },
+    {
+      "id": "4519c1d9189d73f5fdc8",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43071",
+      "title": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인",
+      "original_title": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인",
+      "published_at": "2026-12-07T06:29:53+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "프런티어 인공지능(AI)의 급속한 발전을 통제하기 위한 미국의 AI 안전 규제 논의가 새로운 국면에 접어들고 있다. AI 개발 속도를 제한하는 입법 원칙을 제시했던 다리오 아모데이(Dario Amodei) 앤트로픽(Anthropic) 최고경영자(CEO)가 자사의 AI 안전 정책을 둘러싼 비판에 정면으로 반박하며 강력…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43071",
+          "title": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인"
+        }
+      ]
+    },
+    {
+      "id": "214106d4f92550af9a18",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218186",
+      "title": "LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축",
+      "original_title": "LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축",
+      "published_at": "2026-12-07T06:26:57+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "LG유플러스가 AI 개발에서 서비스 배포까지 걸리는 시간을 60% 이상 단축한 통합 개발·운영 시스템을 글로벌 무대에서 공개했다.LGU+는 지난 3일(현지시간) 미국 라스베이거스에서 열린 아마존웹서비스(AWS)의 연례 기술 행사 'AWS 리인벤트 2026'에서 AI 개발 전 과정을 통합 관리하는 시스템 '익시 심플로…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218186",
+          "title": "LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축"
+        }
+      ]
+    },
+    {
+      "id": "8c1b8c3721fd9394e756",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43070",
+      "title": "이스트소프트, PC·웹에서 대신 일하는 설치형 AI 에이전트 ‘알비서’ 베타 출시",
+      "original_title": "이스트소프트, PC·웹에서 대신 일하는 설치형 AI 에이전트 ‘알비서’ 베타 출시",
+      "published_at": "2026-12-07T05:59:44+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "이스트소프트가 사용자의 PC에서 직접 작동하며 일상생활과 업무를 지원하는 설치형 인공지능(AI) 에이전트 시장에 진출한다. 이스트소프트(대표 정상원)는 오는 14일 윈도우 환경에서 작동하는 AI 에이전트 ‘알비서’의 베타 버전을 출시한다고 밝혔다.알비서는 기존에 사용하던 AI 서비스 계정을 연결하면 별도의 서비스 가…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43070",
+          "title": "이스트소프트, PC·웹에서 대신 일하는 설치형 AI 에이전트 ‘알비서’ 베타 출시"
+        }
+      ]
+    },
+    {
+      "id": "372cfc2e64db58d58b7c",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43069",
+      "title": "푸틴 대통령, “AI·로봇 시대, 과학자와 산업현장 기술자의 긴밀한 협력 필수”…인재 양성 체계 혁신 강조",
+      "original_title": "푸틴 대통령, “AI·로봇 시대, 과학자와 산업현장 기술자의 긴밀한 협력 필수”…인재 양성 체계 혁신 강조",
+      "published_at": "2026-12-07T05:52:17+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)과 로봇 기술이 산업과 일상 전반으로 확산하면서 과학적 발견을 실제 산업현장의 기술 혁신으로 연결할 수 있는 전문인력 양성의 중요성이 커지고 있다.블라디미르 푸틴(Vladimir Putin) 러시아 대통령은 지난 5일(현지시간) 상트페테르부르크에서 열린 청년과학자대회(Congress of Young S…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43069",
+          "title": "푸틴 대통령, “AI·로봇 시대, 과학자와 산업현장 기술자의 긴밀한 협력 필수”…인재 양성 체계 혁신 강조"
+        }
+      ]
+    },
+    {
+      "id": "28c43d2154a2bcc2de1c",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "original_title": "LLM UI Smells & How to Avoid Them",
+      "published_at": "2026-12-07T05:33:18+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+          "title": "LLM UI Smells & How to Avoid Them"
+        }
+      ]
+    },
+    {
+      "id": "70715651db6d50fd24d8",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43068",
+      "title": "\"70여 년간 축적한 행정·정책자료 280만쪽, AI 속으로”…서울시, ‘AI 서울시 백과’ 시범 운영",
+      "original_title": "\"70여 년간 축적한 행정·정책자료 280만쪽, AI 속으로”…서울시, ‘AI 서울시 백과’ 시범 운영",
+      "published_at": "2026-12-07T04:58:52+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "서울시가 70여 년간 축적한 행정·정책·통계자료를 시민 누구나 일상 언어로 질문하고 답변의 근거까지 직접 확인할 수 있는 인공지능(AI) 기반 공공 지식서비스로 개방한다. 서울도서관(관장 오지은)은 전국 지방자치단체 최초로 검색 증강 생성(RAG) 기술을 적용한 ‘AI 서울시 백과’를 8일부터 서울도서관 누리집에서 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43068",
+          "title": "\"70여 년간 축적한 행정·정책자료 280만쪽, AI 속으로”…서울시, ‘AI 서울시 백과’ 시범 운영"
+        }
+      ]
+    },
+    {
+      "id": "6bf8ac408580e508597d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43067",
+      "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
+      "original_title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
+      "published_at": "2026-12-07T04:18:06+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "신약 후보물질과 항체가 표적 단백질에 어떻게 결합하는지를 예측하는 바이오 인공지능(AI) 분야에서 국내 연구진이 세계 정상에 올랐다. 기존 AI 모델의 구조 예측 능력에 물리화학적 분석과 AI 에이전트를 활용한 과학적 정보 탐색을 결합해 신약 개발에 필요한 생체분자 구조 예측의 정확도를 높인 성과다.서울대학교 자연과…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43067",
+          "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증"
+        }
+      ]
+    },
+    {
+      "id": "ca38ce0c4d79288ba1c2",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43066",
+      "title": "클라우데라, “2027년은 기업용 AI 성과 증명의 해”…비용 최적화·인간 전문성·AI 주권 부상",
+      "original_title": "클라우데라, “2027년은 기업용 AI 성과 증명의 해”…비용 최적화·인간 전문성·AI 주권 부상",
+      "published_at": "2026-12-07T01:17:31+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "기업의 인공지능(AI) 경쟁력이 기술 도입 규모에서 실질적인 비즈니스 성과를 창출하는 능력으로 옮겨가고 있다. AI 운영 비용과 투자수익률 관리, 인간의 전문성을 결합한 업무 혁신, 데이터와 AI에 대한 통제권 확보가 내년 기업의 주요 경영 과제로 부상할 전망이다.클라우데라(Cloudera, 한국지사장 최승철)는 7…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43066",
+          "title": "클라우데라, “2027년은 기업용 AI 성과 증명의 해”…비용 최적화·인간 전문성·AI 주권 부상"
+        }
+      ]
+    },
+    {
+      "id": "a088c15e374318f4b753",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43065",
+      "title": "진화하는 딥페이크 잡는다…딥브레인AI, 국제공인시험서 합성 얼굴 판별 정확도 96% 달성",
+      "original_title": "진화하는 딥페이크 잡는다…딥브레인AI, 국제공인시험서 합성 얼굴 판별 정확도 96% 달성",
+      "published_at": "2026-12-07T01:02:56+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성형 인공지능(AI)의 발전으로 딥페이크 기술이 갈수록 정교해지는 가운데 새로운 영상 합성 기법에 지속적으로 대응할 수 있는 탐지 기술이 개발됐다.딥브레인AI(대표 장세영)는 신규 AI 생성 모델과 합성 방식을 지속적으로 반영하는 재학습 체계를 구축하고 딥페이크 탐지 기술을 고도화했다고 7일 밝혔다.자체 AI 휴먼…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43065",
+          "title": "진화하는 딥페이크 잡는다…딥브레인AI, 국제공인시험서 합성 얼굴 판별 정확도 96% 달성"
+        }
+      ]
+    },
+    {
+      "id": "88b528ef8bc942b89613",
+      "url": "https://byline.network/2026/12/7-522",
+      "title": "KISA, 내년 중소기업에 AI 보안 서비스 지원…업종별 수요 반영",
+      "original_title": "KISA, 내년 중소기업에 AI 보안 서비스 지원…업종별 수요 반영",
+      "published_at": "2026-12-07T00:52:36+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "한국인터넷진흥원(KISA)이 내년 지역 중소기업에 인공지능(AI) 기반 보안 서비스 도입을 지원한다. 기업이 필요한 보안 기능을 클라우드로 이용하고 전문 보안기업의 운영 지원을 받는 방식이다. 업종별로 대기업과 협력사가 요구하는 보안 기능을 파악해 서비스에 반영할 계획이다. 국내 클라우드 기업의 서비스와 보안기업의 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/7-522",
+          "title": "KISA, 내년 중소기업에 AI 보안 서비스 지원…업종별 수요 반영"
+        }
+      ]
+    },
+    {
+      "id": "fe08dfc1ca7a180c4d3d",
+      "url": "https://byline.network/2026/12/1204-9",
+      "title": "인포유앤컴퍼니, 비용·업무성과까지 측정가능한 AI 에이전트 통합관리 플랫폼 선보인다",
+      "original_title": "인포유앤컴퍼니, 비용·업무성과까지 측정가능한 AI 에이전트 통합관리 플랫폼 선보인다",
+      "published_at": "2026-12-07T00:45:06+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "인포유앤컴퍼니가 여러 플랫폼에 분산된 인공지능(AI) 에이전트를 통합 관리하고 사용량과 운영 비용, 업무 성과를 측정하는 플랫폼 ‘원오아이’를 12월 출시할 계획이다. 원오아이는 실제 업무 시간 절감액과 투자비 회수 시점 등을 산출하고, 에이전트의 사용량과 품질을 자동 평가해 확대·개선·정리 여부를 판단할 수 있도록…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/1204-9",
+          "title": "인포유앤컴퍼니, 비용·업무성과까지 측정가능한 AI 에이전트 통합관리 플랫폼 선보인다"
+        }
+      ]
+    },
+    {
+      "id": "6f76032bba4cabd74490",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43063",
+      "title": "AI 브라우저 ‘어사이드’, 80억원 시드 투자 유치…출시 6개월 만에 사용자 25만명 돌파",
+      "original_title": "AI 브라우저 ‘어사이드’, 80억원 시드 투자 유치…출시 6개월 만에 사용자 25만명 돌파",
+      "published_at": "2026-12-06T23:33:34+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "웹에서 정보를 검색하는 것을 넘어 사용자를 대신해 업무를 수행하는 에이전틱 AI(Agentic AI) 브라우저 시장에 한국인 창업 스타트업이 도전장을 내밀었다. AI 브라우저 개발 기업 어사이드(Aside, 대표 김효준)는 와이콤비네이터(Y Combinator)와 베이스벤처스 등으로부터 약 80억원(600만달러) 규…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43063",
+          "title": "AI 브라우저 ‘어사이드’, 80억원 시드 투자 유치…출시 6개월 만에 사용자 25만명 돌파"
+        }
+      ]
+    },
+    {
+      "id": "071c8094d0f5b8237f24",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43062",
+      "title": "레이저로 반도체에 뇌의 기억 기능 새긴다…KAIST, 뉴런·시냅스 통합 AI 반도체 기술 개발",
+      "original_title": "레이저로 반도체에 뇌의 기억 기능 새긴다…KAIST, 뉴런·시냅스 통합 AI 반도체 기술 개발",
+      "published_at": "2026-12-06T23:19:32+00:00",
+      "collected_at": "2026-12-07T12:47:48+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "별도의 반도체 소자를 제작하고 연결하지 않고도 하나의 박막에서 인간 뇌의 신호 처리와 기억 기능을 동시에 구현할 수 있는 기술이 개발됐다. 레이저로 재료의 전기적 특성을 정밀하게 제어하는 방식으로, 차세대 초저전력 인공지능(AI) 반도체의 집적도를 높일 수 있는 새로운 접근법이다.KAIST 신소재공학과 이건재 교수 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43062",
+          "title": "레이저로 반도체에 뇌의 기억 기능 새긴다…KAIST, 뉴런·시냅스 통합 AI 반도체 기술 개발"
+        }
+      ]
+    },
+    {
       "id": "f3f9fb82b187e1a91777",
       "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
       "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
