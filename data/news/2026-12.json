@@ -1151,14 +1151,14 @@
     {
       "id": "cc0676b033594f75df68",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "title": "구글·캐글, AI 평가 집중 과정 무료 개설",
       "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "published_at": "2026-12-07T18:00:00+00:00",
       "collected_at": "2026-12-08T04:01:40+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.…",
       "sources": [
         {
@@ -1166,7 +1166,17 @@
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
           "title": "Join Google and Kaggle’s new AI Evaluation Intensive"
         }
-      ]
+      ],
+      "summary": "구글이 캐글과 함께 2027년 1월 25일부터 29일까지 5일간 무료 AI 평가 집중 과정을 연다고 밝혔다. 이 과정은 개발자가 어떤 모델과 프레임워크에서도 AI 에이전트를 평가할 수 있도록 반복 가능한 시험을 설계하는 데 초점을 맞추며, 매일 백서와 팟캐스트, 실습, 사례 연구, 라이브 방송을 제공한다.",
+      "why_it_matters": "에이전트를 배포한 뒤 실제로 작동하는지 검증하는 역량이 개발자의 핵심 과제로 부상하고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "8261d2d3521e280c04395eca22d21ccc10a1878dd0deb1bbb292d05d8646acda",
+        "evidence_verified": true
+      }
     },
     {
       "id": "82cf5b14455a2aed91ff",
@@ -1593,14 +1603,14 @@
     {
       "id": "a3922359152a0f56f489",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43073",
-      "title": "사티아 나델라 CEO, “AI 지능은 경제성장의 투입 요소일 뿐, 척도가 아니다”…AI 경제적 가치 창출의 새로운 패러다임 제시",
+      "title": "나델라 마이크로소프트 CEO, 비용 대비 성과 프런티어 제시",
       "original_title": "사티아 나델라 CEO, “AI 지능은 경제성장의 투입 요소일 뿐, 척도가 아니다”…AI 경제적 가치 창출의 새로운 패러다임 제시",
       "published_at": "2026-12-07T09:17:40+00:00",
       "collected_at": "2026-12-07T12:47:48+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "글로벌 인공지능(AI) 경쟁이 모델의 지능과 성능을 높이는 기술적 경쟁을 넘어 실제 경제적 성과를 얼마나 효율적으로 창출할 수 있는지를 겨루는 새로운 단계로 접어들고 있다.사티아 나델라(Satya Nadella) 마이크로소프트 CEO는 6일(한국시간) 자신의 소셜미디어 엑스(X)를 통해 ‘지능의 두 가지 프런티어(T…",
       "sources": [
         {
@@ -1608,7 +1618,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43073",
           "title": "사티아 나델라 CEO, “AI 지능은 경제성장의 투입 요소일 뿐, 척도가 아니다”…AI 경제적 가치 창출의 새로운 패러다임 제시"
         }
-      ]
+      ],
+      "summary": "사티아 나델라 마이크로소프트 최고경영자는 지능은 경제성장의 투입 요소이지 성장 자체를 측정하는 척도가 아니라며 비용 대비 성과 프런티어 개념을 제시했다. 그는 명확한 성과 창출 경로가 없는 지능의 활용은 자산이 아니라 비용이라며 의사결정 엔진을 사례로 들었다.",
+      "why_it_matters": "모든 작업에 최대 지능을 투입하기보다 작업별로 적정 수준을 정해야 한다는 관점을 제시한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "60d79ae986cd5c13039b6f0dd563458ab4b1697202afa007b2e84ef5e9c6eace",
+        "evidence_verified": true
+      }
     },
     {
       "id": "6edd87700d5e5b8511af",
@@ -1655,14 +1675,14 @@
     {
       "id": "485203c7214413786937",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218188",
-      "title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
+      "title": "구글 딥마인드 연구자, AI 시대 '집사 경제' 경고",
       "original_title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
       "published_at": "2026-12-07T08:55:00+00:00",
       "collected_at": "2026-12-07T12:47:48+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "AI가 막대한 부를 창출하는 시대에도 대다수 인간은 빈곤에 시달릴 수 있다는 경고가 나왔다. AI를 소유한 소수에게 부가 집중되면 경제가 급성장하더라도 대부분의 인간은 부유층을 위한 서비스 노동에 종사하는 '집사 경제(Butler economy)'가 등장할 수 있다는 것이다.알렉스 이마스 구글 딥마인드 AGI 경제학…",
       "sources": [
         {
@@ -1670,7 +1690,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218188",
           "title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\""
         }
-      ]
+      ],
+      "summary": "알렉스 이마스 구글 딥마인드 AGI 경제학 책임자는 AI가 부를 창출해도 소수에게 집중되면 대다수가 부유층을 위한 서비스 노동에 종사하는 집사 경제가 등장할 수 있다고 경고했다. 그는 자본 소유의 대중화를 핵심 방안으로 제시하며 국부펀드 조성이나 모든 어린이에 대한 자산 제공 등을 소개했다.",
+      "why_it_matters": "성장률만으로 국민 생활 수준을 보장하기 어려운 구조가 올 수 있음을 환기한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "606e23c0a2ebea7bf069c89f1bd302428c8703ee4ff9515aab44f1c57ba6e183",
+        "evidence_verified": true
+      }
     },
     {
       "id": "abd9be14eeb9a909b992",
@@ -1715,14 +1745,14 @@
     {
       "id": "9e9e6b94081226feb92d",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218185",
-      "title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식",
+      "title": "재귀적 자기개선이 승자독식 낳을 수 있다는 경고",
       "original_title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식",
       "published_at": "2026-12-07T08:50:00+00:00",
       "collected_at": "2026-12-07T12:47:48+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "막대한 개발 비용과 안전 문제에도 불구하고 AI 기업들이 경쟁을 멈추지 못하는 이유로 '재귀적 자기개선(RSI)'의 승자독식 효과가 지목됐다. AI가 스스로 더 뛰어난 AI를 개발하는 단계에 들어서면 불과 몇달의 기술 격차가 경쟁사들이 따라잡기 어려운 지능 격차로 이어질 수 있다는 것이다. 먼저 도달한 기업이 AI …",
       "sources": [
         {
@@ -1730,19 +1760,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218185",
           "title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식"
         }
-      ]
+      ],
+      "summary": "AI 2027 공동 저자인 다니엘 코코타일로 전 오픈AI 연구원은 AI가 스스로 더 뛰어난 AI를 개발하는 재귀적 자기개선이 승자독식 효과를 낳을 수 있다고 지적했다. 그는 몇 달 격차가 따라잡기 어려운 지능 격차로 이어질 수 있으며, 소수 기업이 경제 전체를 운영하는 상황까지 가능하다고 경고했다.",
+      "why_it_matters": "개발 비용과 안전 문제에도 기업들이 경쟁을 멈추기 어려운 구조적 이유를 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "091ae1c7ed9efd8a551c3dac9f77af19daaaff9f8b9ec46269f6df0abab209ab",
+        "evidence_verified": true
+      }
     },
     {
       "id": "6be8b35526bd5efc8d9f",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218183",
-      "title": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서",
+      "title": "AI 에이전트에 GPU 16개·24시간 주고 사전학습 맡긴 실험 공개",
       "original_title": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서",
       "published_at": "2026-12-07T08:50:00+00:00",
       "collected_at": "2026-12-07T12:47:48+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "모델·연구",
+      "status": "summarized",
       "excerpt": "AI 에이전트에 엔비디아 H100 GPU 16개와 24시간을 주고 언어모델 개발을 맡겼더니, 일부 인간 개발 모델보다 적은 학습 연산으로 더 높은 평가 점수를 냈다. 연구진은 AI가 후속 모델을 만들고 그 모델이 다시 다음 모델을 개선하는 ‘재귀적 자기개선(RSI)’의 진전을 추적하기 위해, 우선 사전학습을 어디까지…",
       "sources": [
         {
@@ -1750,7 +1790,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218183",
           "title": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서"
         }
-      ]
+      ],
+      "summary": "연구진이 AI 에이전트에 엔비디아 H100 GPU 16개와 24시간을 주고 언어모델 사전학습을 맡기는 프리트레인벤치를 공개했다. 최고 성적 모델은 벤치마크 22개에서 종합 36.6점을 받아 사람이 개발한 참조 모델보다 적은 학습 연산으로 높은 점수를 냈지만, 연구진은 새로운 학습 기법이 제안된 사례는 없었다고 밝혔다.",
+      "why_it_matters": "사전학습 자동화 수준을 측정하려는 시도로, 재귀적 자기개선 논의에 검증 가능한 지표를 제공하려는 움직임이다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "b6ef92b0dec655af291e0325f9df7c574b92bf73e34bf7e5cfa48a0eee53852b",
+        "evidence_verified": true
+      }
     },
     {
       "id": "5d1bed5ecb29b0293007",
@@ -1915,14 +1965,14 @@
     {
       "id": "b810cdb42151d9fd2a6b",
       "url": "https://byline.network/2026/12/7-536",
-      "title": "AWS의 수직・수평 전방위 AI 인프라 전략 해부",
+      "title": "AWS, 에이전트 시대 겨냥해 자체 칩 중심 인프라 업데이트 발표",
       "original_title": "AWS의 수직・수평 전방위 AI 인프라 전략 해부",
       "published_at": "2026-12-07T06:54:28+00:00",
       "collected_at": "2026-12-07T12:47:48+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "AI 데이터센터의 경쟁 구도는 AI 에이전트의 실행 환경으로 옮겨가고 있다. 얼마나 GPU를 많이 가졌느냐의 문제가 아니다. CPU와 AI 가속기, 메모리, 네트워크, 스토리지, 가상화 등 시스템 전체의 최적화의 문제다. AI 에이전트의 자율적인 행동을 통제하는 문제도 데이터센터 인프라의 영역으로 들어오고 있다. 이…",
       "sources": [
         {
@@ -1930,7 +1980,17 @@
           "url": "https://byline.network/2026/12/7-536",
           "title": "AWS의 수직・수평 전방위 AI 인프라 전략 해부"
         }
-      ]
+      ],
+      "summary": "아마존웹서비스는 연례 행사에서 자체 중앙처리장치 그래비톤5와 AI 가속기 트레이니엄3SR, 하드웨어 가상화 시스템 니트로 v7 등을 발표했다. 맷 가먼 최고경영자는 에이전트가 기존 시스템이 감당하도록 설계되지 않은 트래픽 패턴과 부하를 만들고 밀리초 단위로 자원을 확보하려 한다고 말했다.",
+      "why_it_matters": "에이전트 실행 환경이 그래픽처리장치 보유량이 아니라 시스템 전체 최적화 경쟁으로 옮겨가고 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "1d0d67f209d3722b549203113811f355cf5741e772c433f7f0bc55261dd20682",
+        "evidence_verified": true
+      }
     },
     {
       "id": "dd52e93239402ac0e63e",
@@ -1955,14 +2015,14 @@
     {
       "id": "4519c1d9189d73f5fdc8",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43071",
-      "title": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인",
+      "title": "아모데이 앤트로픽 CEO, 안전 규제 비판 반박하며 5대 원칙 재확인",
       "original_title": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인",
       "published_at": "2026-12-07T06:29:53+00:00",
       "collected_at": "2026-12-07T12:47:48+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "정책·사회",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "프런티어 인공지능(AI)의 급속한 발전을 통제하기 위한 미국의 AI 안전 규제 논의가 새로운 국면에 접어들고 있다. AI 개발 속도를 제한하는 입법 원칙을 제시했던 다리오 아모데이(Dario Amodei) 앤트로픽(Anthropic) 최고경영자(CEO)가 자사의 AI 안전 정책을 둘러싼 비판에 정면으로 반박하며 강력…",
       "sources": [
         {
@@ -1970,7 +2030,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43071",
           "title": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인"
         }
-      ]
+      ],
+      "summary": "다리오 아모데이 앤트로픽 최고경영자는 AI 안전 정책과 실제 입법 활동이 다르다는 비판에 반박하며 5대 입법 원칙을 재확인했다. 원칙에는 내부 위험성 평가, 의무 안전성 시험과 감사, 상주 평가자 배치, 재귀적 자기개선 순환 속도를 늦추기 위한 대기기간 설정 등이 포함됐다.",
+      "why_it_matters": "개발 속도 경쟁과 안전 규제 요구가 충돌하는 가운데 기업의 정책 일관성이 시험대에 오르고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "236b0ec65c2655d3bbaa01ec75388719cb57e4d892cc3ca03a8701f2a53fb782",
+        "evidence_verified": true
+      }
     },
     {
       "id": "214106d4f92550af9a18",
@@ -2155,14 +2225,14 @@
     {
       "id": "fe08dfc1ca7a180c4d3d",
       "url": "https://byline.network/2026/12/1204-9",
-      "title": "인포유앤컴퍼니, 비용·업무성과까지 측정가능한 AI 에이전트 통합관리 플랫폼 선보인다",
+      "title": "인포유앤컴퍼니, AI 에이전트 통합관리 플랫폼 '원오아이' 12월 출시 예정",
       "original_title": "인포유앤컴퍼니, 비용·업무성과까지 측정가능한 AI 에이전트 통합관리 플랫폼 선보인다",
       "published_at": "2026-12-07T00:45:06+00:00",
       "collected_at": "2026-12-07T12:47:48+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "인포유앤컴퍼니가 여러 플랫폼에 분산된 인공지능(AI) 에이전트를 통합 관리하고 사용량과 운영 비용, 업무 성과를 측정하는 플랫폼 ‘원오아이’를 12월 출시할 계획이다. 원오아이는 실제 업무 시간 절감액과 투자비 회수 시점 등을 산출하고, 에이전트의 사용량과 품질을 자동 평가해 확대·개선·정리 여부를 판단할 수 있도록…",
       "sources": [
         {
@@ -2170,7 +2240,17 @@
           "url": "https://byline.network/2026/12/1204-9",
           "title": "인포유앤컴퍼니, 비용·업무성과까지 측정가능한 AI 에이전트 통합관리 플랫폼 선보인다"
         }
-      ]
+      ],
+      "summary": "인포유앤컴퍼니가 여러 플랫폼에 분산된 AI 에이전트를 한곳에서 관리하고 사용 현황과 비용, 업무 성과를 측정하는 통합 플랫폼 원오아이를 12월 중 출시할 계획이라고 밝혔다. 원오아이는 토큰 사용량이 아닌 실제 업무 시간과 비용 절감액을 기준으로 성과를 측정하고 투자수익률과 손익분기점을 함께 제시한다.",
+      "why_it_matters": "에이전트 도입이 늘수록 분산된 운영 현황과 성과를 같은 기준으로 관리하려는 수요가 커지고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-08T07:15:15+00:00",
+        "briefing_day": "2026-12-08",
+        "input_hash": "f0fdf83c9f0650256c2e49bb280fe457c4db11888a6a462d18686fd1b4095569",
+        "evidence_verified": true
+      }
     },
     {
       "id": "d46886757902f8d67810",
