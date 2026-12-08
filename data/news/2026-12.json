@@ -3,6 +3,1258 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "6a12d5ca29ab5ae696f5",
+      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+      "original_title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+      "published_at": "2026-12-08T03:55:41+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+          "discussion_url": "https://news.ycombinator.com/item?id=50804048"
+        }
+      ]
+    },
+    {
+      "id": "33461c5cf36cd2f8933b",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43089",
+      "title": "AI로 AI 부정행위 잡는다…엘리스그룹, 스마트안경·생성형 AI 활용 시험 부정행위 탐지 기술 고도화",
+      "original_title": "AI로 AI 부정행위 잡는다…엘리스그룹, 스마트안경·생성형 AI 활용 시험 부정행위 탐지 기술 고도화",
+      "published_at": "2026-12-08T03:51:07+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "엘리스그룹(대표 김재원)이 생성형 인공지능(AI)과 스마트안경 등 첨단기기를 악용한 신종 시험 부정행위에 대응하기 위해 평가 솔루션 ‘엘리스테스트’의 AI 기반 부정행위 방지 기능을 고도화했다. 최신 판단형 AI 모델을 기반으로 시험 화면과 응시 환경, 답안 작성 과정에서 발생하는 다양한 데이터를 종합적으로 분석하는…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43089",
+          "title": "AI로 AI 부정행위 잡는다…엘리스그룹, 스마트안경·생성형 AI 활용 시험 부정행위 탐지 기술 고도화"
+        }
+      ]
+    },
+    {
+      "id": "ef3046b849f04127314e",
+      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction",
+      "title": "Agentic Commerce and Cart Construction",
+      "original_title": "Agentic Commerce and Cart Construction",
+      "published_at": "2026-12-08T03:48:12+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction",
+          "title": "Agentic Commerce and Cart Construction",
+          "discussion_url": "https://news.ycombinator.com/item?id=50804003"
+        }
+      ]
+    },
+    {
+      "id": "7d5b5774fb87284b8f42",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43088",
+      "title": "에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개",
+      "original_title": "에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개",
+      "published_at": "2026-12-08T03:44:20+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "딥테크 항공·방산 기업 에어빌리티(대표 이진모)가 인공지능(AI) 기반 무인 방어체계의 사업 영역을 확대한다.에어빌리티는 8일, 경기 고양 킨텍스에서 개막한 ‘대한민국 국제지상군방위산업전(K-DEX 2026)’에서 신규 제트 추진 요격기 ‘AB-U25J’를 비롯한 대드론 방어용 무인기 4종을 공개했다.에어빌리티는 자…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43088",
+          "title": "에어빌리티, 피지컬 AI 기반 대드론 방어체계 확대…제트 추진 요격기 공개"
+        }
+      ]
+    },
+    {
+      "id": "62745a1b67d9de627690",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43087",
+      "title": "글로벌 물리보안 리더 80%, AI 영상보안 투자 확대…자산 보호 넘어 수익 창출 도구로 진화",
+      "original_title": "글로벌 물리보안 리더 80%, AI 영상보안 투자 확대…자산 보호 넘어 수익 창출 도구로 진화",
+      "published_at": "2026-12-08T03:40:08+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "인공지능(AI) 기반 영상보안 시스템이 자산 보호와 사고 예방을 넘어 기업의 운영 효율화와 수익 창출을 지원하는 도구로 진화하고 있다.한화비전은 글로벌 물리보안 리더 500명을 대상으로 실시한 조사보고서 ‘The Readiness Gap: AI 도입을 넘어 운영 성과로’를 8일 공개했다. 시장조사기관 드라이브 리서치…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43087",
+          "title": "글로벌 물리보안 리더 80%, AI 영상보안 투자 확대…자산 보호 넘어 수익 창출 도구로 진화"
+        }
+      ]
+    },
+    {
+      "id": "1ccc792459e81ba653f0",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218205",
+      "title": "엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세",
+      "original_title": "엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세",
+      "published_at": "2026-12-08T03:18:19+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "엔비디아와 오픈AI, 아마존 등이 제프 베이조스가 설립한 우주 기업 블루 오리진에 투자했다. 블루 오리진은 창립 26년 만에 처음으로 외부 투자를 유치, 100억달러(약 13조원) 이상을 확보했으며 주요 AI 기업들의 참여로 스페이스X와의 우주 데이터센터 경쟁에도 관심이 모인다.블루 오리진은 7일(현지시간) 공식 홈…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218205",
+          "title": "엔비디아·오픈AI, 블루 오리진에 투자...우주 데이터센터 경쟁 가세"
+        }
+      ]
+    },
+    {
+      "id": "15081962bd4b58ae2931",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43085",
+      "title": "환자 데이터 외부 반출 없이 의료 AI 성능 검증…WHO·ITU·WIPO, 국제 평가체계 개발 추진",
+      "original_title": "환자 데이터 외부 반출 없이 의료 AI 성능 검증…WHO·ITU·WIPO, 국제 평가체계 개발 추진",
+      "published_at": "2026-12-08T03:18:13+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "의료기관이 보유한 민감한 환자 정보를 외부로 이전하지 않고 실제 환자 데이터를 활용해 인공지능(AI) 모델의 성능을 검증하는 국제 평가체계 개발이 추진된다. 의료 AI의 기술적 혁신을 실질적인 환자 건강 개선으로 연결하기 위한 국제표준과 규제, 현지 검증 및 인간 감독 체계 구축도 본격화된다.세계보건기구(World …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43085",
+          "title": "환자 데이터 외부 반출 없이 의료 AI 성능 검증…WHO·ITU·WIPO, 국제 평가체계 개발 추진"
+        }
+      ]
+    },
+    {
+      "id": "bad415bb41db06cfd1f2",
+      "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
+      "title": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing on Dec. 9 (Rohan Goswami/Semafor)",
+      "original_title": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing on Dec. 9 (Rohan Goswami/Semafor)",
+      "published_at": "2026-12-08T03:15:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Rohan Goswami / Semafor : Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
+          "title": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing on Dec. 9 (Rohan Goswami/Semafor)",
+          "discussion_url": "https://www.techmeme.com/261207/p66"
+        }
+      ]
+    },
+    {
+      "id": "cdb730df92d109883181",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218158",
+      "title": "Ai2, 오픈소스 AI 모델·연구 도구 4종 공개...학습 과정까지 개방",
+      "original_title": "Ai2, 오픈소스 AI 모델·연구 도구 4종 공개...학습 과정까지 개방",
+      "published_at": "2026-12-08T03:10:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "미국 앨런 AI 연구소(Ai2)가 소형언어모델부터 심층 연구 에이전트, 웹 탐색, 3차원 공간 이해에 이르는 오픈소스 AI 모델과 연구 도구 4종을 공개했다. 완성된 모델뿐 아니라 학습 데이터와 중간 체크포인트, 코드, 평가 환경까지 제공해 연구자들이 AI의 발전 과정을 분석하고 재현할 수 있도록 하는 것이 목표다.…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218158",
+          "title": "Ai2, 오픈소스 AI 모델·연구 도구 4종 공개...학습 과정까지 개방"
+        }
+      ]
+    },
+    {
+      "id": "69f94ea6f0528c8976b2",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218203",
+      "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상",
+      "original_title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상",
+      "published_at": "2026-12-08T03:06:41+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "구글이 고성능 AI 모델 '제미나이 4 카본'과 '제미나이 4 아르곤'의 출시 기념 할인 혜택을 종료하며 API 이용 가격을 두 배로 인상했다. 가격 경쟁력을 앞세워 개발자 및 기업 시장에서 입지를 넓혀 온 구글의 상승세에 이번 조치가 어떤 영향을 미칠지 주목된다.7일(현지시간) 구글의 API 가격표에 따르면, 지난…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218203",
+          "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상"
+        }
+      ]
+    },
+    {
+      "id": "0a084b4019388d723bca",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218189",
+      "title": "최첨단 AI도 돈 버는 능력은 아직...15개 사업체 모두 적자",
+      "original_title": "최첨단 AI도 돈 버는 능력은 아직...15개 사업체 모두 적자",
+      "published_at": "2026-12-08T03:05:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "수학 난제를 해결하고 새로운 과학적 발견까지 내놓는 최첨단 AI도 실제 시장에서 돈을 버는 데는 아직 한계를 보였다. AI 에이전트에 각각 1000달러의 초기 자금을 주고 사업을 맡겼지만, 15개 사업체 모두 적자를 기록했다.앤돈 랩스(Andon Labs)는 AI의 실제 사업 운영 능력을 평가하는 'MMM-벤치(Ma…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218189",
+          "title": "최첨단 AI도 돈 버는 능력은 아직...15개 사업체 모두 적자"
+        }
+      ]
+    },
+    {
+      "id": "1e745e9a8226424deba4",
+      "url": "https://nvlabs.github.io/nanolize",
+      "title": "Nvidia Labs Nanolize",
+      "original_title": "Nvidia Labs Nanolize",
+      "published_at": "2026-12-08T03:02:08+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://nvlabs.github.io/nanolize",
+          "title": "Nvidia Labs Nanolize",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803739"
+        }
+      ]
+    },
+    {
+      "id": "f3ce020785b14be694de",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "original_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "published_at": "2026-12-08T03:01:28+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803734"
+        }
+      ]
+    },
+    {
+      "id": "e951a2cbe96aa467c2a5",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218196",
+      "title": "나델라 \"최고 모델이 능사 아니다…'비용 대비 성과'가 AI 경쟁력\"",
+      "original_title": "나델라 \"최고 모델이 능사 아니다…'비용 대비 성과'가 AI 경쟁력\"",
+      "published_at": "2026-12-08T03:00:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "사티아 나델라 마이크로소프트(MS) CEO가 AI 산업의 경쟁은 모델의 성능을 높이는 것뿐만 아니라 이를 활용해 경제적 가치를 창출하는 데도 있다고 강조했다. 이미 상당수 기업 업무에서 기존 AI 모델의 성능이 충분한 수준에 도달한 만큼, 무조건 최고 성능의 모델을 도입하기보다는 '비용 대비 성과'를 높이는 것이 중…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218196",
+          "title": "나델라 \"최고 모델이 능사 아니다…'비용 대비 성과'가 AI 경쟁력\""
+        }
+      ]
+    },
+    {
+      "id": "c59d338ba0e72c5d6cc0",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43084",
+      "title": "글로벌 AI 서버 교역액 104% 급증, 반도체도 59% 증가…인공지능이 세계무역 성장 견인",
+      "original_title": "글로벌 AI 서버 교역액 104% 급증, 반도체도 59% 증가…인공지능이 세계무역 성장 견인",
+      "published_at": "2026-12-08T02:59:42+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI) 인프라 구축을 위한 글로벌 투자 확대가 세계무역의 성장 동력으로 부상하고 있다. AI 서버와 반도체 등 첨단 기술 관련 상품의 교역액이 급증하면서 세계무역의 성장 구조와 글로벌 공급망에도 변화가 나타나고 있다.유엔무역개발기구(UN Trade and Development, UNCTAD)는 지난 3일(현…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43084",
+          "title": "글로벌 AI 서버 교역액 104% 급증, 반도체도 59% 증가…인공지능이 세계무역 성장 견인"
+        }
+      ]
+    },
+    {
+      "id": "5b3acdf739169f5c29e4",
+      "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "original_title": "AI told the BBC how to build and detonate a bomb",
+      "published_at": "2026-12-08T02:56:14+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803709"
+        }
+      ]
+    },
+    {
+      "id": "9733a40b330f3eeb8793",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218209",
+      "title": "스파크랩, AI 네이티브 창업 프로그램 '스파크클로' 2기 모집",
+      "original_title": "스파크랩, AI 네이티브 창업 프로그램 '스파크클로' 2기 모집",
+      "published_at": "2026-12-08T02:53:51+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "스타트업 액셀러레이터 스파크랩(대표 김유진)은 오는 31일까지 AI 네이티브 창업가 육성 프로그램 '스파크클로(SparkClaw)' 2기 참가자를 모집한다고 8일 밝혔다.스파크클로는 AI를 단순한 도구가 아닌 실질적인 '팀원'으로 활용하는 1인 창업가와 소규모 팀을 육성하기 위해 스파크랩에서 운영하는 AI 네이티브 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218209",
+          "title": "스파크랩, AI 네이티브 창업 프로그램 '스파크클로' 2기 모집"
+        }
+      ]
+    },
+    {
+      "id": "37440c745c8f4d06d3c3",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218206",
+      "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입",
+      "original_title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입",
+      "published_at": "2026-12-08T02:49:04+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "SK텔레콤이 리벨리온의 2세대 신경망처리장치(NPU) '리벨100' 기반 AI 추론 서버인 '리벨서버' 40대를 자사 AI 데이터센터에 도입한다고 8일 밝혔다. 정부가 산업계와 협력해 만든 국산 AI 반도체 성능지표로 검증한 국산 NPU가 실서비스에 투입된다는 점에서 주목된다.SKT는 리벨서버를 '모두의 AI' 일부…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218206",
+          "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입"
+        }
+      ]
+    },
+    {
+      "id": "e32aa14c726cb3100dd9",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218201",
+      "title": "엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성",
+      "original_title": "엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성",
+      "published_at": "2026-12-08T02:44:55+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "엔비디아와 오픈AI, 마이크로소프트(MS)가 서로 다른 AI 에이전트 간 데이터와 작업 맥락을 공유하기 위한 표준화 연합을 결성한다. 사용자가 특정 기업의 AI 서비스에 얽매이지 않고 에이전트를 자유롭게 전환하고, 기업도 에이전트가 생성하는 방대한 데이터를 효율적으로 관리할 수 있도록 하겠다는 취지다.7일(현지시간)…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218201",
+          "title": "엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성"
+        }
+      ]
+    },
+    {
+      "id": "d7d60e9d76a5c593bf34",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218204",
+      "title": "코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시",
+      "original_title": "코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시",
+      "published_at": "2026-12-08T02:37:58+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "코오롱베니트는 AX를 추진하는 제조기업과 AI 솔루션 기업을 연결하는 플랫폼 '엑시드(AXeed)'를 출시했다고 8일 밝혔다. 공장의 AX 수준 진단부터 실행 로드맵, 정부 지원사업과 수행기업 추천 등을 원스톱으로 제공한다.엑시드의 '퀵스캔'은 설비 연결성, 공정 표준화 등 6개 영역을 5분 만에 점검해 AX 성숙도…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218204",
+          "title": "코오롱베니트, 제조 AX 매칭 플랫폼 '엑시드' 출시"
+        }
+      ]
+    },
+    {
+      "id": "95fc0444f3d2ba2521be",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218202",
+      "title": "메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급",
+      "original_title": "메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급",
+      "published_at": "2026-12-08T02:37:04+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "메가존클라우드가 미국 기업용 생성 AI 기업 아티큘레이트(Articul8)와 국내 마스터 총판 계약을 맺었다고 8일 밝혔다. 아티큘레이트의 의사결정 특화 AI 모델 '비비아(Bivia)'를 앞세워 국내 AI 에이전트 시장 공략에 나선다.아티큘레이트는 2024년 1월 인텔에서 분사한 기업으로 에너지·제조·항공우주·금융…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218202",
+          "title": "메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급"
+        }
+      ]
+    },
+    {
+      "id": "18ba4999ea212de8bbfc",
+      "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai",
+      "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
+      "original_title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
+      "published_at": "2026-12-08T02:32:51+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai",
+          "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803572"
+        }
+      ]
+    },
+    {
+      "id": "7aa67a8655aea4e91558",
+      "url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "title": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__)",
+      "original_title": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__)",
+      "published_at": "2026-12-08T02:32:30+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Levent / @__alpoge__ : Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and mor…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888",
+          "title": "Anthropic's Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta's conjecture, and more (Levent/@__alpoge__)",
+          "discussion_url": "https://www.techmeme.com/261207/p65"
+        }
+      ]
+    },
+    {
+      "id": "37d2fef743047a0afe36",
+      "url": "https://github.com/plannotator/artifact-server",
+      "title": "Show HN: Self-Hosted Claude Artifacts Alternative",
+      "original_title": "Show HN: Self-Hosted Claude Artifacts Alternative",
+      "published_at": "2026-12-08T02:25:49+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/plannotator/artifact-server",
+          "title": "Show HN: Self-Hosted Claude Artifacts Alternative",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803533"
+        }
+      ]
+    },
+    {
+      "id": "c315ed134ca2228e682d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43083",
+      "title": "\"로보택시 넘어 개인 소유형 고도 자율주행차 시대 연다\"…美 텐서, 레벨4 자율주행차 양산 개시",
+      "original_title": "\"로보택시 넘어 개인 소유형 고도 자율주행차 시대 연다\"…美 텐서, 레벨4 자율주행차 양산 개시",
+      "published_at": "2026-12-08T02:22:36+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "로보택시 등 사업자 중심으로 전개돼 온 레벨4 자율주행차 시장이 개인 소유 차량으로 확대될 전망이다. 미국 실리콘밸리의 피지컬 인공지능(Physical AI) 기업 텐서(Tensor)가 개인 소유와 로보택시 운영을 동시에 겨냥한 고도 자율주행차의 양산에 돌입했다.텐서는 베트남 자동차 제조기업 빈패스트(VinFast)…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43083",
+          "title": "\"로보택시 넘어 개인 소유형 고도 자율주행차 시대 연다\"…美 텐서, 레벨4 자율주행차 양산 개시"
+        }
+      ]
+    },
+    {
+      "id": "4dd2340b1ddac5eee47f",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
+      "title": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH (Rob Curran/Wall Street Journal)",
+      "original_title": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH (Rob Curran/Wall Street Journal)",
+      "published_at": "2026-12-08T02:20:27+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Rob Curran / Wall Street Journal : Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ bel…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
+          "title": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH (Rob Curran/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261207/p64"
+        }
+      ]
+    },
+    {
+      "id": "c38f15b9567847c5130e",
+      "url": "https://github.com/jb41/ooz",
+      "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+      "original_title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+      "published_at": "2026-12-08T02:17:42+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/jb41/ooz",
+          "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803496"
+        }
+      ]
+    },
+    {
+      "id": "bb269816433150be12ab",
+      "url": "https://microsoftedge.microsoft.com/addons/detail/jjfhkhmjkocjbcodcbjmcopnmdncfadp",
+      "title": "FactOne: Free browser extension that catches AI hallucinations in real time",
+      "original_title": "FactOne: Free browser extension that catches AI hallucinations in real time",
+      "published_at": "2026-12-08T02:13:16+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/jjfhkhmjkocjbcodcbjmcopnmdncfadp",
+          "title": "FactOne: Free browser extension that catches AI hallucinations in real time",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803468"
+        }
+      ]
+    },
+    {
+      "id": "4d3635e200aa4db38802",
+      "url": "https://news.bloomberglaw.com/litigation/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
+      "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+      "original_title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+      "published_at": "2026-12-08T02:09:28+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://news.bloomberglaw.com/litigation/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
+          "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803435"
+        }
+      ]
+    },
+    {
+      "id": "b8fd480fd9a94f4e51b2",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "original_title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "published_at": "2026-12-08T02:07:08+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803412"
+        }
+      ]
+    },
+    {
+      "id": "069dc4f9ddea0a7e8229",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43082",
+      "title": "AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 '로보텍AI' 인수",
+      "original_title": "AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 '로보텍AI' 인수",
+      "published_at": "2026-12-08T02:05:02+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "글로벌 인공지능(AI) 반도체 기업들의 경쟁 영역이 연산 하드웨어 공급을 넘어 로봇과 자율 시스템의 개발, 학습, 시뮬레이션, 검증 및 배포를 아우르는 소프트웨어 생태계로 확대되고 있다.AMD는 피지컬 AI(Physical AI) 역량을 강화하고 자사 하드웨어 기반의 로봇 및 자율 시스템 개발과 배포를 가속하기 위해…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43082",
+          "title": "AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 '로보텍AI' 인수"
+        }
+      ]
+    },
+    {
+      "id": "16cf32b57e272afe739e",
+      "url": "https://zhoujingyu.com/nedo",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "original_title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "published_at": "2026-12-08T02:03:23+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://zhoujingyu.com/nedo",
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "discussion_url": "https://news.ycombinator.com/item?id=50803387"
+        }
+      ]
+    },
+    {
+      "id": "909b95cddb484a193d69",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43081",
+      "title": "AI 에이전트 간 기술 장벽 허문다…오픈AI·마이크로소프트·엔비디아·노션, 상호운용성 동맹 추진",
+      "original_title": "AI 에이전트 간 기술 장벽 허문다…오픈AI·마이크로소프트·엔비디아·노션, 상호운용성 동맹 추진",
+      "published_at": "2026-12-08T01:47:20+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "서로 다른 기업이 개발한 인공지능(AI) 에이전트가 동일한 지식과 업무 문맥을 활용하고 다른 에이전트가 생성한 결과물을 이어받아 작업할 수 있는 개방형 AI 생태계 구축이 추진된다. AI 에이전트 시장이 빠르게 확대되는 가운데 개별 플랫폼에 분산된 데이터와 업무 지식, 실행 도구를 연결하기 위한 글로벌 빅테크의 협력…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43081",
+          "title": "AI 에이전트 간 기술 장벽 허문다…오픈AI·마이크로소프트·엔비디아·노션, 상호운용성 동맹 추진"
+        }
+      ]
+    },
+    {
+      "id": "e05c06125162e621fc06",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43080",
+      "title": "메타, 개인정보 보호·인간 통제권 앞세워 유럽 규제 장벽 넘는다…자율 실행형 개인 AI 에이전트 ‘뮤즈’ 상륙",
+      "original_title": "메타, 개인정보 보호·인간 통제권 앞세워 유럽 규제 장벽 넘는다…자율 실행형 개인 AI 에이전트 ‘뮤즈’ 상륙",
+      "published_at": "2026-12-08T01:32:22+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "사용자가 애플리케이션을 종료한 이후에도 스스로 계획을 세우고 여러 웹사이트와 애플리케이션을 오가며 업무를 수행하는 개인 인공지능(AI) 에이전트가 유럽 시장에 진출한다.특히 강력한 개인정보 보호와 AI 규제를 시행하는 유럽연합에서 사용자별 독립 컴퓨팅 환경과 인간의 통제권을 제품 설계에 반영한 자율 실행형 AI 서비…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43080",
+          "title": "메타, 개인정보 보호·인간 통제권 앞세워 유럽 규제 장벽 넘는다…자율 실행형 개인 AI 에이전트 ‘뮤즈’ 상륙"
+        }
+      ]
+    },
+    {
+      "id": "10899110c616cb9c6f03",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "original_title": "AARP takes systems offline over AI-related security concerns",
+      "published_at": "2026-12-08T01:25:53+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to memb…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns",
+          "title": "AARP takes systems offline over AI-related security concerns"
+        }
+      ]
+    },
+    {
+      "id": "136d55900933ebe8e91f",
+      "url": "https://d2.naver.com/helloworld/3643442",
+      "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+      "original_title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+      "published_at": "2026-12-08T01:21:27+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 …",
+      "sources": [
+        {
+          "source_id": "naver_d2",
+          "url": "https://d2.naver.com/helloworld/3643442",
+          "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구"
+        }
+      ]
+    },
+    {
+      "id": "83dc5e51149a7c0023d9",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43079",
+      "title": "\"기업 절반 이상 이미 AI에 주요 의사결정 맡겼다\"…IBM, 2027년 AI 토큰 지출 49% 증가 전망",
+      "original_title": "\"기업 절반 이상 이미 AI에 주요 의사결정 맡겼다\"…IBM, 2027년 AI 토큰 지출 49% 증가 전망",
+      "published_at": "2026-12-08T01:15:43+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "기업 경영에서 인공지능(AI)의 역할이 임직원의 업무를 지원하는 보조 도구를 넘어 고객 관리와 가격 책정, 공급업체 선정, 매출 관련 의사결정에 관여하는 주체로 확대되고 있다. AI에 부여하는 자율성이 높아지면서 기업의 경쟁력도 AI 도입 규모나 모델 성능을 넘어 의사결정 권한과 비용, 투자 성과를 얼마나 효과적으로…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43079",
+          "title": "\"기업 절반 이상 이미 AI에 주요 의사결정 맡겼다\"…IBM, 2027년 AI 토큰 지출 49% 증가 전망"
+        }
+      ]
+    },
+    {
+      "id": "c0d73f573e99d84a9325",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43078",
+      "title": "씽크포비엘, 중국과 AI 신뢰성 기술 협력 확대…“AI 기술은 경쟁하고 안전과 신뢰는 협력해야”",
+      "original_title": "씽크포비엘, 중국과 AI 신뢰성 기술 협력 확대…“AI 기술은 경쟁하고 안전과 신뢰는 협력해야”",
+      "published_at": "2026-12-08T00:57:54+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "인공지능(AI) 신뢰성 기술 전문기업 씽크포비엘(대표 박지환)이 중국 AI 기업 및 연구기관과 기술 교류를 확대하며 에이전틱 AI와 피지컬 AI의 안전성 확보를 위한 공동 연구개발 및 사업 협력에 나선다.씽크포비엘은 지난 3일, 4일 양일간 중국 선전에서 열린 ‘2026 AI+연구개발 디지털 서밋(2026 AiDD)…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43078",
+          "title": "씽크포비엘, 중국과 AI 신뢰성 기술 협력 확대…“AI 기술은 경쟁하고 안전과 신뢰는 협력해야”"
+        }
+      ]
+    },
+    {
+      "id": "f897aea13d22c4e91bb8",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+      "title": "Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers (Bloomberg)",
+      "original_title": "Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers (Bloomberg)",
+      "published_at": "2026-12-08T00:55:03+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers — Nvi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+          "title": "Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261207/p62"
+        }
+      ]
+    },
+    {
+      "id": "b6b53489567bf660e25e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43077",
+      "title": "드롭박스, AI 시대 기업 데이터 접근·공유 위험 관리한다…‘드롭박스 프로텍트’ 국내 출시",
+      "original_title": "드롭박스, AI 시대 기업 데이터 접근·공유 위험 관리한다…‘드롭박스 프로텍트’ 국내 출시",
+      "published_at": "2026-12-08T00:47:38+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "기업의 클라우드와 인공지능(AI) 활용이 확대되면서 기존에 부여된 데이터 접근 권한을 통해 민감한 정보가 의도하지 않은 범위까지 노출될 가능성이 커지고 있는 가운데 드롭박스(Dropbox)는 기업의 콘텐츠 접근 및 공유 위험을 통합 관리하는 보안·거버넌스 솔루션 ‘드롭박스 프로텍트(Dropbox Protect)’를 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43077",
+          "title": "드롭박스, AI 시대 기업 데이터 접근·공유 위험 관리한다…‘드롭박스 프로텍트’ 국내 출시"
+        }
+      ]
+    },
+    {
+      "id": "89b2ef968473e16a64af",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218088",
+      "title": "[AI리더의 서가] 모듈로 배우는 머신러닝",
+      "original_title": "[AI리더의 서가] 모듈로 배우는 머신러닝",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "모듈로 배우는 머신러닝정상근 | 한빛아카데미2026년 7월 17일추천이유저자가 전통 머신러닝부터 생성형 AI까지 현대 인공지능의 핵심을 체계적으로 다루며, 직관-수식-실습의 3단계 학습법으로 초심자도 명확하게 이해할 수 있도록 구성했습니다.상세보기 LLM을 쓰는 법을 알려 주는 책은 서점 서가마다 넘쳐 난다. 그런데…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218088",
+          "title": "[AI리더의 서가] 모듈로 배우는 머신러닝"
+        }
+      ]
+    },
+    {
+      "id": "7945d83fb147ec41f812",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "title": "LLM CLI 도구, 추론 지원과 OpenAI 엔드포인트 연동 기능 소개",
+      "original_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "published_at": "2026-12-07T23:57:32+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other …",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/7/llm",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
+        }
+      ],
+      "summary": "사이먼 윌리슨이 Datasette Advent Day 7 영상에서 LLM CLI 도구의 두 가지 주요 기능을 시연했다. LLM 0.32(8월)에서 추가된 추론 지원은 모델의 추론 토큰을 표준 오류에 회색 텍스트로 표시하고 로그 및 Python API로 제공하며, llm openai endpoint 명령은 OpenAI 호환 API 엔드포인트에 단일 명령으로 프롬프트를 실행할 수 있게 한다. 또한 datasette-llm에 LLM 내에서 모델을 용도별로 관리하는 인터페이스를 추가한 데모도 포함됐다.",
+      "why_it_matters": "LLM CLI가 추론 과정을 노출하고 다양한 OpenAI 호환 엔드포인트를 단일 명령으로 지원하면서, 로컬 모델을 포함한 여러 모델을 실험하고 관리하는 작업이 더 간편해질 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-08T04:02:13+00:00",
+        "input_hash": "5a22faa1fceb7a7496d65c6b0deb34713fb0eb1e7436de52d95e343a9036a2c1",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "92e6144a804c8abd6e75",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+      "original_title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+      "published_at": "2026-12-07T23:50:12+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "New York Times : Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA — Recent d…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+          "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+          "discussion_url": "https://www.techmeme.com/261207/p61"
+        }
+      ]
+    },
+    {
+      "id": "6459b2c09a4f7a6f92de",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "original_title": "Instinct and DoorDash team up for agent-led deliveries",
+      "published_at": "2026-12-07T23:21:34+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+          "title": "Instinct and DoorDash team up for agent-led deliveries"
+        }
+      ]
+    },
+    {
+      "id": "e2a8a80aa1cf2b11d443",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "title": "Transcript: Tim Teter said he told Jensen Huang \"right away\" of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned \"quite a bit later\" (Dan Mangan/CNBC)",
+      "original_title": "Transcript: Tim Teter said he told Jensen Huang \"right away\" of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned \"quite a bit later\" (Dan Mangan/CNBC)",
+      "published_at": "2026-12-07T22:30:02+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Dan Mangan / CNBC : Transcript: Tim Teter said he told Jensen Huang “right away” of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned “quite a bit lat…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+          "title": "Transcript: Tim Teter said he told Jensen Huang \"right away\" of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned \"quite a bit later\" (Dan Mangan/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261207/p59"
+        }
+      ]
+    },
+    {
+      "id": "5b80149064ceb13b71b0",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+      "title": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg)",
+      "original_title": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg)",
+      "published_at": "2026-12-07T22:20:14+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Brody Ford / Bloomberg : Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+          "title": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261207/p58"
+        }
+      ]
+    },
+    {
+      "id": "900f3d1f311fe0aa02ca",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "original_title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "published_at": "2026-12-07T22:15:18+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+          "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach"
+        }
+      ]
+    },
+    {
+      "id": "aed344048b03c1535026",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218199",
+      "title": "아모데이 \"전 세계 AI 개발 일시 중단 지지...중국 동참이 조건\"",
+      "original_title": "아모데이 \"전 세계 AI 개발 일시 중단 지지...중국 동참이 조건\"",
+      "published_at": "2026-12-07T22:11:03+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "다리오 아모데이 앤트로픽 CEO가 중국을 포함한 전 세계가 검증 가능한 방식으로 AI 개발을 일시 중단한다면 이에 동참해야 한다고 밝혔다. 실현 가능성은 매우 낮지만 시도할 가치가 있다며, 미국이나 개별 기업의 일방적인 개발 중단에 반대하는 것이지 국제적인 개발 중단 자체에 반대하는 것은 아니라고 설명했다.아모데이 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218199",
+          "title": "아모데이 \"전 세계 AI 개발 일시 중단 지지...중국 동참이 조건\""
+        }
+      ]
+    },
+    {
+      "id": "eff62e3a7c3990b5c45c",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+      "title": "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
+      "original_title": "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
+      "published_at": "2026-12-07T22:10:01+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Transcript: Tim Teter said “I don't know what Jensen was thinking” in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there — Nv…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+          "title": "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261207/p57"
+        }
+      ]
+    },
+    {
+      "id": "6a8fb3d375a1a5028528",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "original_title": "A web app for running live transcription through Cohere Transcribe 2",
+      "published_at": "2026-12-07T21:46:56+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+          "title": "A web app for running live transcription through Cohere Transcribe 2"
+        }
+      ]
+    },
+    {
+      "id": "773281490ab57d8dca11",
+      "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china",
+      "title": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week (Joe Walsh/CBS News)",
+      "original_title": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week (Joe Walsh/CBS News)",
+      "published_at": "2026-12-07T21:35:06+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Joe Walsh / CBS News : The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week — Two H…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china",
+          "title": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week (Joe Walsh/CBS News)",
+          "discussion_url": "https://www.techmeme.com/261207/p56"
+        }
+      ]
+    },
+    {
+      "id": "833f21d04afa9e5baafa",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
+        }
+      ]
+    },
+    {
+      "id": "393e38c413ee0eaf73d5",
+      "url": "https://robohub.org/iros-2026-robots-read-the-room",
+      "title": "IROS 2026, 피츠버그에서 열린 로봇공학 컨퍼런스: 사회적 적응성과 전문화 논쟁",
+      "original_title": "IROS 2026 – Robots, read the room",
+      "published_at": "2026-12-07T20:51:46+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "This year, the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) took place in Pittsburgh. Set against a backdrop of yellow steel bridges and leafy stre…",
+      "sources": [
+        {
+          "source_id": "robohub",
+          "url": "https://robohub.org/iros-2026-robots-read-the-room",
+          "title": "IROS 2026 – Robots, read the room"
+        }
+      ],
+      "summary": "IEEE/RSJ 국제 지능형 로봇 및 시스템 컨퍼런스(IROS) 2026이 피츠버그에서 개최됐다. 워크숍에서는 인간-자율 팀의 행동 모델, 사용자 선호도, 위험 민감성 등 사회적 맥락을 로봇 설계에 반영하는 방안이 논의됐고, 전시장에서는 손과 휴머노이드 로봇, 로봇 개 등이 선보였다. 폐회 전체 토론에서는 참석자들이 전문가형 로봇을 압도적으로 선호했다.",
+      "why_it_matters": "로봇이 사회에 받아들여지려면 기술적 성능뿐 아니라 사용자의 맥락과 선호를 이해하는 사회적 적응성이 중요하다는 점이 부각됐다. 동시에 시장 압력이 전문화된 솔루션을 선호하는 경향과 일반 목적 로봇에 대한 연구 비전 사이의 긴장이 향후 로봇 개발 방향을 가를 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-08T04:02:08+00:00",
+        "input_hash": "b487841601e44410c2fe583a40b8f801f7e1c7b239ef7d7cdfe66f3c5ee4c84f",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "98e1ae5b267fe23151e5",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "original_title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+          "title": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity (Ivan Mehta/TechCrunch)",
+          "discussion_url": "https://www.techmeme.com/261207/p67"
+        }
+      ]
+    },
+    {
+      "id": "5948bb1a28dc7b6bbc39",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "title": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+      "original_title": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+      "published_at": "2026-12-07T19:50:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Kevin Breuninger / CNBC : JD Vance says Jensen Huang was told he isn't under DOJ investigation, “and he hasn't been”, and Huang's testimony shows Congress should tighten export …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+          "title": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261207/p55"
+        }
+      ]
+    },
+    {
+      "id": "cc0676b033594f75df68",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive"
+        }
+      ]
+    },
+    {
+      "id": "82cf5b14455a2aed91ff",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "original_title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "published_at": "2026-12-07T15:47:33+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversa…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations"
+        }
+      ]
+    },
+    {
+      "id": "72eab7241cc3a7bd66e7",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "original_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "published_at": "2026-12-07T14:09:15+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+        }
+      ]
+    },
+    {
+      "id": "6f52ac64f0c728aceafd",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "original_title": "Cohere updates its open source transcription model, launches a nano version",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+          "title": "Cohere updates its open source transcription model, launches a nano version"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+          "title": "Cohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version (Ivan Mehta/TechCrunch)",
+          "discussion_url": "https://www.techmeme.com/261207/p63"
+        }
+      ]
+    },
+    {
+      "id": "4a87cae74290aa363abb",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "original_title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "published_at": "2026-12-07T13:00:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+          "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety"
+        }
+      ]
+    },
+    {
       "id": "6fd0f64cb36541ba6b30",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
       "title": "Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August (Bloomberg)",
@@ -641,6 +1893,26 @@
       ]
     },
     {
+      "id": "d21e7b97af18e764c9bd",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "title": "datasette-llm 0.3a0",
+      "original_title": "datasette-llm 0.3a0",
+      "published_at": "2026-12-07T07:03:41+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . …",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+          "title": "datasette-llm 0.3a0"
+        }
+      ]
+    },
+    {
       "id": "b810cdb42151d9fd2a6b",
       "url": "https://byline.network/2026/12/7-536",
       "title": "AWS의 수직・수평 전방위 AI 인프라 전략 해부",
@@ -899,6 +2171,35 @@
           "title": "인포유앤컴퍼니, 비용·업무성과까지 측정가능한 AI 에이전트 통합관리 플랫폼 선보인다"
         }
       ]
+    },
+    {
+      "id": "d46886757902f8d67810",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Hugging Face, 오픈웨이트 모델용 하네스 어댑터 학습 레시피 공개",
+      "original_title": "Harness Adapters for All, Now!",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "collected_at": "2026-12-08T04:01:40+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "title": "Harness Adapters for All, Now!"
+        }
+      ],
+      "summary": "Hugging Face 블로그가 오픈웨이트 모델이 기존 도구(하네스)를 더 잘 활용하도록 돕는 소규모 가중치 세트인 '하네스 어댑터' 학습 경험을 공유했다. 이들은 Inkling 2 Mini를 대상으로 Pi, Hermes Agent, Codex CLI 등 6개 하네스용 어댑터를 학습시켰고, Terminal-Bench 2.1에서 Pi 어댑터가 89개 과제 중 70.8%를 3회 시도 내 해결해 기본 모델의 56.2%보다 높은 성능을 보였다고 밝혔다. 학습 레시피와 약 200개의 공개 실행 기록도 Hub에서 확인할 수 있다고 전했다.",
+      "why_it_matters": "오픈웨이트 모델이 특정 도구 환경에 적응하도록 소규모 어댑터를 학습하는 접근은 모델 자체를 바꾸지 않고도 실사용 성능을 끌어올릴 수 있는 실용적 방법을 제시한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-08T04:02:02+00:00",
+        "input_hash": "fbbf5b1fa16941a3a291779ad78535404ba34a6c50d95e47173ccd56f0c5dd50",
+        "evidence_verified": true
+      }
     },
     {
       "id": "6f76032bba4cabd74490",
