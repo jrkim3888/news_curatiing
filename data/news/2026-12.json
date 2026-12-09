@@ -47,14 +47,14 @@
     {
       "id": "71cc25388d33926b8dff",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
-      "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+      "title": "구글, 정밀 편집 강화한 이미지 모델 '나노 바나나 3' 출시",
       "original_title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
       "published_at": "2026-12-08T20:52:41+00:00",
       "collected_at": "2026-12-08T21:11:22+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "모델·연구",
+      "status": "summarized",
       "excerpt": "구글이 정밀 편집 능력을 강화한 차세대 이미지 생성 AI 모델 '나노 바나나 3(Nano Banana 3)'를 출시했다. 이미지의 특정 부분만 수정하거나 개별 요소로 분리해 편집할 수 있도록 해, 어도비 포토샵 등 전문 디자인 소프트웨어의 영역까지 파고들었다.구글은 8일(현지시간) 공식 블로그를 통해 나노 바나나 3…",
       "sources": [
         {
@@ -62,7 +62,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
           "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로"
         }
-      ]
+      ],
+      "summary": "구글이 이미지의 특정 부분만 수정하거나 개별 요소로 분리해 편집할 수 있는 차세대 이미지 생성 AI 모델 '나노 바나나 3'를 출시했다. 이 모델은 이미지 생성 품질을 개선하고 제미나이 앱과 검색 등에 순차 적용되며, 만 18세 이상 무료 이용자도 사용할 수 있다.",
+      "why_it_matters": "이미지 생성 도구가 전문 편집 소프트웨어의 영역까지 확장되면서 디자인과 콘텐츠 제작 방식에 영향을 줄 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-09T06:02:24+00:00",
+        "briefing_day": "2026-12-09",
+        "input_hash": "33c59ff24baf231b0df29a21ee94afea8614387f8977d84b3ce5aa67fae6ae34",
+        "evidence_verified": true
+      }
     },
     {
       "id": "4df19070f9533091588b",
@@ -867,14 +877,14 @@
     {
       "id": "da874258f42bc27a4625",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
-      "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
+      "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축",
       "original_title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
       "published_at": "2026-12-08T11:06:17+00:00",
       "collected_at": "2026-12-08T21:11:22+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "이동통신망이 단순히 데이터를 전달하는 연결 수단을 넘어 인공지능(AI)을 통해 스스로 통신 환경을 최적화하고 로봇과 자율주행 기기에 필요한 AI 연산까지 지원하는 지능형 컴퓨팅 인프라로 진화하고 있다. 이러한 차세대 통신 기술을 실제 환경에서 개발하고 검증할 수 있는 개방형 연구 허브가 국내 대학에 구축된다.연세대학…",
       "sources": [
         {
@@ -882,19 +892,29 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
           "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정"
         }
-      ]
+      ],
+      "summary": "연세대가 엔비디아의 대규모 현물 투자를 바탕으로 신촌캠퍼스와 국제캠퍼스를 연결하는 6G·AI-RAN 연구·교육 오픈 허브를 구축한다고 밝혔다. 엔비디아가 전 세계 대학 가운데 두 곳만을 연구 허브 구축 파트너로 선정한 가운데 연세대가 이름을 올렸으며, 엔비디아는 72개의 GPU를 연결한 NVL72와 AI-RAN 실증용 컴퓨팅 시스템 ARC-Pro 등을 제공한다.",
+      "why_it_matters": "국내 연구진과 기업이 차세대 통신 기술 개발과 국제 표준화에 참여할 수 있는 연구 기반을 확보했다는 점에서 의미가 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-09T06:02:24+00:00",
+        "briefing_day": "2026-12-09",
+        "input_hash": "08ead0f90b1b05f0209d47f2d8d192d1476d3ef076f5dcbfd6a8111f34551f92",
+        "evidence_verified": true
+      }
     },
     {
       "id": "d2a3f83e71cc33f03d12",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43098",
-      "title": "코히어, 음성인식 AI의 정확도·속도 한계 넘었다…오픈 웨이트 음성 모델 ‘트랜스크라이브 2’ 공개",
+      "title": "코히어, 오픈 웨이트 음성인식 모델 '트랜스크라이브 2' 공개",
       "original_title": "코히어, 음성인식 AI의 정확도·속도 한계 넘었다…오픈 웨이트 음성 모델 ‘트랜스크라이브 2’ 공개",
       "published_at": "2026-12-08T10:20:03+00:00",
       "collected_at": "2026-12-08T21:11:22+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "주변 소음과 다양한 억양, 여러 언어가 혼용되는 실제 대화 환경에서도 높은 인식 정확도를 유지하면서 대규모 음성 데이터 처리부터 개인용 노트북에서의 실시간 음성 받아쓰기까지 지원하는 차세대 인공지능(AI) 음성인식 모델이 등장했다.캐나다 AI 기업 코히어(Cohere)는 7일(현지시간) 자동 음성인식(ASR)의 정확…",
       "sources": [
         {
@@ -902,7 +922,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43098",
           "title": "코히어, 음성인식 AI의 정확도·속도 한계 넘었다…오픈 웨이트 음성 모델 ‘트랜스크라이브 2’ 공개"
         }
-      ]
+      ],
+      "summary": "코히어가 자동 음성인식의 정확도와 추론 효율성을 개선한 오픈 웨이트 모델 '트랜스크라이브 2'와 경량 모델 '트랜스크라이브 2 나노'를 공개했다. 코히어에 따르면 트랜스크라이브 2는 허깅페이스의 공개 음성인식 성능 평가에서 발표 시점 기준 영어와 다국어 평가 부문 모두 오픈 웨이트 모델 중 1위를 기록했다.",
+      "why_it_matters": "상업적 활용이 가능한 오픈 웨이트 음성인식 모델의 성능 향상은 다양한 서비스에서 음성 인터페이스 도입 비용을 낮출 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-09T06:02:24+00:00",
+        "briefing_day": "2026-12-09",
+        "input_hash": "76d21eff4221db3dc918599ed0f50b6ffa0547a8b53df0af94fc25ae2fb4e6d2",
+        "evidence_verified": true
+      }
     },
     {
       "id": "03d4cee30ec29e0b1b67",
@@ -967,14 +997,14 @@
     {
       "id": "3caffd75203a1cb3f487",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218211",
-      "title": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\"",
+      "title": "MS, 자체 모델 성능 격차는 의도적 전략이라는 주장",
       "original_title": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\"",
       "published_at": "2026-12-08T08:40:56+00:00",
       "collected_at": "2026-12-08T21:11:22+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 자체 모델의 성능이 오픈AI와 앤트로픽의 최첨단 모델보다 2~3개월 뒤처진 것은 의도적인 전략이라고 밝혔다. 기술적 한계가 아니라 비용 효율을 고려한 결정이라는 주장이다. 최근 일부 분야에서 자체 모델이 최고 성능을 기록하는 등 기술 경쟁력에 대한 자신감도 드러냈…",
       "sources": [
         {
@@ -982,7 +1012,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218211",
           "title": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\""
         }
-      ]
+      ],
+      "summary": "무스타파 술레이먼 마이크로소프트 AI CEO가 자체 모델의 성능이 오픈AI와 앤트로픽의 최첨단 모델보다 2~3개월 뒤처진 것은 비용 효율을 고려한 의도적인 전략이라고 밝혔다. 술레이먼 CEO는 최근 11주 동안 20개 이상의 자체 모델을 출시했으며, 이 중 6~7개가 해당 분야에서 최고 성능을 기록했다고 소개했다.",
+      "why_it_matters": "최첨단 모델을 직접 개발하는 대신 비용 효율을 선택하는 전략은 AI 모델 개발 경쟁의 방향에 대한 논의를 촉발할 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-09T06:02:24+00:00",
+        "briefing_day": "2026-12-09",
+        "input_hash": "ed60eb992043b1c3c39a18958784d0caafdb6064fe3a9c1f6d33217a12426753",
+        "evidence_verified": true
+      }
     },
     {
       "id": "e8142415b21a52c086e2",
@@ -1116,14 +1156,14 @@
     {
       "id": "ed360e7a9649893762eb",
       "url": "https://byline.network/2026/12/8-560",
-      "title": "배환국 소프트캠프 대표 “AI로 무장해 보안의 경계 넘겠다”",
+      "title": "소프트캠프, AI 에이전트 보안과 웹 오피스로 사업 확장",
       "original_title": "배환국 소프트캠프 대표 “AI로 무장해 보안의 경계 넘겠다”",
       "published_at": "2026-12-08T07:58:02+00:00",
       "collected_at": "2026-12-08T21:11:22+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "“인공지능(AI) 시대에는 소프트웨어 기업 간 경계가 무너질 것이다. 개발에 드는 시간과 비용이 크게 줄면서 고객사도 필요한 소프트웨어를 직접 만드는 시대가 됐다. 보안기업도 이제 고객이 직접 만들지 못할 수준의 소프트웨어를 개발해야 한다.” 국내 1세대 정보보안 기업인 소프트캠프가 사업 영역을 넓힌다. AI를 중심…",
       "sources": [
         {
@@ -1131,7 +1171,17 @@
           "url": "https://byline.network/2026/12/8-560",
           "title": "배환국 소프트캠프 대표 “AI로 무장해 보안의 경계 넘겠다”"
         }
-      ]
+      ],
+      "summary": "소프트캠프가 AI를 활용해 소프트웨어 개발 체계를 혁신하고 기존 보안 기술 고도화와 함께 AI 에이전트 보안 사업을 확대한다는 전략을 밝혔다. 소프트캠프는 기존 클라우드 신원·접근 관리 서비스인 실드아이디를 활용해 AI 에이전트 등 비인간 신원을 식별·인증하고 작업 범위를 관리하는 제품을 연내 출시할 목표로 개발 중이다.",
+      "why_it_matters": "AI 에이전트가 문서와 데이터를 다루는 환경에서 보안 기업의 역할이 신원 관리와 접근 통제로 확장될 수 있음을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-09T06:02:24+00:00",
+        "briefing_day": "2026-12-09",
+        "input_hash": "ba9427f4e74ac7af388bf7780d329032945ff83ca5275963367752769c103321",
+        "evidence_verified": true
+      }
     },
     {
       "id": "5e794d95d736d092a89f",

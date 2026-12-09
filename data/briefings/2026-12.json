@@ -3,6 +3,295 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-09",
+      "day": "2026-12-09",
+      "scheduled_at": "2026-12-08T21:30:00+00:00",
+      "generated_at": "2026-12-09T06:02:24+00:00",
+      "window_start": "2026-12-07T21:00:00+00:00",
+      "window_end": "2026-12-08T21:00:00+00:00",
+      "status": "published",
+      "headline": "AI 모델과 인프라 확장, 검증과 비용이 관건",
+      "takeaway": "오늘의 한 줄: AI 모델의 성능 경쟁과 함께 실제 활용을 위한 비용 효율과 검증 체계가 중요해지고 있습니다.",
+      "overview": [
+        {
+          "text": "구글이 이미지의 특정 부분만 수정하거나 개별 요소로 분리해 편집할 수 있는 차세대 이미지 생성 AI 모델 '나노 바나나 3'를 출시했습니다. 이 모델은 검색에서 전 세계적으로 순차 적용되며, 이용자가 검색창의 더하기 메뉴로 이미지를 업로드해 편집하거나 구글 렌즈의 만들기 옵션을 선택할 수 있습니다. 이미지 생성 도구가 전문 편집 소프트웨어의 영역까지 확장되면서 디자인과 콘텐츠 제작 방식에 영향을 줄 수 있습니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "코히어가 자동 음성인식의 정확도와 추론 효율성을 개선한 오픈 웨이트 모델 '트랜스크라이브 2'와 경량 모델 '트랜스크라이브 2 나노'를 공개했습니다. 코히어에 따르면 트랜스크라이브 2는 허깅페이스의 공개 음성인식 성능 평가에서 발표 시점 기준 영어와 다국어 평가 부문 모두 오픈 웨이트 모델 중 1위를 기록했습니다. 상업적 활용이 가능한 오픈 웨이트 음성인식 모델의 성능 향상은 다양한 서비스에서 음성 인터페이스 도입 비용을 낮출 수 있습니다.",
+          "issue_ids": [
+            "issue-2"
+          ]
+        },
+        {
+          "text": "연세대가 엔비디아의 대규모 현물 투자를 바탕으로 신촌캠퍼스와 국제캠퍼스를 연결하는 6G·AI-RAN 연구·교육 오픈 허브를 구축한다고 밝혔습니다. 엔비디아가 전 세계 대학 가운데 두 곳만을 연구 허브 구축 파트너로 선정한 가운데 연세대가 이름을 올렸으며, 엔비디아는 72개의 GPU를 연결한 NVL72와 AI-RAN 실증용 컴퓨팅 시스템 ARC-Pro 등을 제공합니다. 국내 연구진과 기업이 차세대 통신 기술 개발과 국제 표준화에 참여할 수 있는 연구 기반을 확보했다는 점에서 의미가 있습니다.",
+          "issue_ids": [
+            "issue-3"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "구글, 정밀 편집 강화한 이미지 모델 '나노 바나나 3' 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "구글이 이미지의 특정 부분만 수정하거나 개별 요소로 분리해 편집할 수 있는 차세대 이미지 생성 AI 모델 '나노 바나나 3'를 출시했다.",
+              "article_ids": [
+                "71cc25388d33926b8dff"
+              ],
+              "links": [
+                {
+                  "text": "나노 바나나 3",
+                  "article_id": "71cc25388d33926b8dff"
+                }
+              ]
+            },
+            {
+              "text": "구글은 나노 바나나 3가 검색에서 전 세계적으로 순차 적용되며, 이용자가 검색창의 더하기 메뉴로 이미지를 업로드해 편집하거나 구글 렌즈의 만들기 옵션을 선택할 수 있다고 밝혔다.",
+              "article_ids": [
+                "dd8cfd0a4d0efedb24b3"
+              ],
+              "links": []
+            }
+          ],
+          "why_it_matters": "이미지 생성 도구가 전문 편집 소프트웨어의 영역까지 확장되면서 디자인과 콘텐츠 제작 방식에 영향을 줄 수 있습니다.",
+          "article_ids": [
+            "71cc25388d33926b8dff",
+            "dd8cfd0a4d0efedb24b3"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "코히어, 오픈 웨이트 음성인식 모델 '트랜스크라이브 2' 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "코히어가 자동 음성인식의 정확도와 추론 효율성을 개선한 오픈 웨이트 모델 '트랜스크라이브 2'와 경량 모델 '트랜스크라이브 2 나노'를 공개했다.",
+              "article_ids": [
+                "d2a3f83e71cc33f03d12"
+              ],
+              "links": []
+            },
+            {
+              "text": "코히어에 따르면 트랜스크라이브 2는 허깅페이스의 공개 음성인식 성능 평가에서 발표 시점 기준 영어와 다국어 평가 부문 모두 오픈 웨이트 모델 중 1위를 기록했다.",
+              "article_ids": [
+                "d2a3f83e71cc33f03d12"
+              ],
+              "links": [
+                {
+                  "text": "허깅페이스",
+                  "article_id": "d2a3f83e71cc33f03d12"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "상업적 활용이 가능한 오픈 웨이트 음성인식 모델의 성능 향상은 다양한 서비스에서 음성 인터페이스 도입 비용을 낮출 수 있습니다.",
+          "article_ids": [
+            "d2a3f83e71cc33f03d12"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "연세대가 엔비디아의 대규모 현물 투자를 바탕으로 신촌캠퍼스와 국제캠퍼스를 연결하는 6G·AI-RAN 연구·교육 오픈 허브를 구축한다고 밝혔다.",
+              "article_ids": [
+                "da874258f42bc27a4625"
+              ],
+              "links": [
+                {
+                  "text": "6G·AI-RAN",
+                  "article_id": "da874258f42bc27a4625"
+                }
+              ]
+            },
+            {
+              "text": "엔비디아가 전 세계 대학 가운데 두 곳만을 연구 허브 구축 파트너로 선정한 가운데 연세대가 이름을 올렸으며, 엔비디아는 72개의 GPU를 연결한 NVL72와 AI-RAN 실증용 컴퓨팅 시스템 ARC-Pro 등을 제공한다.",
+              "article_ids": [
+                "da874258f42bc27a4625"
+              ],
+              "links": [
+                {
+                  "text": "NVL72",
+                  "article_id": "da874258f42bc27a4625"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "국내 연구진과 기업이 차세대 통신 기술 개발과 국제 표준화에 참여할 수 있는 연구 기반을 확보했다는 점에서 의미가 있습니다.",
+          "article_ids": [
+            "da874258f42bc27a4625"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "MS, 자체 모델 성능 격차는 의도적 전략이라는 주장",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "무스타파 술레이먼 마이크로소프트 AI CEO가 자체 모델의 성능이 오픈AI와 앤트로픽의 최첨단 모델보다 2~3개월 뒤처진 것은 비용 효율을 고려한 의도적인 전략이라고 밝혔다.",
+              "article_ids": [
+                "3caffd75203a1cb3f487"
+              ],
+              "links": [
+                {
+                  "text": "무스타파 술레이먼",
+                  "article_id": "3caffd75203a1cb3f487"
+                }
+              ]
+            },
+            {
+              "text": "술레이먼 CEO는 최근 11주 동안 20개 이상의 자체 모델을 출시했으며, 이 중 6~7개가 해당 분야에서 최고 성능을 기록했다고 소개했다.",
+              "article_ids": [
+                "3caffd75203a1cb3f487"
+              ],
+              "links": [
+                {
+                  "text": "20개 이상의 자체 모델",
+                  "article_id": "3caffd75203a1cb3f487"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "최첨단 모델을 직접 개발하는 대신 비용 효율을 선택하는 전략은 AI 모델 개발 경쟁의 방향에 대한 논의를 촉발할 수 있습니다.",
+          "article_ids": [
+            "3caffd75203a1cb3f487"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "소프트캠프, AI 에이전트 보안과 웹 오피스로 사업 확장",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "소프트캠프가 AI를 활용해 소프트웨어 개발 체계를 혁신하고 기존 보안 기술 고도화와 함께 AI 에이전트 보안 사업을 확대한다는 전략을 밝혔다.",
+              "article_ids": [
+                "ed360e7a9649893762eb"
+              ],
+              "links": [
+                {
+                  "text": "소프트캠프",
+                  "article_id": "ed360e7a9649893762eb"
+                }
+              ]
+            },
+            {
+              "text": "소프트캠프는 기존 클라우드 신원·접근 관리 서비스인 실드아이디를 활용해 AI 에이전트 등 비인간 신원을 식별·인증하고 작업 범위를 관리하는 제품을 연내 출시할 목표로 개발 중이다.",
+              "article_ids": [
+                "ed360e7a9649893762eb"
+              ],
+              "links": [
+                {
+                  "text": "실드아이디",
+                  "article_id": "ed360e7a9649893762eb"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 에이전트가 문서와 데이터를 다루는 환경에서 보안 기업의 역할이 신원 관리와 접근 통제로 확장될 수 있음을 보여줍니다.",
+          "article_ids": [
+            "ed360e7a9649893762eb"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "71cc25388d33926b8dff",
+          "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+          "published_at": "2026-12-08T20:52:41+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
+              "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "dd8cfd0a4d0efedb24b3",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "published_at": "2026-12-08T17:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "google_ai",
+              "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+              "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+              "name": "Google The Keyword / AI",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "da874258f42bc27a4625",
+          "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
+          "published_at": "2026-12-08T11:06:17+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43099",
+              "title": "연세대, 엔비디아와 6G·AI-RAN 오픈 허브 구축...전 세계 두 대학만 선정",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "d2a3f83e71cc33f03d12",
+          "title": "코히어, 음성인식 AI의 정확도·속도 한계 넘었다…오픈 웨이트 음성 모델 ‘트랜스크라이브 2’ 공개",
+          "published_at": "2026-12-08T10:20:03+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43098",
+              "title": "코히어, 음성인식 AI의 정확도·속도 한계 넘었다…오픈 웨이트 음성 모델 ‘트랜스크라이브 2’ 공개",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "3caffd75203a1cb3f487",
+          "title": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\"",
+          "published_at": "2026-12-08T08:40:56+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218211",
+              "title": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\"",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "ed360e7a9649893762eb",
+          "title": "배환국 소프트캠프 대표 “AI로 무장해 보안의 경계 넘겠다”",
+          "published_at": "2026-12-08T07:58:02+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/8-560",
+              "title": "배환국 소프트캠프 대표 “AI로 무장해 보안의 경계 넘겠다”",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "c198821dd4820bd9e36a783b66ba462623c0129bd2488f39c736addbf2c24c8b"
+    },
+    {
       "id": "2026-12-08",
       "day": "2026-12-08",
       "scheduled_at": "2026-12-07T21:30:00+00:00",
