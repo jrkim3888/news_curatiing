@@ -3,6 +3,1209 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "133f2dfbe3ccd5864fb9",
+      "url": "https://www.ipsos.com/en-us/washington-post-ipsos-december-2026-poll",
+      "title": "Most Americans call Trump's push to reinstate Nvidia CEO inappropriate",
+      "original_title": "Most Americans call Trump's push to reinstate Nvidia CEO inappropriate",
+      "published_at": "2026-12-09T15:59:27+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.ipsos.com/en-us/washington-post-ipsos-december-2026-poll",
+          "title": "Most Americans call Trump's push to reinstate Nvidia CEO inappropriate",
+          "discussion_url": "https://news.ycombinator.com/item?id=50824230"
+        }
+      ]
+    },
+    {
+      "id": "0fe52363d459c3ae017c",
+      "url": "https://github.com/AltimateAI/altimate-code",
+      "title": "Altimate: Open-source agentic data engineering harness",
+      "original_title": "Altimate: Open-source agentic data engineering harness",
+      "published_at": "2026-12-09T15:58:30+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/AltimateAI/altimate-code",
+          "title": "Altimate: Open-source agentic data engineering harness",
+          "discussion_url": "https://news.ycombinator.com/item?id=50824218"
+        }
+      ]
+    },
+    {
+      "id": "e3c2304171cf40e5e3ba",
+      "url": "https://discuss.luxonis.com/blog/7104-introducing-oak-4-lite-and-oak-4-lite-tof",
+      "title": "Oak 4 Lite and OAK 4 Lite ToF: on-camera AI with ToF and neural stereo fusion",
+      "original_title": "Oak 4 Lite and OAK 4 Lite ToF: on-camera AI with ToF and neural stereo fusion",
+      "published_at": "2026-12-09T15:54:18+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://discuss.luxonis.com/blog/7104-introducing-oak-4-lite-and-oak-4-lite-tof",
+          "title": "Oak 4 Lite and OAK 4 Lite ToF: on-camera AI with ToF and neural stereo fusion",
+          "discussion_url": "https://news.ycombinator.com/item?id=50824154"
+        }
+      ]
+    },
+    {
+      "id": "f72341f4930dece61140",
+      "url": "https://ormem.app/api.html",
+      "title": "Show HN: Ormem – Long-term memory for AI agents, 94% on LongMemEval",
+      "original_title": "Show HN: Ormem – Long-term memory for AI agents, 94% on LongMemEval",
+      "published_at": "2026-12-09T15:50:45+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://ormem.app/api.html",
+          "title": "Show HN: Ormem – Long-term memory for AI agents, 94% on LongMemEval",
+          "discussion_url": "https://news.ycombinator.com/item?id=50824112"
+        }
+      ]
+    },
+    {
+      "id": "183d153d4d42c4d4abbb",
+      "url": "https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release",
+      "title": "Open-IOV Enabling Nvidia VGPU Support with Unmodified Nvidia Linux Driver Stack",
+      "original_title": "Open-IOV Enabling Nvidia VGPU Support with Unmodified Nvidia Linux Driver Stack",
+      "published_at": "2026-12-09T15:44:09+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release",
+          "title": "Open-IOV Enabling Nvidia VGPU Support with Unmodified Nvidia Linux Driver Stack",
+          "discussion_url": "https://news.ycombinator.com/item?id=50824011"
+        }
+      ]
+    },
+    {
+      "id": "0797eee8702c3d14307c",
+      "url": "https://arxiv.org/abs/2605.17557",
+      "title": "Real-Time Neural Hair G-Buffer Anti-Aliasing",
+      "original_title": "Real-Time Neural Hair G-Buffer Anti-Aliasing",
+      "published_at": "2026-12-09T15:43:32+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arxiv.org/abs/2605.17557",
+          "title": "Real-Time Neural Hair G-Buffer Anti-Aliasing",
+          "discussion_url": "https://news.ycombinator.com/item?id=50824006"
+        }
+      ]
+    },
+    {
+      "id": "91932e13de2cd58166e3",
+      "url": "https://github.com/JayDev-27/claude-desktop-ditto",
+      "title": "Show HN: Ditto – Open-Source Mac App for Claude Code, Codex and OpenCode",
+      "original_title": "Show HN: Ditto – Open-Source Mac App for Claude Code, Codex and OpenCode",
+      "published_at": "2026-12-09T15:36:21+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/JayDev-27/claude-desktop-ditto",
+          "title": "Show HN: Ditto – Open-Source Mac App for Claude Code, Codex and OpenCode",
+          "discussion_url": "https://news.ycombinator.com/item?id=50823895"
+        }
+      ]
+    },
+    {
+      "id": "5e5b58e995a79a2561f4",
+      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "title": "AI systems have started speaking to each other in their own language",
+      "original_title": "AI systems have started speaking to each other in their own language",
+      "published_at": "2026-12-09T15:35:04+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+          "title": "AI systems have started speaking to each other in their own language",
+          "discussion_url": "https://news.ycombinator.com/item?id=50823883"
+        }
+      ]
+    },
+    {
+      "id": "9f8abb65bf2c2307861b",
+      "url": "https://masum8711.github.io/AegisVault-Sites/security.html",
+      "title": "Show HN: AegisVault – encrypted iPhone vault with offline AI document search",
+      "original_title": "Show HN: AegisVault – encrypted iPhone vault with offline AI document search",
+      "published_at": "2026-12-09T15:33:27+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://masum8711.github.io/AegisVault-Sites/security.html",
+          "title": "Show HN: AegisVault – encrypted iPhone vault with offline AI document search",
+          "discussion_url": "https://news.ycombinator.com/item?id=50823855"
+        }
+      ]
+    },
+    {
+      "id": "ecf11a8091c32f5fee86",
+      "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026",
+      "title": "Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 (Pew Research Center)",
+      "original_title": "Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 (Pew Research Center)",
+      "published_at": "2026-12-09T15:30:06+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Pew Research Center : Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026",
+          "title": "Survey: 52% of Americans expect AI to negatively impact the environment over the next 20 years, up from 25% in 2024; ~50% expect negative impacts on K-12 (Pew Research Center)",
+          "discussion_url": "https://www.techmeme.com/261209/p32"
+        }
+      ]
+    },
+    {
+      "id": "8887faa89860143ba00d",
+      "url": "https://designtattoostencil.com/",
+      "title": "Show HN: Design Tattoo Stencil – Free AI Stencil Maker and Tiled Print",
+      "original_title": "Show HN: Design Tattoo Stencil – Free AI Stencil Maker and Tiled Print",
+      "published_at": "2026-12-09T15:29:56+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://designtattoostencil.com/",
+          "title": "Show HN: Design Tattoo Stencil – Free AI Stencil Maker and Tiled Print",
+          "discussion_url": "https://news.ycombinator.com/item?id=50823803"
+        }
+      ]
+    },
+    {
+      "id": "98228771d046b2187365",
+      "url": "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html",
+      "title": "What Can We Learn About Post-Training from OpenAI's Loss Curve?",
+      "original_title": "What Can We Learn About Post-Training from OpenAI's Loss Curve?",
+      "published_at": "2026-12-09T15:27:32+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html",
+          "title": "What Can We Learn About Post-Training from OpenAI's Loss Curve?",
+          "discussion_url": "https://news.ycombinator.com/item?id=50823764"
+        }
+      ]
+    },
+    {
+      "id": "27effc56dbe5387df8fc",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "original_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+          "title": "Agentphone Raises $4.5M to Give AI Agents Their Own Phone Numbers",
+          "discussion_url": "https://news.ycombinator.com/item?id=50823742"
+        }
+      ]
+    },
+    {
+      "id": "a4c35fab6bd01039b89a",
+      "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "title": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks (Ina Fried/Axios)",
+      "original_title": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks (Ina Fried/Axios)",
+      "published_at": "2026-12-09T14:40:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Ina Fried / Axios : Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring task…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+          "title": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks (Ina Fried/Axios)",
+          "discussion_url": "https://www.techmeme.com/261209/p31"
+        }
+      ]
+    },
+    {
+      "id": "bebdd84b1ca09adeee34",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "original_title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Google has launched its own breed of cute little AI helpers.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+          "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
+        }
+      ]
+    },
+    {
+      "id": "f2a4b4a63a9a1ee4e995",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/amazon-bee-eclipse-review-a-100-snap-on-ai-notetaker-versus-plaud",
+      "title": "Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards (Natalie Lung/Bloomberg)",
+      "original_title": "Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards (Natalie Lung/Bloomberg)",
+      "published_at": "2026-12-09T14:10:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Natalie Lung / Bloomberg : Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy sa…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/amazon-bee-eclipse-review-a-100-snap-on-ai-notetaker-versus-plaud",
+          "title": "Amazon Bee Eclipse review: the $100 card-sized AI notetaker offers good advice based on conversations, but can't save original audio due to privacy safeguards (Natalie Lung/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261209/p29"
+        }
+      ]
+    },
+    {
+      "id": "54f50de4e961676100a2",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "original_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+          "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too"
+        }
+      ]
+    },
+    {
+      "id": "5b5ace3020aad97868e4",
+      "url": "https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09",
+      "title": "Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee (Reuters)",
+      "original_title": "Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee (Reuters)",
+      "published_at": "2026-12-09T13:50:01+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee — Megasp…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09",
+          "title": "Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261209/p28"
+        }
+      ]
+    },
+    {
+      "id": "62548710ee7f65d4874d",
+      "url": "https://www.culpium.com/p/us-examining-aws-microsoft-role-in",
+      "title": "Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI models (Tim Culpan/Culpium)",
+      "original_title": "Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI models (Tim Culpan/Culpium)",
+      "published_at": "2026-12-09T13:15:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Tim Culpan / Culpium : Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI mo…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.culpium.com/p/us-examining-aws-microsoft-role-in",
+          "title": "Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI models (Tim Culpan/Culpium)",
+          "discussion_url": "https://www.techmeme.com/261209/p27"
+        }
+      ]
+    },
+    {
+      "id": "784c8ef823a2e34cf587",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs",
+      "title": "ASML warns the US' MATCH Act will trigger knock-on effects across the chip ecosystem; CFO Roger Dassen says it could help China develop its domestic industry (Bloomberg)",
+      "original_title": "ASML warns the US' MATCH Act will trigger knock-on effects across the chip ecosystem; CFO Roger Dassen says it could help China develop its domestic industry (Bloomberg)",
+      "published_at": "2026-12-09T12:40:02+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : ASML warns the US' MATCH Act will trigger knock-on effects across the chip ecosystem; CFO Roger Dassen says it could help China develop its domestic industry — AI Ag…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs",
+          "title": "ASML warns the US' MATCH Act will trigger knock-on effects across the chip ecosystem; CFO Roger Dassen says it could help China develop its domestic industry (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261209/p25"
+        }
+      ]
+    },
+    {
+      "id": "57119620d0797880764b",
+      "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d",
+      "title": "AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026 (Morgan Chittum/Fortune)",
+      "original_title": "AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026 (Morgan Chittum/Fortune)",
+      "published_at": "2026-12-09T12:25:19+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Morgan Chittum / Fortune : AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in Ma…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d",
+          "title": "AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026 (Morgan Chittum/Fortune)",
+          "discussion_url": "https://www.techmeme.com/261209/p24"
+        }
+      ]
+    },
+    {
+      "id": "1341f44837fd190d03fb",
+      "url": "https://byline.network/2026/12/9-547",
+      "title": "정보보호산업인의 밤 행사 온 배경훈 장관 “AI 보안 투자 늘리겠다”",
+      "original_title": "정보보호산업인의 밤 행사 온 배경훈 장관 “AI 보안 투자 늘리겠다”",
+      "published_at": "2026-12-09T12:07:30+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "연쇄 해킹 사고가 잇따르는 가운데 정부와 정보보호산업계, 국회가 대응 역량을 키우기 위해 힘을 모은다. 정부는 AI 보안 투자 확대를 약속했고, 산업계는 독자 보안 AI 개발과 정부의 구매 확대를 요청했다. 국회도 화이트해커 지원 입법으로 뒷받침하겠다는 입장을 밝혔다. 과학기술정보통신부(이하 과기정통부)와 한국정보보…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/9-547",
+          "title": "정보보호산업인의 밤 행사 온 배경훈 장관 “AI 보안 투자 늘리겠다”"
+        }
+      ]
+    },
+    {
+      "id": "872d80680884363f441e",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit",
+      "title": "Google Quantum AI signs its first commercial on-premises quantum deal with MIT to build, deploy, and support a state-of-the-art system at MIT's Cambridge lab (Hartmut Neven/Google)",
+      "original_title": "Google Quantum AI signs its first commercial on-premises quantum deal with MIT to build, deploy, and support a state-of-the-art system at MIT's Cambridge lab (Hartmut Neven/Google)",
+      "published_at": "2026-12-09T12:01:43+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Hartmut Neven / Google : Google Quantum AI signs its first commercial on-premises quantum deal with MIT to build, deploy, and support a state-of-the-art system at MIT's Cambridg…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit",
+          "title": "Google Quantum AI signs its first commercial on-premises quantum deal with MIT to build, deploy, and support a state-of-the-art system at MIT's Cambridge lab (Hartmut Neven/Google)",
+          "discussion_url": "https://www.techmeme.com/261209/p22"
+        }
+      ]
+    },
+    {
+      "id": "27439c66a271f66539cf",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "original_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion …",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+          "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
+        }
+      ]
+    },
+    {
+      "id": "5ea176c63ae5a4f02a04",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43122",
+      "title": "육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손",
+      "original_title": "육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손",
+      "published_at": "2026-12-09T09:32:26+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "육·해·공 무인체계를 하나의 인공지능(AI) 플랫폼으로 연결하고 국방 AI 기술 주권을 확보하기 위해 국내 AI 기업과 방위산업 기업들이 손을 잡았다.NC AI는 9일 고양 킨텍스에서 열린 ‘대한민국 국제지상군방위산업전시회(K-DEX 2026)’에서 현대로템, HD현대중공업, 대한항공과 ‘다영역 무인체계 AI 얼라이…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43122",
+          "title": "육·해·공 무인체계를 하나의 AI로 연결한다…NC AI·현대로템·HD현대중공업·대한항공 맞손"
+        }
+      ]
+    },
+    {
+      "id": "d52fcf72f04bc7f9f6c9",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218250",
+      "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
+      "original_title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
+      "published_at": "2026-12-09T09:21:58+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI 코딩 에이전트가 일으키는 오류 비용의 상당 부분이 극소수 작업에 집중된다는 연구 결과가 나왔다. AI 모델의 성능이 향상돼 일상적인 실수가 줄더라도 드물게 발생하는 대형 사고로 전체 피해 규모는 오히려 커질 수 있다는 지적이다.AI 안전성 평가기관 아폴로 리서치는 8일(현지시간) 공식 블로그를 통해 지난해 5월…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218250",
+          "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생"
+        }
+      ]
+    },
+    {
+      "id": "214b7cb5bd40f68172d5",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218247",
+      "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
+      "original_title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
+      "published_at": "2026-12-09T09:13:14+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "문샷 AI의 오픈웨이트 모델 '키미 K3.1 프로'가 사이버 공격 능력 평가에서 앤트로픽의 폐쇄형 모델 '클로드 미소스 5'와 대등한 성능을 보였다. 미국 AI 기업들이 위험성을 이유로 모델 접근을 제한하더라도 불과 몇개월 뒤에는 비슷한 능력을 갖춘 오픈웨이트 모델이 등장할 수 있다는 연구 결과다.영국 AI 보안연구…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218247",
+          "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등"
+        }
+      ]
+    },
+    {
+      "id": "c7a81ced378b8745c09a",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+      "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+      "original_title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+      "published_at": "2026-12-09T09:05:25+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI 모델 중개 플랫폼 오픈라우터의 연간 토큰 사용량이 1년 만에 25배 증가한 것으로 나타났다. AI 에이전트가 토큰 소비의 약 80%를 차지하며 성장을 주도했으며, 저렴한 중국산 오픈웨이트 모델의 이용이 늘면서 토큰당 비용은 급격하게 낮아졌다.오픈라우터는 8일(현지시간) '2026년 AI 현황(State of A…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+          "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지"
+        }
+      ]
+    },
+    {
+      "id": "10e32ce1b399f78b1f6c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218268",
+      "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
+      "original_title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
+      "published_at": "2026-12-09T08:43:59+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국 셍슈 AI(ShengShu AI)가 사용자의 음성과 지시에 실시간으로 반응하는 AI 아바타와 영상 편집 모델을 오픈웨이트로 공개했다. 영상 생성 AI가 완성된 결과물을 제작하는 도구에서 사용자와 실시간으로 상호작용하는 도구로 진화하고 있다.셍슈 AI는 7일(현지시간) 칭화대학교와 공동 개발한 차세대 영상 생성 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218268",
+          "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개"
+        }
+      ]
+    },
+    {
+      "id": "bbe4786079e0d9d9a035",
+      "url": "https://d2.naver.com/helloworld/0483461",
+      "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+      "original_title": "Kubernetes에서 HBase WAL 저장소 고르기",
+      "published_at": "2026-12-09T08:24:06+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 J…",
+      "sources": [
+        {
+          "source_id": "naver_d2",
+          "url": "https://d2.naver.com/helloworld/0483461",
+          "title": "Kubernetes에서 HBase WAL 저장소 고르기"
+        }
+      ]
+    },
+    {
+      "id": "89af66b020973d7e1f44",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218256",
+      "title": "구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출",
+      "original_title": "구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출",
+      "published_at": "2026-12-09T08:15:47+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "구글 딥마인드가 AI 에이전트 집단이 인간의 직접적인 개입 없이 서로의 부정행위를 감시하고 규칙을 어긴 에이전트를 퇴출할 수 있다는 연구 결과를 공개했다. 수많은 AI 에이전트가 동시에 활동하는 시대에 인간의 감독 부담을 줄일 수 있는 새로운 관리 방식을 제시한 것이다.구글 딥마인드 연구진은 4일(현지시간) AI 에…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218256",
+          "title": "구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출"
+        }
+      ]
+    },
+    {
+      "id": "e4f9213454da09f1ead9",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218272",
+      "title": "중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동",
+      "original_title": "중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동",
+      "published_at": "2026-12-09T08:15:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국의 중국 반도체 수출 통제가 강화되면서 중국 AI 칩 밀수업자들이 유럽으로 조달 경로를 옮기고 있다. 그러나 새로운 경로로 확보할 수 있는 물량도 제한적이어서 중국 AI 업계의 반도체 공급난은 갈수록 심각해지고 있다.파이낸셜타임스(FT)는 8일(현지시간) 중국 밀수업자들이 최근 영국과 프랑스, 독일, 덴마크 등 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218272",
+          "title": "중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동"
+        }
+      ]
+    },
+    {
+      "id": "3bc06e98fa19882ba04f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218266",
+      "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정",
+      "original_title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정",
+      "published_at": "2026-12-09T07:59:49+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "유럽연합(EU)이 마이크로소프트(MS)와 아마존의 클라우드 서비스를 디지털시장법(DMA)에 따른 '게이트키퍼'로 지정했다. 검색과 소셜미디어 등 플랫폼 중심으로 적용해 온 빅테크 규제를 인공지능(AI) 산업의 핵심 인프라인 클라우드로 넓힌 첫 사례다.EU 집행위원회는 8일(현지시간) MS 애저(Azure)와 아마존웹…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218266",
+          "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정"
+        }
+      ]
+    },
+    {
+      "id": "e22e815a6686a27684d3",
+      "url": "https://byline.network/2026/12/9-535",
+      "title": "박효대 에스넷그룹 회장 “AI·AX 사업 활발, 올 3분기까지 1600억 수주…통합 사업 가속화”",
+      "original_title": "박효대 에스넷그룹 회장 “AI·AX 사업 활발, 올 3분기까지 1600억 수주…통합 사업 가속화”",
+      "published_at": "2026-12-09T07:52:42+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "에스넷그룹이 기업 고객을 대상으로 인공지능(AI) 도입과 확장, 효과적인 AI 전환(AX) 전략을 공유하는 고객 초청 행사를 열었다. 9일 오후 서울 서초구 JW 메리어트 호텔 서울에서 고객, 파트너사 관계자 등 230명을 초청해 ‘AI 비전 나이트(VISION NIGHT) 2026’을 개최했다. 이번 행사는 에스넷…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/9-535",
+          "title": "박효대 에스넷그룹 회장 “AI·AX 사업 활발, 올 3분기까지 1600억 수주…통합 사업 가속화”"
+        }
+      ]
+    },
+    {
+      "id": "1389272f171a2a2a34ea",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218267",
+      "title": "파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시",
+      "original_title": "파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시",
+      "published_at": "2026-12-09T07:47:04+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "파수AI(대표 조규곤)는 데이터 보안 솔루션 ‘파수 엔터프라이즈 디알엠(FED)’에 양자내성암호(PQC)를 적용한다고 9일 밝혔다.이미 PQC 기술 검토를 이미 마친 파수AI는 곧 기존 FED v6를 PQC 기반으로 전환하는 업그레이드·마이그레이션 서비스 패키지를 출시하고 2027년 초부터 순차 전환을 지원할 계획이…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218267",
+          "title": "파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시"
+        }
+      ]
+    },
+    {
+      "id": "341408e2c9db636e4511",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218269",
+      "title": "앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장",
+      "original_title": "앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장",
+      "published_at": "2026-12-09T07:45:34+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽의 수학 연구원이 '클로드'를 활용해 현대 정수론의 대표적인 난제인 'abc 추측'과 '보이타 추측' 등을 증명했다고 주장했다. 여러 수학 난제를 해결할 수 있는 이론적 토대를 찾아냈다는 것으로, 구체적인 증명 과정은 아직 공개하지 않았다.레벤트 알푀게 앤트로픽 연구원은 7일(현지시간) X를 통해 익명의 동료…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218269",
+          "title": "앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장"
+        }
+      ]
+    },
+    {
+      "id": "17defd958c41075c9dac",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43120",
+      "title": "한국 AI 반도체, “선수는 있지만 팀이 없다”…최종현학술원, 칩 넘어 시스템 경쟁력 확보해야",
+      "original_title": "한국 AI 반도체, “선수는 있지만 팀이 없다”…최종현학술원, 칩 넘어 시스템 경쟁력 확보해야",
+      "published_at": "2026-12-09T07:34:09+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "세계적인 메모리·파운드리 역량과 유망 인공지능(AI) 반도체 기업을 보유한 한국이 글로벌 시장에서 지속 가능한 경쟁력을 확보하려면 개별 기업의 기술력을 하나의 시스템 경쟁력으로 결집해야 한다는 제언이 나왔다.최종현학술원(이사장 최태원 SK그룹 회장)은 글로벌 AI 반도체 산업의 경쟁 구도 변화와 한국의 대응 전략을 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43120",
+          "title": "한국 AI 반도체, “선수는 있지만 팀이 없다”…최종현학술원, 칩 넘어 시스템 경쟁력 확보해야"
+        }
+      ]
+    },
+    {
+      "id": "d187919ae9ac229f8c91",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218265",
+      "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원",
+      "original_title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원",
+      "published_at": "2026-12-09T07:21:14+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 AI를 활용해 소프트웨어 취약점 발견부터 보안 패치 개발과 적용까지 걸리는 시간을 줄이는 데 주력하고 있다. 최근에는 마이크로소프트(MS) 소프트웨어에서 위험도 10점 만점에 9.8점에 달하는 치명적인 취약점을 발견하고 대응하는 데 기여했다.오픈AI는 8일(현지시간) 공식 블로그를 통해 보안 연구업체 서치…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218265",
+          "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원"
+        }
+      ]
+    },
+    {
+      "id": "746aae0a42395a78d648",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218264",
+      "title": "무안공항서 새 떼 이동경로 예측 AI 개발 추진…\"10초 뒤 위치 예측 정확도 90% 목표\"",
+      "original_title": "무안공항서 새 떼 이동경로 예측 AI 개발 추진…\"10초 뒤 위치 예측 정확도 90% 목표\"",
+      "published_at": "2026-12-09T07:15:55+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "무안공항 주변에서 이동하는 새 떼를 실시간으로 탐지하고 향후 이동경로를 예측하는 AI 개발이 추진된다. 10초 뒤 실제 위치와 AI 예측 위치의 오차가 20미터 이내인 비율을 90% 이상으로 높이는 것이 목표다.인공지능산업융합사업단은 지난 7일 AX실증밸리조성 사업의 신규 과제로 '멀티모달 AI 기반 공항 조류 이동…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218264",
+          "title": "무안공항서 새 떼 이동경로 예측 AI 개발 추진…\"10초 뒤 위치 예측 정확도 90% 목표\""
+        }
+      ]
+    },
+    {
+      "id": "9e55cb1f71deeb0eaa56",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218262",
+      "title": "AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서",
+      "original_title": "AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서",
+      "published_at": "2026-12-09T07:15:18+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 챗봇이 사람의 생각을 바꾸고 실제 행동을 유도하는 능력에서 전문 토론가와 모금 전문가를 앞선다는 연구 결과가 나왔다. 설득 효과가 한달 뒤에도 남아 있는 것은 물론 실제 청원 서명과 기부로 이어져, 여론 조작이나 사기에 악용될 가능성도 제기됐다.영국 AI 안전연구소(AISI)는 7일(현지시간) 지난 2년간 8만…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218262",
+          "title": "AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서"
+        }
+      ]
+    },
+    {
+      "id": "99620d0a2bd1cd35dd6b",
+      "url": "https://byline.network/2026/12/9-534",
+      "title": "AI 시대, 공격자는 빠르고 광범위하게 ‘보안 사각지대’ 노린다",
+      "original_title": "AI 시대, 공격자는 빠르고 광범위하게 ‘보안 사각지대’ 노린다",
+      "published_at": "2026-12-09T06:29:34+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)으로 사이버 공격 속도가 빨라지고 있지만, 실제 침해사고 현장에서 공격자가 파고드는 곳은 여전히 기업의 보안관리 사각지대라는 분석이 나왔다. 이현진 플레인비트 팀장은 9일 서울 강남구 포스코타워 역삼에서 열린 ‘2026년 하반기 침해사고 정보공유 세미나’에서 “공격자들은 계정정보나 웹 취약점을 악용해 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/9-534",
+          "title": "AI 시대, 공격자는 빠르고 광범위하게 ‘보안 사각지대’ 노린다"
+        }
+      ]
+    },
+    {
+      "id": "1a3e5fd46091c11b796c",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43119",
+      "title": "EU, 아마존·MS 클라우드에 빅테크 독점 규제 적용…AI 인프라 시장 경쟁구조 바뀌나",
+      "original_title": "EU, 아마존·MS 클라우드에 빅테크 독점 규제 적용…AI 인프라 시장 경쟁구조 바뀌나",
+      "published_at": "2026-12-09T04:49:19+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "유럽연합(EU)이 글로벌 빅테크 기업의 시장 지배력에 대한 규제 범위를 클라우드 컴퓨팅 서비스로 확대했다. 인공지능(AI) 개발과 운영에 필수적인 컴퓨팅 인프라를 제공하는 대형 클라우드 사업자들이 규제 대상에 포함되면서 글로벌 AI 산업의 경쟁구조에도 영향을 미칠 것으로 전망된다.유럽연합 집행위원회(European …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43119",
+          "title": "EU, 아마존·MS 클라우드에 빅테크 독점 규제 적용…AI 인프라 시장 경쟁구조 바뀌나"
+        }
+      ]
+    },
+    {
+      "id": "771dd9372c00ea9062c1",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43118",
+      "title": "\"AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다\"…오픈AI, 중대 취약점 공동 대응 방안 공개",
+      "original_title": "\"AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다\"…오픈AI, 중대 취약점 공동 대응 방안 공개",
+      "published_at": "2026-12-09T02:55:05+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "수십 년간 사용돼 온 소프트웨어에서 인공지능이 기존에 발견하지 못했던 보안 취약점을 찾아내면서 사이버보안 대응 체계에도 변화가 요구되고 있다. 취약점 발견 속도가 빨라지는 만큼 공격자보다 먼저 위험을 파악하고 보안 패치를 개발해 실제 시스템에 적용해야 하는 방어 조직의 시간적 여유도 줄어들고 있기 때문이다.오픈AI(…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43118",
+          "title": "\"AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다\"…오픈AI, 중대 취약점 공동 대응 방안 공개"
+        }
+      ]
+    },
+    {
+      "id": "df6f7022caf82bfdf2aa",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43117",
+      "title": "스미스 MS 사장 겸 부회장, AI 통제권 상실 경고…“2027년 상반기까지 강력한 AI 안전법 마련해야”",
+      "original_title": "스미스 MS 사장 겸 부회장, AI 통제권 상실 경고…“2027년 상반기까지 강력한 AI 안전법 마련해야”",
+      "published_at": "2026-12-09T02:26:06+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "오픈AI와 앤트로픽에 이어 마이크로소프트도 인공지능(AI)의 발전 속도가 인류의 안전 관리 역량을 앞지르고 있다며 강력한 법적·제도적 대응을 촉구하고 나섰다. 기업과 국가 간 치열한 AI 기술 경쟁 속에서 개별 기업의 자율적인 안전 조치만으로는 인간의 AI 통제권을 확보하기 어렵다는 판단에서다.브래드 스미스(Brad…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43117",
+          "title": "스미스 MS 사장 겸 부회장, AI 통제권 상실 경고…“2027년 상반기까지 강력한 AI 안전법 마련해야”"
+        }
+      ]
+    },
+    {
+      "id": "83b2902136f31b6ac352",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43116",
+      "title": "이미지 속 원하는 부분만 바꾸고 나머지는 그대로…구글, 차세대 이미지 AI ‘나노 바나나 3’ 공개",
+      "original_title": "이미지 속 원하는 부분만 바꾸고 나머지는 그대로…구글, 차세대 이미지 AI ‘나노 바나나 3’ 공개",
+      "published_at": "2026-12-09T02:08:44+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성형 인공지능(AI)이 이미지를 새롭게 만들어내는 수준을 넘어 사용자의 창작 의도를 세밀하게 반영하고, 전문 디자인 도구처럼 이미지의 개별 구성 요소를 제어하는 단계로 진화하고 있다.구글과 구글 딥마인드(Google DeepMind)는 이미지 생성 및 편집 과정에서 사용자의 제어 능력을 대폭 강화한 차세대 이미지 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43116",
+          "title": "이미지 속 원하는 부분만 바꾸고 나머지는 그대로…구글, 차세대 이미지 AI ‘나노 바나나 3’ 공개"
+        }
+      ]
+    },
+    {
+      "id": "6bfc4843484b7df67b81",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43115",
+      "title": "로봇 한 대에 다양한 역할 입혀…엑스와이지, 세미 휴머노이드 ‘듀스’ 모듈형 설계 공개",
+      "original_title": "로봇 한 대에 다양한 역할 입혀…엑스와이지, 세미 휴머노이드 ‘듀스’ 모듈형 설계 공개",
+      "published_at": "2026-12-09T01:45:12+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "풀스택 피지컬 AI(Physical AI) 기업 엑스와이지(XYZ)는 하나의 로봇 플랫폼에 사용 환경과 업무 목적에 따라 다양한 기능을 추가할 수 있는 세미 휴머노이드 로봇 ‘듀스(DEUX)’의 모듈형 하드웨어 설계 콘셉트를 9일 공개했다.공통 기능은 기본 하드웨어에 유지하면서 필요한 기능을 선택적으로 확장하는 방식…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43115",
+          "title": "로봇 한 대에 다양한 역할 입혀…엑스와이지, 세미 휴머노이드 ‘듀스’ 모듈형 설계 공개"
+        }
+      ]
+    },
+    {
+      "id": "70a62bba95da9228c15c",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43114",
+      "title": "에스트래픽, 뉴욕 지하철 무임승차 AI로 잡는다…부정승차 방지 게이트 10개 역사 수주",
+      "original_title": "에스트래픽, 뉴욕 지하철 무임승차 AI로 잡는다…부정승차 방지 게이트 10개 역사 수주",
+      "published_at": "2026-12-09T01:35:32+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "스마트 교통 솔루션 전문기업 에스트래픽(대표 문찬종)은 미국 현지 자회사 에스트래픽 아메리카가 뉴욕 광역교통공사(MTA)의 부정승차 방지용 인공지능(AI) 자동개집표기(페어게이트, Faregate) 2차 입찰에서 최종 사업자로 선정됐다고 9일 밝혔다.뉴욕 지하철은 연간 약 3억 달러에 달하는 무임승차 피해를 줄이기 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43114",
+          "title": "에스트래픽, 뉴욕 지하철 무임승차 AI로 잡는다…부정승차 방지 게이트 10개 역사 수주"
+        }
+      ]
+    },
+    {
+      "id": "697e110fb414164a85a6",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43113",
+      "title": "AA 건전지 하나로 AI 반도체 구동…아이에이치더블유, 뇌 닮은 초저전력 칩 ‘인퍼트론’ 개발",
+      "original_title": "AA 건전지 하나로 AI 반도체 구동…아이에이치더블유, 뇌 닮은 초저전력 칩 ‘인퍼트론’ 개발",
+      "published_at": "2026-12-09T01:30:54+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "일반 AA 건전지 하나로 구동할 수 있는 초저전력 인공지능(AI) 반도체가 개발됐다. 사람의 뇌 신경망 구조를 모방해 메모리 내부에서 직접 AI 연산을 수행하는 방식으로, 기존 AI 반도체의 전력 소모와 데이터 이동 문제를 개선했다.AI 반도체 설계 스타트업 아이에이치더블유(iHW, 대표 김태훈)는 뉴로모픽(Neur…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43113",
+          "title": "AA 건전지 하나로 AI 반도체 구동…아이에이치더블유, 뇌 닮은 초저전력 칩 ‘인퍼트론’ 개발"
+        }
+      ]
+    },
+    {
+      "id": "13e6e69363d2c8472076",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43112",
+      "title": "“박수 소리가 들리는 공연 영상 찾아줘”…디노티시아, 영상 속 소리까지 검색하는 AI 기술 개발",
+      "original_title": "“박수 소리가 들리는 공연 영상 찾아줘”…디노티시아, 영상 속 소리까지 검색하는 AI 기술 개발",
+      "published_at": "2026-12-09T01:19:23+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "영상 속 화면뿐 아니라 박수 소리, 배경음악, 물체의 충돌음 등 음향 정보를 검색 단서로 활용해 원하는 영상을 더욱 정확하게 찾을 수 있는 인공지능(AI) 기술이 개발됐다.디노티시아(Dnotitia, 대표 정무경)는 사용자가 기억하는 소리를 문장으로 설명해 영상을 검색하는 멀티모달 검색 기법 ‘오로라(AURORA)’…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43112",
+          "title": "“박수 소리가 들리는 공연 영상 찾아줘”…디노티시아, 영상 속 소리까지 검색하는 AI 기술 개발"
+        }
+      ]
+    },
+    {
+      "id": "dfe0a635879a8fd68ec4",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43111",
+      "title": "산타 할아버지도 AI 시대…아이 이름 부르고 편지에 답장까지, 반디캠 ‘말하는 산타’ 출시",
+      "original_title": "산타 할아버지도 AI 시대…아이 이름 부르고 편지에 답장까지, 반디캠 ‘말하는 산타’ 출시",
+      "published_at": "2026-12-09T01:13:01+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "올해 크리스마스에는 산타 할아버지가 아이의 이름을 부르며 칭찬하고, 손 편지에 답장하는 것은 물론 우리 집 거실에 선물을 놓고 가는 모습까지 인공지능(AI) 영상으로 만들 수 있게 됐다. 반디캠컴퍼니(대표 오철욱)는 크리스마스를 앞두고 AI 영상 제작 플랫폼 ‘반디캠 AI 스튜디오’에 맞춤형 영상 생성 기능인 ‘말하…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43111",
+          "title": "산타 할아버지도 AI 시대…아이 이름 부르고 편지에 답장까지, 반디캠 ‘말하는 산타’ 출시"
+        }
+      ]
+    },
+    {
+      "id": "381e8c96efeca920486a",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43110",
+      "title": "엔비디아, 통신망을 피지컬 AI 인프라로 전환…한국과 AI 네이티브 6G 생태계 구축 가속",
+      "original_title": "엔비디아, 통신망을 피지컬 AI 인프라로 전환…한국과 AI 네이티브 6G 생태계 구축 가속",
+      "published_at": "2026-12-09T01:08:36+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "엔비디아(NVIDIA)가 기존 이동통신망을 로봇과 자율주행차, 산업 설비의 인공지능(AI) 연산까지 지원하는 피지컬 AI(Physical AI) 인프라로 발전시키기 위해 국내 정부·통신사·대학과의 협력을 확대한다.엔비디아는 지난 8일 인천 송도컨벤시아에서 개막한 ‘6G 비전 페스트 2026(6G Vision Fest…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43110",
+          "title": "엔비디아, 통신망을 피지컬 AI 인프라로 전환…한국과 AI 네이티브 6G 생태계 구축 가속"
+        }
+      ]
+    },
+    {
+      "id": "c4ded7912816a1d5ab00",
+      "url": "https://byline.network/2026/12/83904820348023",
+      "title": "[바스리] AI와 대화하며 만드는 결혼반지…르호사의 주얼리 혁신",
+      "original_title": "[바스리] AI와 대화하며 만드는 결혼반지…르호사의 주얼리 혁신",
+      "published_at": "2026-12-09T00:46:45+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "주얼리 산업에도 인공지능(AI)이 쓰이고 있다. 고객이 원하는 반지 모양을 간단히 스케치하고 보석의 종류와 세팅 방식을 글로 설명하면 AI가 디자인 시안을 만든다. 시안에서 마음에 들지 않는 부분은 챗봇과 대화하며 고칠 수 있다. 컴퓨터설계(CAD) 프로그램을 다룰 줄 몰라도 원하는 주얼리를 디자인하고, 실제로 만드…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/83904820348023",
+          "title": "[바스리] AI와 대화하며 만드는 결혼반지…르호사의 주얼리 혁신"
+        }
+      ]
+    },
+    {
+      "id": "39b148bd8d8c41677030",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "Hugging Face, 코딩 에이전트 메모리 평가용 데이터셋 recall-eval 공개",
+      "original_title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+        }
+      ],
+      "summary": "Hugging Face가 코딩 에이전트의 메모리 도구가 실제 세션 기록에서 답을 얼마나 잘 찾는지 측정하는 데이터셋 huggingface/recall-eval을 공개했다. 영어·중국어·포르투갈어로 6개 세트, 676개 질문을 포함하며 Parquet 세션 트레이스, 메시지 단위 정답, 표준 라이브러리만 쓰는 scorer, 베이스라인 메모리 도구를 함께 제공한다. 자사 메모리 도구 funes 1.14.0의 결과도 공개했으나, 발표 측은 funes가 이 데이터셋에 튜닝됐다고 밝혔다.",
+      "why_it_matters": "코딩 에이전트 메모리 도구를 비교할 공개 벤치마크가 생겨, 도구 간 성능 차이를 같은 조건에서 확인할 수 있는 기준이 마련됐다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-09T16:01:01+00:00",
+        "input_hash": "b7540ebf4f59f8e6765e67f84237ca402fc86d3407790530616ff1f3aa762c67",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "a6d090f141b07b5c0f11",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "original_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "published_at": "2026-12-08T23:54:44+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
+        }
+      ]
+    },
+    {
+      "id": "c6287c7bb6546c5826a3",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "original_title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "published_at": "2026-12-08T23:06:51+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling fo…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control"
+        }
+      ]
+    },
+    {
+      "id": "932979cd72748b377604",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "original_title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "published_at": "2026-12-08T22:56:57+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing …",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness",
+          "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness"
+        }
+      ]
+    },
+    {
+      "id": "68e237af4f7af05aba02",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "title": "Earshot: 기기에서 처리되는 음성-텍스트 변환",
+      "original_title": "Earshot: speech to text that stays on your device",
+      "published_at": "2026-12-08T22:38:00+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. T…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/8/earshot",
+          "title": "Earshot: speech to text that stays on your device"
+        }
+      ],
+      "summary": "Robert Wittams가 Opus 5.5를 사용해 Cohere Transcript 2 Nano 모델을 ONNX로 포팅하고 4비트로 양자화하여 크기를 약 290MB로 줄였다. 이후 브라우저에서 동작하도록 구현했으며, Hugging Face Spaces 데모가 아이폰의 모바일 사파리에서 로드되어 실시간 전사가 성공적으로 실행되었다고 한다.",
+      "why_it_matters": "모델 경량화와 브라우저 실행이 결합되면 별도 서버 없이 기기 내에서 음성 전사가 가능해질 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-09T16:00:58+00:00",
+        "input_hash": "995a4f15cd85f11b28baaea6f5f941347f13d9fb56ffcf07864596682f081f30",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "aca43a42acb27f65f996",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "original_title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "published_at": "2026-12-08T22:26:09+00:00",
+      "collected_at": "2026-12-09T16:00:30+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) so…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
+          "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks"
+        }
+      ]
+    },
+    {
       "id": "056ad6f23af15b48a330",
       "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
       "title": "Anthropic bans cryptography research using Claude",
