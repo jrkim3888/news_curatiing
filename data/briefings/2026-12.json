@@ -3,6 +3,347 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-11",
+      "day": "2026-12-11",
+      "scheduled_at": "2026-12-10T21:30:00+00:00",
+      "generated_at": "2026-12-11T11:04:52+00:00",
+      "window_start": "2026-12-09T21:00:00+00:00",
+      "window_end": "2026-12-10T21:00:00+00:00",
+      "status": "published",
+      "headline": "AI 경쟁력, 모델 밖 인프라와 데이터로 번진다",
+      "takeaway": "오늘의 한 줄: AI 성능만으로는 부족하고, 배송·메모리·학습 데이터 같은 기반 요소가 실제 경쟁력을 좌우한다는 판단이 이어졌습니다.",
+      "overview": [
+        {
+          "text": "네이버가 2030년까지 물류센터 임대와 설비에 1조원을 투입하고 2027년 말 서울 인근 첫 물류센터를 가동해 당일배송 인프라를 구축하겠다고 밝혔습니다. AI가 상품 추천과 구매를 돕더라도 배송 경험이 받쳐주지 않으면 쇼핑 경쟁력이 되기 어렵다는 판단이며, 네이버는 흩어진 커머스·물류 데이터를 연결해 AI 활용 범위를 넓히려 합니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "UC버클리와 아레나 연구진은 같은 AI 모델로 코딩 작업을 해도 실행 도구 구성에 따라 비용이 최대 5.1배 차이 나지만 성공률 차이는 5%포인트 이내인 경우가 많았다고 밝혔습니다. 모델 호출마다 반복 전달되는 시스템 지침과 도구 설명, 누적 대화가 비용을 키우는 요인으로 지목됐고, 코덱스의 하위 에이전트 기능은 비용을 3배로 늘렸지만 유의미한 성공률 개선은 없었습니다.",
+          "issue_ids": [
+            "issue-2"
+          ]
+        },
+        {
+          "text": "구글은 새 Gemini 4 Live 모델을 적용한 Search Live에 화면 시각 응답을 더해 전 세계에 제공하고, 코드 없이 게임을 만드는 Playground도 30개국 이상·40개 이상 언어로 확대했습니다. 파네시아는 미국 원스톱시스템즈와 AI 데이터센터용 CXL 스위치 트레이를 공동 개발하고, 엔비디아는 Nemotron 모델의 학습 데이터를 공개해 개방성 평가에서 83점을 받았다고 밝혔습니다.",
+          "issue_ids": [
+            "issue-3",
+            "issue-4",
+            "issue-5"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "네이버, AI 쇼핑 경쟁력 위해 물류에 1조원 투자",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "네이버가 2030년까지 물류센터 임대와 설비 투자 등에 1조원을 투입하고, 2027년 말 서울 인근 첫 물류센터를 가동해 서울 전역 당일배송을 구축할 계획이라고 밝혔다.",
+              "article_ids": [
+                "66eccae99b064218e641"
+              ],
+              "links": [
+                {
+                  "text": "1조원",
+                  "article_id": "66eccae99b064218e641"
+                },
+                {
+                  "text": "당일배송",
+                  "article_id": "66eccae99b064218e641"
+                }
+              ]
+            },
+            {
+              "text": "네이버로직스 김범준 대표는 AI 시대일수록 오프라인 경험이 쇼핑 사업자의 경쟁력이라며, 커머스 데이터와 물류 데이터를 연결해 AI가 상품 추천부터 배송까지 활용하도록 하겠다고 말했다.",
+              "article_ids": [
+                "66eccae99b064218e641"
+              ],
+              "links": [
+                {
+                  "text": "AI 시대",
+                  "article_id": "66eccae99b064218e641"
+                },
+                {
+                  "text": "물류 데이터",
+                  "article_id": "66eccae99b064218e641"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 추천이 아무리 좋아도 배송 경험이 뒷받침되지 않으면 쇼핑 경쟁력으로 이어지기 어렵다는 판단이 대규모 물류 투자로 이어졌습니다.",
+          "article_ids": [
+            "66eccae99b064218e641"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "코딩 에이전트, 같은 모델·비슷한 성공률에도 실행 도구 따라 비용 5.1배 차이",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "UC버클리와 아레나 연구진은 클로드 코드, 코덱스 CLI, 파이를 8개 AI 모델·4개 코딩 벤치마크에서 비교한 논문 '하네스택스'에서 72개 비교 중 절반은 성공률이 비슷했고 차이는 모두 5%포인트 이내였지만 실행 비용은 최대 5.1배 차이 났다고 밝혔다.",
+              "article_ids": [
+                "1fd13500bf41edd62ece"
+              ],
+              "links": [
+                {
+                  "text": "하네스택스",
+                  "article_id": "1fd13500bf41edd62ece"
+                },
+                {
+                  "text": "5.1배",
+                  "article_id": "1fd13500bf41edd62ece"
+                }
+              ]
+            },
+            {
+              "text": "연구진은 비용을 키우는 주요 요인으로 모델 호출마다 반복 전달되는 시스템 지침과 도구 설명, 누적 대화 내용을 꼽았고, 코덱스의 하위 에이전트 기능은 비용을 3배로 늘렸지만 통계적으로 유의미한 성공률 개선은 없었다고 밝혔다.",
+              "article_ids": [
+                "1fd13500bf41edd62ece"
+              ],
+              "links": [
+                {
+                  "text": "시스템 지침",
+                  "article_id": "1fd13500bf41edd62ece"
+                },
+                {
+                  "text": "하위 에이전트",
+                  "article_id": "1fd13500bf41edd62ece"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "코딩 에이전트 도입 시 성공률만 비교하면 비용 차이를 놓칠 수 있어, 실행 도구 구성과 불필요한 기능의 비용 효율을 따로 검증해야 합니다.",
+          "article_ids": [
+            "1fd13500bf41edd62ece"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "구글, 검색 라이브에 시각 응답 추가하고 플레이그라운드 30개국 이상 확대",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "구글은 새 Gemini 4 Live 모델을 적용해 Search Live가 음성 대화와 함께 화면에 단계별 안내, 비교, 지역 상점 목록 같은 시각 응답을 실시간으로 제공하며 전 세계에서 사용 가능해졌다고 밝혔다.",
+              "article_ids": [
+                "d84a02b6fe9592f353c2"
+              ],
+              "links": [
+                {
+                  "text": "Gemini 4 Live",
+                  "article_id": "d84a02b6fe9592f353c2"
+                },
+                {
+                  "text": "시각 응답",
+                  "article_id": "d84a02b6fe9592f353c2"
+                }
+              ]
+            },
+            {
+              "text": "구글은 코드 없이 설명만으로 게임을 만드는 Playground를 미국에서 인도, 캐나다, 아르헨티나 등 30개국 이상으로 확대하고 40개 이상 언어를 지원한다고 밝혔다.",
+              "article_ids": [
+                "f2b8fd3b28cd3345ae8e"
+              ],
+              "links": [
+                {
+                  "text": "Playground",
+                  "article_id": "f2b8fd3b28cd3345ae8e"
+                },
+                {
+                  "text": "30개국",
+                  "article_id": "f2b8fd3b28cd3345ae8e"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "음성 대화에 시각 정보를 결합하고 게임 제작 도구의 언어·지역 장벽을 낮추는 시도는 AI 기능이 실사용 접점으로 확장되는 사례입니다.",
+          "article_ids": [
+            "d84a02b6fe9592f353c2",
+            "f2b8fd3b28cd3345ae8e"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "파네시아, 미국 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "파네시아는 나스닥 상장 고성능 컴퓨팅 기업 원스톱시스템즈와 자체 개발한 PCIe 6.4-CXL 3.2 퓨전 스위치를 탑재한 AI 데이터센터용 스위치 트레이를 공동 개발한다고 밝혔다.",
+              "article_ids": [
+                "480b7359a780f09b3950"
+              ],
+              "links": [
+                {
+                  "text": "원스톱시스템즈",
+                  "article_id": "480b7359a780f09b3950"
+                },
+                {
+                  "text": "퓨전 스위치",
+                  "article_id": "480b7359a780f09b3950"
+                }
+              ]
+            },
+            {
+              "text": "파네시아에 따르면 해당 스위치는 CXL 3.2의 포트 기반 라우팅을 지원하는 업계 유일의 스위치 칩으로, 캐스케이딩 기술로 수백~수천개 장치를 연결하고 두 자릿수 나노초 수준의 지연시간을 구현했다.",
+              "article_ids": [
+                "480b7359a780f09b3950"
+              ],
+              "links": [
+                {
+                  "text": "포트 기반 라우팅",
+                  "article_id": "480b7359a780f09b3950"
+                },
+                {
+                  "text": "캐스케이딩",
+                  "article_id": "480b7359a780f09b3950"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "대형 모델과 에이전트 확산으로 메모리 수요가 커지면서 서버 경계를 넘어 랙 단위로 자원을 연결하려는 인프라 경쟁이 반도체·시스템 협력으로 구체화되고 있습니다.",
+          "article_ids": [
+            "480b7359a780f09b3950"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "엔비디아, Nemotron 모델 학습 데이터 공개로 개방성 평가 상위",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "엔비디아는 Nemotron 3 Nano, 3 Super, 3 Ultra, 3.5 Super VL이 각각 Artificial Analysis 개방성 지수에서 100점 만점에 83점을 받았고, 모질라의 2026년 9월 오픈소스 AI 보고서에서 학습 데이터를 공개한 유일한 모델 패밀리로 확인됐다고 밝혔다.",
+              "article_ids": [
+                "413991a54afca56ae059"
+              ],
+              "links": [
+                {
+                  "text": "Artificial Analysis 개방성 지수",
+                  "article_id": "413991a54afca56ae059"
+                },
+                {
+                  "text": "모질라",
+                  "article_id": "413991a54afca56ae059"
+                }
+              ]
+            },
+            {
+              "text": "엔비디아는 합성 데이터 생성 투자로 고품질 학습 데이터를 대규모로 만들어 공개하고 있으며, 공개 데이터셋은 Nemotron 모델 학습에 쓰인 데이터의 일부이고 이미지 데이터는 주석과 원본 이미지 포인터를 공개한다고 설명했다.",
+              "article_ids": [
+                "413991a54afca56ae059"
+              ],
+              "links": [
+                {
+                  "text": "합성 데이터",
+                  "article_id": "413991a54afca56ae059"
+                },
+                {
+                  "text": "공개 데이터셋",
+                  "article_id": "413991a54afca56ae059"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "모델 성능뿐 아니라 학습 데이터 공개 여부가 개방성 평가의 기준이 되면서, 재현과 검증을 중시하는 연구·개발 환경에 영향을 줍니다.",
+          "article_ids": [
+            "413991a54afca56ae059"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "413991a54afca56ae059",
+          "title": "The Open Data Behind Nemotron Models",
+          "published_at": "2026-12-10T19:15:09+00:00",
+          "sources": [
+            {
+              "source_id": "huggingface",
+              "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+              "title": "The Open Data Behind Nemotron Models",
+              "name": "Hugging Face Blog",
+              "role": "official_community"
+            }
+          ]
+        },
+        {
+          "id": "f2b8fd3b28cd3345ae8e",
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "published_at": "2026-12-10T17:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "google_ai",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+              "title": "Playground is expanding to more countries and languages around the world.",
+              "name": "Google The Keyword / AI",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "d84a02b6fe9592f353c2",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "published_at": "2026-12-10T17:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "google_ai",
+              "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+              "title": "Search Live adds new visual responses for your voice conversations.",
+              "name": "Google The Keyword / AI",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "1fd13500bf41edd62ece",
+          "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
+          "published_at": "2026-12-10T08:45:59+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
+              "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "66eccae99b064218e641",
+          "title": "AI 시대, 네이버는 왜 물류에 1조원을 투자할까",
+          "published_at": "2026-12-10T08:26:53+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/10_naver",
+              "title": "AI 시대, 네이버는 왜 물류에 1조원을 투자할까",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "480b7359a780f09b3950",
+          "title": "\"GPU부터 CXL 메모리까지 하나로 연결\"…파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
+          "published_at": "2026-12-10T07:02:47+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43140",
+              "title": "\"GPU부터 CXL 메모리까지 하나로 연결\"…파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "010aaf4ed627160b79933e749be3c67d3406616c9793371fd750ad9a89b45adb"
+    },
+    {
       "id": "2026-12-10",
       "day": "2026-12-10",
       "scheduled_at": "2026-12-09T21:30:00+00:00",

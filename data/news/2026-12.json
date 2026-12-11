@@ -1009,14 +1009,14 @@
     {
       "id": "413991a54afca56ae059",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "title": "The Open Data Behind Nemotron Models",
+      "title": "엔비디아, Nemotron 학습 데이터 공개로 개방성 평가 83점",
       "original_title": "The Open Data Behind Nemotron Models",
       "published_at": "2026-12-10T19:15:09+00:00",
       "collected_at": "2026-12-11T07:29:16+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -1024,7 +1024,17 @@
           "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
           "title": "The Open Data Behind Nemotron Models"
         }
-      ]
+      ],
+      "summary": "엔비디아가 Nemotron 3 Nano, 3 Super, 3 Ultra, 3.5 Super VL이 Artificial Analysis 개방성 지수에서 각각 83점을 받았고, 모질라의 2026년 9월 보고서에서 학습 데이터를 공개한 유일한 모델 패밀리로 확인됐다고 밝혔다. 공개 데이터셋은 학습에 쓰인 데이터의 일부이며 이미지 데이터는 주석과 원본 포인터를 제공한다.",
+      "why_it_matters": "학습 데이터 공개 여부가 모델 개방성 평가의 핵심 기준으로 자리 잡고 있음을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-11T11:04:52+00:00",
+        "briefing_day": "2026-12-11",
+        "input_hash": "f2df4d3ce211fac9108a1439893b90e37f4b1b8ce2e07bcaac8d287e228e2265",
+        "evidence_verified": true
+      }
     },
     {
       "id": "e8b10d63d39d46ec2462",
@@ -1069,14 +1079,14 @@
     {
       "id": "f2b8fd3b28cd3345ae8e",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
-      "title": "Playground is expanding to more countries and languages around the world.",
+      "title": "구글 플레이그라운드, 30개국 이상으로 확대",
       "original_title": "Playground is expanding to more countries and languages around the world.",
       "published_at": "2026-12-10T17:00:00+00:00",
       "collected_at": "2026-12-11T07:29:16+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.…",
       "sources": [
         {
@@ -1084,19 +1094,29 @@
           "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
           "title": "Playground is expanding to more countries and languages around the world."
         }
-      ]
+      ],
+      "summary": "구글이 코드 없이 설명만으로 게임을 만드는 Playground를 미국에서 인도, 캐나다, 아르헨티나 등 30개국 이상으로 확대하고 40개 이상 언어를 지원한다고 밝혔다. 브라우저 기반이라 모바일과 데스크톱에서 모두 만들고 즐길 수 있다.",
+      "why_it_matters": "게임 제작 도구의 언어·지역 장벽이 낮아지면 AI 기반 창작 접근성이 넓어질 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-11T11:04:52+00:00",
+        "briefing_day": "2026-12-11",
+        "input_hash": "f43fa98a9ad7862c20860f448692ce44a742b7ac23d544843973fbd7e835aca8",
+        "evidence_verified": true
+      }
     },
     {
       "id": "d84a02b6fe9592f353c2",
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "title": "Search Live adds new visual responses for your voice conversations.",
+      "title": "구글 검색 라이브, Gemini 4 Live로 시각 응답 제공",
       "original_title": "Search Live adds new visual responses for your voice conversations.",
       "published_at": "2026-12-10T17:00:00+00:00",
       "collected_at": "2026-12-11T07:29:16+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details.…",
       "sources": [
         {
@@ -1104,7 +1124,17 @@
           "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
           "title": "Search Live adds new visual responses for your voice conversations."
         }
-      ]
+      ],
+      "summary": "구글이 새 Gemini 4 Live 모델을 적용해 Search Live에서 음성 대화와 함께 화면에 단계별 안내, 비교, 지역 상점 목록 같은 시각 응답을 실시간으로 보여준다고 밝혔다. 이 업데이트는 전 세계에서 사용할 수 있다.",
+      "why_it_matters": "음성 대화에 화면 정보를 결합하면 검색이 더 직관적인 도움 도구로 쓰일 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-11T11:04:52+00:00",
+        "briefing_day": "2026-12-11",
+        "input_hash": "80c077355d8ef40264af72191fe4a310f1bd465a769b81252e940f321910ab7a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "bc3116dc3ac1ff8a8ca8",
@@ -1554,14 +1584,14 @@
     {
       "id": "1fd13500bf41edd62ece",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
-      "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
+      "title": "코딩 에이전트, 실행 도구 따라 비용 5.1배 차이",
       "original_title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
       "published_at": "2026-12-10T08:45:59+00:00",
       "collected_at": "2026-12-10T09:14:03+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "같은 AI 모델로 코딩 작업을 수행해도 성공률은 비슷하면서 실행 도구(하네스)에 따라 비용이 최대 5.1배 차이 난다는 연구 결과가 나왔다. 복잡한 기능을 추가하는 데 앞서 작업 성공에 필요한 기능과 불필요한 비용을 구분해야 한다는 지적이다.미국 UC버클리와 아레나 연구진은 3일(현지시간) 아카이브에 공개한 논문 ‘…",
       "sources": [
         {
@@ -1569,7 +1599,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
           "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야"
         }
-      ]
+      ],
+      "summary": "UC버클리와 아레나 연구진이 클로드 코드, 코덱스 CLI, 파이를 8개 모델·4개 벤치마크에서 비교한 결과 성공률 차이는 5%포인트 이내인 경우가 많았지만 실행 비용은 최대 5.1배 차이 났다. 반복 전달되는 시스템 지침과 도구 설명, 누적 대화가 비용을 키우는 요인으로 지목됐다.",
+      "why_it_matters": "코딩 에이전트 도입 시 성공률뿐 아니라 실행 도구 구성에 따른 비용 효율을 함께 따져야 합니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-11T11:04:52+00:00",
+        "briefing_day": "2026-12-11",
+        "input_hash": "0ad4cbb880c2ae655b78da4a4ed4085cb0bd1770762692d60bb9e9eb54f5a4b6",
+        "evidence_verified": true
+      }
     },
     {
       "id": "10654578b37562d42b3a",
@@ -1679,14 +1719,14 @@
     {
       "id": "66eccae99b064218e641",
       "url": "https://byline.network/2026/12/10_naver",
-      "title": "AI 시대, 네이버는 왜 물류에 1조원을 투자할까",
+      "title": "네이버, AI 쇼핑 경쟁력 위해 물류에 1조원 투자",
       "original_title": "AI 시대, 네이버는 왜 물류에 1조원을 투자할까",
       "published_at": "2026-12-10T08:26:53+00:00",
       "collected_at": "2026-12-10T09:14:03+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "산업·비즈니스",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "흥미로운 점은 네이버가 지금 물류에 투자하는 주요 이유로 인공지능(AI)를 꼽았다는 사실입니다. AI 시대가 성큼 다가온 지금, 오프라인에서의 사용자 경험(UX)이 경쟁력이 될 것이라는 판단입니다. 그렇다면 네이버는 AI 시대에 왜 물류가 중요하다고 판단했을까요, 그리고 그동안의 물류 사업에서 무엇이 부족했고, 이를…",
       "sources": [
         {
@@ -1694,7 +1734,17 @@
           "url": "https://byline.network/2026/12/10_naver",
           "title": "AI 시대, 네이버는 왜 물류에 1조원을 투자할까"
         }
-      ]
+      ],
+      "summary": "네이버가 2027년 말 서울 인근 물류센터 가동을 시작으로 2030년까지 1조원을 투입해 전국 당일·새벽배송 인프라를 구축한다고 밝혔다. 김범준 네이버로직스 대표는 AI 시대일수록 오프라인 배송 경험이 쇼핑 경쟁력이라며 커머스와 물류 데이터를 연결하겠다고 설명했다.",
+      "why_it_matters": "AI 추천 기능이 늘어도 배송 품질이 뒷받침되지 않으면 쇼핑 경쟁력으로 이어지기 어렵다는 판단을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-11T11:04:52+00:00",
+        "briefing_day": "2026-12-11",
+        "input_hash": "3bad9be77767402a6ac0a793d1608598b35da15799748dacaa4425b2de58cbd7",
+        "evidence_verified": true
+      }
     },
     {
       "id": "9c2d3cea227d0499dfad",
@@ -2021,14 +2071,14 @@
     {
       "id": "480b7359a780f09b3950",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43140",
-      "title": "\"GPU부터 CXL 메모리까지 하나로 연결\"…파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
+      "title": "파네시아, 미국 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
       "original_title": "\"GPU부터 CXL 메모리까지 하나로 연결\"…파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
       "published_at": "2026-12-10T07:02:47+00:00",
       "collected_at": "2026-12-10T09:14:03+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "인공지능(AI) 모델의 대형화와 에이전틱 AI(Agentic AI)의 확산으로 데이터센터의 메모리 수요가 급증하면서 개별 서버의 물리적 한계를 넘어 랙 단위로 연산 및 메모리 자원을 연결하는 차세대 AI 인프라 기술이 주목받고 있다.AI 인프라 링크 솔루션 전문기업 파네시아(Panmnesia, 대표 정명수)가 미국 …",
       "sources": [
         {
@@ -2036,7 +2086,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43140",
           "title": "\"GPU부터 CXL 메모리까지 하나로 연결\"…파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발"
         }
-      ]
+      ],
+      "summary": "파네시아가 미국 원스톱시스템즈와 자체 개발한 PCIe 6.4-CXL 3.2 퓨전 스위치를 탑재한 AI 데이터센터용 스위치 트레이를 공동 개발한다고 밝혔다. 이 스위치는 CXL 3.2 포트 기반 라우팅과 캐스케이딩을 지원해 랙 단위 메모리 확장과 GPU 연결에 활용될 예정이다.",
+      "why_it_matters": "대형 모델과 에이전트 확산으로 커진 메모리 수요에 대응하는 인프라 협력이 구체화되고 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-11T11:04:52+00:00",
+        "briefing_day": "2026-12-11",
+        "input_hash": "c8fc1676ed44dc6677732680328263a3af349439bdf0f3a0234e22a7c1c07573",
+        "evidence_verified": true
+      }
     },
     {
       "id": "68be992d454a5035ab59",
