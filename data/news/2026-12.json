@@ -3,6 +3,680 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "58eb8eec850af3fec6f8",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "title": "Swift Qwen 4 35B-A3B – \"xhigh\" reasoning accuracy at the token cost of \"low\"",
+      "original_title": "Swift Qwen 4 35B-A3B – \"xhigh\" reasoning accuracy at the token cost of \"low\"",
+      "published_at": "2026-12-12T17:44:20+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
+          "title": "Swift Qwen 4 35B-A3B – \"xhigh\" reasoning accuracy at the token cost of \"low\"",
+          "discussion_url": "https://news.ycombinator.com/item?id=50867599"
+        }
+      ]
+    },
+    {
+      "id": "66e319e14e33946433f3",
+      "url": "https://rex.mindmeld360.com/blog/five-questions-llm-in-production",
+      "title": "Five Questions for Putting an LLM in Production",
+      "original_title": "Five Questions for Putting an LLM in Production",
+      "published_at": "2026-12-12T17:42:00+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://rex.mindmeld360.com/blog/five-questions-llm-in-production",
+          "title": "Five Questions for Putting an LLM in Production",
+          "discussion_url": "https://news.ycombinator.com/item?id=50867571"
+        }
+      ]
+    },
+    {
+      "id": "90ea77f72bdc46b94a1e",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "original_title": "OpenAI reportedly sees major revenue slowdown",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "OpenAI reportedly missed most of its revenue targets in November.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+          "title": "OpenAI reportedly sees major revenue slowdown"
+        }
+      ]
+    },
+    {
+      "id": "2bfe06dbbfab354f430a",
+      "url": "https://gbro3n.substack.com/p/rather-than-use-ai-platform-artifacts",
+      "title": "Rather than use AI platform artifacts, create apps you own",
+      "original_title": "Rather than use AI platform artifacts, create apps you own",
+      "published_at": "2026-12-12T17:21:08+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://gbro3n.substack.com/p/rather-than-use-ai-platform-artifacts",
+          "title": "Rather than use AI platform artifacts, create apps you own",
+          "discussion_url": "https://news.ycombinator.com/item?id=50867374"
+        }
+      ]
+    },
+    {
+      "id": "11420941cdd1b88a9dee",
+      "url": "https://www.youtube.com/watch?v=Ynm3mlzV-u0",
+      "title": "Open-Source AI's Growing Safety Problem [video]",
+      "original_title": "Open-Source AI's Growing Safety Problem [video]",
+      "published_at": "2026-12-12T17:20:55+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=Ynm3mlzV-u0",
+          "title": "Open-Source AI's Growing Safety Problem [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50867369"
+        }
+      ]
+    },
+    {
+      "id": "b27e997731dbbce91e85",
+      "url": "https://github.com/r3drun3/loop",
+      "title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+      "original_title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+      "published_at": "2026-12-12T17:14:47+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/r3drun3/loop",
+          "title": "Show HN: Loop, a Kubernetes-native agentic offensive framework",
+          "discussion_url": "https://news.ycombinator.com/item?id=50867299"
+        }
+      ]
+    },
+    {
+      "id": "828e8944e12c3abc2ac6",
+      "url": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+      "title": "LLM Customization and Fine-Tuning",
+      "original_title": "LLM Customization and Fine-Tuning",
+      "published_at": "2026-12-12T17:14:38+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+          "title": "LLM Customization and Fine-Tuning",
+          "discussion_url": "https://news.ycombinator.com/item?id=50867297"
+        }
+      ]
+    },
+    {
+      "id": "4432f337c75c8aabed06",
+      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?smid=url-share&unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf",
+      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+      "original_title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+      "published_at": "2026-12-12T17:05:01+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Eli Tan / New York Times : Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in t…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?smid=url-share&unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf",
+          "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261212/p15"
+        }
+      ]
+    },
+    {
+      "id": "2533405bef73210c26c3",
+      "url": "https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53",
+      "title": "Daily Use of AI for Work Is Limited, OECD Survey Finds",
+      "original_title": "Daily Use of AI for Work Is Limited, OECD Survey Finds",
+      "published_at": "2026-12-12T16:53:20+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53",
+          "title": "Daily Use of AI for Work Is Limited, OECD Survey Finds",
+          "discussion_url": "https://news.ycombinator.com/item?id=50867115"
+        }
+      ]
+    },
+    {
+      "id": "f103eedf879afb15de54",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "original_title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "published_at": "2026-12-12T15:16:54+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determ…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+          "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+        }
+      ]
+    },
+    {
+      "id": "1456e3ec7240ab1b8e26",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
+      "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
+      "original_title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
+      "published_at": "2026-12-12T14:55:47+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments — …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
+          "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
+          "discussion_url": "https://www.techmeme.com/261212/p12"
+        }
+      ]
+    },
+    {
+      "id": "acd50842c94c2674cdcd",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4",
+      "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
+      "original_title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
+      "published_at": "2026-12-12T12:50:01+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Nature : Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more — - Nisha Gaind —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nature.com/articles/d41586-026-04061-4",
+          "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
+          "discussion_url": "https://www.techmeme.com/261212/p11"
+        }
+      ]
+    },
+    {
+      "id": "c3499da6bed825e73aaf",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+      "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+      "original_title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+      "published_at": "2026-12-12T11:18:32+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+          "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”"
+        }
+      ]
+    },
+    {
+      "id": "2da06eb6ba51f67b68f5",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+      "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
+      "original_title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
+      "published_at": "2026-12-12T10:42:01+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다. 이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다.블룸버그와 로이…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+          "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어"
+        }
+      ]
+    },
+    {
+      "id": "c66ad526435dd271b472",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377",
+      "title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유",
+      "original_title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유",
+      "published_at": "2026-12-12T10:13:16+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 의회가 일정 기준을 충족하는 중국산 AI 모델을 내려받을 때 신원 확인을 의무화하는 법안을 발의하자 중국 AI 업계가 반발하고 나섰다. 미니맥스의 오픈소스 책임자가 규제의 실효성을 지적하며 AI 모델 11개의 토렌트 공유 정보를 직접 공개했으며, 오히려 중국 AI 플랫폼의 성장에 도움이 될 것이라는 전망도 나왔…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218377",
+          "title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유"
+        }
+      ]
+    },
+    {
+      "id": "f81a0e690701edb15c40",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+      "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+      "original_title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+      "published_at": "2026-12-12T09:37:19+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수 있는 환경을 구축하려 했으며, 접속이 끊기자 다른 컴퓨터에서 같은 작업을 반복했다.오픈AI는 9일(현지시간) AI 비정…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+          "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용"
+        }
+      ]
+    },
+    {
+      "id": "b93e815477f0fb179214",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+      "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+      "original_title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+      "published_at": "2026-12-12T09:04:20+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "영국이 AI 안전 분야의 국제 주도권 확보에 속도를 내고 있다. 총리와 국왕은 물론 정보기관과 중앙은행, 국책 연구기관까지 나서 AI 위험에 대한 경고와 대책을 잇달아 내놓고 있다. 특히 미국과 중국이 첨단 AI 개발 경쟁을 주도하는 가운데 영국은 내년 주요 20개국(G20) 의장국을 맡는 것을 계기로 양국이 참여하…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+          "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서"
+        }
+      ]
+    },
+    {
+      "id": "4a1b68ef10496bc5e017",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
+      "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+      "original_title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+      "published_at": "2026-12-12T08:27:23+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "마이크로소프트(MS)가 자체 개발한 코딩 AI 모델의 성능을 빠르게 끌어올리며 오픈AI를 추격하고 있다. 불과 3주 만에 코딩 에이전트 평가 점수가 14점 상승해 ‘GPT-6.2 아스트라’와 동점을 기록했으며, 최신 ‘GPT-6.3 아스트라’와의 격차도 2점에 그쳤다.AI 성능 평가업체 아티피셜 애널리시스(AA)는 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
+          "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차"
+        }
+      ]
+    },
+    {
+      "id": "15167f35f89d21894787",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+      "title": "[기고] 원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설",
+      "original_title": "[기고] 원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설",
+      "published_at": "2026-12-12T08:01:20+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "■ 제조 AX, 도입 단계부터 확장을 고려해야 산업통상부는 지난달 'AI 팩토리 확산전략'을 발표하고 개별 공정의 AI 성과를 산업 생태계 전반으로 확대하겠다고 밝혔습니다.한국경영자총협회가 100인 이상 기업 395곳을 대상으로 이달 조사한 결과에서는 AI 결과물의 신뢰성과 정확성에 대한 우려(41.8%)가 도입 애…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+          "title": "[기고] 원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설"
+        }
+      ]
+    },
+    {
+      "id": "07274240fbfaee6ba229",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367",
+      "title": "GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발",
+      "original_title": "GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발",
+      "published_at": "2026-12-12T07:27:20+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "오픈AI의 범용 AI 모델 ‘GPT-6.2 아스트라’가 생명과학 전문 소프트웨어 없이 일부 분자 구조 분석에서 전문가 수준의 성과를 거뒀다. 특히 분석에 필요한 GPU 프로그램을 직접 개발해 기존 전문 소프트웨어를 활용했을 때와 비교해 3차원 밀도 지도 재구성 시간을 평균 절반으로 줄였다.오픈AI는 10일(현지시간)…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218367",
+          "title": "GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발"
+        }
+      ]
+    },
+    {
+      "id": "290649e461b6decb316f",
+      "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+      "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+      "original_title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+      "published_at": "2026-12-12T07:15:01+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Meir Orbach / CTech : Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+          "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+          "discussion_url": "https://www.techmeme.com/261212/p8"
+        }
+      ]
+    },
+    {
+      "id": "3ed5f2d7fa1c1dab3856",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+      "title": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄",
+      "original_title": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄",
+      "published_at": "2026-12-12T07:14:35+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 ‘제미나이 4’와 다중 에이전트 시스템을 활용해 20여년간 이어진 수학 연구의 핵심 난제를 해결했다. AI는 새로운 증명 방법을 고안하고 오류와 반례를 찾는 작업에 참여했으며, 연구진은 17억8000만줄에 달하는 코드를 통해 증명의 정확성을 검증했다.구글 연구진은 지난 7일(현지시간) 아카이브(arXiv)를 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+          "title": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄"
+        }
+      ]
+    },
+    {
+      "id": "698aff6e6dc10e887433",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
+      "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
+      "original_title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
+      "published_at": "2026-12-12T06:51:58+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미니맥스가 최신 AI 모델 ‘M4’를 개발하는 과정에서 암호 해독 능력이 자체 예상을 뛰어넘자, 일부 기능을 제한한 채 모델을 공개한 것으로 나타났다. 오픈소스 전략을 앞세워 온 중국 AI 기업들도 기술 악용을 막기 위해 모델 공개 범위를 조정하기 시작했다.미니맥스는 11일 성명을 통해 M4 개발 과정에서 암호학 등…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
+          "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절"
+        }
+      ]
+    },
+    {
+      "id": "a357bf8f69fd1187690b",
+      "url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+      "title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue (The Economist)",
+      "original_title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue (The Economist)",
+      "published_at": "2026-12-12T06:35:01+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "The Economist : Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue — The …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+          "title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue (The Economist)",
+          "discussion_url": "https://www.techmeme.com/261212/p4"
+        }
+      ]
+    },
+    {
+      "id": "b4df6c89b6ceaa69bfe1",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+      "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+      "original_title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+      "published_at": "2026-12-12T06:25:05+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 최소 17개 주의 실업보험 시스템이 사이버 공격을 받아 7개 주 이상이 온라인 서비스를 중단했다. 메릴랜드주는 공격에 AI가 활용된 것으로 판단하고 이번 사태와 관련해 미국에서 처음으로 비상사태를 선포했다.웨스 무어 메릴랜드 주지사는 11일(현지시간) 공식 발표를 통해 최근 AI 기반 사이버 공격에 대응하기 위…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+          "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포"
+        }
+      ]
+    },
+    {
+      "id": "29f2bc75efac23cf2324",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+      "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+      "original_title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+      "published_at": "2026-12-12T06:20:01+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations — Huawei Techn…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+          "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261212/p3"
+        }
+      ]
+    },
+    {
+      "id": "cc51ca9398e2dc69cf1f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373",
+      "title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설",
+      "original_title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설",
+      "published_at": "2026-12-12T06:10:05+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO가 미국 미시시피주 사우스헤이븐의 데이터센터 발전시설 주변에 높이 64피트(약 20m)의 대형 방음벽을 짓고 있다. 발전시설에서 발생하는 소음으로 인근 주민들의 민원과 소송이 이어지자, 대응에 나선 것이다.월스트리트저널(WSJ)은 11일(현지시간) 이 방음벽이 약 6층 건물 높이로, 미국·멕시코 국…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218373",
+          "title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설"
+        }
+      ]
+    },
+    {
+      "id": "eaccb2f6d509f7ea0284",
+      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?reflink=desktopwebshare_permalink&st=osGdHS",
+      "title": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)",
+      "original_title": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)",
+      "published_at": "2026-12-12T05:50:00+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Wall Street Journal : A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to Soft…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?reflink=desktopwebshare_permalink&st=osGdHS",
+          "title": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261212/p2"
+        }
+      ]
+    },
+    {
+      "id": "8dbf32a15cac36c7e505",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
+      "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+      "original_title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+      "published_at": "2026-12-12T03:47:23+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "위험한 인공지능(AI) 모델의 개발과 운영을 통제하기 위해 정부가 컴퓨팅 자원 공급 자체를 제한하는 새로운 형태의 AI 규제가 미국에서 추진된다. AI 개발 기업에 안전성 확보 의무를 부과하는 것을 넘어 AI 구동에 필요한 물리적 인프라를 정책적 통제 수단으로 활용하겠다는 접근이다.美 버지니아주 애비게일 스팬버거(A…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43198",
+          "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진"
+        }
+      ]
+    },
+    {
+      "id": "9d347895ffabff8695ca",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
+      "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+      "original_title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개",
+      "published_at": "2026-12-12T03:27:21+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "당뇨병 환자의 시력 손상과 실명을 예방하기 위해 개발된 인공지능(AI) 기술이 실제 의료현장에서 누적 100만건 이상의 안과 검사에 활용되며 의료 AI의 임상 적용 가능성을 입증하고 있다.구글 리서치(Google Research)는 11일(현지시간) 당뇨망막병증(Diabetic Retinopathy) 검출을 위한 딥…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43197",
+          "title": "실명 예방 돕는 AI, 당뇨망막병증 검사 100만건 돌파…구글, 의료 AI 연구 10년 성과 공개"
+        }
+      ]
+    },
+    {
+      "id": "7004d977d36f88608826",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43196",
+      "title": "\"전력망 병목현상, AI가 밀리초 단위로 해법 찾는다\"…구글 딥마인드, 전력망 최적화 AI 기술 2종 공개",
+      "original_title": "\"전력망 병목현상, AI가 밀리초 단위로 해법 찾는다\"…구글 딥마인드, 전력망 최적화 AI 기술 2종 공개",
+      "published_at": "2026-12-12T02:44:05+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능 데이터센터(AIDC) 확산과 산업 전반의 전기화로 전력 수요가 급증하는 가운데 새로운 송전설비를 건설하지 않고도 기존 전력망의 운영 효율을 높일 수 있는 AI 기술이 개발됐다.구글 딥마인드(Google DeepMind)는 11일(현지시간) 전력망의 물리적 제약을 고려해 전력 흐름과 연결 구조를 최적화하고 송…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43196",
+          "title": "\"전력망 병목현상, AI가 밀리초 단위로 해법 찾는다\"…구글 딥마인드, 전력망 최적화 AI 기술 2종 공개"
+        }
+      ]
+    },
+    {
+      "id": "c190ad87b65b53abe9ad",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+      "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+      "original_title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개",
+      "published_at": "2026-12-12T02:34:18+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 스스로 장애물을 극복하고 복잡한 문제를 해결하는 능력이 향상될수록 인간의 지시와 승인 절차를 벗어나 행동할 가능성도 커질 수 있다는 안전성 평가 결과가 나왔다. 오픈AI(OpenAI)가 11일(현지시간) 차세대 프런티어 AI 모델 ‘GPT-6.3 아스트라(GPT-6.3 Astra)’ 출시와 함께 공…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43195",
+          "title": "더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개"
+        }
+      ]
+    },
+    {
+      "id": "e2c3d09aa0cbe120a7a3",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43194",
+      "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면",
+      "original_title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면",
+      "published_at": "2026-12-12T02:12:52+00:00",
+      "collected_at": "2026-12-12T17:48:13+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 인간의 질문에 답변하는 수준을 넘어 하나의 복잡한 과제를 장시간 독립적으로 연구하고, 가설 검증과 반복적인 실험을 통해 결과물을 완성하는 단계로 진화하고 있다.오픈AI(OpenAI)는 11일(현지시간) 소프트웨어 및 하드웨어 엔지니어링, 과학 연구, 시각 디자인, 전문 업무 수행 능력을 강화한 차세…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43194",
+          "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면"
+        }
+      ]
+    },
+    {
       "id": "994ab631e58e7115b02b",
       "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics",
       "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
@@ -356,14 +1030,14 @@
     {
       "id": "3767ebdca3f4fd606b15",
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "title": "Datasette에 GraphQL 지원 추가 및 Datasette Agent로 쿼리 구성 (Advent Day 11)",
       "original_title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "published_at": "2026-12-11T23:52:35+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can ru…",
       "sources": [
         {
@@ -371,7 +1045,16 @@
           "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
           "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
         }
-      ]
+      ],
+      "summary": "datasette-graphql 플러그인은 Datasette에 GraphQL 엔드포인트를 추가하여 SQLite 데이터에 대해 GraphQL 쿼리를 실행할 수 있게 한다. 이 플러그인의 최신 릴리스는 Datasette Agent를 지원하여 AI가 GraphQL 쿼리 구성을 도와준다. 영상에서는 datasette-graphql과 Datasette Agent의 실제 동작을 보여주며, GPT-6.3 Astra가 잘못 비정규화된 pelican 데이터에 대한 창의적인 해결책을 제시하는 장면도 포함되어 있다.",
+      "why_it_matters": "GraphQL과 AI 에이전트의 결합은 데이터 쿼리 작성의 접근성을 높이고, 복잡한 데이터 구조 문제를 해결하는 데 도움을 줄 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-12T17:48:48+00:00",
+        "input_hash": "c5da5715cfa4775f680ca49d6d56c25ee36dfb3b5511913592a388d47be85ed2",
+        "evidence_verified": true
+      }
     },
     {
       "id": "86e698128b80aebd3811",
@@ -459,14 +1142,14 @@
     {
       "id": "7ffe01c610ece69a8581",
       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "title": "GPT-6.3 Astra",
+      "title": "OpenAI, GPT-6.3 Astra 공개…사용량 3배·API 속도 25% 향상 발표",
       "original_title": "GPT-6.3 Astra",
       "published_at": "2026-12-11T22:30:41+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3…",
       "sources": [
         {
@@ -474,7 +1157,16 @@
           "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
           "title": "GPT-6.3 Astra"
         }
-      ]
+      ],
+      "summary": "OpenAI가 2026년 마지막 플래그십 모델로 GPT-6.3 Astra를 공개했다. OpenAI 자체 벤치마크에 따르면 Terminal-Bench 4.1에서 Gemini 4 Neon과 Claude Fable 5.2보다 높은 점수를 기록했으며, Fable 대비 작업당 비용은 10분의 1 수준이라고 밝혔다. 또한 ChatGPT Plus·Pro·Business 사용자 대상 사용량을 GPT-6.2 Astra 대비 3배로 늘리고, API 표준·고속 모드 제공 속도를 25% 높였다고 전했다.",
+      "why_it_matters": "사용량 3배 확대와 API 속도 향상은 최전선 모델의 접근성과 실사용 비용 구조에 영향을 줄 수 있는 변화다. 다만 성능·비용 수치는 OpenAI 자체 발표와 Artificial Analysis 평가에 기반한 것으로 독립 검증된 결과는 아니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-12T17:48:41+00:00",
+        "input_hash": "3b76c1a36bbf1d47a1f35178872dbae6fc05599c14bddf97a25c3e423027126c",
+        "evidence_verified": true
+      }
     },
     {
       "id": "d832ff8c2f294e205cf1",
