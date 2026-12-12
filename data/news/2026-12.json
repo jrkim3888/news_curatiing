@@ -624,14 +624,14 @@
     {
       "id": "a511afabf99399fb5863",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
-      "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+      "title": "오픈AI, GPT-6.3 아스트라 출시…비용 효율 강조",
       "original_title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
       "published_at": "2026-12-11T20:29:41+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화하고 최대 24시간 자율적으로 작업할 수 있는 최신 플래그십 모델 'GPT-6.3 아스트라(Astra)'를 출시했다. 전작의 부진을 만회하기 위해 성능과 비용 효율성을 높이는 동시에 구독자의 사용 한도를 3배로 늘려 최고 성능 모델의 일상적인 활용을 유도한다는 전략이…",
       "sources": [
         {
@@ -639,19 +639,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
           "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\""
         }
-      ]
+      ],
+      "summary": "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화한 GPT-6.3 아스트라를 출시했다. 전작의 부진을 만회하기 위해 성능과 비용 효율성을 높이고 구독자 사용 한도를 3배로 늘렸다. 벤치마크에서는 경쟁 모델에 근접하거나 앞서면서도 과제당 비용을 크게 낮췄다.",
+      "why_it_matters": "최고 성능 모델의 비용이 낮아지면 더 많은 기업과 개발자가 일상 업무에 도입할 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-12T11:24:14+00:00",
+        "briefing_day": "2026-12-12",
+        "input_hash": "5c232e80273c7f7dce0540e95a24f04326ab28da8d36d65166ca18eb2971940b",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c32193d566f74b7f37c0",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218362",
-      "title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
+      "title": "6개국 출입국 시스템 취약점으로 여권·비자 정보 노출",
       "original_title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
       "published_at": "2026-12-11T19:34:03+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "샘 알트먼 오픈AI CEO와 빌 게이츠 마이크로소프트 공동 창업자, 영국 해리 왕자 부부 등의 여권·비자 정보가 6개국 출입국 시스템의 보안 허점으로 노출됐다는 조사 결과가 공개됐다. 에티오피아 전자비자 신청 자료에는 한국 국적 신청서 9843건도 포함됐으며, 영국 정부는 자국민 정보 노출 여부를 긴급 조사하고 있다…",
       "sources": [
         {
@@ -659,19 +669,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218362",
           "title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함"
         }
-      ]
+      ],
+      "summary": "독립 보안 연구자 이턴 즈비어가 나이지리아와 에티오피아 등 6개국 출입국 시스템에서 취약점을 발견해 수백만건의 여권과 비자 신청서에 접근했다고 밝혔다. 에티오피아 전자비자 자료에는 한국 국적 신청서 9843건이 포함됐고, 영국 정부는 자국민 정보 노출 여부를 긴급 조사하고 있다.",
+      "why_it_matters": "국가 출입국 시스템의 기본적인 보안 결함이 개인정보 노출로 이어질 수 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-12T11:24:14+00:00",
+        "briefing_day": "2026-12-12",
+        "input_hash": "0bc0102d4f08a35623c71e9513d262ebe2f50fd062e031c9471bc83794d66aa5",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c530ccf1893932c2fbed",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
+      "title": "오픈AI 공식 발표: GPT-6.3 아스트라 소개",
       "original_title": "Introducing GPT‑6.3 Astra",
       "published_at": "2026-12-11T19:00:00+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.…",
       "sources": [
         {
@@ -685,7 +705,17 @@
           "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
           "discussion_url": "https://www.techmeme.com/261211/p29"
         }
-      ]
+      ],
+      "summary": "오픈AI가 공식 블로그를 통해 GPT-6.3 아스트라를 소개하며 코딩과 시각 디자인, 전문 업무에서 새로운 영역을 열었다고 밝혔다. 터미널벤치 4.1에서 경쟁 모델보다 높은 점수를 기록했고 과제당 비용은 클로드 페이블 5.2의 10분의 1 수준이라고 설명했다.",
+      "why_it_matters": "오픈AI의 공식 발표는 모델의 성능과 비용 효율을 전면에 내세워 시장 점유율 회복을 노린다는 신호다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-12T11:24:14+00:00",
+        "briefing_day": "2026-12-12",
+        "input_hash": "286818a117db174359e5c8492ff4e246b479a5ce676f633db77022bf10ccfd18",
+        "evidence_verified": true
+      }
     },
     {
       "id": "e07f65f3a4356402e21d",
@@ -750,14 +780,14 @@
     {
       "id": "7ca95df875c0ffa18ab1",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "Easing power grid congestion",
+      "title": "구글 딥마인드, 전력망 혼잡 완화 AI 모델 공개",
       "original_title": "Easing power grid congestion",
       "published_at": "2026-12-11T14:59:34+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.…",
       "sources": [
         {
@@ -765,7 +795,17 @@
           "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
           "title": "Easing power grid congestion"
         }
-      ]
+      ],
+      "summary": "구글 딥마인드가 전력망 혼잡을 밀리초 단위로 완화하는 머신러닝 모델 CANOS-PST와 CANOS-Switch를 소개했다. 이 모델들은 값비싼 발전량 조정 없이 송전 경로를 찾아 혼잡을 줄이는 것을 목표로 한다. 딥마인드는 2025년 미국 전력망 혼잡 비용이 170억달러를 넘었다고 밝혔다.",
+      "why_it_matters": "전력 수요가 늘어나는 상황에서 송전 혼잡을 줄이는 AI 모델은 에너지 비용과 안정성에 영향을 줄 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-12T11:24:14+00:00",
+        "briefing_day": "2026-12-12",
+        "input_hash": "870f2dedf6d53305635dc2e1176e406163fb23c8519aedfcf4c4fd2e24318316",
+        "evidence_verified": true
+      }
     },
     {
       "id": "6bbf04a7fbb680b6b4db",
@@ -810,14 +850,14 @@
     {
       "id": "389d5c27a963b70fa6ce",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43193",
-      "title": "가트너, 내년 글로벌 스마트 로봇 매출 71조원 전망…2029년 다기능 로봇이 시장 주도",
+      "title": "가트너, 2027년 기업용 스마트 로봇 매출 540억달러 전망",
       "original_title": "가트너, 내년 글로벌 스마트 로봇 매출 71조원 전망…2029년 다기능 로봇이 시장 주도",
       "published_at": "2026-12-11T09:20:24+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "산업·비즈니스",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "글로벌 기업용 스마트 로봇 시장이 인력 부족과 인공지능(AI) 기술 발전에 힘입어 빠르게 성장하는 가운데 휴머노이드, 사족보행, 협동 로봇 등 다기능 로봇 중심으로 재편될 전망이다.글로벌 시장조사기관 가트너(Gartner)는 11일, 2027년 전 세계 기업용 스마트 로봇 소프트웨어·하드웨어·서비스 매출이 올해 42…",
       "sources": [
         {
@@ -825,19 +865,29 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43193",
           "title": "가트너, 내년 글로벌 스마트 로봇 매출 71조원 전망…2029년 다기능 로봇이 시장 주도"
         }
-      ]
+      ],
+      "summary": "가트너는 2027년 전 세계 기업용 스마트 로봇 매출이 올해 420억달러에서 28.6% 증가한 540억달러에 달할 것으로 전망했다. 다기능 로봇은 2029년 매출 390억달러, 시장점유율 45%를 기록하며 단일 기능 로봇을 제치고 시장에서 가장 큰 비중을 차지할 것으로 예상했다.",
+      "why_it_matters": "인력 부족과 AI 기술 발전이 로봇 시장의 성장과 다기능 로봇 중심 재편을 이끌 수 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-12T11:24:14+00:00",
+        "briefing_day": "2026-12-12",
+        "input_hash": "5be12914f9280a0eedb218c28ba99333023f043c71822f1adb3d8840a2942fbe",
+        "evidence_verified": true
+      }
     },
     {
       "id": "2d5241012d29b3a00081",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43192",
-      "title": "카카오헬스케어, ‘파스타’ 스마트 안경에 연동…실시간 AI 건강 코칭",
+      "title": "카카오헬스케어, 스마트 안경에 '파스타' 연동",
       "original_title": "카카오헬스케어, ‘파스타’ 스마트 안경에 연동…실시간 AI 건강 코칭",
       "published_at": "2026-12-11T09:12:47+00:00",
       "collected_at": "2026-12-12T02:13:11+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "카카오헬스케어(대표 황희)는 모바일 건강관리 솔루션 ‘파스타(PASTA)’를 구글의 인텔리전트 아이웨어(Intelligent Eyewear)에 연동해 실시간 개인 맞춤형 인공지능(AI) 건강 코칭 서비스를 제공한다고 11일 밝혔다.사용자는 스마트폰을 직접 조작하지 않고 음성 대화와 아이웨어의 카메라를 활용해 식사 기…",
       "sources": [
         {
@@ -845,7 +895,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43192",
           "title": "카카오헬스케어, ‘파스타’ 스마트 안경에 연동…실시간 AI 건강 코칭"
         }
-      ]
+      ],
+      "summary": "카카오헬스케어가 모바일 건강관리 솔루션 '파스타'를 구글의 인텔리전트 아이웨어에 연동해 실시간 개인 맞춤형 AI 건강 코칭 서비스를 제공한다고 밝혔다. 사용자는 음성 대화와 아이웨어 카메라로 식사 기록과 영양성분 분석, 섭취 순서 안내를 받을 수 있다.",
+      "why_it_matters": "웨어러블 기기와 건강관리 AI의 결합이 일상 건강 관리 방식을 바꿀 수 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-12T11:24:14+00:00",
+        "briefing_day": "2026-12-12",
+        "input_hash": "14b5f93ce0e7cfe9b32aa378ac126ed14532fac77caf4802dd88ae4eb1daf7a2",
+        "evidence_verified": true
+      }
     },
     {
       "id": "08270526cf15d70c4096",
@@ -1051,14 +1111,14 @@
     {
       "id": "faa2d9052ec33f00c6b0",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
-      "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+      "title": "앤트로픽, AI 연구 자동화 위험 평가를 '불확실'로 변경",
       "original_title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
       "published_at": "2026-12-11T07:24:07+00:00",
       "collected_at": "2026-12-11T07:29:16+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "AI 안전을 강조해 온 앤트로픽이 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 ‘낮음(Low)’에서 ‘불확실(Uncertain)’로 변경했다. 위험 가능성을 경고하는 데서 나아가, 내부 모델의 능력 향상으로 기존의 ‘낮음’ 평가를 유지하기 어려워졌다고 공식적으로 인정했다.앤트로픽은 10일(현지시간) 공…",
       "sources": [
         {
@@ -1066,7 +1126,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
           "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경"
         }
-      ]
+      ],
+      "summary": "앤트로픽이 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 '낮음'에서 '불확실'로 변경했다. 미공개 내부 모델 '모델 7'이 연구개발 자동화 기준을 충족했다고 판단했으며, 대응책으로 차세대 주력 모델 사전학습을 최소 6주 늦췄다.",
+      "why_it_matters": "AI 안전을 강조해 온 기업이 자체 위험 평가를 상향 조정한 만큼 개발 속도와 안전 확보의 균형 문제가 부각된다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-12T11:24:14+00:00",
+        "briefing_day": "2026-12-12",
+        "input_hash": "a05b2420ed8d3842784a2e2fb2d0263f329bff87ef129684ad94cec83d851b75",
+        "evidence_verified": true
+      }
     },
     {
       "id": "6231bc25c215852b44eb",

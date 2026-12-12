@@ -3,6 +3,323 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-12",
+      "day": "2026-12-12",
+      "scheduled_at": "2026-12-11T21:30:00+00:00",
+      "generated_at": "2026-12-12T11:24:14+00:00",
+      "window_start": "2026-12-10T21:00:00+00:00",
+      "window_end": "2026-12-11T21:00:00+00:00",
+      "status": "published",
+      "headline": "모델 경쟁과 안전 경고, 그리고 공공 시스템의 보안 균열",
+      "takeaway": "오늘의 한 줄: AI 성능과 비용 경쟁이 빨라지는 만큼, 위험 평가와 공공 시스템 보안도 함께 점검해야 합니다.",
+      "overview": [
+        {
+          "text": "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화한 플래그십 모델 GPT-6.3 아스트라를 공개하며 전작 부진을 만회하려 나섰습니다. 오픈AI에 따르면 이 모델은 터미널벤치 4.1에서 67.3%를 기록했고 과제당 비용은 4.40달러로 경쟁 모델보다 크게 낮았습니다. 성능 경쟁이 비용 효율과 일상 활용성으로 옮겨가면서 기업과 개발자의 모델 선택 기준도 달라질 수 있습니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "앤트로픽은 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 '낮음'에서 '불확실'로 변경하며 위험이 낮다고 자신할 수 없다고 밝혔습니다. 미공개 내부 모델 '모델 7'이 연구개발 자동화 기준을 충족했다는 판단이 근거가 됐고, 회사는 차세대 주력 모델 사전학습을 최소 6주 늦췄습니다. AI 안전을 강조해 온 기업이 자체 위험 평가를 상향 조정한 만큼 개발 속도와 안전 확보 사이의 균형 문제가 부각됩니다.",
+          "issue_ids": [
+            "issue-2"
+          ]
+        },
+        {
+          "text": "독립 보안 연구자가 나이지리아와 에티오피아 등 6개국 출입국 시스템의 취약점으로 수백만건의 여권과 비자 신청서에 접근할 수 있었다고 밝혔습니다. 에티오피아 전자비자 자료에는 한국 국적 신청서 9843건이 포함됐고 영국 정부는 자국민 정보 노출 가능성을 긴급 조사하고 있습니다. 국가 출입국 시스템의 기본적인 보안 결함이 개인정보 노출로 이어질 수 있음을 보여줍니다.",
+          "issue_ids": [
+            "issue-3"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "오픈AI, GPT-6.3 아스트라 공개…코딩·전문 업무 겨냥",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화하고 최대 24시간 자율 작업이 가능한 플래그십 모델 GPT-6.3 아스트라를 출시했다.",
+              "article_ids": [
+                "a511afabf99399fb5863",
+                "c530ccf1893932c2fbed"
+              ],
+              "links": [
+                {
+                  "text": "GPT-6.3 아스트라",
+                  "article_id": "a511afabf99399fb5863"
+                }
+              ]
+            },
+            {
+              "text": "오픈AI에 따르면 GPT-6.3 아스트라는 터미널벤치 4.1에서 67.3%를 기록해 경쟁 모델을 앞섰고, 과제당 비용은 4.40달러로 클로드 페이블 5.2의 10분의 1 수준이었다.",
+              "article_ids": [
+                "a511afabf99399fb5863",
+                "c530ccf1893932c2fbed"
+              ],
+              "links": [
+                {
+                  "text": "터미널벤치 4.1",
+                  "article_id": "a511afabf99399fb5863"
+                },
+                {
+                  "text": "클로드 페이블 5.2",
+                  "article_id": "a511afabf99399fb5863"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "성능 경쟁이 비용 효율과 일상 활용성으로 옮겨가면서, 기업과 개발자의 모델 선택 기준도 달라질 수 있다.",
+          "article_ids": [
+            "a511afabf99399fb5863",
+            "c530ccf1893932c2fbed"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "앤트로픽, AI 연구 자동화 위험 평가를 '낮음'에서 '불확실'로 변경",
+          "category": "정책·사회",
+          "facts": [
+            {
+              "text": "앤트로픽이 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 '낮음'에서 '불확실'로 변경하며, 더 이상 위험이 낮다고 자신할 수 없다고 밝혔다.",
+              "article_ids": [
+                "faa2d9052ec33f00c6b0"
+              ],
+              "links": [
+                {
+                  "text": "불확실",
+                  "article_id": "faa2d9052ec33f00c6b0"
+                }
+              ]
+            },
+            {
+              "text": "앤트로픽은 미공개 내부 모델 '모델 7'이 핵심 분야 연구개발 자동화 기준을 충족했다고 판단했으며, 대응책으로 차세대 주력 모델 사전학습을 최소 6주 늦췄다.",
+              "article_ids": [
+                "faa2d9052ec33f00c6b0"
+              ],
+              "links": [
+                {
+                  "text": "모델 7",
+                  "article_id": "faa2d9052ec33f00c6b0"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 안전을 강조해 온 기업이 자체 위험 평가를 상향 조정한 만큼, 개발 속도와 안전 확보 사이의 균형 문제가 부각된다.",
+          "article_ids": [
+            "faa2d9052ec33f00c6b0"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "출입국 시스템 보안 허점으로 알트먼·게이츠 등 여권 정보 노출",
+          "category": "정책·사회",
+          "facts": [
+            {
+              "text": "독립 보안 연구자 이턴 즈비어가 나이지리아·에티오피아 등 6개국 출입국 시스템의 취약점으로 수백만건의 여권과 비자 신청서에 접근할 수 있었다고 밝혔다.",
+              "article_ids": [
+                "c32193d566f74b7f37c0"
+              ],
+              "links": [
+                {
+                  "text": "이턴 즈비어",
+                  "article_id": "c32193d566f74b7f37c0"
+                }
+              ]
+            },
+            {
+              "text": "에티오피아 전자비자 신청 자료에는 한국 국적 신청서 9843건이 포함됐고, 영국 정부는 자국민 정보 노출 가능성을 긴급 조사하고 있다.",
+              "article_ids": [
+                "c32193d566f74b7f37c0"
+              ],
+              "links": [
+                {
+                  "text": "한국 국적 신청서 9843건",
+                  "article_id": "c32193d566f74b7f37c0"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "국가 출입국 시스템의 기본적인 보안 결함이 개인정보 노출로 이어질 수 있음을 보여주며, 공공 시스템 점검 필요성을 환기한다.",
+          "article_ids": [
+            "c32193d566f74b7f37c0"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "구글 딥마인드, 전력망 혼잡 완화 AI 모델 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "구글 딥마인드가 전력망 혼잡을 밀리초 단위로 완화하는 머신러닝 모델 CANOS-PST와 CANOS-Switch를 소개했다.",
+              "article_ids": [
+                "7ca95df875c0ffa18ab1"
+              ],
+              "links": [
+                {
+                  "text": "CANOS-PST",
+                  "article_id": "7ca95df875c0ffa18ab1"
+                },
+                {
+                  "text": "CANOS-Switch",
+                  "article_id": "7ca95df875c0ffa18ab1"
+                }
+              ]
+            },
+            {
+              "text": "딥마인드는 2025년 미국 전력망 혼잡 비용이 170억달러를 넘었고 2024년 유럽 혼잡 관리 비용은 약 89억유로에 달했다고 밝혔다.",
+              "article_ids": [
+                "7ca95df875c0ffa18ab1"
+              ],
+              "links": [
+                {
+                  "text": "170억달러",
+                  "article_id": "7ca95df875c0ffa18ab1"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "전력 수요가 늘어나는 상황에서 송전 혼잡을 줄이는 AI 모델은 에너지 비용과 안정성에 영향을 줄 수 있다.",
+          "article_ids": [
+            "7ca95df875c0ffa18ab1"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "가트너, 2027년 기업용 스마트 로봇 매출 540억달러 전망",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "가트너는 2027년 전 세계 기업용 스마트 로봇 매출이 올해 420억달러에서 28.6% 증가한 540억달러에 달할 것으로 전망했다.",
+              "article_ids": [
+                "389d5c27a963b70fa6ce"
+              ],
+              "links": [
+                {
+                  "text": "540억달러",
+                  "article_id": "389d5c27a963b70fa6ce"
+                }
+              ]
+            },
+            {
+              "text": "가트너는 다기능 로봇이 2029년 매출 390억달러, 시장점유율 45%를 기록하며 단일 기능 로봇을 제치고 시장에서 가장 큰 비중을 차지할 것으로 예상했다.",
+              "article_ids": [
+                "389d5c27a963b70fa6ce"
+              ],
+              "links": [
+                {
+                  "text": "다기능 로봇",
+                  "article_id": "389d5c27a963b70fa6ce"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "인력 부족과 AI 기술 발전이 로봇 시장의 성장과 다기능 로봇 중심 재편을 이끌 수 있음을 보여준다.",
+          "article_ids": [
+            "389d5c27a963b70fa6ce"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "a511afabf99399fb5863",
+          "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+          "published_at": "2026-12-11T20:29:41+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+              "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "c32193d566f74b7f37c0",
+          "title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
+          "published_at": "2026-12-11T19:34:03+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218362",
+              "title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "c530ccf1893932c2fbed",
+          "title": "Introducing GPT‑6.3 Astra",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "openai",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "title": "Introducing GPT‑6.3 Astra",
+              "name": "OpenAI News",
+              "role": "official"
+            },
+            {
+              "source_id": "techmeme",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
+              "discussion_url": "https://www.techmeme.com/261211/p29",
+              "name": "Techmeme",
+              "role": "signal"
+            }
+          ]
+        },
+        {
+          "id": "7ca95df875c0ffa18ab1",
+          "title": "Easing power grid congestion",
+          "published_at": "2026-12-11T14:59:34+00:00",
+          "sources": [
+            {
+              "source_id": "deepmind",
+              "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+              "title": "Easing power grid congestion",
+              "name": "Google DeepMind Blog",
+              "role": "official_research"
+            }
+          ]
+        },
+        {
+          "id": "389d5c27a963b70fa6ce",
+          "title": "가트너, 내년 글로벌 스마트 로봇 매출 71조원 전망…2029년 다기능 로봇이 시장 주도",
+          "published_at": "2026-12-11T09:20:24+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43193",
+              "title": "가트너, 내년 글로벌 스마트 로봇 매출 71조원 전망…2029년 다기능 로봇이 시장 주도",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "faa2d9052ec33f00c6b0",
+          "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+          "published_at": "2026-12-11T07:24:07+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
+              "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "1da1aae528d6e6f7ce18aa68598e2ed4944b87113122caaebac199e75bd4cd08"
+    },
+    {
       "id": "2026-12-11",
       "day": "2026-12-11",
       "scheduled_at": "2026-12-10T21:30:00+00:00",
