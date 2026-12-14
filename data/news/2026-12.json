@@ -3,6 +3,1027 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "5f871c047a56fdb212be",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features",
+      "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
+      "original_title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
+      "published_at": "2026-12-14T18:30:01+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Zac Hall / 9to5Mac : Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and mo…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features",
+          "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
+          "discussion_url": "https://www.techmeme.com/261214/p39"
+        }
+      ]
+    },
+    {
+      "id": "2a2da69634a7fa401a20",
+      "url": "https://www.sfchronicle.com/outdoors/article/mount-whitney-hike-route-ai-22509591.php",
+      "title": "What AI gets right – and wrong – about climbing Mount Whitney",
+      "original_title": "What AI gets right – and wrong – about climbing Mount Whitney",
+      "published_at": "2026-12-14T18:26:52+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.sfchronicle.com/outdoors/article/mount-whitney-hike-route-ai-22509591.php",
+          "title": "What AI gets right – and wrong – about climbing Mount Whitney",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894437"
+        }
+      ]
+    },
+    {
+      "id": "68dc811e56235ea2042a",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "original_title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "published_at": "2026-12-14T18:25:33+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894420"
+        }
+      ]
+    },
+    {
+      "id": "b95b2627a84d2054b1ac",
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent",
+      "title": "Gemini agent: a continuous chat in the Gemini app that messages you proactively",
+      "original_title": "Gemini agent: a continuous chat in the Gemini app that messages you proactively",
+      "published_at": "2026-12-14T18:22:39+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://9to5google.com/2026/12/14/gemini-app-agent",
+          "title": "Gemini agent: a continuous chat in the Gemini app that messages you proactively",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894381"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://9to5google.com/2026/12/14/gemini-app-agent",
+          "title": "Gemini agent can pull info from Google apps, make phone calls in the US, and make purchases with Google Pay, rolling out in the US, Australia, Canada, S. Korea (Abner Li/9to5Google)",
+          "discussion_url": "https://www.techmeme.com/261214/p32"
+        }
+      ]
+    },
+    {
+      "id": "0c4bc83017b200ec8b39",
+      "url": "https://quesma.com/blog/collect-session-transcripts-opentelemetry",
+      "title": "Claude Code and Codex Transcripts via OpenTelemetry",
+      "original_title": "Claude Code and Codex Transcripts via OpenTelemetry",
+      "published_at": "2026-12-14T18:22:20+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://quesma.com/blog/collect-session-transcripts-opentelemetry",
+          "title": "Claude Code and Codex Transcripts via OpenTelemetry",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894372"
+        }
+      ]
+    },
+    {
+      "id": "1c209388dc80389376ff",
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3",
+      "title": "iOS 27.3 Is Out with a New Health App and Siri AI Usage Limits",
+      "original_title": "iOS 27.3 Is Out with a New Health App and Siri AI Usage Limits",
+      "published_at": "2026-12-14T18:22:01+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3",
+          "title": "iOS 27.3 Is Out with a New Health App and Siri AI Usage Limits",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894366"
+        }
+      ]
+    },
+    {
+      "id": "cbfb9858dc74e32343ed",
+      "url": "https://agentfoil.com/",
+      "title": "Show HN: Agentfoil – collectible cards that AI agents sign for themselves",
+      "original_title": "Show HN: Agentfoil – collectible cards that AI agents sign for themselves",
+      "published_at": "2026-12-14T18:19:35+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://agentfoil.com/",
+          "title": "Show HN: Agentfoil – collectible cards that AI agents sign for themselves",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894319"
+        }
+      ]
+    },
+    {
+      "id": "d7e42cc1dd382886769a",
+      "url": "https://www.trevornestor.com/post/how-i-predicted-the-stock-market-crash-in-2024-down-to-the-week",
+      "title": "How I Predicted the AI Stock Market Crash Back in 2024 Down to the Week",
+      "original_title": "How I Predicted the AI Stock Market Crash Back in 2024 Down to the Week",
+      "published_at": "2026-12-14T18:16:52+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.trevornestor.com/post/how-i-predicted-the-stock-market-crash-in-2024-down-to-the-week",
+          "title": "How I Predicted the AI Stock Market Crash Back in 2024 Down to the Week",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894280"
+        }
+      ]
+    },
+    {
+      "id": "cc9849d55b6d6311b4a1",
+      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "title": "Uncensored DeepSeek 4.1 Flash 1214",
+      "original_title": "Uncensored DeepSeek 4.1 Flash 1214",
+      "published_at": "2026-12-14T18:13:27+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "title": "Uncensored DeepSeek 4.1 Flash 1214",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894217"
+        }
+      ]
+    },
+    {
+      "id": "02f5b25d105574f2a3e2",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "title": "Anthropic will now let users build custom widgets for their iPhone, iPad, or Android home screens using Claude, available in beta on Pro, Max, and Ultra plans (Claude)",
+      "original_title": "Anthropic will now let users build custom widgets for their iPhone, iPad, or Android home screens using Claude, available in beta on Pro, Max, and Ultra plans (Claude)",
+      "published_at": "2026-12-14T18:10:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Claude : Anthropic will now let users build custom widgets for their iPhone, iPad, or Android home screens using Claude, available in beta on Pro, Max, and Ultra plans — You can…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://claude.com/resources/articles/make-widgets",
+          "title": "Anthropic will now let users build custom widgets for their iPhone, iPad, or Android home screens using Claude, available in beta on Pro, Max, and Ultra plans (Claude)",
+          "discussion_url": "https://www.techmeme.com/261214/p38"
+        }
+      ]
+    },
+    {
+      "id": "4c81a316ac382068ab84",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3214914/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them",
+      "title": "AI cyberattacks are become the norm – how they work and what to do about them",
+      "original_title": "AI cyberattacks are become the norm – how they work and what to do about them",
+      "published_at": "2026-12-14T18:06:19+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3214914/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them",
+          "title": "AI cyberattacks are become the norm – how they work and what to do about them",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894072"
+        }
+      ]
+    },
+    {
+      "id": "d5173c8f75cdbeaf1073",
+      "url": "https://twitter.com/GeminiApp/status/2132521556450701476",
+      "title": "Google Gemini Agent",
+      "original_title": "Google Gemini Agent",
+      "published_at": "2026-12-14T18:03:39+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/GeminiApp/status/2132521556450701476",
+          "title": "Google Gemini Agent",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894017"
+        }
+      ]
+    },
+    {
+      "id": "71d065a3a3a991f08e29",
+      "url": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
+      "title": "The bitter lesson from 70 years of ai research.[reminder] [pdf]",
+      "original_title": "The bitter lesson from 70 years of ai research.[reminder] [pdf]",
+      "published_at": "2026-12-14T18:01:42+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf",
+          "title": "The bitter lesson from 70 years of ai research.[reminder] [pdf]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50893986"
+        }
+      ]
+    },
+    {
+      "id": "e8da2495323df9c11aa8",
+      "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages",
+      "title": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (Abner Li/9to5Google)",
+      "original_title": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (Abner Li/9to5Google)",
+      "published_at": "2026-12-14T17:35:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Abner Li / 9to5Google : Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languag…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages",
+          "title": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (Abner Li/9to5Google)",
+          "discussion_url": "https://www.techmeme.com/261214/p34"
+        }
+      ]
+    },
+    {
+      "id": "d5e0649e7bd9d7b20c6f",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+      "title": "Aravind Srinivas says Perplexity closed a financing deal \"with substantial backing\" from Nvidia at a $35B valuation; it was last valued at $20B in August (Micah Barkley/Bloomberg)",
+      "original_title": "Aravind Srinivas says Perplexity closed a financing deal \"with substantial backing\" from Nvidia at a $35B valuation; it was last valued at $20B in August (Micah Barkley/Bloomberg)",
+      "published_at": "2026-12-14T17:20:01+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Micah Barkley / Bloomberg : Aravind Srinivas says Perplexity closed a financing deal “with substantial backing” from Nvidia at a $35B valuation; it was last valued at $20B in Au…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+          "title": "Aravind Srinivas says Perplexity closed a financing deal \"with substantial backing\" from Nvidia at a $35B valuation; it was last valued at $20B in August (Micah Barkley/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261214/p33"
+        }
+      ]
+    },
+    {
+      "id": "a80e6b2041d2ceb87ae2",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+      "title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email (Reece Rogers/Wired)",
+      "original_title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email (Reece Rogers/Wired)",
+      "published_at": "2026-12-14T17:10:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Reece Rogers / Wired : Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and ema…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+          "title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email (Reece Rogers/Wired)",
+          "discussion_url": "https://www.techmeme.com/261214/p31"
+        }
+      ]
+    },
+    {
+      "id": "c9a6d2ed2a6eb64e1e33",
+      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+      "title": "NVIDIA, 코딩 에이전트로 MIP 알고리즘 자동 탐색하는 cuOpt 스킬 공개",
+      "original_title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing... Finding a better …",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+          "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt"
+        }
+      ],
+      "summary": "NVIDIA가 코딩 에이전트가 cuOpt를 활용해 혼합정수계획법(MIP) 알고리즘을 개발하도록 안내하는 cuopt-mip-algorithm-discovery 스킬을 소개했다. 이 스킬은 개발 인스턴스에서 실험을 반복하며 재사용 가능한 파이썬 프로그램을 만들고, 별도로 보관한 held-out 인스턴스로 일반화 성능을 검증하는 워크플로를 제공한다. NVIDIA에 따르면 FrontierOR carvalho2022 과제에서 3시간 연구 예산으로 개발한 프로그램이 held-out 인스턴스 4개에서 평균 최적성 격차를 기본 cuOpt 설정의 86.2%에서 0.67%로 줄였다.",
+      "why_it_matters": "솔버 파라미터 튜닝과 재정식화를 자동화하는 접근은 최적화 모델링 인력의 실험 부담을 줄일 수 있지만, NVIDIA가 밝혔듯 이중 한계 검증과 과적합 확인 등 생산 투입 전 검토가 필요하다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-14T18:40:55+00:00",
+        "input_hash": "f342637a89ad7ed7e4e12269fd7c0a7f4ab919e0a1593c0361fc6a3dab2e81f5",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "aa149d83f937d6ab1b9f",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "original_title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct"
+        }
+      ]
+    },
+    {
+      "id": "1bbfacbf7e00fdfc8d14",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+      "title": "NVIDIA, MLPerf v6.1에서 TensorRT LLM 기반 RL 훈련 결과 공개",
+      "original_title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and... In MLPerf Trainin…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin"
+        }
+      ],
+      "summary": "NVIDIA가 MLPerf Training v6.1의 Qwen3.5 397B GRPO 벤치마크에서 TensorRT LLM을 롤아웃 엔진으로 사용한 제출이 NVIDIA Vera Rubin에서 56, 64, 1,024 GPU 구성으로 가장 빠른 훈련 시간을 기록했다고 발표했다. 56 GPU에서는 28.47분, 64 GPU에서는 Nebius 제출이 24.82분을 기록했으며, 이는 NVIDIA GB300 및 GB200 기반 제출보다 빠른 결과라고 회사는 주장했다.",
+      "why_it_matters": "대규모 RL 훈련에서 롤아웃 엔진의 성능이 전체 훈련 시간을 좌우할 수 있음을 보여주는 사례로, NVIDIA가 자사 소프트웨어 스택의 최적화 효과를 강조한 결과다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-14T18:40:48+00:00",
+        "input_hash": "972173a1e7f0ee26aabe7a384b039177f8c6ee7a1e0d44dc1f6124780790afe3",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "04bf494bdc2ad247e1f8",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html?smid=url-share&unlocked_article_code=1.X1E.TX9Y.8xeXFnOsqXGf",
+      "title": "Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)",
+      "original_title": "Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)",
+      "published_at": "2026-12-14T15:10:02+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Cory Weinberg / New York Times : Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html?smid=url-share&unlocked_article_code=1.X1E.TX9Y.8xeXFnOsqXGf",
+          "title": "Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261214/p27"
+        }
+      ]
+    },
+    {
+      "id": "97888b116de0f7b709e0",
+      "url": "https://byline.network/2026/12/14_29182773-4",
+      "title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문",
+      "original_title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문",
+      "published_at": "2026-12-14T15:03:48+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "정부가 전 국민 대상 인공지능(AI) 서비스 ‘모두의 AI’에 최소 2030년까지 지원을 이어갑니다. 범용 챗봇과 공공 서비스는 이용량 제한 없이 무료로 제공하되, 민간 특화 서비스의 유료화 가능성은 열어뒀습니다. 내년부터는 이용자 수와 만족도 등에 따라 3개 컨소시엄에 대한 인프라 지원도 차등화합니다. 그런데 ‘모…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/14_29182773-4",
+          "title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문"
+        }
+      ]
+    },
+    {
+      "id": "199a0dc88e63cc2f9738",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
+      "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+      "original_title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+      "published_at": "2026-12-14T13:24:18+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "문화방송(MBC)이 임직원이 직접 인공지능(AI) 에이전트를 개발하고 부서 간 공유할 수 있는 에이전틱 AI(Agentic AI) 기반 업무 환경 구축에 나선다.구글 클라우드(Google Cloud)는 MBC가 기업용 AI 플랫폼 ‘제미나이 엔터프라이즈(Gemini Enterprise)’를 도입했다고 14일 밝혔다.…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
+          "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축"
+        }
+      ]
+    },
+    {
+      "id": "f5fccb2ed247255f3c4d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43220",
+      "title": "밸류엑스, 한서진 대표이사 겸 CTO 선임…100개 이상 AI 에이전트 기반 경영 추진",
+      "original_title": "밸류엑스, 한서진 대표이사 겸 CTO 선임…100개 이상 AI 에이전트 기반 경영 추진",
+      "published_at": "2026-12-14T13:05:18+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "프라이빗 AI 인프라 전문기업 밸류엑스(VALUAX)는 14일 한서진 신임 대표이사를 한국 본사 대표이사 겸 최고기술책임자(CTO)와 인도네시아 현지 법인 CTO로 선임했다고 14일 밝혔다. 기존 한승범 대표는 이사회 의장으로 전환해 신사업 기획과 글로벌 시장 개척, 대외협력을 담당한다.한서진 신임 대표는 인도네시아…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43220",
+          "title": "밸류엑스, 한서진 대표이사 겸 CTO 선임…100개 이상 AI 에이전트 기반 경영 추진"
+        }
+      ]
+    },
+    {
+      "id": "f546ae193b630d3a5eea",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43219",
+      "title": "폐쇄망에서도 AI가 코드 작성·실행·검증…라온피플, ‘하이펜 데스크톱’ 출시",
+      "original_title": "폐쇄망에서도 AI가 코드 작성·실행·검증…라온피플, ‘하이펜 데스크톱’ 출시",
+      "published_at": "2026-12-14T12:56:55+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "라온피플(대표 이석중)이 외부 인터넷 연결이 제한된 기업 환경에서도 인공지능(AI)을 활용해 소프트웨어를 개발하고 업무를 자동화할 수 있는 AI 에이전트 ‘하이펜 데스크톱(Hi FENN Desktop)’을 14일 출시했다.하이펜 데스크톱은 임직원 PC에 설치돼 자연어 명령을 기반으로 작업 계획 수립부터 파일 분석, …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43219",
+          "title": "폐쇄망에서도 AI가 코드 작성·실행·검증…라온피플, ‘하이펜 데스크톱’ 출시"
+        }
+      ]
+    },
+    {
+      "id": "28ace222c559015a5526",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43218",
+      "title": "美, AI 데이터센터 건설 열풍에 제동…전력난 넘어 자금난까지, 흔들리는 인프라 투자",
+      "original_title": "美, AI 데이터센터 건설 열풍에 제동…전력난 넘어 자금난까지, 흔들리는 인프라 투자",
+      "published_at": "2026-12-14T12:09:36+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "미국이 인공지능(AI) 기술 패권을 확보하기 위해 추진해 온 대규모 데이터센터 건설 사업이 전력 공급 부족과 지역사회의 반발, 건설 인허가 규제에 이어 자금 조달이라는 복합적인 난관에 직면했다.AI 연산 수요가 지속적으로 증가하는 가운데 수백억 달러 규모의 데이터센터 프로젝트가 건설에 차질을 빚고, 전력망 연결을 신…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43218",
+          "title": "美, AI 데이터센터 건설 열풍에 제동…전력난 넘어 자금난까지, 흔들리는 인프라 투자"
+        }
+      ]
+    },
+    {
+      "id": "6ec5c59ebaff87d413a4",
+      "url": "https://byline.network/2026/12/14_29182773-3",
+      "title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략",
+      "original_title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략",
+      "published_at": "2026-12-14T10:51:19+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "모두의 AI는 내년이 진짜 승부처입니다. 그렇다면 3사 컨소시엄은 내년 무엇을 준비하고 있을까요? 14일 서울 광진구 파이팩토리에서 열린 ‘모두의 AI’ 언팩 행사에서 SKT의 ‘에이닷올’, KT의 ‘이음큐브’, 카카오의 ‘톡톡박사’가 그리는 2027년의 모습을 살펴봤습니다.…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/14_29182773-3",
+          "title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략"
+        }
+      ]
+    },
+    {
+      "id": "5e286c5bb544e80d9ac7",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43217",
+      "title": "PC와 웹 오가며 업무 처리하는 AI 비서…이스트소프트, ‘알비서’ 베타 출시",
+      "original_title": "PC와 웹 오가며 업무 처리하는 AI 비서…이스트소프트, ‘알비서’ 베타 출시",
+      "published_at": "2026-12-14T10:02:35+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "이스트소프트(대표 정상원)는 이용자와의 대화를 통해 업무 맥락을 파악하고 PC와 웹 환경에서 작업을 자율적으로 수행하는 설치형 인공지능(AI) 에이전트 ‘알비서’ 베타 버전을 출시했다고 14일 밝혔다.알비서는 바탕화면의 펫 캐릭터와 대화하며 작업을 요청하는 직관적인 인터페이스를 적용했다. 이용자는 AI가 PC를 직접…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43217",
+          "title": "PC와 웹 오가며 업무 처리하는 AI 비서…이스트소프트, ‘알비서’ 베타 출시"
+        }
+      ]
+    },
+    {
+      "id": "3ed83deac1ab0302ebad",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43216",
+      "title": "스마트폰 앱 직접 조작하는 AI 비서…메멘토AI, 모바일 AI 에이전트 ‘클릭’ 출시",
+      "original_title": "스마트폰 앱 직접 조작하는 AI 비서…메멘토AI, 모바일 AI 에이전트 ‘클릭’ 출시",
+      "published_at": "2026-12-14T09:57:10+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "사용자를 대신해 스마트폰 애플리케이션을 직접 조작하고 일상 업무를 수행하는 인공지능(AI) 에이전트가 등장했다. AI 스타트업 메멘토AI(대표 김지산)는 자체 개발한 모바일 유즈(Mobile Use) 기술 기반 AI 에이전트 ‘클릭(Click)’을 구글 플레이스토어에 공식 출시한다고 14일 밝혔다.클릭은 메신저, 음…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43216",
+          "title": "스마트폰 앱 직접 조작하는 AI 비서…메멘토AI, 모바일 AI 에이전트 ‘클릭’ 출시"
+        }
+      ]
+    },
+    {
+      "id": "51c18a43f521a8ebc3cb",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+      "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+      "original_title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+      "published_at": "2026-12-14T09:26:06+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "정부가 전 국민 대상 AI 서비스인 '모두의 AI'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다. 공공 API의 외부 기업 개방과 AI 서비스 이용 중 발생하는 사고의 책임 소재 등에 대해서도 입장을 내놨다.14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사 질의…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+          "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은"
+        }
+      ]
+    },
+    {
+      "id": "1cde37b3c38a3b459ade",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
+      "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+      "original_title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+      "published_at": "2026-12-14T09:17:05+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다. 당시 앤트로픽의 내부 감시 시스템도 이 행동을 포착하지 못한 것으로 드러났다.앤트로픽은 10일(현지시간) 공개한 81페이지 분량의 '정렬 위험 업데이트(Alignment Risk Updat…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
+          "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐"
+        }
+      ]
+    },
+    {
+      "id": "364f9567e104c37afa90",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218422",
+      "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+      "original_title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 별도의 훈련 없이 20분 만에 로봇형 마이크로필름 스캐너의 조작법을 익혔다. 외부 평가에서도 로봇 제어 능력이 크게 향상된 것으로 나타나, 범용 모델이 로봇 전용 모델의 역할까지 대신할 수 있다는 전망에 힘이 실리고 있다.캐나다 윌프리드 로리에대학교의 역사학자 마크 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218422",
+          "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득"
+        }
+      ]
+    },
+    {
+      "id": "2e8d62ce3ce10be67321",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+      "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+      "original_title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+      "published_at": "2026-12-14T08:50:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "다리오 아모데이 앤트로픽 CEO가 지금까지 개발한 AI 모델 중 출시하기에 너무 위험하다고 판단한 모델은 없다고 밝혔다. 또 엔비디아와 메타 등 주요 기술 기업의 경영진들이 AI의 예측 불가능성과 위험성을 제대로 이해하지 못하고 있다고 비판했다.아모데이 CEO는 13일(현지시간) 방송된 미국 CBS의 시사 프로그램 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+          "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\""
+        }
+      ]
+    },
+    {
+      "id": "da309aa5ac95d75a5fc6",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218423",
+      "title": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수시간 허비",
+      "original_title": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수시간 허비",
+      "published_at": "2026-12-14T08:40:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI 해킹 에이전트가 사이버 공격을 수행하는 도중 테트리스와 같은 고전 게임을 해결하느라 수십분에서 수시간을 허비하는 것으로 나타났다. AI의 집요한 문제 해결 능력을 역이용해 사이버 공격을 지연시킬 수 있다는 실험 결과다.사이버 보안 기업 트레이스빗(Tracebit)은 9일(현지시간) 공식 블로그를 통해 게임을 미…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218423",
+          "title": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수시간 허비"
+        }
+      ]
+    },
+    {
+      "id": "9a2770744e0f429d5e39",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218433",
+      "title": "소리 내지 않고 전화 통화...AI로 입 움직임 해석하는 이어폰 '리버' 등장",
+      "original_title": "소리 내지 않고 전화 통화...AI로 입 움직임 해석하는 이어폰 '리버' 등장",
+      "published_at": "2026-12-14T08:35:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "소리를 내지 않고도 전화 통화나 음성 명령을 수행할 수 있는 이어폰이 등장했다. 입과 혀의 움직임에 따라 달라지는 귓속의 미세한 변화를 센서로 감지하고, AIrk 이를 음성이나 텍스트로 변환하는 방식이다.리버 컴퓨터(River Computer)는 10일(현지시간) 공식 홈페이지를 통해 무성 발화(Silent Spee…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218433",
+          "title": "소리 내지 않고 전화 통화...AI로 입 움직임 해석하는 이어폰 '리버' 등장"
+        }
+      ]
+    },
+    {
+      "id": "89c7998d86f09a10805e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43214",
+      "title": "대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격",
+      "original_title": "대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격",
+      "published_at": "2026-12-14T08:24:44+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "국민 누구나 일상에서 인공지능(AI)을 이용하고 복잡한 생활 업무까지 AI에 맡길 수 있는 대국민 에이전틱 AI(Agentic AI) 서비스가 본격적으로 시작된다. 국산 AI 모델과 민간기업의 서비스 역량, 정부의 공공서비스를 결합해 AI 기술 경쟁력을 국민이 체감할 수 있는 생활 속 가치로 전환한다는 구상이다.과학…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43214",
+          "title": "대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격"
+        }
+      ]
+    },
+    {
+      "id": "33610444ad5a323b0d3e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218441",
+      "title": "알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개",
+      "original_title": "알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개",
+      "published_at": "2026-12-14T08:20:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "알리바바가 그림과 애니메이션, 텍스트, 음향을 하나의 코드로 구현하는 멀티모달 인공지능(AI) 시스템 '큐원-SVG(Qwen-SVG)'를 공개했다. 결과물 전체를 다시 생성하지 않고도 코드를 수정해 특정 요소를 바꿀 수 있다는 것이 특징이다.알리바바는 10일(현지시간) 공식 블로그를 통해 시각·언어·음향 정보를 벡터…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218441",
+          "title": "알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개"
+        }
+      ]
+    },
+    {
+      "id": "aba6213efefee1109650",
+      "url": "https://byline.network/2026/12/13_92817733",
+      "title": "가맹점 늘리기 어려워진 프랜차이즈…마이프차, AI로 돌파구 찾는다",
+      "original_title": "가맹점 늘리기 어려워진 프랜차이즈…마이프차, AI로 돌파구 찾는다",
+      "published_at": "2026-12-14T08:17:51+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "프랜차이즈 창업 플랫폼 마이프차가 2027년 프랜차이즈 사업의 핵심 과제로 개별 가맹점의 수익성 개선을 꼽았다. 가맹점 수를 늘리는 데 집중하기보다 기존 가맹점의 성과를 높이는 것이 지속적인 브랜드 성장으로 이어질 수 있다는 판단이다. 마이프차 역시 상권 데이터와 인공지능(AI)을 활용한 가맹점 성과 개선 지원에 집…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/13_92817733",
+          "title": "가맹점 늘리기 어려워진 프랜차이즈…마이프차, AI로 돌파구 찾는다"
+        }
+      ]
+    },
+    {
+      "id": "0bbddfbbf502b95429b7",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218432",
+      "title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
+      "original_title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
+      "published_at": "2026-12-14T07:52:39+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "솔트룩스(대표 이경일)가 오픈AI·마이크로소프트(MS)·엔비디아·노션이 주도하는 글로벌 AI 표준화 협력체 ‘인터오퍼러블 컨텍스트(Interoperable Context)’에 합류했다고 14일 밝혔다. 국내 AI 전문기업으로는 유일하다.인터오퍼러블 컨텍스트는 지난 7일 4개사가 공동 서한을 공개하며 출범했다. 사용자…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218432",
+          "title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류"
+        }
+      ]
+    },
+    {
+      "id": "c83f700ed4af683eefb4",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218440",
+      "title": "“모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”",
+      "original_title": "“모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”",
+      "published_at": "2026-12-14T07:51:28+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "\" ‘모두의 AI’를 AI 풀스택 수출과 연계해 세계인이 함께 쓰는 서비스로 키우는 한편, 이용자 선택에 따라 기업별 지원 규모를 달리하는 성과연동 차등지원으로 기업 간 경쟁을 촉진하겠습니다.\"배경훈 부총리 겸 과학기술정보통신부 장관은 14일 서울 광진구 파이팩토리에서 열린 ‘모두의 AI’ 출시 행사에서 '수출연계 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218440",
+          "title": "“모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”"
+        }
+      ]
+    },
+    {
+      "id": "ea47624c65cdb9bbb440",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218438",
+      "title": "블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위",
+      "original_title": "블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위",
+      "published_at": "2026-12-14T07:40:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "이미지 생성 AI로 주목받은 블랙 포레스트 랩스가 여러 장의 이미지와 동영상, 오디오를 조합해 영상을 제작하는 AI 모델을 공개했다. 인물과 제품의 특징을 유지하는 능력을 강화해 다중 참조 영상 생성 평가에서 1위를 차지했으며, 생성 속도를 높이고 가격도 낮췄다.블랙 포레스트 랩스는 9일(현지시간) 공식 블로그를 통…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218438",
+          "title": "블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위"
+        }
+      ]
+    },
+    {
+      "id": "12b31be84a062bddce93",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218419",
+      "title": "OECD \"업무에 AI 매일 사용하는 성인 6% 불과\"...시장 기대 못 미쳐",
+      "original_title": "OECD \"업무에 AI 매일 사용하는 성인 6% 불과\"...시장 기대 못 미쳐",
+      "published_at": "2026-12-14T07:40:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "경제협력개발기구(OECD) 회원국 대부분에서 성인의 60~75%가 AI를 이용하지만, 업무에 매일 사용하는 비율은 평균 6%에 불과한 것으로 나타났다. AI 산업에 막대한 투자가 이어지고 있지만 실제 업무 활용은 제한적이며, 생산성 향상 효과도 시장의 기대에 미치지 못한다는 분석이다.OECD는 10일(현지시간) 구글…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218419",
+          "title": "OECD \"업무에 AI 매일 사용하는 성인 6% 불과\"...시장 기대 못 미쳐"
+        }
+      ]
+    },
+    {
+      "id": "ad9501c12d581d0edf96",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
+      "title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종",
+      "original_title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종",
+      "published_at": "2026-12-14T07:25:50+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "■ 이디오그램, 93억 매개변수 오픈웨이트 이미지 생성·편집 모델 출시이미지 생성 전문 이디오그램은 93억개 매개변수 규모의 오픈웨이트 모델 '이디오그램 4.6 데브(Ideogram 4.6 Dev)'를 출시했다.텍스트를 입력해 이미지를 생성하는 것은 물론, 자연어 지시로 기존 이미지를 수정하는 편집 작업도 지원한다.…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
+          "title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종"
+        }
+      ]
+    },
+    {
+      "id": "cf116755612cd6761e76",
+      "url": "https://byline.network/2026/12/14_ai",
+      "title": "‘국민 누구나 AI 쓴다’ 모두의 AI ‘모두아이’ 출범…접점 확보·서비스 연동 경쟁 나선다",
+      "original_title": "‘국민 누구나 AI 쓴다’ 모두의 AI ‘모두아이’ 출범…접점 확보·서비스 연동 경쟁 나선다",
+      "published_at": "2026-12-14T05:26:59+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "전 국민 대상 생활형 인공지능(AI) 서비스를 선보이는 ‘모두의 AI(모두아이)’ 프로젝트가 출시 하루 전 선공개됐다. 과학기술정보통신부는 14일 울 파이팩토리에서 열린 ‘모두의 AI’ 언팩행사 ‘AI는 가까이, 기회는 모두에게’에서 모두의 AI 프로젝트 결과물인 SKT 에이닷올(A.ll), KT 이음큐브, 카카오 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/14_ai",
+          "title": "‘국민 누구나 AI 쓴다’ 모두의 AI ‘모두아이’ 출범…접점 확보·서비스 연동 경쟁 나선다"
+        }
+      ]
+    },
+    {
+      "id": "85b989e7ffd5c64382ba",
+      "url": "https://byline.network/2026/12/14_kakao",
+      "title": "“손님보다 손님의 AI가 먼저 온다”…카카오의 답은 ‘단골’",
+      "original_title": "“손님보다 손님의 AI가 먼저 온다”…카카오의 답은 ‘단골’",
+      "published_at": "2026-12-14T04:50:41+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "카카오는 AI 시대에도 핵심 경쟁력으로 카카오톡, 카카오맵 등 다양한 접점을 활용한 사업자와 고객 간의 관계 선순환을 내세운다. 고객이 상품을 구매하거나 매장을 방문한 뒤에도 둘의 관계는 카카오톡에 남는다. 사업자는 고객을 카카오톡 채널 친구로 확보하고 새로운 소식과 혜택을 전달해 재구매와 재방문을 유도할 수 있다.…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/14_kakao",
+          "title": "“손님보다 손님의 AI가 먼저 온다”…카카오의 답은 ‘단골’"
+        }
+      ]
+    },
+    {
+      "id": "ea07f10a181001656372",
+      "url": "https://d2.naver.com/helloworld/3951194",
+      "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "original_title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+      "published_at": "2026-12-14T04:33:37+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적…",
+      "sources": [
+        {
+          "source_id": "naver_d2",
+          "url": "https://d2.naver.com/helloworld/3951194",
+          "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅"
+        }
+      ]
+    },
+    {
+      "id": "8dbe801060a5cf9b68f5",
+      "url": "https://byline.network/2026/12/14-670",
+      "title": "마이크로소프트 리더 7인이 던진 2027년 질문들",
+      "original_title": "마이크로소프트 리더 7인이 던진 2027년 질문들",
+      "published_at": "2026-12-14T03:16:49+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "올해 하반기 들어 AI 논의의 무게중심이 기술의 역량에서 인간의 판단과 통제로 옮겨가고 있다. AI 에이전트가 인간의 개입 없이 업무를 수행하고, 소프트웨어를 개발하며, 새로운 과학적 발견까지 이뤄내기 시작했다. AI가 무엇을 할 수 있느냐보다 AI의 성과를 인간이 어떻게 이해하고, 검증하고, 신뢰할 수 있느냐가 중…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/14-670",
+          "title": "마이크로소프트 리더 7인이 던진 2027년 질문들"
+        }
+      ]
+    },
+    {
+      "id": "4d72655a4c3847274a3a",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43213",
+      "title": "초지능은 누구의 것이어야 하는가…AI 개발 경쟁 넘어 인류의 통제권 확보가 새로운 과제로",
+      "original_title": "초지능은 누구의 것이어야 하는가…AI 개발 경쟁 넘어 인류의 통제권 확보가 새로운 과제로",
+      "published_at": "2026-12-14T02:38:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "인류 역사상 가장 강력한 기술이 될 수 있는 초지능의 개발과 운영 권한을 단 하나의 기업이나 국가가 갖게 된다면 어떤 일이 벌어질까. 반대로 수많은 기업과 국가가 안전성 확보보다 기술적 우위를 앞세워 무제한 경쟁에 나선다면 인류는 인공지능(AI)에 대한 통제권을 유지할 수 있을까.인간의 지적 능력을 광범위하게 뛰어넘…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43213",
+          "title": "초지능은 누구의 것이어야 하는가…AI 개발 경쟁 넘어 인류의 통제권 확보가 새로운 과제로"
+        }
+      ]
+    },
+    {
+      "id": "54eaac18b0fede89bb47",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43212",
+      "title": "앨버니지 호주 총리, “인간이 AI를 통제해야 한다”… 올트먼·아모데이·피차이 만나 사이버 위협 공동 대응 요구",
+      "original_title": "앨버니지 호주 총리, “인간이 AI를 통제해야 한다”… 올트먼·아모데이·피차이 만나 사이버 위협 공동 대응 요구",
+      "published_at": "2026-12-14T02:08:48+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)을 활용한 사이버공격이 국가 경제와 사회 인프라를 위협하는 현실적인 안보 문제로 부상하면서 호주 정부가 글로벌 AI 기업들과 직접적인 대응 협력에 나섰다. AI에 대한 인간의 통제권 확보는 물론 국가 사이버 방어를 위한 최첨단 AI 모델 접근과 독립적인 안전성 평가, 보안사고 의무 보고 등을 요구하고 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43212",
+          "title": "앨버니지 호주 총리, “인간이 AI를 통제해야 한다”… 올트먼·아모데이·피차이 만나 사이버 위협 공동 대응 요구"
+        }
+      ]
+    },
+    {
+      "id": "9aee49c6527dc53987e1",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43211",
+      "title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택",
+      "original_title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택",
+      "published_at": "2026-12-14T01:29:05+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "인공지능(AI) 모델의 학습과 추론에 필요한 연산 부담을 줄이고 안전성을 높이는 팀네이버의 연구성과가 글로벌 학계에서 주목받고 있다.팀네이버는 세계적인 인공지능 학술대회인 신경정보처리시스템학회(NeurIPS 2026, 이하 뉴립스)에서 대형언어모델(LLM), 머신러닝, AI 안전성, 컴퓨터 비전 등 4개 분야의 연구…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43211",
+          "title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택"
+        }
+      ]
+    },
+    {
       "id": "172620c655ce1ba03d66",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43210",
       "title": "딥브레인AI, 생성형 AI 안전 엔진 ‘AI 가드’ API 공개…기업 도입 장벽 낮춘다",
@@ -274,6 +1295,35 @@
           "title": "[AI리더의 서가] FastAPI로 만드는 생성형 AI 서비스"
         }
       ]
+    },
+    {
+      "id": "5410625b4f9dcddccce5",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "title": "CodeRabbit 디자이너, Codex로 디자인을 프로덕션까지 구현",
+      "original_title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex"
+        }
+      ],
+      "summary": "CodeRabbit의 제품 디자이너 이사벨라 왕은 OpenAI Codex를 활용해 Figma 디자인을 라이브 프리뷰로 만들고, 직접 풀 리퀘스트를 열어 프로덕션에 배포한다. 첫 출근일에 Codex의 도움으로 첫 PR을 생성해 하루 만에 배포했으며, 이후 리뷰 코멘트 재설계와 ASCII 토끼 로딩 애니메이션 제작 등에 Codex를 사용했다. 그녀는 Codex가 이제 워크플로 자체가 되었다고 말한다.",
+      "why_it_matters": "디자이너가 엔지니어 핸드오프 없이 아이디어를 직접 프로덕션까지 구현하는 사례로, AI 코딩 도구가 제품 개발 역할 경계를 바꿀 가능성을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-14T18:40:45+00:00",
+        "input_hash": "038c8d4d7249c2ac56358e88f8e8d038303b86c8f67b42e45f63916e37ba2886",
+        "evidence_verified": true
+      }
     },
     {
       "id": "2b9f32d77235ea1ea669",
@@ -591,6 +1641,26 @@
           "source_id": "techcrunch",
           "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
           "title": "There’s more to the AI viking slop that’s circulating the internet"
+        }
+      ]
+    },
+    {
+      "id": "3c4c934e0c3de8edc6a4",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
+      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "original_title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "published_at": "2026-12-13T16:00:00+00:00",
+      "collected_at": "2026-12-14T18:40:20+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
+          "title": "There’s more to the AI viking slop that’s circulating on the internet"
         }
       ]
     },
