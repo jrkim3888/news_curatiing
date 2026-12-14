@@ -3,6 +3,780 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "172620c655ce1ba03d66",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43210",
+      "title": "딥브레인AI, 생성형 AI 안전 엔진 ‘AI 가드’ API 공개…기업 도입 장벽 낮춘다",
+      "original_title": "딥브레인AI, 생성형 AI 안전 엔진 ‘AI 가드’ API 공개…기업 도입 장벽 낮춘다",
+      "published_at": "2026-12-14T00:40:26+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "생성형 인공지능(AI) 전문 기업 딥브레인AI(대표 장세영)는 기업이 자체 서비스에 AI 안전 기술을 적용할 수 있도록 안전 엔진 ‘AI 가드(AI Guard)’의 주요 기능 10종을 응용프로그램 인터페이스(API) 형태로 제공한다고 14일 밝혔다.제공 기능은 보호 대상 인물의 얼굴 데이터베이스 구축·관리 4종, 이…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43210",
+          "title": "딥브레인AI, 생성형 AI 안전 엔진 ‘AI 가드’ API 공개…기업 도입 장벽 낮춘다"
+        }
+      ]
+    },
+    {
+      "id": "d138523cc49b8efa84cd",
+      "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+      "title": "Samsung considers $226M investment in AI chip firm Rebellions: sources",
+      "original_title": "Samsung considers $226M investment in AI chip firm Rebellions: sources",
+      "published_at": "2026-12-14T00:38:07+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+          "title": "Samsung considers $226M investment in AI chip firm Rebellions: sources",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883419"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+          "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)",
+          "discussion_url": "https://www.techmeme.com/261213/p19"
+        }
+      ]
+    },
+    {
+      "id": "84468a0f23c006f90d84",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43208",
+      "title": "KB금융, 스타트업 혁신 기술 금융 현장에 접목…AI 등 기술 실증 31건 추진",
+      "original_title": "KB금융, 스타트업 혁신 기술 금융 현장에 접목…AI 등 기술 실증 31건 추진",
+      "published_at": "2026-12-14T00:30:10+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "KB금융그룹(회장 이재근)이 스타트업의 혁신 기술을 금융 서비스와 업무 프로세스에 접목하며 신규 사업 발굴에 나서고 있다.KB금융은 지난 11일 서울 서초구 KB이노베이션허브센터에서 주요 계열사와 스타트업 관계자 80여 명이 참석한 가운데 ‘2026 KB 오픈이노베이션 프로그램 성과공유회’를 개최했다고 14일 밝혔다…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43208",
+          "title": "KB금융, 스타트업 혁신 기술 금융 현장에 접목…AI 등 기술 실증 31건 추진"
+        }
+      ]
+    },
+    {
+      "id": "a5680b2895e0c43d288d",
+      "url": "https://keenen.xyz/whos-liable-for-ai",
+      "title": "Who's Liable for AI?",
+      "original_title": "Who's Liable for AI?",
+      "published_at": "2026-12-14T00:23:53+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://keenen.xyz/whos-liable-for-ai",
+          "title": "Who's Liable for AI?",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883310"
+        }
+      ]
+    },
+    {
+      "id": "9bd22e9dafd9c7c022dc",
+      "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+      "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+      "original_title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+      "published_at": "2026-12-14T00:19:10+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+          "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883261"
+        }
+      ]
+    },
+    {
+      "id": "859e4773ecc0ee0446ef",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43207",
+      "title": "AI 탈옥 공격 성공률 0.44%로 낮췄다…ETRI, 글로벌 AI 안전 연구성과 잇따라",
+      "original_title": "AI 탈옥 공격 성공률 0.44%로 낮췄다…ETRI, 글로벌 AI 안전 연구성과 잇따라",
+      "published_at": "2026-12-14T00:15:40+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "한국전자통신연구원(ETRI)이 인공지능(AI)의 안전장치를 우회하는 공격을 탐지하고 AI 생성 이미지를 식별하는 기술을 개발했다. ETRI 인공지능안전연구소는 세계적인 AI 학술대회인 신경정보처리시스템학회(NeurIPS 2026)에서 AI 안전 관련 연구논문 3편을 발표했다고 14일 밝혔다.연구진은 AI 탈옥(Jai…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43207",
+          "title": "AI 탈옥 공격 성공률 0.44%로 낮췄다…ETRI, 글로벌 AI 안전 연구성과 잇따라"
+        }
+      ]
+    },
+    {
+      "id": "59a02373980887a8abb8",
+      "url": "https://byline.network/2026/12/0838123",
+      "title": "인핸스 “AI 운영 주도권까지 확보해야 진정한 데이터 주권”",
+      "original_title": "인핸스 “AI 운영 주도권까지 확보해야 진정한 데이터 주권”",
+      "published_at": "2026-12-14T00:05:38+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "기업 내부 데이터를 외부로 반출하지 않는 것만으로 인공지능(AI) 시대의 데이터 주권을 확보할 수 있을까. 인핸스는 기업이 데이터를 어디에 보관하느냐 못지않게 데이터를 활용하는 방법을 누가 알고, AI를 누가 운영하느냐가 중요하다고 봤다. 자사 온톨로지 기반 AI 에이전트 플랫폼 ‘에이전트 OS(Agent OS)’를…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/0838123",
+          "title": "인핸스 “AI 운영 주도권까지 확보해야 진정한 데이터 주권”"
+        }
+      ]
+    },
+    {
+      "id": "aa40b0f599b8826e3a65",
+      "url": "https://sukipark.com/compiled",
+      "title": "Show HN: Compiled – Cute 2026 Recap for Claude Code",
+      "original_title": "Show HN: Compiled – Cute 2026 Recap for Claude Code",
+      "published_at": "2026-12-14T00:05:21+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://sukipark.com/compiled",
+          "title": "Show HN: Compiled – Cute 2026 Recap for Claude Code",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883144"
+        }
+      ]
+    },
+    {
+      "id": "1daa78d87c3ee470da28",
+      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+      "title": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)",
+      "original_title": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)",
+      "published_at": "2026-12-14T00:05:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Will DePue / Unemployment Labs : Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulan…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+          "title": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)",
+          "discussion_url": "https://www.techmeme.com/261213/p21"
+        }
+      ]
+    },
+    {
+      "id": "5c089686ea30a8bc5083",
+      "url": "https://synapace.net/?skipOnboarding=1&try=1",
+      "title": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
+      "original_title": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
+      "published_at": "2026-12-14T00:03:52+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://synapace.net/?skipOnboarding=1&try=1",
+          "title": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883134"
+        }
+      ]
+    },
+    {
+      "id": "e10260587d75ee9a8d54",
+      "url": "https://www.exitliquidity.ai/",
+      "title": "exitliquidity.ai",
+      "original_title": "exitliquidity.ai",
+      "published_at": "2026-12-14T00:01:40+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.exitliquidity.ai/",
+          "title": "exitliquidity.ai",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883110"
+        }
+      ]
+    },
+    {
+      "id": "67bd588c7119e59cda38",
+      "url": "https://byline.network/2026/12/8304829348203482300240324",
+      "title": "‘AI 에이전트의 병목은 데이터…마이크로소프트의 해법은",
+      "original_title": "‘AI 에이전트의 병목은 데이터…마이크로소프트의 해법은",
+      "published_at": "2026-12-14T00:00:58+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "“모델 성능은 매달 좋아지고 있습니다. 그런데 에이전트 프로젝트가 멈추는 지점을 보면 모델보다 데이터에서 먼저 막히는 경우가 훨씬 많았습니다.” 서지영 한국마이크로소프트 클라우드·인공지능(AI) 스페셜리스트는 지난 10일 바이라인플러스에서 진행된 웨비나에서 이렇게 말했다. 이날 마이크로소프트의 발표 주제는 ‘AI 에…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/8304829348203482300240324",
+          "title": "‘AI 에이전트의 병목은 데이터…마이크로소프트의 해법은"
+        }
+      ]
+    },
+    {
+      "id": "65f4e2d6df69d45e2ad2",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218277",
+      "title": "[AI리더의 서가] FastAPI로 만드는 생성형 AI 서비스",
+      "original_title": "[AI리더의 서가] FastAPI로 만드는 생성형 AI 서비스",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "FastAPI로 만드는 생성형 AI 서비스알리 파란데 | 영진닷컴2026년 12월 11일추천이유저자는 생성형 AI 모델을 실제 운영 환경에서 작동하는 완성도 높은 서비스로 구축하는 방법을 단계적으로 안내합니다. 이 책을 통해 개발자는 보안, 성능, 비용을 함께 고려하면서 확장 가능한 AI 애플리케이션을 만드는 데 필…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218277",
+          "title": "[AI리더의 서가] FastAPI로 만드는 생성형 AI 서비스"
+        }
+      ]
+    },
+    {
+      "id": "2b9f32d77235ea1ea669",
+      "url": "https://github.com/Knihalani/nanodisco",
+      "title": "Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4",
+      "original_title": "Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4",
+      "published_at": "2026-12-13T23:51:17+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/Knihalani/nanodisco",
+          "title": "Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4",
+          "discussion_url": "https://news.ycombinator.com/item?id=50883030"
+        }
+      ]
+    },
+    {
+      "id": "dc9455b090f0141b3662",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43205",
+      "title": "사진 속 손이 3초 만에 살아 움직인다…UNIST, 400배 빠른 3D 손 아바타 생성 AI 개발",
+      "original_title": "사진 속 손이 3초 만에 살아 움직인다…UNIST, 400배 빠른 3D 손 아바타 생성 AI 개발",
+      "published_at": "2026-12-13T23:33:33+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "사진 한 장만으로 개인의 손 모양과 피부 질감을 재현하고 원하는 동작까지 구현하는 인공지능(AI) 기술이 개발됐다. 사용자별 추가 학습 과정을 없애 기존 기술보다 아바타 제작 속도를 400배 이상 높인 것으로, 게임과 가상·증강현실, 디지털 콘텐츠 제작 등에 활용될 전망이다.울산과학기술원(UNIST) 인공지능대학원 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43205",
+          "title": "사진 속 손이 3초 만에 살아 움직인다…UNIST, 400배 빠른 3D 손 아바타 생성 AI 개발"
+        }
+      ]
+    },
+    {
+      "id": "e4a41d81d31f82873b98",
+      "url": "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+      "title": "The Revenge of the Slow: Pace Layers and AI Progress",
+      "original_title": "The Revenge of the Slow: Pace Layers and AI Progress",
+      "published_at": "2026-12-13T23:19:30+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+          "title": "The Revenge of the Slow: Pace Layers and AI Progress",
+          "discussion_url": "https://news.ycombinator.com/item?id=50882772"
+        }
+      ]
+    },
+    {
+      "id": "a6a92b340e9a0bc3f46d",
+      "url": "https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident",
+      "title": "All I want for Christmas is a mass casualty AI incident",
+      "original_title": "All I want for Christmas is a mass casualty AI incident",
+      "published_at": "2026-12-13T23:01:02+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident",
+          "title": "All I want for Christmas is a mass casualty AI incident",
+          "discussion_url": "https://news.ycombinator.com/item?id=50882603"
+        }
+      ]
+    },
+    {
+      "id": "38e9c98636fbd089bd7a",
+      "url": "https://mburaksayici.com/blog/2026/12/13/agentic-coding-setups-hn.html",
+      "title": "What 372 HN Developers Run for Agentic Coding",
+      "original_title": "What 372 HN Developers Run for Agentic Coding",
+      "published_at": "2026-12-13T23:00:39+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://mburaksayici.com/blog/2026/12/13/agentic-coding-setups-hn.html",
+          "title": "What 372 HN Developers Run for Agentic Coding",
+          "discussion_url": "https://news.ycombinator.com/item?id=50882599"
+        }
+      ]
+    },
+    {
+      "id": "acc2cd0349a6e98ade13",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai",
+      "title": "Kaiser nurses set to strike over AI",
+      "original_title": "Kaiser nurses set to strike over AI",
+      "published_at": "2026-12-13T22:58:35+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai",
+          "title": "Kaiser nurses set to strike over AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50882583"
+        }
+      ]
+    },
+    {
+      "id": "6d1abbc3e059d171a270",
+      "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+      "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+      "original_title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+      "published_at": "2026-12-13T22:56:06+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Truman Dickerson / Business Insider : OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+          "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+          "discussion_url": "https://www.techmeme.com/261213/p20"
+        }
+      ]
+    },
+    {
+      "id": "36f69b9bba569b8009a0",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "title": "GPT-6.3 Astra, 2D·3D 애니메이션과 모델링에서 두각",
+      "original_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "published_at": "2026-12-13T22:16:51+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talen…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+        }
+      ],
+      "summary": "사이먼 윌리슨은 OpenAI의 새 모델 GPT-6.3 Astra가 2D·3D 애니메이션과 모델링에 뛰어난 능력을 보인다고 전했다. 그는 ChatGPT iOS 앱의 Work 세션에서 Astra Ultra로 AI 슬롭 영상을 만들었고, Astra가 이미지 생성 도구로 참조 이미지를 만든 뒤 C++·Python·JavaScript 코드를 생성해 영상을 합성했다고 설명했다. 또한 Codex에서 Blender를 사용한 3D 앵무새 영상과 게임 프로젝트 개선 실험도 공유했다.",
+      "why_it_matters": "생성 모델이 코드를 매개로 복잡한 2D·3D 결과물을 만드는 방식은 향후 창작 도구의 작업 흐름을 바꿀 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-14T00:45:20+00:00",
+        "input_hash": "cdebdeecd0cb1c0332233e5b7165f5ec09fdd001e1decc209f71ac0c4b603e41",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "19160af9e800082fcf8d",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "original_title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "published_at": "2026-12-13T21:51:05+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones"
+        }
+      ]
+    },
+    {
+      "id": "ed97e6f82002982930fe",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+      "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)",
+      "original_title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)",
+      "published_at": "2026-12-13T20:26:04+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment int…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+          "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)",
+          "discussion_url": "https://www.techmeme.com/261213/p18"
+        }
+      ]
+    },
+    {
+      "id": "caef79540627ec14a874",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "title": "Claude users’ biggest request is AI safety",
+      "original_title": "Claude users’ biggest request is AI safety",
+      "published_at": "2026-12-13T19:33:17+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+          "title": "Claude users’ biggest request is AI safety"
+        }
+      ]
+    },
+    {
+      "id": "247263433078a7e690bc",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
+      "original_title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
+      "published_at": "2026-12-13T18:56:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle — Through m…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+          "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261213/p17"
+        }
+      ]
+    },
+    {
+      "id": "16aa35e1e58b1b007de8",
+      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+      "original_title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+      "published_at": "2026-12-13T17:30:01+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+          "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261213/p16"
+        }
+      ]
+    },
+    {
+      "id": "a0e061965ea6e35c72a4",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
+      "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
+      "original_title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
+      "published_at": "2026-12-13T16:20:01+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Mark Gurman / Bloomberg : A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28,…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
+          "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261213/p15"
+        }
+      ]
+    },
+    {
+      "id": "be0d035cc46cc8586382",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "original_title": "There’s more to the AI viking slop that’s circulating the internet",
+      "published_at": "2026-12-13T16:00:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+          "title": "There’s more to the AI viking slop that’s circulating the internet"
+        }
+      ]
+    },
+    {
+      "id": "4f521885b9b5ec585427",
+      "url": "https://byline.network/2026/12/aicon2",
+      "title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화",
+      "original_title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화",
+      "published_at": "2026-12-13T15:08:13+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중소기업이 해외 바이어와 어렵게 거래에 합의했다고 해서 수출 준비가 끝난 것은 아니다. 해외 바이어가 보내온 계약서에 불리한 조항은 없는지 검토해야 하고, 상품에 어떤 HS코드(국제통일상품분류체계)를 적용해야 하는지도 판단해야 한다. 계약서의 문구 하나, 상품 분류 코드 하나가 기업의 수익성을 좌우할 수 있다.…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/aicon2",
+          "title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화"
+        }
+      ]
+    },
+    {
+      "id": "3651c963154d2b1618d8",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "original_title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+        }
+      ]
+    },
+    {
+      "id": "96efac8c9107ddca68ca",
+      "url": "https://byline.network/2026/12/aicon1",
+      "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
+      "original_title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
+      "published_at": "2026-12-13T14:54:24+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "국내의 한 중소기업이 자사 제품을 해외에 수출한다고 가정해 보자. 어느 나라에서 수요가 많은지, 현지 소비자들은 어떤 제품을 선호하는지, 경쟁 제품은 얼마에 판매되는지부터 알아봐야 한다. 현지 바이어를 발굴하고 환율과 물류비, 관세 등을 고려해 수출가격도 책정해야 한다.…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/aicon1",
+          "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI"
+        }
+      ]
+    },
+    {
+      "id": "a06b2655b32c2feacc6f",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?reflink=desktopwebshare_permalink&st=Ty6jQA",
+      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+      "original_title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+      "published_at": "2026-12-13T11:35:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ben Cohen / Wall Street Journal : Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI tr…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?reflink=desktopwebshare_permalink&st=Ty6jQA",
+          "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261213/p12"
+        }
+      ]
+    },
+    {
+      "id": "c1b8c052ac96f18665fb",
+      "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+      "original_title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+      "published_at": "2026-12-13T09:35:05+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+          "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100% (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261213/p11"
+        }
+      ]
+    },
+    {
+      "id": "ecacea7e26ead8535228",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+      "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
+      "original_title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
+      "published_at": "2026-12-13T09:20:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 출시 직후 개발자들로부터 좋은 반응을 얻고 있다. 전문 게임 엔진을 활용한 3D 게임 제작부터 전자회로 설계, 영상과 음악 분석에 이르기까지 다양한 활용 사례가 등장하며, AI에 맡길 수 있는 작업의 범위가 넓어졌다는 평가가 나온다.오픈AI가 11일(현지시간) GPT…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+          "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평"
+        }
+      ]
+    },
+    {
+      "id": "71fc8fcdea7f38f76dc5",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
+      "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+      "original_title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+      "published_at": "2026-12-13T09:15:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "미국에서 AI 규제에 가장 적극적인 캘리포니아주가 AI의 재귀적 자기개선(RSI)을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 제도 마련에 나섰다. 내년부터 AI로 인한 대규모 해고의 신고도 의무화하는 등 개빈 뉴섬 주지사가 퇴임을 앞두고 AI 규제에 속도를 내고 있다.캘리포니아 주정부는 11일(현지시간) …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
+          "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화"
+        }
+      ]
+    },
+    {
+      "id": "241eff9b27783abb5459",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+      "original_title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+      "published_at": "2026-12-13T09:05:00+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "SK텔레콤이 초개인화 AI 추천 기술 연구로 세계적 AI 학회에서 잇따라 성과를 거뒀다.SKT는 고객 이용 이력이 부족해도 맞춤형 추천이 가능한 AI 기술과 여러 서비스의 이용 이력을 효과적으로 활용하는 AI 기술에 관한 논문이 각각 '뉴립스(NeurIPS) 2026'과 'CIKM 2026'에 채택됐다고 13일 밝혔…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+          "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택"
+        }
+      ]
+    },
+    {
+      "id": "16f50ac492417c32d213",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
+      "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
+      "original_title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
+      "published_at": "2026-12-13T09:03:37+00:00",
+      "collected_at": "2026-12-14T00:44:58+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "소프트뱅크가 젠슨 황 엔비디아 CEO의 추천으로 투자한 데이터센터 기업을 인수 직후 되판 것으로 알려졌다. 앨리스 황과의 연관 가능성 때문으로, 엔비디아 AI 칩의 중국 밀수 파문이 글로벌 AI 인프라 투자에까지 영향을 미치고 있다.월스트리트저널(WSJ)은 11일(현지시간) 복수의 소식통을 인용해 소프트뱅크가 데이터…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
+          "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다"
+        }
+      ]
+    },
+    {
       "id": "01477a1a2bae45ab760a",
       "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students",
       "title": "What AI has taken from my students",
@@ -953,6 +1727,12 @@
           "source_id": "bleepingcomputer",
           "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
           "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+          "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
+          "discussion_url": "https://www.techmeme.com/261213/p14"
         }
       ]
     },
