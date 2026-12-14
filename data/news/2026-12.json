@@ -597,14 +597,14 @@
     {
       "id": "4f521885b9b5ec585427",
       "url": "https://byline.network/2026/12/aicon2",
-      "title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화",
+      "title": "AI와 변호사·관세사가 만난 중소기업 수출 실무 지원 서비스",
       "original_title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화",
       "published_at": "2026-12-13T15:08:13+00:00",
       "collected_at": "2026-12-14T00:44:58+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "중소기업이 해외 바이어와 어렵게 거래에 합의했다고 해서 수출 준비가 끝난 것은 아니다. 해외 바이어가 보내온 계약서에 불리한 조항은 없는지 검토해야 하고, 상품에 어떤 HS코드(국제통일상품분류체계)를 적용해야 하는지도 판단해야 한다. 계약서의 문구 하나, 상품 분류 코드 하나가 기업의 수익성을 좌우할 수 있다.…",
       "sources": [
         {
@@ -612,7 +612,17 @@
           "url": "https://byline.network/2026/12/aicon2",
           "title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화"
         }
-      ]
+      ],
+      "summary": "한국전자정보통신산업진흥회가 산업통상부 지원으로 유통물류 특화 AI 플랫폼 아이콘을 구축하고, 수출 계약서 검토와 통관 지원 AI 서비스를 소개했습니다. 법무법인 창천의 케이팩트와 아스트라비전의 길라 등이 AI와 전문가 판단을 결합해 중소기업의 시간과 비용 부담을 줄이는 방식을 제시했습니다.",
+      "why_it_matters": "전문 인력이 부족한 중소기업이 AI와 전문가 협업을 통해 수출 장벽을 낮출 수 있는 실용적 사례가 늘고 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "d2b379bc27acf4e7564ed6144daf79fb54007f9993b7615d237430afb4f67a72",
+        "evidence_verified": true
+      }
     },
     {
       "id": "3651c963154d2b1618d8",
@@ -637,14 +647,14 @@
     {
       "id": "96efac8c9107ddca68ca",
       "url": "https://byline.network/2026/12/aicon1",
-      "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
+      "title": "중소기업 해외진출 돕는 AI, 시장조사부터 바이어 발굴까지",
       "original_title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
       "published_at": "2026-12-13T14:54:24+00:00",
       "collected_at": "2026-12-14T00:44:58+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "국내의 한 중소기업이 자사 제품을 해외에 수출한다고 가정해 보자. 어느 나라에서 수요가 많은지, 현지 소비자들은 어떤 제품을 선호하는지, 경쟁 제품은 얼마에 판매되는지부터 알아봐야 한다. 현지 바이어를 발굴하고 환율과 물류비, 관세 등을 고려해 수출가격도 책정해야 한다.…",
       "sources": [
         {
@@ -652,7 +662,17 @@
           "url": "https://byline.network/2026/12/aicon1",
           "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI"
         }
-      ]
+      ],
+      "summary": "한국전자정보통신산업진흥회의 유통물류 AI 플랫폼 아이콘 설명회에서 해외시장 조사부터 마케팅, 바이어 발굴, 수출가격 산정을 지원하는 다양한 AI 서비스가 소개됐습니다. 그린다에이아이는 환율과 수출 비용을 분석해 수익성을 계산하고 해외 바이어 발굴과 견적서 작성을 지원하는 AI 서비스를 개발했습니다.",
+      "why_it_matters": "전문 인력이 부족한 중소기업이 AI를 활용해 해외시장 진출의 초기 장벽을 낮출 수 있는 가능성을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "853228e00906e527cda84263e53ef21fbb1fd5d5492de7073b43298e600c7807",
+        "evidence_verified": true
+      }
     },
     {
       "id": "a06b2655b32c2feacc6f",
@@ -719,14 +739,14 @@
     {
       "id": "71fc8fcdea7f38f76dc5",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
-      "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+      "title": "캘리포니아주, AI 재귀적 자기개선 제한 및 해고 신고 의무화 추진",
       "original_title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
       "published_at": "2026-12-13T09:15:00+00:00",
       "collected_at": "2026-12-14T00:44:58+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "정책·사회",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "미국에서 AI 규제에 가장 적극적인 캘리포니아주가 AI의 재귀적 자기개선(RSI)을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 제도 마련에 나섰다. 내년부터 AI로 인한 대규모 해고의 신고도 의무화하는 등 개빈 뉴섬 주지사가 퇴임을 앞두고 AI 규제에 속도를 내고 있다.캘리포니아 주정부는 11일(현지시간) …",
       "sources": [
         {
@@ -734,19 +754,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
           "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화"
         }
-      ]
+      ],
+      "summary": "개빈 뉴섬 캘리포니아 주지사가 AI의 재귀적 자기개선을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 행정명령에 서명했습니다. 내년 1월부터 직원 75명 이상 사업장에서 30일 이내에 50명 이상을 해고할 때 AI나 자동화가 주요 원인이라면 이를 명시해야 합니다.",
+      "why_it_matters": "AI 규제를 둘러싼 주 정부와 연방정부의 대립 속에서 기업의 AI 개발 및 인력 운영 방식에 직접적인 영향을 줄 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "bfae5a6fcf5d941ad79070102e431935d7411f6c496983ebfee0aa629c7d2174",
+        "evidence_verified": true
+      }
     },
     {
       "id": "241eff9b27783abb5459",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
-      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+      "title": "SK텔레콤, 뉴립스·CIKM서 초개인화 AI 추천 논문 채택",
       "original_title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
       "published_at": "2026-12-13T09:05:00+00:00",
       "collected_at": "2026-12-14T00:44:58+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "SK텔레콤이 초개인화 AI 추천 기술 연구로 세계적 AI 학회에서 잇따라 성과를 거뒀다.SKT는 고객 이용 이력이 부족해도 맞춤형 추천이 가능한 AI 기술과 여러 서비스의 이용 이력을 효과적으로 활용하는 AI 기술에 관한 논문이 각각 '뉴립스(NeurIPS) 2026'과 'CIKM 2026'에 채택됐다고 13일 밝혔…",
       "sources": [
         {
@@ -754,19 +784,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
           "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택"
         }
-      ]
+      ],
+      "summary": "SK텔레콤이 고객 이용 이력이 부족해도 맞춤형 추천이 가능한 AI 기술과 여러 서비스 이용 이력을 효과적으로 활용하는 AI 기술에 관한 논문이 뉴립스 2026과 CIKM 2026에 각각 채택됐다고 밝혔습니다. 내부 AI 마케팅 시스템에 적용한 결과 기존 모델 대비 클릭률과 구매 전환율이 50% 이상 높아졌다고 회사는 설명했습니다.",
+      "why_it_matters": "통신사가 축적한 서비스 이용 이력을 AI 추천 기술로 활용하는 연구가 실제 서비스 성과로 이어질 수 있음을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "372192dad7d5e95bfd1d3f881e199d590484f15464388fcb11b89509a2cd1d6e",
+        "evidence_verified": true
+      }
     },
     {
       "id": "16f50ac492417c32d213",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
-      "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
+      "title": "소프트뱅크, 젠슨 황 추천 데이터센터 기업 인수 후 되팔아",
       "original_title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
       "published_at": "2026-12-13T09:03:37+00:00",
       "collected_at": "2026-12-14T00:44:58+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "소프트뱅크가 젠슨 황 엔비디아 CEO의 추천으로 투자한 데이터센터 기업을 인수 직후 되판 것으로 알려졌다. 앨리스 황과의 연관 가능성 때문으로, 엔비디아 AI 칩의 중국 밀수 파문이 글로벌 AI 인프라 투자에까지 영향을 미치고 있다.월스트리트저널(WSJ)은 11일(현지시간) 복수의 소식통을 인용해 소프트뱅크가 데이터…",
       "sources": [
         {
@@ -774,7 +814,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
           "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다"
         }
-      ]
+      ],
+      "summary": "소프트뱅크가 젠슨 황 엔비디아 CEO의 추천으로 데이터센터 스타트업 스카이볼트를 인수했다가 얼마 지나지 않아 기존 소유주에게 되팔았습니다. 스카이볼트 경영진과 앨리스 황의 연관 가능성이 제기되자 지분을 전량 매각했으며, 소프트뱅크는 스카이볼트의 사업이 더 이상 자사 목표와 맞지 않는다고 설명했습니다.",
+      "why_it_matters": "엔비디아 AI 칩의 중국 밀수 파문이 글로벌 AI 인프라 투자 결정에까지 영향을 미칠 수 있음을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "bb56ea41145b544b6a854bec13cb06da07e9fe4728a7076f3a9daca3aad6e167",
+        "evidence_verified": true
+      }
     },
     {
       "id": "01477a1a2bae45ab760a",
@@ -1070,14 +1120,14 @@
     {
       "id": "f8d35c16ce0a0795ac55",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
-      "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+      "title": "앱브릿지, 스마트폰 앱을 대신 조작하는 모바일 AI 에이전트 공개",
       "original_title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
       "published_at": "2026-12-13T06:47:47+00:00",
       "collected_at": "2026-12-13T08:59:49+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "AI 에이전트 기업 앱브릿지(대표 김정민)는 사용자를 대신해 스마트폰 앱을 직접 조작하는 개인 인공지능(AI) 에이전트 ‘에이전트라스 모바일(Agentlas Mobile)’의 신규 기능을 13일 공개했다.자체 개발한 대형언어모델(LLM) 기반으로 서버의 AI가 작업을 계획하면 온디바이스 AI 모델 ‘모마(Moma)’…",
       "sources": [
         {
@@ -1085,7 +1135,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
           "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개"
         }
-      ]
+      ],
+      "summary": "앱브릿지가 사용자를 대신해 스마트폰 앱을 직접 조작하는 개인 AI 에이전트 에이전트라스 모바일의 신규 기능을 공개했습니다. 온디바이스 AI 모델 모마는 32개 앱의 449개 화면에서 확보한 6608개 학습 예시를 기반으로 개발됐으며, 미학습 앱 평가에서 400단계 중 308단계를 정확하게 처리했습니다.",
+      "why_it_matters": "스마트폰 조작이 어려운 사용자에게 접근성을 높이고, 서버 비용을 줄이는 온디바이스 AI 에이전트의 가능성을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "cee964049d8af51dacbf9220b6b10d06816ee72ac157bd41b169eb1c4f355e8a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "14ae1045b24394ea3e75",
@@ -1215,14 +1275,14 @@
     {
       "id": "ac5733437fbb47d4e73e",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43203",
-      "title": "[AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개",
+      "title": "오픈AI, 리만 가설 확장 등 수학 난제 증명 연구 공개",
       "original_title": "[AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개",
       "published_at": "2026-12-13T03:39:13+00:00",
       "collected_at": "2026-12-13T08:59:49+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "인류가 오랫동안 해결하지 못한 수학적 난제에 인공지능(AI)이 새로운 해법을 제시했다. 오픈AI가 현대 수학의 대표적인 난제인 확장 리만 가설( Extended Riemann Hypothesis)과 abc 추측, 샤누엘 추측에 대한 증명을 주장하는 연구 원고와 컴퓨터로 검증할 수 있는 형식 증명 코드를 동시에 공개했…",
       "sources": [
         {
@@ -1230,7 +1290,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43203",
           "title": "[AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개"
         }
-      ]
+      ],
+      "summary": "오픈AI가 확장 리만 가설과 abc 추측, 샤누엘 추측에 대한 증명을 주장하는 연구 원고와 린 기반 형식 증명 코드를 공개했습니다. 내부 AI 모델의 구체적인 명칭은 공개되지 않았고, 외부 기계 검증에서 긍정적 결과가 보고됐지만 수학계의 최종 인정은 아직 확인되지 않았습니다.",
+      "why_it_matters": "AI가 생성한 수학 증명이 실제 학계의 검증을 통과할 수 있는지가 앞으로 AI 연구 신뢰도에 영향을 줄 것입니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "c6a18b1da05a2f07e629d22f12f8dad57d1e41c1e51b85583ee14ada92786fbc",
+        "evidence_verified": true
+      }
     },
     {
       "id": "fa18a197ceedd8ab7306",
@@ -1256,14 +1326,14 @@
     {
       "id": "f1a6ebe20b2a527a9060",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43202",
-      "title": "AI 개발 경쟁에 제동 걸 수 있을까…초지능 시대, 기술적 통제 넘어 자본의 통제가 새로운 과제로",
+      "title": "앤트로픽 초기 투자자, AI 개발 속도 조절의 구조적 한계 경고",
       "original_title": "AI 개발 경쟁에 제동 걸 수 있을까…초지능 시대, 기술적 통제 넘어 자본의 통제가 새로운 과제로",
       "published_at": "2026-12-13T02:41:25+00:00",
       "collected_at": "2026-12-13T08:59:49+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "더 강력한 인공지능(AI)을 먼저 개발한 기업이 시장을 선점하고 막대한 경제적 이익을 확보하는 경쟁 구도에서 AI 개발 기업들은 스스로 기술 발전 속도를 늦출 수 있을까. AI가 인간의 지적 능력을 넘어서는 초지능(Artificial Superintelligence, ASI) 시대로 향하면서 기술적 안전성 확보뿐 아…",
       "sources": [
         {
@@ -1271,7 +1341,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43202",
           "title": "AI 개발 경쟁에 제동 걸 수 있을까…초지능 시대, 기술적 통제 넘어 자본의 통제가 새로운 과제로"
         }
-      ]
+      ],
+      "summary": "앤트로픽의 첫 주요 투자자인 얀 탈린은 글로벌 AI 기업들이 시장 경쟁과 주주 압력으로 안전성 연구가 감당하기 어려운 속도로 기술 개발을 추진하고 있다고 비판했습니다. 앤트로픽은 AI 연구개발 자동화에 따른 재앙적 위험 수준을 기존 낮음에서 불확실로 조정하고 차세대 모델 사전학습을 2027년 1월까지 연기하는 방안을 실험하고 있습니다.",
+      "why_it_matters": "AI 안전성이 개별 기업의 자발적 노력만으로는 해결되기 어려운 구조적 문제임을 보여주며, 국제적 협력 필요성을 제기합니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-14T09:39:23+00:00",
+        "briefing_day": "2026-12-14",
+        "input_hash": "80e4504bdce946fe6bd843bd547a4e19a84663fa8a7ddc9ce4bbf880577625e6",
+        "evidence_verified": true
+      }
     },
     {
       "id": "e4b50504ff183b125881",

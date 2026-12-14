@@ -3,6 +3,311 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-14",
+      "day": "2026-12-14",
+      "scheduled_at": "2026-12-13T21:30:00+00:00",
+      "generated_at": "2026-12-14T09:39:23+00:00",
+      "window_start": "2026-12-12T21:00:00+00:00",
+      "window_end": "2026-12-13T21:00:00+00:00",
+      "status": "published",
+      "headline": "AI의 수학 난제 도전과 규제·실무 확산",
+      "takeaway": "오늘의 한 줄: AI가 수학 난제 증명에 도전하고 규제와 실무 지원으로 확장되면서, 성과의 검증과 안전성 확보가 함께 요구되고 있습니다.",
+      "overview": [
+        {
+          "text": "오픈AI가 확장 리만 가설과 abc 추측 등 수학 난제에 대한 증명을 주장하는 연구 원고와 형식 증명 코드를 공개했습니다. 외부 연구자들의 기계 검증에서 긍정적인 결과가 보고됐지만, 수학계의 독립적인 검토와 최종 인정은 아직 확인되지 않았습니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "캘리포니아주가 AI의 재귀적 자기개선을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 행정명령을 추진하며, 내년부터 AI로 인한 대규모 해고 신고도 의무화합니다. 앤트로픽의 초기 투자자는 시장 경쟁과 주주 압력 때문에 기업이 자발적으로 개발 속도를 늦추기 어렵다고 경고했습니다.",
+          "issue_ids": [
+            "issue-2",
+            "issue-3"
+          ]
+        },
+        {
+          "text": "앱브릿지가 스마트폰 앱을 대신 조작하는 모바일 AI 에이전트를 공개했고, 중소기업 수출 실무에서는 계약서 검토와 통관, 바이어 발굴을 지원하는 AI 서비스가 소개됐습니다. 이들 서비스는 AI가 전문가를 대체하기보다 협업하는 방식으로 설계돼 실제 업무 활용 가능성을 높였습니다.",
+          "issue_ids": [
+            "issue-4",
+            "issue-5"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "오픈AI, 리만 가설 확장 등 수학 난제 증명 연구 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "오픈AI가 확장 리만 가설과 abc 추측, 샤누엘 추측에 대한 증명을 주장하는 연구 원고와 린 기반 형식 증명 코드를 공개했다.",
+              "article_ids": [
+                "ac5733437fbb47d4e73e"
+              ],
+              "links": [
+                {
+                  "text": "확장 리만 가설",
+                  "article_id": "ac5733437fbb47d4e73e"
+                },
+                {
+                  "text": "린 기반 형식 증명",
+                  "article_id": "ac5733437fbb47d4e73e"
+                }
+              ]
+            },
+            {
+              "text": "오픈AI는 연구에 활용한 내부 AI 모델의 구체적인 명칭과 기술적 사양을 공개하지 않았으며, 외부 연구자들의 기계 검증에서 긍정적인 결과가 보고됐지만 수학계의 독립적인 검토와 최종 인정은 아직 확인되지 않았다.",
+              "article_ids": [
+                "ac5733437fbb47d4e73e"
+              ],
+              "links": [
+                {
+                  "text": "기계 검증",
+                  "article_id": "ac5733437fbb47d4e73e"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "수학 난제에 대한 AI의 접근이 실제 수학계의 검증을 통과할 수 있는지가 앞으로의 신뢰를 좌우할 것이다.",
+          "article_ids": [
+            "ac5733437fbb47d4e73e"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "캘리포니아주, AI 재귀적 자기개선 제한 및 해고 신고 의무화 추진",
+          "category": "정책·사회",
+          "facts": [
+            {
+              "text": "개빈 뉴섬 캘리포니아 주지사가 AI의 재귀적 자기개선을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 행정명령에 서명했다.",
+              "article_ids": [
+                "71fc8fcdea7f38f76dc5"
+              ],
+              "links": [
+                {
+                  "text": "재귀적 자기개선",
+                  "article_id": "71fc8fcdea7f38f76dc5"
+                }
+              ]
+            },
+            {
+              "text": "내년 1월 1일부터 직원 75명 이상 사업장에서 30일 이내에 50명 이상을 해고할 때 AI나 자동화가 주요 원인이라면 이를 명시해야 한다.",
+              "article_ids": [
+                "71fc8fcdea7f38f76dc5"
+              ],
+              "links": [
+                {
+                  "text": "AI나 자동화",
+                  "article_id": "71fc8fcdea7f38f76dc5"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 규제를 둘러싼 주 정부와 연방정부의 대립 속에서 기업의 AI 개발 및 인력 운영 방식에 직접적인 영향을 줄 수 있다.",
+          "article_ids": [
+            "71fc8fcdea7f38f76dc5"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "앤트로픽 초기 투자자, AI 개발 속도 조절의 구조적 한계 경고",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "앤트로픽의 첫 주요 투자자인 얀 탈린은 글로벌 AI 기업들이 시장 경쟁과 주주 압력으로 안전성 연구가 감당하기 어려운 속도로 기술 개발을 추진하고 있다고 비판했다.",
+              "article_ids": [
+                "f1a6ebe20b2a527a9060"
+              ],
+              "links": [
+                {
+                  "text": "얀 탈린",
+                  "article_id": "f1a6ebe20b2a527a9060"
+                }
+              ]
+            },
+            {
+              "text": "앤트로픽은 AI 연구개발 자동화에 따른 재앙적 위험 수준을 기존 낮음에서 불확실로 조정하고 차세대 프런티어 AI 모델의 사전학습을 2027년 1월까지 연기하는 방안을 실험하고 있다.",
+              "article_ids": [
+                "f1a6ebe20b2a527a9060"
+              ],
+              "links": [
+                {
+                  "text": "불확실",
+                  "article_id": "f1a6ebe20b2a527a9060"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 안전성이 개별 기업의 자발적 노력만으로는 해결되기 어려운 구조적 문제임을 보여주며, 국제적 협력 필요성을 제기한다.",
+          "article_ids": [
+            "f1a6ebe20b2a527a9060"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "앱브릿지, 스마트폰 앱을 대신 조작하는 모바일 AI 에이전트 공개",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "앱브릿지가 사용자를 대신해 스마트폰 앱을 직접 조작하는 개인 AI 에이전트 에이전트라스 모바일의 신규 기능을 공개했다.",
+              "article_ids": [
+                "f8d35c16ce0a0795ac55"
+              ],
+              "links": [
+                {
+                  "text": "에이전트라스 모바일",
+                  "article_id": "f8d35c16ce0a0795ac55"
+                }
+              ]
+            },
+            {
+              "text": "온디바이스 AI 모델 모마는 32개 앱의 449개 화면에서 확보한 6608개 학습 예시를 기반으로 개발됐으며, 미학습 앱 평가에서 400단계 중 308단계를 정확하게 처리했다.",
+              "article_ids": [
+                "f8d35c16ce0a0795ac55"
+              ],
+              "links": [
+                {
+                  "text": "모마",
+                  "article_id": "f8d35c16ce0a0795ac55"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "스마트폰 조작이 어려운 사용자에게 접근성을 높이고, 서버 비용을 줄이는 온디바이스 AI 에이전트의 가능성을 보여준다.",
+          "article_ids": [
+            "f8d35c16ce0a0795ac55"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "중소기업 수출 실무에 AI와 전문가 협업 서비스 확산",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "한국전자정보통신산업진흥회가 산업통상부 지원으로 유통물류 특화 AI 플랫폼 아이콘을 구축하고, 수출 계약서 검토와 통관 지원 AI 서비스를 소개했다.",
+              "article_ids": [
+                "4f521885b9b5ec585427"
+              ],
+              "links": [
+                {
+                  "text": "아이콘",
+                  "article_id": "4f521885b9b5ec585427"
+                }
+              ]
+            },
+            {
+              "text": "그린다에이아이는 환율과 수출 비용을 분석해 수익성을 계산하고 해외 바이어 발굴과 견적서 작성을 지원하는 AI 서비스를 개발했다.",
+              "article_ids": [
+                "96efac8c9107ddca68ca"
+              ],
+              "links": [
+                {
+                  "text": "그린다에이아이",
+                  "article_id": "96efac8c9107ddca68ca"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "전문 인력이 부족한 중소기업이 AI와 전문가 협업을 통해 수출 장벽을 낮출 수 있는 실용적 사례가 늘고 있다.",
+          "article_ids": [
+            "4f521885b9b5ec585427",
+            "96efac8c9107ddca68ca"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "4f521885b9b5ec585427",
+          "title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화",
+          "published_at": "2026-12-13T15:08:13+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/aicon2",
+              "title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "96efac8c9107ddca68ca",
+          "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
+          "published_at": "2026-12-13T14:54:24+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/aicon1",
+              "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "71fc8fcdea7f38f76dc5",
+          "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+          "published_at": "2026-12-13T09:15:00+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
+              "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "f8d35c16ce0a0795ac55",
+          "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+          "published_at": "2026-12-13T06:47:47+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43204",
+              "title": "스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "ac5733437fbb47d4e73e",
+          "title": "[AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개",
+          "published_at": "2026-12-13T03:39:13+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43203",
+              "title": "[AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "f1a6ebe20b2a527a9060",
+          "title": "AI 개발 경쟁에 제동 걸 수 있을까…초지능 시대, 기술적 통제 넘어 자본의 통제가 새로운 과제로",
+          "published_at": "2026-12-13T02:41:25+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43202",
+              "title": "AI 개발 경쟁에 제동 걸 수 있을까…초지능 시대, 기술적 통제 넘어 자본의 통제가 새로운 과제로",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "1d907ecd7c7ecb1c741979ec5134a2ebf65d158c8c37b30f37e72ec0ac90c959"
+    },
+    {
       "id": "2026-12-13",
       "day": "2026-12-13",
       "scheduled_at": "2026-12-12T21:30:00+00:00",
