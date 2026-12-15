@@ -1845,14 +1845,14 @@
     {
       "id": "97888b116de0f7b709e0",
       "url": "https://byline.network/2026/12/14_29182773-4",
-      "title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문",
+      "title": "모두의 AI, 최소 2030년까지 무료 지원…공공 API 개방은 단계적",
       "original_title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문",
       "published_at": "2026-12-14T15:03:48+00:00",
       "collected_at": "2026-12-14T18:40:20+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "정부가 전 국민 대상 인공지능(AI) 서비스 ‘모두의 AI’에 최소 2030년까지 지원을 이어갑니다. 범용 챗봇과 공공 서비스는 이용량 제한 없이 무료로 제공하되, 민간 특화 서비스의 유료화 가능성은 열어뒀습니다. 내년부터는 이용자 수와 만족도 등에 따라 3개 컨소시엄에 대한 인프라 지원도 차등화합니다. 그런데 ‘모…",
       "sources": [
         {
@@ -1860,19 +1860,29 @@
           "url": "https://byline.network/2026/12/14_29182773-4",
           "title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문"
         }
-      ]
+      ],
+      "summary": "정부가 전 국민 대상 모두의 AI를 최소 2030년까지 지원하고 범용 챗봇과 공공 서비스는 이용량 제한 없이 무료로 제공하기로 했습니다. 내년 예산 2500억원 중 1700억원은 인프라 지원에 배정돼 이용자 수와 만족도 등에 따라 컨소시엄별로 차등 배분되며, 공공 API 개방은 보안 규정 충족을 전제로 단계적으로 추진됩니다.",
+      "why_it_matters": "무료 접근성과 공공 서비스 연계, 차등 지원 기준은 국민 이용자와 다른 AI 사업자 모두에게 영향을 줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-15T15:36:51+00:00",
+        "briefing_day": "2026-12-15",
+        "input_hash": "74793ddb85b6cbd9538ab7c83ed377f1fdc5ea615cc2084ce9812dd8d3522642",
+        "evidence_verified": true
+      }
     },
     {
       "id": "199a0dc88e63cc2f9738",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
-      "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+      "title": "MBC, 제미나이 엔터프라이즈 도입해 에이전틱 AI 환경 구축",
       "original_title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
       "published_at": "2026-12-14T13:24:18+00:00",
       "collected_at": "2026-12-14T18:40:20+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "문화방송(MBC)이 임직원이 직접 인공지능(AI) 에이전트를 개발하고 부서 간 공유할 수 있는 에이전틱 AI(Agentic AI) 기반 업무 환경 구축에 나선다.구글 클라우드(Google Cloud)는 MBC가 기업용 AI 플랫폼 ‘제미나이 엔터프라이즈(Gemini Enterprise)’를 도입했다고 14일 밝혔다.…",
       "sources": [
         {
@@ -1880,7 +1890,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
           "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축"
         }
-      ]
+      ],
+      "summary": "구글 클라우드는 MBC가 기업용 AI 플랫폼 제미나이 엔터프라이즈를 도입했다고 밝혔습니다. MBC는 경영지원·광고·사업, 예능·드라마·라디오, 보도·시사 등 전 부문에서 개념검증을 진행했고, 노코드 에이전트 디자이너와 스킬로 직무별 AI 에이전트를 직접 구현해 공용 자산으로 등록할 계획입니다.",
+      "why_it_matters": "방송사가 비인가 AI 사용 위험을 줄이고 검증된 에이전트를 관리하는 사례는 미디어 업계의 AI 거버넌스 참고가 됩니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-15T15:36:51+00:00",
+        "briefing_day": "2026-12-15",
+        "input_hash": "16c8f97527681c7e5a623673b69455b02ffca094b2d96eb5d8e34924337ec57a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "f5fccb2ed247255f3c4d",
@@ -1980,14 +2000,14 @@
     {
       "id": "6ec5c59ebaff87d413a4",
       "url": "https://byline.network/2026/12/14_29182773-3",
-      "title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략",
+      "title": "SKT·KT, 모두의 AI 2027년 전략 공개",
       "original_title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략",
       "published_at": "2026-12-14T10:51:19+00:00",
       "collected_at": "2026-12-14T18:40:20+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "모두의 AI는 내년이 진짜 승부처입니다. 그렇다면 3사 컨소시엄은 내년 무엇을 준비하고 있을까요? 14일 서울 광진구 파이팩토리에서 열린 ‘모두의 AI’ 언팩 행사에서 SKT의 ‘에이닷올’, KT의 ‘이음큐브’, 카카오의 ‘톡톡박사’가 그리는 2027년의 모습을 살펴봤습니다.…",
       "sources": [
         {
@@ -1995,7 +2015,17 @@
           "url": "https://byline.network/2026/12/14_29182773-3",
           "title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략"
         }
-      ]
+      ],
+      "summary": "SKT는 에이닷올에 AI 전화 예약과 에이전트 페이 기반 결제·인증 환경을 추가하고 병원·여행·교육·금융·쇼핑 등 민간 서비스 연동을 넓힐 계획입니다. KT는 이음큐브에 전문 AI 에이전트를 추가하고 다른 기업 앱 안에서 호출하는 이음 인사이드 전략을 추진하며, 내년 1분기에는 여러 작업을 연결해 수행하는 기능을 선보일 예정입니다.",
+      "why_it_matters": "에이전트가 예약·결제와 기존 앱으로 확장되면 국민이 체감하는 AI 서비스 경쟁이 본격화됩니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-15T15:36:51+00:00",
+        "briefing_day": "2026-12-15",
+        "input_hash": "509e2c6eb5605f75edd52d1522a79597cca1eec5ffc59f1c6436c10e6d6a6cd2",
+        "evidence_verified": true
+      }
     },
     {
       "id": "5e286c5bb544e80d9ac7",
@@ -2040,14 +2070,14 @@
     {
       "id": "51c18a43f521a8ebc3cb",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
-      "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+      "title": "모두의 AI 질의응답, 무료 기간·공공 API·사고 책임 기준 공개",
       "original_title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
       "published_at": "2026-12-14T09:26:06+00:00",
       "collected_at": "2026-12-14T18:40:20+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "정부가 전 국민 대상 AI 서비스인 '모두의 AI'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다. 공공 API의 외부 기업 개방과 AI 서비스 이용 중 발생하는 사고의 책임 소재 등에 대해서도 입장을 내놨다.14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사 질의…",
       "sources": [
         {
@@ -2055,7 +2085,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
           "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은"
         }
-      ]
+      ],
+      "summary": "과학기술정보통신부와 SKT·KT·카카오 컨소시엄은 모두의 AI의 무료 이용 기간과 공공 API 개방, 사고 책임 소재에 대한 입장을 밝혔습니다. 범용 챗봇과 공공 서비스는 무료로 제공하고, 외부 기업 공공 API는 보안 규정 충족 시 단계적으로 개방하며, 사고는 원인 확인 후 내부 배상 약관에 따라 처리합니다.",
+      "why_it_matters": "국민 대상 AI의 운영 기준이 구체화되면 이용자의 신뢰와 다른 에이전트 사업자의 형평성 논의가 함께 진행됩니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-15T15:36:51+00:00",
+        "briefing_day": "2026-12-15",
+        "input_hash": "da334a9fa72a5e32d188300041c08b6fd03dc3f36c52dd0929820affd4b3c0cf",
+        "evidence_verified": true
+      }
     },
     {
       "id": "1cde37b3c38a3b459ade",
@@ -2080,14 +2120,14 @@
     {
       "id": "364f9567e104c37afa90",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218422",
-      "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+      "title": "GPT-6.3 아스트라, 20분 만에 로봇 스캐너 조작법 습득",
       "original_title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
       "published_at": "2026-12-14T09:00:00+00:00",
       "collected_at": "2026-12-14T18:40:20+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 별도의 훈련 없이 20분 만에 로봇형 마이크로필름 스캐너의 조작법을 익혔다. 외부 평가에서도 로봇 제어 능력이 크게 향상된 것으로 나타나, 범용 모델이 로봇 전용 모델의 역할까지 대신할 수 있다는 전망에 힘이 실리고 있다.캐나다 윌프리드 로리에대학교의 역사학자 마크 …",
       "sources": [
         {
@@ -2095,7 +2135,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218422",
           "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득"
         }
-      ]
+      ],
+      "summary": "오픈AI의 GPT-6.3 아스트라가 별도 훈련 없이 약 20분 만에 로봇형 마이크로필름 스캐너 조작법을 익혔습니다. 커런트도조 평가에서 다관절 로봇 손 작업 성공률이 86.7%로 오르고 AA-로보틱스 v0.1에서 96점을 기록했으며, 오픈AI는 로봇 연구팀을 해체하고 인력을 범용 AI 조직에 통합했습니다.",
+      "why_it_matters": "범용 모델이 로봇 전용 모델의 역할을 대신할 가능성이 커지면 로봇 개발의 훈련 부담과 비용 구조가 바뀔 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-15T15:36:51+00:00",
+        "briefing_day": "2026-12-15",
+        "input_hash": "640d364c6619c7e60a5c84df830965f4932e87d5f33d2606762abfc2586dda0a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "2e8d62ce3ce10be67321",

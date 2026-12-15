@@ -3,6 +3,323 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-15",
+      "day": "2026-12-15",
+      "scheduled_at": "2026-12-14T21:30:00+00:00",
+      "generated_at": "2026-12-15T15:36:51+00:00",
+      "window_start": "2026-12-13T21:00:00+00:00",
+      "window_end": "2026-12-14T21:00:00+00:00",
+      "status": "published",
+      "headline": "범용 AI의 로봇·영상 확장과 모두의 AI 운영 기준",
+      "takeaway": "오늘의 한 줄: 범용 AI가 로봇과 컴퓨터 작업으로 넓어지는 동시에, 국민 대상 AI의 무료 기간과 책임 기준이 구체화되고 있습니다.",
+      "overview": [
+        {
+          "text": "오픈AI의 GPT-6.3 아스트라가 별도 훈련 없이 로봇형 마이크로필름 스캐너를 조작하고 영상·3D 제작에서도 성과를 내면서 범용 모델의 활용 범위가 넓어지고 있습니다. 로봇 제어 평가에서 성공률과 응답 속도가 개선됐지만 정밀 동작과 실시간 제어에는 여전히 로봇 전용 기술이 필요하다는 한계도 남아 있습니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "정부가 전 국민 대상 모두의 AI를 최소 2030년까지 지원하고 범용 챗봇과 공공 서비스를 무료로 제공하기로 했습니다. 공공 API 개방과 사고 책임 기준, 컨소시엄별 차등 지원 방식은 아직 세부 지표와 협의가 남아 있어 이용자와 다른 사업자 모두 지켜볼 사안입니다.",
+          "issue_ids": [
+            "issue-2"
+          ]
+        },
+        {
+          "text": "MBC는 구글 제미나이 엔터프라이즈를 도입해 직무별 AI 에이전트를 직접 만들고 공유하는 환경을 구축합니다. SKT와 KT는 각각 에이닷올과 이음큐브를 예약·결제·기존 앱 연동으로 확장하는 2027년 전략을 내놨습니다.",
+          "issue_ids": [
+            "issue-3",
+            "issue-4"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "오픈AI GPT-6.3 아스트라, 로봇 제어와 영상·3D 제작 능력 부각",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "오픈AI의 GPT-6.3 아스트라는 별도 훈련 없이 약 20분 만에 로봇형 마이크로필름 스캐너 조작법을 익혔고, 한 롤 스캔에 2시간이 채 걸리지 않았으며 비용은 약 0.5달러였다.",
+              "article_ids": [
+                "364f9567e104c37afa90"
+              ],
+              "links": [
+                {
+                  "text": "GPT-6.3 아스트라",
+                  "article_id": "364f9567e104c37afa90"
+                },
+                {
+                  "text": "로봇형 마이크로필름 스캐너",
+                  "article_id": "364f9567e104c37afa90"
+                }
+              ]
+            },
+            {
+              "text": "커런트 로보틱스의 커런트도조 평가에서 다관절 로봇 손 작업 성공률은 전작 66.7%에서 86.7%로 올랐고, 아티피셜 애널리시스의 AA-로보틱스 v0.1에서는 96점을 기록했다.",
+              "article_ids": [
+                "364f9567e104c37afa90"
+              ],
+              "links": [
+                {
+                  "text": "커런트도조",
+                  "article_id": "364f9567e104c37afa90"
+                },
+                {
+                  "text": "AA-로보틱스 v0.1",
+                  "article_id": "364f9567e104c37afa90"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "범용 모델이 로봇 전용 모델의 영역을 대신할 수 있다는 전망이 커지면 로봇 개발의 훈련 부담과 비용 구조가 달라질 수 있습니다.",
+          "article_ids": [
+            "364f9567e104c37afa90"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "모두의 AI 출시, 무료 기간과 공공 API·책임 소재 기준 제시",
+          "category": "정책·사회",
+          "facts": [
+            {
+              "text": "과학기술정보통신부는 모두의 AI의 범용 챗봇과 공공 서비스를 이용량 제한 없이 무료로 제공하고, 정부 지원을 최소 2030년까지 유지할 계획이라고 밝혔다.",
+              "article_ids": [
+                "97888b116de0f7b709e0",
+                "51c18a43f521a8ebc3cb"
+              ],
+              "links": [
+                {
+                  "text": "모두의 AI",
+                  "article_id": "97888b116de0f7b709e0"
+                },
+                {
+                  "text": "2030년",
+                  "article_id": "97888b116de0f7b709e0"
+                }
+              ]
+            },
+            {
+              "text": "정부는 외부 기업에 대한 공공 API 개방을 데이터 주권 등을 고려해 단계적으로 추진하되 공공기관별 보안 규정을 충족하면 개방할 수 있다는 입장을 밝혔다.",
+              "article_ids": [
+                "51c18a43f521a8ebc3cb"
+              ],
+              "links": [
+                {
+                  "text": "공공 API",
+                  "article_id": "51c18a43f521a8ebc3cb"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "국민 대상 AI의 무료 접근성과 공공 서비스 연계 범위, 사고 책임 기준이 구체화되면 이용자와 다른 AI 사업자 모두에게 영향이 큽니다.",
+          "article_ids": [
+            "97888b116de0f7b709e0",
+            "51c18a43f521a8ebc3cb"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "MBC, 구글 제미나이 엔터프라이즈 도입해 사내 에이전트 환경 구축",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "구글 클라우드는 MBC가 기업용 AI 플랫폼 제미나이 엔터프라이즈를 도입했다고 밝혔으며, MBC는 경영지원·광고·사업, 예능·드라마·라디오, 보도·시사 등 전 부문에서 개념검증을 진행했다.",
+              "article_ids": [
+                "199a0dc88e63cc2f9738"
+              ],
+              "links": [
+                {
+                  "text": "제미나이 엔터프라이즈",
+                  "article_id": "199a0dc88e63cc2f9738"
+                }
+              ]
+            },
+            {
+              "text": "MBC는 노코드 기반 에이전트 디자이너와 스킬을 활용해 직무별 AI 에이전트를 직접 구현했고, 모든 AI 활용 과정에 인간의 최종 검증과 책임 원칙을 적용할 방침이다.",
+              "article_ids": [
+                "199a0dc88e63cc2f9738"
+              ],
+              "links": [
+                {
+                  "text": "에이전트 디자이너",
+                  "article_id": "199a0dc88e63cc2f9738"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "방송사가 비인가 AI 사용 위험을 줄이고 검증된 에이전트를 공용 자산으로 관리하려는 시도는 미디어 업계의 AI 거버넌스 사례가 됩니다.",
+          "article_ids": [
+            "199a0dc88e63cc2f9738"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "SKT·KT·카카오, 모두의 AI 2027년 전략 공개",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "SKT는 내년 에이닷올에 AI가 식당이나 병원에 전화해 예약하는 기능과 에이전트 페이 기반 결제·인증 환경을 추가하고, 병원·여행·교육·금융·쇼핑 등 민간 서비스 연동을 넓힐 계획이다.",
+              "article_ids": [
+                "6ec5c59ebaff87d413a4"
+              ],
+              "links": [
+                {
+                  "text": "에이닷올",
+                  "article_id": "6ec5c59ebaff87d413a4"
+                },
+                {
+                  "text": "에이전트 페이",
+                  "article_id": "6ec5c59ebaff87d413a4"
+                }
+              ]
+            },
+            {
+              "text": "KT는 이음큐브에 전문 AI 에이전트를 추가하고 다른 기업 앱 안에서 이음큐브를 호출하는 이음 인사이드 전략을 추진하며, 내년 1분기에는 여러 작업을 연결해 수행하는 기능을 선보일 계획이다.",
+              "article_ids": [
+                "6ec5c59ebaff87d413a4"
+              ],
+              "links": [
+                {
+                  "text": "이음 인사이드",
+                  "article_id": "6ec5c59ebaff87d413a4"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "통신사와 플랫폼 기업이 에이전트를 일상 앱과 결제·예약까지 확장하면 국민이 체감하는 AI 서비스 경쟁이 본격화됩니다.",
+          "article_ids": [
+            "6ec5c59ebaff87d413a4"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "오픈AI, 맥용 스카이다이브 공개…컴퓨터 사용 인터페이스 확대",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "오픈AI는 말이나 타이핑으로 컴퓨터 작업을 수행하는 새 인터페이스 스카이다이브를 공개했으며, 기존 챗GPT의 컴퓨터 사용 기능보다 10배 이상 빠른 속도를 내세웠다.",
+              "article_ids": [
+                "db0dc8bb8f4891559202"
+              ],
+              "links": [
+                {
+                  "text": "스카이다이브",
+                  "article_id": "db0dc8bb8f4891559202"
+                }
+              ]
+            },
+            {
+              "text": "스카이다이브는 맥용 챗GPT 데스크톱 앱에서 유럽경제지역·영국·스위스를 제외한 프로 사용자와 전 세계 비즈니스 프리미엄 사용자에게 우선 제공되며, 윈도우 지원은 준비 중이다.",
+              "article_ids": [
+                "db0dc8bb8f4891559202"
+              ],
+              "links": [
+                {
+                  "text": "맥용 챗GPT 데스크톱 앱",
+                  "article_id": "db0dc8bb8f4891559202"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "화면을 보고 클릭·입력까지 수행하는 도구가 보편화되면 반복 작업 자동화의 범위와 보안·검증 요구가 함께 커질 수 있습니다.",
+          "article_ids": [
+            "db0dc8bb8f4891559202"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "db0dc8bb8f4891559202",
+          "title": "Meet Skydive",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "openai",
+              "url": "https://openai.com/index/meet-skydive",
+              "title": "Meet Skydive",
+              "name": "OpenAI News",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "97888b116de0f7b709e0",
+          "title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문",
+          "published_at": "2026-12-14T15:03:48+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/14_29182773-4",
+              "title": "언제까지 무료? 사고 나면 누가 책임? ‘모두의 AI’에 관한 6가지 질문",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "199a0dc88e63cc2f9738",
+          "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+          "published_at": "2026-12-14T13:24:18+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
+              "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "6ec5c59ebaff87d413a4",
+          "title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략",
+          "published_at": "2026-12-14T10:51:19+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/14_29182773-3",
+              "title": "‘모두의 AI’ 진짜 승부는 내년…SKT·KT·카카오의 2027년 전략",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "51c18a43f521a8ebc3cb",
+          "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+          "published_at": "2026-12-14T09:26:06+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+              "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "364f9567e104c37afa90",
+          "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+          "published_at": "2026-12-14T09:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218422",
+              "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "e3b82efdc0691e5296a32c0b094d22d8d2df686a2f89fc5b5f4e75f6baed72ca"
+    },
+    {
       "id": "2026-12-14",
       "day": "2026-12-14",
       "scheduled_at": "2026-12-13T21:30:00+00:00",
