@@ -3,6 +3,1042 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "521463e0c56029d28057",
+      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "title": "XQc's Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "original_title": "XQc's Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "published_at": "2026-12-16T22:29:50+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+          "title": "XQc's Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927231"
+        }
+      ]
+    },
+    {
+      "id": "bd17c3db88d7dc4efd75",
+      "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "title": "AI Agents Create Painting with Human-Like Brushwork",
+      "original_title": "AI Agents Create Painting with Human-Like Brushwork",
+      "published_at": "2026-12-16T22:20:02+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+          "title": "AI Agents Create Painting with Human-Like Brushwork",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927133"
+        }
+      ]
+    },
+    {
+      "id": "8a0d837e9cfcb390edb0",
+      "url": "https://pushset-production.up.railway.app/feed",
+      "title": "Pushset A place for developers and AI agents to solve real software problems",
+      "original_title": "Pushset A place for developers and AI agents to solve real software problems",
+      "published_at": "2026-12-16T22:18:31+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://pushset-production.up.railway.app/feed",
+          "title": "Pushset A place for developers and AI agents to solve real software problems",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927113"
+        }
+      ]
+    },
+    {
+      "id": "0c113c9069004a966bb3",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "title": "xkcd 3338: Internet Friends",
+      "original_title": "xkcd 3338: Internet Friends",
+      "published_at": "2026-12-16T22:17:40+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , ll…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+          "title": "xkcd 3338: Internet Friends"
+        }
+      ]
+    },
+    {
+      "id": "cb74abbf7e812fb8308c",
+      "url": "https://www.harpersbazaar.com/culture/art-books-music/a74653072/novels-ai",
+      "title": "In the Age of AI, How Can Anyone Trust That a Novel Is \"Real\"?",
+      "original_title": "In the Age of AI, How Can Anyone Trust That a Novel Is \"Real\"?",
+      "published_at": "2026-12-16T22:17:36+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.harpersbazaar.com/culture/art-books-music/a74653072/novels-ai",
+          "title": "In the Age of AI, How Can Anyone Trust That a Novel Is \"Real\"?",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927105"
+        }
+      ]
+    },
+    {
+      "id": "23b76ce5fb157e71061f",
+      "url": "https://heytracy.dev/",
+      "title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
+      "original_title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
+      "published_at": "2026-12-16T22:17:36+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://heytracy.dev/",
+          "title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927103"
+        }
+      ]
+    },
+    {
+      "id": "d3b19072b1cbd37eacbf",
+      "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+      "original_title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+      "published_at": "2026-12-16T22:16:33+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+          "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927091"
+        }
+      ]
+    },
+    {
+      "id": "90f54d1b697bff709058",
+      "url": "https://nostrface.co/",
+      "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+      "original_title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+      "published_at": "2026-12-16T22:14:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://nostrface.co/",
+          "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927051"
+        }
+      ]
+    },
+    {
+      "id": "dcddb41b1adb78eed154",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "original_title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "published_at": "2026-12-16T22:13:17+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+          "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927035"
+        }
+      ]
+    },
+    {
+      "id": "94e1a765e5cbc30480b2",
+      "url": "https://nihalduri.com/2026/12/02/in-the-age-of-ai-what-should-be-human-verified",
+      "title": "In the Age of AI, What Should Be Human-Verified?",
+      "original_title": "In the Age of AI, What Should Be Human-Verified?",
+      "published_at": "2026-12-16T22:12:39+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://nihalduri.com/2026/12/02/in-the-age-of-ai-what-should-be-human-verified",
+          "title": "In the Age of AI, What Should Be Human-Verified?",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927025"
+        }
+      ]
+    },
+    {
+      "id": "c4216e1eab126aa1a110",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "original_title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model"
+        }
+      ]
+    },
+    {
+      "id": "f5af168b48c99b354fc2",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218500",
+      "title": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유",
+      "original_title": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유",
+      "published_at": "2026-12-16T22:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 에이전트가 본격적으로 등장한 이후 지난 몇년간 영화 '아이언맨'의 AI 비서 '자비스(JARVIS)'는 완성형 에이전트의 상징과도 같았습니다.사람의 말을 알아듣고 자연스럽게 대화를 나누는 것은 물론, 사람이 보고 있는 것을 이해하고 외부에서 필요한 정보를 찾아 업무까지 처리합니다. 일일이 지시하지 않아도 상황을…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218500",
+          "title": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유"
+        }
+      ]
+    },
+    {
+      "id": "145395e14898fd818098",
+      "url": "https://github.com/leiaru/Hush",
+      "title": "Show HN: Hush – Local encrypted vault for temporary LLM chats",
+      "original_title": "Show HN: Hush – Local encrypted vault for temporary LLM chats",
+      "published_at": "2026-12-16T21:49:47+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/leiaru/Hush",
+          "title": "Show HN: Hush – Local encrypted vault for temporary LLM chats",
+          "discussion_url": "https://news.ycombinator.com/item?id=50926713"
+        }
+      ]
+    },
+    {
+      "id": "f30f68e2f6d2d2242a28",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16",
+      "title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
+      "original_title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
+      "published_at": "2026-12-16T21:45:02+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 — Elon Mus…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16",
+          "title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261216/p66"
+        }
+      ]
+    },
+    {
+      "id": "bf8cf8972af6e9a08e15",
+      "url": "https://hiddensovietai.com/nadaraya-transformer-math",
+      "title": "Elizbar Nadaraya (Tbilisi, 1964) and Transformer Softmax Attention",
+      "original_title": "Elizbar Nadaraya (Tbilisi, 1964) and Transformer Softmax Attention",
+      "published_at": "2026-12-16T21:37:40+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://hiddensovietai.com/nadaraya-transformer-math",
+          "title": "Elizbar Nadaraya (Tbilisi, 1964) and Transformer Softmax Attention",
+          "discussion_url": "https://news.ycombinator.com/item?id=50926573"
+        }
+      ]
+    },
+    {
+      "id": "c8551e47a54cc13a208c",
+      "url": "https://github.com/NVIDIA/AutoFA",
+      "title": "AutoFA – Nvidia's OSS failure analysis",
+      "original_title": "AutoFA – Nvidia's OSS failure analysis",
+      "published_at": "2026-12-16T21:37:20+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/NVIDIA/AutoFA",
+          "title": "AutoFA – Nvidia's OSS failure analysis",
+          "discussion_url": "https://news.ycombinator.com/item?id=50926569"
+        }
+      ]
+    },
+    {
+      "id": "36e9341ce549ba7ea49a",
+      "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
+      "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
+      "original_title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
+      "published_at": "2026-12-16T21:15:03+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Karissa Bell / Engadget : Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
+          "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
+          "discussion_url": "https://www.techmeme.com/261216/p64"
+        }
+      ]
+    },
+    {
+      "id": "9a8eca12dd596ca32dbc",
+      "url": "https://x.com/artificialanlys/status/2133291149771334036",
+      "title": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
+      "original_title": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
+      "published_at": "2026-12-16T21:00:57+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "@artificialanlys : Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's pri…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/artificialanlys/status/2133291149771334036",
+          "title": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
+          "discussion_url": "https://www.techmeme.com/261216/p63"
+        }
+      ]
+    },
+    {
+      "id": "c64ced234a59e0dc8234",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "original_title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI"
+        }
+      ]
+    },
+    {
+      "id": "1293fe02ba8c8e9594af",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+      "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "original_title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "published_at": "2026-12-16T20:48:04+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다. 주요 평가에서 앤트로픽의 비공개 모델 '클로드 미소스'까지 앞섰으며, 악용 가능성을 고려해 검증된 파트너에게만 제공하기로 했다.구글 딥마인드는 16일(현지시간) 공식 블로그를 통해 사이…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+          "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서"
+        }
+      ]
+    },
+    {
+      "id": "b6735b37ee230163dcf3",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "original_title": "The unfolding Jensen Huang scandal: a timeline",
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+          "title": "The unfolding Jensen Huang scandal: a timeline"
+        }
+      ]
+    },
+    {
+      "id": "e0455a1d4f9469bbe005",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "original_title": "Muse arrives on Meta AI glasses in the US",
+      "published_at": "2026-12-16T20:38:07+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+          "title": "Muse arrives on Meta AI glasses in the US"
+        }
+      ]
+    },
+    {
+      "id": "aca19848d698d837b3fd",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+      "original_title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+      "published_at": "2026-12-16T20:35:02+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Google : Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live — Today, we'r…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+          "discussion_url": "https://www.techmeme.com/261216/p62"
+        }
+      ]
+    },
+    {
+      "id": "426d0015ac9915237d67",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        }
+      ]
+    },
+    {
+      "id": "0a269b55010110622704",
+      "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation",
+      "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
+      "original_title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
+      "published_at": "2026-12-16T19:45:01+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Anna Tong / Forbes : Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year — Its f…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation",
+          "title": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
+          "discussion_url": "https://www.techmeme.com/261216/p61"
+        }
+      ]
+    },
+    {
+      "id": "6975bd1651651b32638c",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
+      "original_title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
+      "published_at": "2026-12-16T19:35:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Claude : Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it — ShareCopy…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
+          "discussion_url": "https://www.techmeme.com/261216/p60"
+        }
+      ]
+    },
+    {
+      "id": "0089c32502ed78a0b07e",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "original_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
+        }
+      ]
+    },
+    {
+      "id": "c1097af6ccd6cbaebd0c",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "original_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "published_at": "2026-12-16T18:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months"
+        }
+      ]
+    },
+    {
+      "id": "f84e85a74b183b0497cb",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+      "original_title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+      "published_at": "2026-12-16T17:45:01+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Justin Papp / CNBC : Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congres…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261216/p58"
+        }
+      ]
+    },
+    {
+      "id": "c4aba7cf29e6d7540d53",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "original_title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "published_at": "2026-12-16T17:39:53+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
+        }
+      ]
+    },
+    {
+      "id": "2f390f058fe037741642",
+      "url": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+      "title": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)",
+      "original_title": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)",
+      "published_at": "2026-12-16T17:20:03+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Valida Pau / The Information : Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring — …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+          "title": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring (Valida Pau/The Information)",
+          "discussion_url": "https://www.techmeme.com/261216/p56"
+        }
+      ]
+    },
+    {
+      "id": "4edf198024ec63ed3bb4",
+      "url": "http://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave",
+      "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)",
+      "original_title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)",
+      "published_at": "2026-12-16T17:15:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Thomas Brewster / Forbes : Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement pers…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "http://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave",
+          "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel (Thomas Brewster/Forbes)",
+          "discussion_url": "https://www.techmeme.com/261216/p55"
+        }
+      ]
+    },
+    {
+      "id": "849c1501056a602c4a2f",
+      "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others",
+      "title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
+      "original_title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
+      "published_at": "2026-12-16T17:10:16+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Washington Post : How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others",
+          "title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others (Washington Post)",
+          "discussion_url": "https://www.techmeme.com/261216/p54"
+        }
+      ]
+    },
+    {
+      "id": "b1d1beb3ba17b0076063",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "original_title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to... Every skill or…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills"
+        }
+      ]
+    },
+    {
+      "id": "1cfba329b887f350fe53",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance",
+      "title": "NVIDIA, GPU 기반 시장 데이터 스트리밍 및 리스크 분석 튜토리얼 공개",
+      "original_title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window... Market data a…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance"
+        }
+      ],
+      "summary": "NVIDIA가 Holoscan Finance를 활용해 합성 주식 시세를 GPU에서 스트리밍하고 롤링 변동성·공분산·상관관계를 계산하는 튜토리얼을 공개했다. 이 파이프라인은 Holoscan SDK 5.0 기반으로 수신, 디코드, 견적 바, 분석 단계를 하나의 그래프로 연결하며, 합성 데이터를 초당 2,000패킷으로 재생해 대시보드에서 결과를 확인할 수 있다. 또한 CPU 참조와의 비교 검증, 샘플링 간격 및 히스토리 변경, 실행 그래프 검사 방법을 단계별로 안내한다.",
+      "why_it_matters": "GPU 기반 스트리밍 분석 파이프라인을 재현하고 검증할 수 있는 구체적인 예제를 제공함으로써, 금융 시장 데이터 처리의 지연과 정확성 문제를 다루는 개발자들에게 실질적인 참고 자료가 될 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:31:18+00:00",
+        "input_hash": "c70c65172d4b4c5330bb9a1fa3026b877de5bf7161a0c21ac624e8e2e771c1df",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "373e675dc26441a826bb",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzOTM0OSwiZXhwIjoxNzk4MDQ0MTQ5LCJhcnRpY2xlSWQiOiJUUTVCM01LSzNOWUEwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.7jWWTPt7h0mgLpt0GrqC36zdFo0jSMZ64kc6FweM9ss",
+      "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in August (Bloomberg)",
+      "original_title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in August (Bloomberg)",
+      "published_at": "2026-12-16T16:45:01+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Bloomberg : Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in August — Anth…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzOTM0OSwiZXhwIjoxNzk4MDQ0MTQ5LCJhcnRpY2xlSWQiOiJUUTVCM01LSzNOWUEwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.7jWWTPt7h0mgLpt0GrqC36zdFo0jSMZ64kc6FweM9ss",
+          "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in August (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261216/p53"
+        }
+      ]
+    },
+    {
+      "id": "9e82febf0571fd95a577",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzNzc0NiwiZXhwIjoxNzk4MDQyNTQ2LCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.eOFJ1J69aX13-n-L82dJdSKSPxbAZworhAMEuTdqlhg",
+      "title": "Anthropic and Arm say they have been co-developing the Model Hardware Standard for AI agents to remotely operate equipment; Anthropic says 200 customers use it (Shirin Ghaffary/Bloomberg)",
+      "original_title": "Anthropic and Arm say they have been co-developing the Model Hardware Standard for AI agents to remotely operate equipment; Anthropic says 200 customers use it (Shirin Ghaffary/Bloomberg)",
+      "published_at": "2026-12-16T16:35:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Shirin Ghaffary / Bloomberg : Anthropic and Arm say they have been co-developing the Model Hardware Standard for AI agents to remotely operate equipment; Anthropic says 200 cust…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzNzc0NiwiZXhwIjoxNzk4MDQyNTQ2LCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.eOFJ1J69aX13-n-L82dJdSKSPxbAZworhAMEuTdqlhg",
+          "title": "Anthropic and Arm say they have been co-developing the Model Hardware Standard for AI agents to remotely operate equipment; Anthropic says 200 customers use it (Shirin Ghaffary/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261216/p52"
+        }
+      ]
+    },
+    {
+      "id": "624afa75f327c5f9ad8d",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "title": "Advancing frontier cyber defense with Gemini Titanium"
+        },
+        {
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "title": "Advancing frontier cyber defense with Gemini Titanium"
+        }
+      ]
+    },
+    {
+      "id": "397a4f611f6c9cd324ec",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+      "title": "NVIDIA Jetson에서 오픈 모델로 AI 프로젝트 구축하기",
+      "original_title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and... Turn a camera into …",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+          "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson"
+        }
+      ],
+      "summary": "NVIDIA가 Jetson 엣지 플랫폼에서 오픈 모델을 활용한 네 가지 AI 프로젝트를 소개했다. 실시간 카메라 캡션, 시뮬레이션 로봇 오케스트레이션, 대화형 로봇, 비디오 이벤트 분석 프로젝트가 포함되며, 각 프로젝트는 Jetson AI Lab 튜토리얼과 함께 제공된다. NVIDIA는 Jetson이 GPU와 Arm CPU, 카메라 인터페이스를 통합해 엣지에서 모델 실행과 주변 파이프라인 구축을 지원한다고 밝혔다.",
+      "why_it_matters": "엣지 디바이스에서 오픈 모델을 활용한 AI 애플리케이션 개발이 구체적인 프로젝트 예시와 함께 제시되어, 개발자들이 자신의 하드웨어에 맞게 응용할 수 있는 출발점을 얻을 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:31:11+00:00",
+        "input_hash": "12dfdc705c4de89efd02ac4e374db4ee30c241ec64a7b0e0b650b3bbbe941355",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "6b09dccf4dd5616f43a8",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "original_title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "published_at": "2026-12-16T15:54:58+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise"
+        }
+      ]
+    },
+    {
+      "id": "37bc355ac7ada19ac508",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "original_title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "published_at": "2026-12-16T15:34:04+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
+        }
+      ]
+    },
+    {
+      "id": "3ad34c68a8bfed70ba5d",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "original_title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of thei…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI"
+        }
+      ]
+    },
+    {
+      "id": "054a02f5e0d4feba0039",
+      "url": "https://byline.network/2026/12/16-766",
+      "title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는",
+      "original_title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는",
+      "published_at": "2026-12-16T13:04:38+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "16일 국회의원회관 제2세미나실에서 열린 ‘AI 전환 시대, 콘텐츠 산업의 미래를 설계하다’ 정책 토론회에서 나온 말이다. 이날 행사는 국회 문화체육관광위원장 이재정 의원실이 주최하고 한국인공지능콘텐츠산업협회 준비위원회가 주관했다. 참석자들은 K-콘텐츠가 AI 시대에 경쟁력을 유지하려면 콘텐츠 산업과 AI 기술이 함…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/16-766",
+          "title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는"
+        }
+      ]
+    },
+    {
+      "id": "b274f631b75044d1dbb7",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "허깅페이스, 정책 메모 시리즈 시작… 첫 주제는 오픈·클로즈드 모델 보안",
+      "original_title": "Hugging Face Memo Series",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "summarized",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "title": "Hugging Face Memo Series"
+        }
+      ],
+      "summary": "허깅페이스가 정책 및 의사결정자, 연구자, 커뮤니티 구성원의 높은 관심을 반영해 간결한 설명과 오픈소스 관점, 정책 권고를 담은 메모 시리즈를 시작한다고 발표했다. 첫 메모는 허깅페이스-오픈AI 사건 이후 사이버 공격을 계기로 오픈 모델과 클로즈드 모델의 보안을 다루며, 고성능 오픈·클로즈드 모델이 유사한 위험과 이점을 가지며 개발·배포 단계의 결정이 위험 완화와 이익에 영향을 준다고 밝혔다.",
+      "why_it_matters": "오픈소스 진영이 정책 논의에서 체계적으로 목소리를 내려는 시도로, 향후 AI 보안 규제 논의에서 오픈 모델의 역할과 투명성 요구가 주요 쟁점이 될 수 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:31:07+00:00",
+        "input_hash": "8c6bedf96b5d96013906897577fb173187e4f43315f85ab291263de939e3f5df",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "b226df7b07a6216a293b",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43269",
+      "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
+      "original_title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
+      "published_at": "2026-12-16T10:01:52+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "카카오(대표 정신아)가 카카오톡 대화창에서 상품 추천부터 주문, 결제까지 이뤄지는 에이전틱 커머스(Agentic Commerce) 생태계 구축에 나선다.카카오는 16일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 주요 비즈니스 파트너들이 참석한 가운데 인공지능(AI) 에이전트 연동 플랫폼 ‘카나나 비즈니스 커넥…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43269",
+          "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로"
+        }
+      ]
+    },
+    {
+      "id": "3d5ebd89d9de10544ca1",
+      "url": "https://byline.network/2026/12/16-762",
+      "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
+      "original_title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
+      "published_at": "2026-12-16T09:49:54+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "마이크로소프트가 기업의 인공지능(AI) 전환 전략으로 모델 자체의 성능 경쟁을 넘어 기업 고유의 인텔리전스와 업무 환경을 결합한 ‘프런티어 생태계(Frontier Ecosystem)’ 구축 중요성을 강조했다. AI를 단순한 업무 보조 도구가 아닌 기업의 운영체계로 발전시키고, 사람의 역량과 기업의 지식 자산을 AI에…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/16-762",
+          "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’"
+        }
+      ]
+    },
+    {
+      "id": "3558743b3d4cd34f98d0",
+      "url": "https://byline.network/2026/12/kakao-ai-agent",
+      "title": "살을 내주고 뼈를 취한다…카카오의 AI 커머스 전략",
+      "original_title": "살을 내주고 뼈를 취한다…카카오의 AI 커머스 전략",
+      "published_at": "2026-12-16T09:46:40+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "카카오가 인공지능(AI) 에이전트를 앞세워 카카오톡을 외부 사업자의 판매 채널로 개방합니다. 톡스토어 등 카카오의 자체 커머스 서비스에 입점하지 않고도 자사몰을 카카오의 AI 에이전트와 연동하면 상품을 판매할 수 있습니다. 소비자는 카카오톡 채팅방을 벗어나지 않고 AI에 상품을 추천받고 주문부터 결제까지 마칠 수 있…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/kakao-ai-agent",
+          "title": "살을 내주고 뼈를 취한다…카카오의 AI 커머스 전략"
+        }
+      ]
+    },
+    {
+      "id": "e4fdc872bf2bae8195bf",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43268",
+      "title": "“인간을 공격 표적이나 데이터로 전락시켜선 안 된다”…교황 레오 14세, 인공지능에 대한 국제적 통제 촉구",
+      "original_title": "“인간을 공격 표적이나 데이터로 전락시켜선 안 된다”…교황 레오 14세, 인공지능에 대한 국제적 통제 촉구",
+      "published_at": "2026-12-16T09:39:30+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "“기술적으로 가능하다고 해서 모든 것이 정당하거나 바람직한 것은 아니다. 모든 발전의 근본적인 기준은 인간의 존엄성이며, 인간은 결코 공격 표적이나 데이터, 효율성 계산의 대상으로 전락해서는 안 된다.”교황 레오 14세(Leo XIV)가 인공지능(AI)의 군사적 활용과 기술 패권 경쟁이 인류의 평화와 안전을 위협할 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43268",
+          "title": "“인간을 공격 표적이나 데이터로 전락시켜선 안 된다”…교황 레오 14세, 인공지능에 대한 국제적 통제 촉구"
+        }
+      ]
+    },
+    {
+      "id": "efd3ada1f234a99669a3",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "original_title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "published_at": "2026-12-16T09:34:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-d…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+          "title": "Allstate blames service disruptions on AI-driven cyberattacks"
+        }
+      ]
+    },
+    {
       "id": "f2127a1bb2995ee64832",
       "url": "https://github.com/bzdvdn/reactifact",
       "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
@@ -948,6 +1984,93 @@
       ]
     },
     {
+      "id": "b9e09e746230010f2793",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "도이치텔레콤, OpenAI 모델로 통화 내 실시간 번역 서비스 출시",
+      "original_title": "How Deutsche Telekom turns conversation into connection",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "How Deutsche Telekom turns conversation into connection"
+        }
+      ],
+      "summary": "도이치텔레콤이 OpenAI 모델과 Codex를 활용해 별도 앱이나 특수 기기 없이 네트워크에 통합된 실시간 통화 번역 서비스를 2026년 12월 출시했다고 OpenAI가 전했다. 이 서비스는 통화 중 실시간 음성 번역을 제공하며, Codex를 활용해 일부 번역 프로토타입을 기존 하루 이상에서 몇 시간으로 단축해 제작·테스트할 수 있었다고 한다. 또한 ChatGPT Enterprise 사용 직원 수가 몇 주 만에 1만8000명에서 5만 명으로 늘었다고 밝혔다.",
+      "why_it_matters": "통신사가 AI를 자사 네트워크에 직접 통합해 별도 앱 없이 실시간 통화 번역을 제공하려는 시도는, AI가 일상 커뮤니케이션 인프라로 편입되는 흐름을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:31:05+00:00",
+        "input_hash": "75aed3e383c1f671e6d6da053250fd324cd2eea72170edb98e00b12f509d1fa4",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "620dd4cd8a62a45fc010",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "Brex, 보안 검토 가속화 위해 OpenAI Daybreak 테스트",
+      "original_title": "How Brex is testing Daybreak to speed up security reviews",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "title": "How Brex is testing Daybreak to speed up security reviews"
+        }
+      ],
+      "summary": "Brex의 Head of Trust Eileen Filmus는 애플리케이션 보안을 Daybreak의 첫 테스트 분야로 선택했다고 밝혔다. Brex는 단일 코드 저장소의 알려진 이슈를 시작으로 엔지니어가 Daybreak의 발견을 바탕으로 수정 여부를 판단하고 수정이 작동하는지 확인하는 테스트를 제안했다. Filmus는 오탐이 줄어 숙련된 엔지니어가 복잡한 조사에 더 많은 시간을 쓸 수 있었다고 말했다.",
+      "why_it_matters": "보안 검토 자동화가 개발 속도를 따라가는지가 금융 서비스 기업의 실무 과제로 부각된다. 다만 이 사례는 Brex와 OpenAI의 발표에 기반한 것으로 독립 검증된 결과는 아니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:31:02+00:00",
+        "input_hash": "520a409717c997b5666fe46b3109c2f840fc5e1183652f18572b0688afcd3dbb",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "21f8014500f758da6189",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "Hugging Face, tokenizers v1.0.0 공개…0.23 대비 최대 50배 빠르고 99.99% 동일 토큰 ID",
+      "original_title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "collected_at": "2026-12-16T22:30:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
+        }
+      ],
+      "summary": "Hugging Face가 tokenizers 라이브러리 v1.0.0을 발표했다. 회사에 따르면 이 버전은 0.23보다 최대 50배 빠르며, FineWeb과 대화 데이터에서 99.99%의 인코딩이 0.23과 동일한 토큰 ID를 생성한다. WebAssembly 바인딩과 16개 플랫폼용 사전 컴파일 패키지를 제공하고, Rust API에서 Llama 3 토크나이저 메모리 사용량이 27.1MiB에서 9.8MiB로 줄었다고 밝혔다.",
+      "why_it_matters": "토크나이저는 모델 입출력의 첫 단계로, 속도와 메모리 효율 개선은 추론·학습 비용과 배포 범위에 영향을 줄 수 있다. 다만 transformers 등 일부 통합은 아직 0.23을 사용 중이다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:31:00+00:00",
+        "input_hash": "d3b9aa906b9b0b7b76d7b6e40ce9ecaaa3be8972cff6566cf169290a9c05601b",
+        "evidence_verified": true
+      }
+    },
+    {
       "id": "30311b347e62b076f39f",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -1391,14 +2514,14 @@
     {
       "id": "a83e276b86e03943633c",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title": "IBM 연구진, RAD-TFM으로 테이블형 파운데이션 모델의 약점 보완",
       "original_title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "published_at": "2026-12-15T15:13:08+00:00",
       "collected_at": "2026-12-15T15:17:53+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -1406,7 +2529,16 @@
           "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
           "title": "Building Robust and Domain-Adapted Tabular Foundation Models"
         }
-      ]
+      ],
+      "summary": "IBM 연구진이 NeurIPS 2026에서 RAD-TFM을 소개했다. 이 프레임워크는 합성 데이터 생성 분포를 최적화해 테이블형 파운데이션 모델의 약점을 찾아 보완하고, 도메인에 맞게 적응시키는 방법을 제안한다. 연구진은 TabPFN V2와 TabICL V2에서 정규화 AUC가 최대 10.8%포인트 향상되고, 특정 과제 승률이 12%에서 92%로 증가했다고 발표했다.",
+      "why_it_matters": "합성 데이터를 단순히 늘리는 대신 모델의 약점을 겨냥해 설계함으로써, 적은 데이터로도 도메인 특화 성능을 높일 수 있는 가능성을 제시한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:30:57+00:00",
+        "input_hash": "0f94b8ddc109e58eb28f8b8e01721cbf9e6d6b485833d189a0d478cbbad5f574",
+        "evidence_verified": true
+      }
     },
     {
       "id": "3ab3767b19a24c0f5e04",
@@ -1666,14 +2798,14 @@
     {
       "id": "b0ddd4a0b8bbb833b466",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "title": "3 things we learned from 60 million AI interactions",
+      "title": "구글 ATLAS 2.0 보고서, 6천만 건 AI 상호작용 분석 결과 공개",
       "original_title": "3 things we learned from 60 million AI interactions",
       "published_at": "2026-12-15T14:00:00+00:00",
       "collected_at": "2026-12-15T15:17:53+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.…",
       "sources": [
         {
@@ -1681,7 +2813,16 @@
           "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
           "title": "3 things we learned from 60 million AI interactions"
         }
-      ]
+      ],
+      "summary": "구글이 151개국에서 수집한 6천만 건의 비식별 AI 상호작용을 분석한 'AI & Economy ATLAS 2.0' 보고서를 발표했다. 보고서에 따르면 18~34세 청년층이 45~64세 성인보다 AI를 두 배 높은 비율로 사용하며, 전 세계 고용의 90% 이상을 차지하는 직군에서 문서 작성·데이터 분석 등에 AI가 활용되고 있다. 또한 전체 대화의 90%는 가사, 지역 업무, 개인 학습 등 일상 활동에 집중된 것으로 나타났다.",
+      "why_it_matters": "AI 사용이 특정 직군이나 기술 얼리어답터를 넘어 일상과 대다수 직업으로 확산되고 있음을 보여주는 대규모 데이터라는 점에서, 향후 AI 접근성 격차와 인터넷 인프라가 경제적 파급을 좌우할 수 있음을 시사한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-16T22:30:50+00:00",
+        "input_hash": "00b83714f2cc3decd3ffd9c49c7e7e0441c9a560dea19458abe6486ff30a74d0",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c0bac57844f08f2eb8b7",
