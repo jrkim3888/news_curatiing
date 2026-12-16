@@ -1110,14 +1110,14 @@
     {
       "id": "470c3da240f30e89a189",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "title": "엔비디아, 표 형식 데이터 예측 모델 '쿠모랩스 TLP' 공개",
       "original_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "published_at": "2026-12-15T18:00:53+00:00",
       "collected_at": "2026-12-16T09:26:58+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -1125,19 +1125,29 @@
           "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
           "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
         }
-      ]
+      ],
+      "summary": "엔비디아가 표 형식 데이터를 예측하는 멀티모달 대형 언어 모델 '쿠모랩스 TLP'를 공개했다. 표와 열 설명 텍스트를 함께 입력받아 예측에 활용하며, 합성 데이터로만 사전 학습돼 상업적 사용이 가능한 오픈소스 라이선스로 허깅페이스에 공개됐다.",
+      "why_it_matters": "결제·주문·의료 기록 같은 표 데이터에 언어 모델을 적용하려는 기업에 새 선택지를 제공한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-16T09:36:16+00:00",
+        "briefing_day": "2026-12-16",
+        "input_hash": "3bc36c42e416253858c6ed8995392e8cb5d2afe5d57a36199dd5265153b0f35f",
+        "evidence_verified": true
+      }
     },
     {
       "id": "e86aae62215a24bc76a7",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "title": "Dynamic Weird Machine Programming",
+      "title": "오픈AI, AI 기반 취약점 공격 기법 '동적 위어드 머신 프로그래밍' 공개",
       "original_title": "Dynamic Weird Machine Programming",
       "published_at": "2026-12-15T18:00:00+00:00",
       "collected_at": "2026-12-16T09:26:58+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.…",
       "sources": [
         {
@@ -1145,19 +1155,29 @@
           "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "title": "Dynamic Weird Machine Programming"
         }
-      ]
+      ],
+      "summary": "오픈AI는 모델이 실시간 대상의 힙 메모리 상태에 따라 페이로드와 공격 기법을 동적으로 바꾸는 '동적 위어드 머신 프로그래밍' 기법을 설명했다. NGINX HTTP/2 취약점 테스트에서 GPT‑6 Cyber가 기존 공격이 일관되게 실패한 조건에서도 모든 시도에서 코드 실행에 성공했다고 밝혔다.",
+      "why_it_matters": "방어자가 취약점의 실제 악용 가능성을 재평가하고 AI 기반 테스트를 점검에 넣어야 한다는 신호다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-16T09:36:16+00:00",
+        "briefing_day": "2026-12-16",
+        "input_hash": "a76402f2911d198d50f24b5ccd72484e0e68ca681f1a8362b30368314ebfab2a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "a1bd67d3452098ef5127",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "title": "A more helpful creative agent in Google Flow",
+      "title": "구글 플로우, 60초 멀티샷 영상 제작 에이전트로 개편",
       "original_title": "A more helpful creative agent in Google Flow",
       "published_at": "2026-12-15T18:00:00+00:00",
       "collected_at": "2026-12-16T09:26:58+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.…",
       "sources": [
         {
@@ -1165,7 +1185,17 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
           "title": "A more helpful creative agent in Google Flow"
         }
-      ]
+      ],
+      "summary": "구글이 구글 플로우의 에이전트를 개편해 하나의 채팅 스레드에서 최대 60초 분량의 멀티샷 영상을 기획·생성·편집할 수 있게 했다. 샷 목록 구성과 음성·음악 동기화, 개별 프레임 수정을 지원하며 구글 AI 울트라 구독자를 대상으로 데스크톱 웹에서 얼리 액세스로 제공된다.",
+      "why_it_matters": "영상 제작에서도 대화형 에이전트가 기획부터 완성까지 이어지는 작업 흐름을 겨냥한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-16T09:36:16+00:00",
+        "briefing_day": "2026-12-16",
+        "input_hash": "0c590812fb1e010756905f87a008baa797b062b6da32b11c11b584b52810dfdd",
+        "evidence_verified": true
+      }
     },
     {
       "id": "7d8cfcbe7be173562b26",
@@ -1883,14 +1913,14 @@
     {
       "id": "eafecc624711f353870d",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43242",
-      "title": "세일즈포스·구글 클라우드, ‘제미나이포스’ 공개…영업·협업·데이터 분석 하나의 AI 에이전트로 연결",
+      "title": "세일즈포스·구글 클라우드, '제미나이포스' 베타 공개",
       "original_title": "세일즈포스·구글 클라우드, ‘제미나이포스’ 공개…영업·협업·데이터 분석 하나의 AI 에이전트로 연결",
       "published_at": "2026-12-15T11:22:30+00:00",
       "collected_at": "2026-12-15T15:17:53+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "세일즈포스(Salesforce)는 구글 클라우드(Google Cloud)와 전략적 파트너십을 확대하고, 기업의 고객관계관리(CRM), 업무 협업, 데이터 분석을 하나의 인공지능(AI) 에이전트 환경에서 수행할 수 있는 ‘제미나이포스(Geminiforce)’를 공개했다고 15일 밝혔다.베타 버전으로 제공되는 ‘세일즈포…",
       "sources": [
         {
@@ -1898,7 +1928,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43242",
           "title": "세일즈포스·구글 클라우드, ‘제미나이포스’ 공개…영업·협업·데이터 분석 하나의 AI 에이전트로 연결"
         }
-      ]
+      ],
+      "summary": "세일즈포스와 구글 클라우드가 CRM, 업무 협업, 데이터 분석을 하나의 AI 에이전트 환경에서 수행하는 '제미나이포스'를 베타로 공개했다. 태블로는 모델 컨텍스트 프로토콜 서버를 통해 제미나이와 연결되며 기존 데이터 거버넌스와 행 수준 보안 정책이 동일하게 적용된다.",
+      "why_it_matters": "기업용 AI가 단일 도구를 넘어 여러 업무 시스템을 잇는 에이전트 환경으로 재편되는 흐름을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-16T09:36:16+00:00",
+        "briefing_day": "2026-12-16",
+        "input_hash": "9e08e0852f5fa456618919d8238ebd70f117b71c4ccfa82b2f6f95e2fead8365",
+        "evidence_verified": true
+      }
     },
     {
       "id": "69697e2b9d060bf4e3f5",
@@ -2003,14 +2043,14 @@
     {
       "id": "10c84341eb30f166a8b6",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
-      "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+      "title": "오픈AI, 챗GPT에 업무용 에이전트 '워크' 통합",
       "original_title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
       "published_at": "2026-12-15T09:56:17+00:00",
       "collected_at": "2026-12-15T15:17:53+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "오픈AI가 '챗GPT'의 일반 대화와 업무용 에이전트인 '워크(Work)'를 통합했다. AI 에이전트를 기본 기능으로 편입해 사용자들의 접근성을 높이는 동시에 고성능 모델과 에이전트의 사용량 한도도 하나로 묶었다.오픈AI는 14일(현지시간) 공식 도움말 페이지를 통해 챗GPT의 '채팅(Chat)'과 워크 탭을 없애고…",
       "sources": [
         {
@@ -2018,7 +2058,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
           "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행"
         }
-      ]
+      ],
+      "summary": "오픈AI가 챗GPT의 일반 대화와 업무용 에이전트 '워크'를 통합하고 채팅·워크 탭을 없앴다고 공식 도움말 페이지를 통해 밝혔다. 플러스·프로·비즈니스 요금제에서는 챗GPT와 코덱스가 사용량 한도를 공유하며, 고성능 모델이나 복잡한 작업일수록 한도가 빨리 소진된다.",
+      "why_it_matters": "대화와 업무 자동화의 경계가 사라지는 대신 같은 요금으로 누리는 고성능 모델 사용량은 줄어들 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-16T09:36:16+00:00",
+        "briefing_day": "2026-12-16",
+        "input_hash": "7a82df10edb36d12d5e7d3efcae771401c81f520951b1ac9383cd646bfa11ec4",
+        "evidence_verified": true
+      }
     },
     {
       "id": "33f75fa8623c51b024d4",
@@ -2043,14 +2093,14 @@
     {
       "id": "0a4735398fcd1f026604",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218463",
-      "title": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
+      "title": "앤트로픽, 클로드 앱에 자연어 맞춤형 위젯 제작 베타 도입",
       "original_title": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
       "published_at": "2026-12-15T09:40:37+00:00",
       "collected_at": "2026-12-15T15:17:53+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "앤트로픽이 자연어로 원하는 정보와 기능을 설명하면 스마트폰 홈 화면에 배치할 맞춤형 위젯을 만들어주는 기능을 공개했다. 클로드 앱을 열지 않고도 필요한 정보를 확인하고 연결된 서비스를 이용할 수 있다.앤트로픽은 14일(현지시간) 공식 블로그를 통해 모바일 클로드 앱에 개인 맞춤형 위젯 제작 기능을 베타 버전으로 도입…",
       "sources": [
         {
@@ -2058,7 +2108,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218463",
           "title": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작"
         }
-      ]
+      ],
+      "summary": "앤트로픽이 자연어로 원하는 정보와 기능을 설명하면 스마트폰 홈 화면에 배치할 맞춤형 위젯을 만들어주는 기능을 모바일 클로드 앱에 베타로 공개했다. 위젯은 앱을 닫아도 15~60분 간격으로 갱신되지만 7일간 앱을 열지 않으면 업데이트가 멈추고, 공유와 대부분의 건강·금융 연동은 지원하지 않는다.",
+      "why_it_matters": "AI가 기존 앱 조작을 넘어 사용자 인터페이스까지 직접 만드는 방향을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-16T09:36:16+00:00",
+        "briefing_day": "2026-12-16",
+        "input_hash": "249539081ab0a132de5c71428c0272f3f9ccbfb84499d776d62955c5a78e7529",
+        "evidence_verified": true
+      }
     },
     {
       "id": "8396775e2e1074c93c2f",
@@ -2372,14 +2432,14 @@
     {
       "id": "1f61e924bcc19617f077",
       "url": "https://d2.naver.com/helloworld/8385956",
-      "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+      "title": "네이버, 양자내성암호 전환 3년 차 운영 현황 공개",
       "original_title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
       "published_at": "2026-12-15T07:49:16+00:00",
       "collected_at": "2026-12-15T15:17:53+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "2026년 12월 초 미국 정부와 빅테크가 지금의 공개키 암호를 대체할 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 서두르자는 발표를 잇달아 냈습니다. AI 기업들은 인터넷에서 사용되는 일부 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 밝히기도 했습니다. 약점의 정체는 아직 …",
       "sources": [
         {
@@ -2387,7 +2447,17 @@
           "url": "https://d2.naver.com/helloworld/8385956",
           "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정"
         }
-      ]
+      ],
+      "summary": "네이버는 2026년 1월부터 주요 서비스 HTTPS 연결에 양자내성암호 키 교환을 적용해 운영 중이며 X25519MLKEM768을 우선 선택한다고 밝혔다. 2026년 11월 기준 TLS 1.3 요청의 63~68%가 양자내성암호 키 교환을 사용하고 서버 신규 연결 지연 증가는 1ms 미만이다.",
+      "why_it_matters": "양자컴퓨터 위협에 대비한 암호 전환이 실제 서비스 규모에서 성능 저하 없이 가능하다는 사례를 제공한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-16T09:36:16+00:00",
+        "briefing_day": "2026-12-16",
+        "input_hash": "e748d8d7121a208a4e42c14337cfece0731175c63d0b8cb1c9df12a4a93f7b79",
+        "evidence_verified": true
+      }
     },
     {
       "id": "3ccbb8956c7e7e76fe2a",
