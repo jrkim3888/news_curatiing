@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T22:31:18+00:00",
+  "updated_at": "2026-12-17T01:54:15+00:00",
   "collection_slot": "2026-12-16T21:00:00+00:00",
   "news": {
     "2026-10": {
@@ -72,7 +72,7 @@
     },
     "2026-12": {
       "count": 1257,
-      "sha256": "4521a1dd5a89a61ac34381f57422b8bd365cd92f0600bf2bf11314e6536d450c",
+      "sha256": "c3d7e092f52ddf80a667a42fc59e6565b2d3e2aed8db27bbedd07be3ab12de93",
       "days": [
         "2026-12-01",
         "2026-12-02",
@@ -104,8 +104,8 @@
       "sha256": "7e8b00cb345bf751fc64e3f12483a270223451f7e70ca9ab57d211078a75e79c"
     },
     "2026-12": {
-      "count": 16,
-      "sha256": "171686190932b8848e42cdd9d77f019f059e949127910cef382a6f5becfcdd01"
+      "count": 17,
+      "sha256": "c066cf9d8657e72189d831c438edcf1c6fdd2b43d7dfb2ee59899033c75ca9af"
     }
   },
   "editorial": {

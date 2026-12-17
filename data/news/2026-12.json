@@ -400,14 +400,14 @@
     {
       "id": "1293fe02ba8c8e9594af",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
-      "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시",
       "original_title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
       "published_at": "2026-12-16T20:48:04+00:00",
       "collected_at": "2026-12-16T22:30:27+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다. 주요 평가에서 앤트로픽의 비공개 모델 '클로드 미소스'까지 앞섰으며, 악용 가능성을 고려해 검증된 파트너에게만 제공하기로 했다.구글 딥마인드는 16일(현지시간) 공식 블로그를 통해 사이…",
       "sources": [
         {
@@ -415,7 +415,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
           "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서"
         }
-      ]
+      ],
+      "summary": "구글 딥마인드가 취약점 발견과 악용 가능성 검증, 보안 패치 작성까지 처리하는 사이버 보안 특화 모델 '제미나이 티타늄'을 출시했다. 구글에 따르면 크로미엄 테스트에서 알려지지 않은 취약점 140개를 발견했고, 주요 평가에서 경쟁 모델을 앞섰다. 악용 우려로 검증된 파트너에게만 제공된다.",
+      "why_it_matters": "보안 AI의 성능 향상과 함께 접근 제한과 검증 절차가 어떻게 운영될지가 관건이 된다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-17T01:54:15+00:00",
+        "briefing_day": "2026-12-17",
+        "input_hash": "661db022af4ca30e4851eaf01cd538e7b43b28d492d68f0e0b55373b5b5248dc",
+        "evidence_verified": true
+      }
     },
     {
       "id": "b6735b37ee230163dcf3",
@@ -778,14 +788,14 @@
     {
       "id": "624afa75f327c5f9ad8d",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "title": "구글, 제미나이 티타늄으로 프런티어 사이버 방어 강화",
       "original_title": "Advancing frontier cyber defense with Gemini Titanium",
       "published_at": "2026-12-16T16:00:00+00:00",
       "collected_at": "2026-12-16T22:30:27+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.…",
       "sources": [
         {
@@ -798,7 +808,17 @@
           "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
           "title": "Advancing frontier cyber defense with Gemini Titanium"
         }
-      ]
+      ],
+      "summary": "구글은 AI를 활용한 사이버 공격이 늘어나는 상황에서 사이버 방어 특화 모델 '제미나이 티타늄'을 소개했다. 티타늄은 새로 신설된 페어윈드 비컨 등급을 통해 추가 심사를 거친 파트너에게 제공되며, 크롬 보안팀은 크로미엄에서 이전에 알려지지 않은 취약점 140개를 발견했다고 밝혔다.",
+      "why_it_matters": "범용 모델이 제공하기 어려운 보안 능력을 별도 등급으로 통제하려는 시도는 AI 보안 거버넌스의 한 사례가 된다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-17T01:54:15+00:00",
+        "briefing_day": "2026-12-17",
+        "input_hash": "1487e344aed38e25acf8200cc4d97287c0adda3381d3df809037d90bf1219528",
+        "evidence_verified": true
+      }
     },
     {
       "id": "397a4f611f6c9cd324ec",
@@ -892,14 +912,14 @@
     {
       "id": "054a02f5e0d4feba0039",
       "url": "https://byline.network/2026/12/16-766",
-      "title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는",
+      "title": "K-콘텐츠 AI 전환 토론회, 해외 모델 의존 줄이고 진흥 법제 필요",
       "original_title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는",
       "published_at": "2026-12-16T13:04:38+00:00",
       "collected_at": "2026-12-16T22:30:27+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "16일 국회의원회관 제2세미나실에서 열린 ‘AI 전환 시대, 콘텐츠 산업의 미래를 설계하다’ 정책 토론회에서 나온 말이다. 이날 행사는 국회 문화체육관광위원장 이재정 의원실이 주최하고 한국인공지능콘텐츠산업협회 준비위원회가 주관했다. 참석자들은 K-콘텐츠가 AI 시대에 경쟁력을 유지하려면 콘텐츠 산업과 AI 기술이 함…",
       "sources": [
         {
@@ -907,7 +927,17 @@
           "url": "https://byline.network/2026/12/16-766",
           "title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는"
         }
-      ]
+      ],
+      "summary": "국회 토론회에서 K-콘텐츠의 AI 전환을 위해 해외 AI 모델 의존을 줄이고 한국 중심 생태계를 구축해야 한다는 의견이 나왔다. 참석자들은 콘텐츠 제작에 특화된 기술 확보와 실증, 창작자 지원을 위한 별도 법·제도가 필요하다고 제안했다.",
+      "why_it_matters": "콘텐츠 산업의 AI 활용이 커질수록 기술 자립과 창작자 보호를 함께 다루는 정책 설계가 중요해진다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-17T01:54:15+00:00",
+        "briefing_day": "2026-12-17",
+        "input_hash": "9f2d7a65447030bb096a3424082b71ad4146076825282841312cf6a245d608b6",
+        "evidence_verified": true
+      }
     },
     {
       "id": "b274f631b75044d1dbb7",
@@ -941,14 +971,14 @@
     {
       "id": "b226df7b07a6216a293b",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43269",
-      "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
+      "title": "카카오, 카카오톡 안에서 상담·주문·결제하는 에이전틱 커머스 공개",
       "original_title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
       "published_at": "2026-12-16T10:01:52+00:00",
       "collected_at": "2026-12-16T22:30:27+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "카카오(대표 정신아)가 카카오톡 대화창에서 상품 추천부터 주문, 결제까지 이뤄지는 에이전틱 커머스(Agentic Commerce) 생태계 구축에 나선다.카카오는 16일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 주요 비즈니스 파트너들이 참석한 가운데 인공지능(AI) 에이전트 연동 플랫폼 ‘카나나 비즈니스 커넥…",
       "sources": [
         {
@@ -956,19 +986,29 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43269",
           "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로"
         }
-      ]
+      ],
+      "summary": "카카오가 사업자가 카카오톡 채널과 쇼핑몰을 한 번만 연동하면 AI 에이전트를 활용할 수 있는 '카나나 비즈니스 커넥트'를 공개했다. 이용자는 별도 쇼핑몰 접속 없이 채팅방에서 상품을 추천받고 주문하며 카카오페이로 결제할 수 있다. 결제는 이용자가 직접 승인하고, 상품과 고객 정보 관리 권한은 사업자가 유지한다.",
+      "why_it_matters": "대화창 안에서 구매까지 끝나는 구조는 커머스 접점과 결제 경험을 바꿀 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-17T01:54:15+00:00",
+        "briefing_day": "2026-12-17",
+        "input_hash": "661c6aca617c3d509750d4f926b2560c4d629eb297786732d1b6cb54cd2e4ac8",
+        "evidence_verified": true
+      }
     },
     {
       "id": "3d5ebd89d9de10544ca1",
       "url": "https://byline.network/2026/12/16-762",
-      "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
+      "title": "마이크로소프트, 기업 AI 전환 전략으로 프런티어 생태계 제시",
       "original_title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
       "published_at": "2026-12-16T09:49:54+00:00",
       "collected_at": "2026-12-16T22:30:27+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "마이크로소프트가 기업의 인공지능(AI) 전환 전략으로 모델 자체의 성능 경쟁을 넘어 기업 고유의 인텔리전스와 업무 환경을 결합한 ‘프런티어 생태계(Frontier Ecosystem)’ 구축 중요성을 강조했다. AI를 단순한 업무 보조 도구가 아닌 기업의 운영체계로 발전시키고, 사람의 역량과 기업의 지식 자산을 AI에…",
       "sources": [
         {
@@ -976,7 +1016,17 @@
           "url": "https://byline.network/2026/12/16-762",
           "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’"
         }
-      ]
+      ],
+      "summary": "한국마이크로소프트가 기업 AI 전환 전략으로 모델 성능 경쟁을 넘어 기업 고유의 인텔리전스와 업무 환경을 결합한 '프런티어 생태계' 구축을 강조했다. 코파일럿을 업무를 위한 새로운 운영체제로 정의하고, 자연어로 의도만 전달하면 AI가 데이터와 도구를 연결해 업무를 수행하는 방향을 제시했다.",
+      "why_it_matters": "기업이 AI를 운영체제로 도입하려면 데이터와 보안, 업무 맥락을 함께 연결하는 전략이 필요하다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-17T01:54:15+00:00",
+        "briefing_day": "2026-12-17",
+        "input_hash": "ceb9657449c7edfa66bc5fdf6472ff31ea546081b34b68d6d926ad8abdc74ca6",
+        "evidence_verified": true
+      }
     },
     {
       "id": "3558743b3d4cd34f98d0",
@@ -1103,14 +1153,14 @@
     {
       "id": "867d3af0c73a9fb66fb0",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
-      "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+      "title": "오픈AI 닷츠, 외부인과 이메일 주고받는 기능 추가",
       "original_title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
       "published_at": "2026-12-16T09:02:12+00:00",
       "collected_at": "2026-12-16T09:26:58+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "오픈AI가 개인용 AI 에이전트 '닷츠(Dots)'에 사용자를 대신해 외부 사람에게 이메일을 보내고 답장을 받아 후속 업무를 수행하는 기능을 추가했다. 여러 업체에 견적을 요청해 비교하거나 행사 참석자들과 일정을 조율하는 등의 업무를 맡길 수 있다.닷츠 개발을 이끄는 사미르 아흐메드는 15일(현지시간) X를 통해 \"…",
       "sources": [
         {
@@ -1118,19 +1168,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
           "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리"
         }
-      ]
+      ],
+      "summary": "오픈AI가 개인용 AI 에이전트 '닷츠'에 사용자를 대신해 외부 사람에게 이메일을 보내고 답장을 받아 후속 업무를 처리하는 기능을 추가했다. 이메일에는 AI 에이전트라는 사실을 알리고 별도 요청이 없으면 사용자를 참조에 포함한다. 권한을 벗어나는 작업은 사용자 승인을 받아야 한다.",
+      "why_it_matters": "AI가 외부와 직접 소통하는 기능은 편리하지만, 발신 권한과 승인 범위에 대한 기준이 필요하다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-17T01:54:15+00:00",
+        "briefing_day": "2026-12-17",
+        "input_hash": "08a270218b93da8a6926090207291c3b80ab20d1cb933b530d9c7cf23e0998ba",
+        "evidence_verified": true
+      }
     },
     {
       "id": "a34e3aee79ad10ba0e35",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
-      "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+      "title": "구글, 맥용 제미나이 컴퓨터 조작 기능 무료 개방",
       "original_title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
       "published_at": "2026-12-16T08:50:39+00:00",
       "collected_at": "2026-12-16T09:26:58+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "구글이 맥용 제미나이(Gemini)의 컴퓨터 조작 기능인 '컴퓨터 유즈(Computer Use)'를 한국 등 4개국에서 무료로 제공하기 시작했다. 사용자가 컴퓨터로 다른 일을 하는 동안에도 AI가 파일과 프로그램을 직접 조작하며 업무를 대신 처리할 수 있는 기능이다.구글은 15일(현지시간) 공식 업데이트 발표를 통해…",
       "sources": [
         {
@@ -1138,7 +1198,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
           "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함"
         }
-      ]
+      ],
+      "summary": "구글이 맥용 제미나이의 컴퓨터 조작 기능 '컴퓨터 유즈'를 한국과 미국, 일본, 인도에서 무료로 제공하기 시작했다. 이 기능은 별도 가상 화면에서 실행돼 사용자의 화면을 차지하지 않고, 민감한 작업 전에는 승인을 받는다. 맥용 제미나이에는 애플 앱 연동 기능도 추가됐다.",
+      "why_it_matters": "AI가 데스크톱 앱과 파일을 직접 다루는 만큼, 편의와 보안 책임 사이의 균형이 중요해진다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-17T01:54:15+00:00",
+        "briefing_day": "2026-12-17",
+        "input_hash": "104b6e5c565e25c0f79759fe3f575fac6df38c5d057e8fd2a29edd2f609e90d7",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c494f6133ab780747cc8",

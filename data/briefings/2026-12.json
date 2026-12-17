@@ -3,6 +3,320 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-17",
+      "day": "2026-12-17",
+      "scheduled_at": "2026-12-16T21:30:00+00:00",
+      "generated_at": "2026-12-17T01:54:15+00:00",
+      "window_start": "2026-12-15T21:00:00+00:00",
+      "window_end": "2026-12-16T21:00:00+00:00",
+      "status": "published",
+      "headline": "AI가 보안과 업무, 결제 현장으로 들어온다",
+      "takeaway": "오늘의 한 줄: AI가 대화와 코드를 넘어 보안 취약점 탐지, 데스크톱 조작, 커머스 결제까지 맡으면서 성능만큼 권한과 검증 기준이 중요해졌습니다.",
+      "overview": [
+        {
+          "text": "구글이 사이버 보안 특화 모델 '제미나이 티타늄'을 공개하며 취약점 발견과 패치 자동화 영역에 뛰어들었습니다. 구글에 따르면 크로미엄 테스트에서 기존에 알려지지 않은 취약점 140개를 찾아냈고, 검증된 발견 건수는 동급 경쟁 모델의 5배였습니다. 다만 악용 가능성 때문에 검증된 파트너에게만 제공되며, 성능 수치는 구글 자체 벤치마크라는 점을 감안해 해석할 필요가 있습니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "카카오는 카카오톡 대화창에서 상품 추천부터 주문과 결제까지 처리하는 '카나나 비즈니스 커넥트'를 공개했습니다. 사업자는 기존 채널과 쇼핑몰을 한 번만 연동하면 AI 에이전트를 활용할 수 있고, 이용자는 별도 접속 없이 카카오페이로 결제합니다. 결제는 이용자가 직접 승인하는 방식이며, 상품과 고객 정보 관리 권한은 사업자가 유지한다고 카카오는 밝혔습니다.",
+          "issue_ids": [
+            "issue-2"
+          ]
+        },
+        {
+          "text": "구글은 맥용 제미나이의 컴퓨터 조작 기능을 한국을 포함한 4개국에 무료로 열었고, 오픈AI는 개인용 에이전트 '닷츠'가 외부인과 이메일을 주고받으며 업무를 이어가도록 했습니다. 두 사례 모두 AI가 사용자를 대신해 실제 프로그램과 사람을 상대하는 방향을 보여주지만, 민감한 작업 전 승인과 권한 범위 설정이 전제로 제시됩니다. 마이크로소프트는 기업 AI 전환의 핵심으로 모델 성능보다 데이터와 업무 환경을 연결하는 생태계 구축을 강조했습니다.",
+          "issue_ids": [
+            "issue-3",
+            "issue-4",
+            "issue-5"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "구글, 사이버 보안 특화 모델 '제미나이 티타늄' 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "구글 딥마인드가 소프트웨어 취약점 발견과 악용 가능성 검증, 보안 패치 작성까지 자동 처리하는 사이버 보안 특화 모델 '제미나이 티타늄'을 출시했다.",
+              "article_ids": [
+                "1293fe02ba8c8e9594af",
+                "624afa75f327c5f9ad8d"
+              ],
+              "links": [
+                {
+                  "text": "제미나이 티타늄",
+                  "article_id": "1293fe02ba8c8e9594af"
+                }
+              ]
+            },
+            {
+              "text": "구글에 따르면 티타늄은 크롬 보안팀의 크로미엄 테스트에서 기존에 알려지지 않은 취약점 140개를 발견했고, 검증된 취약점 발견 건수는 동급 경쟁 모델의 5배였다.",
+              "article_ids": [
+                "1293fe02ba8c8e9594af",
+                "624afa75f327c5f9ad8d"
+              ],
+              "links": [
+                {
+                  "text": "크로미엄",
+                  "article_id": "1293fe02ba8c8e9594af"
+                },
+                {
+                  "text": "140개",
+                  "article_id": "1293fe02ba8c8e9594af"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "보안 취약점을 자동으로 찾아내는 AI는 방어 효율을 높일 수 있지만, 악용을 막기 위한 접근 제한과 검증 절차가 함께 필요하다는 점을 보여준다.",
+          "article_ids": [
+            "1293fe02ba8c8e9594af",
+            "624afa75f327c5f9ad8d"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "카카오, 카카오톡 안에서 상담부터 결제까지 처리하는 에이전틱 커머스 플랫폼 공개",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "카카오가 사업자가 기존 카카오톡 채널과 쇼핑몰을 한 번만 연동하면 AI 에이전트를 활용할 수 있는 플랫폼 '카나나 비즈니스 커넥트'를 공개했다.",
+              "article_ids": [
+                "b226df7b07a6216a293b"
+              ],
+              "links": [
+                {
+                  "text": "카나나 비즈니스 커넥트",
+                  "article_id": "b226df7b07a6216a293b"
+                }
+              ]
+            },
+            {
+              "text": "이용자는 별도 쇼핑몰 접속이나 재로그인 없이 카카오톡 채팅방에서 상품을 주문하고 카카오페이로 결제할 수 있으며, 결제는 이용자가 직접 승인하는 방식으로 진행된다.",
+              "article_ids": [
+                "b226df7b07a6216a293b"
+              ],
+              "links": [
+                {
+                  "text": "카카오페이",
+                  "article_id": "b226df7b07a6216a293b"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "대화형 인터페이스 안에서 구매까지 완결되는 구조는 커머스 접점과 결제 흐름을 바꿀 수 있어, 사업자와 이용자 모두의 대응이 필요하다.",
+          "article_ids": [
+            "b226df7b07a6216a293b"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "구글, 맥용 제미나이 '컴퓨터 유즈'를 한국 등 4개국에 무료 개방",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "구글이 맥용 제미나이의 컴퓨터 조작 기능 '컴퓨터 유즈'를 한국과 미국, 일본, 인도의 만 18세 이상 개인 계정 이용자에게 영어로 무료 제공하기 시작했다.",
+              "article_ids": [
+                "a34e3aee79ad10ba0e35"
+              ],
+              "links": [
+                {
+                  "text": "컴퓨터 유즈",
+                  "article_id": "a34e3aee79ad10ba0e35"
+                }
+              ]
+            },
+            {
+              "text": "이 기능은 별도 가상 화면에서 실행돼 사용자의 실제 화면이나 마우스 커서를 차지하지 않으며, 민감한 작업 전에는 승인을 받고 사용자가 언제든 중단할 수 있다.",
+              "article_ids": [
+                "a34e3aee79ad10ba0e35"
+              ],
+              "links": [
+                {
+                  "text": "가상 화면",
+                  "article_id": "a34e3aee79ad10ba0e35"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI가 사용자 대신 데스크톱 앱과 파일을 직접 조작하는 기능이 무료로 풀리면, 개인 업무 자동화의 범위와 보안 책임에 대한 고민이 커질 수 있다.",
+          "article_ids": [
+            "a34e3aee79ad10ba0e35"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "오픈AI '닷츠', 외부인과 이메일 주고받으며 후속 업무 수행",
+          "category": "개발·도구",
+          "facts": [
+            {
+              "text": "오픈AI가 개인용 AI 에이전트 '닷츠'에 사용자를 대신해 외부 사람에게 이메일을 보내고 답장을 받아 후속 업무를 수행하는 기능을 추가했다.",
+              "article_ids": [
+                "867d3af0c73a9fb66fb0"
+              ],
+              "links": [
+                {
+                  "text": "닷츠",
+                  "article_id": "867d3af0c73a9fb66fb0"
+                }
+              ]
+            },
+            {
+              "text": "이메일을 보낼 때는 AI 에이전트라는 사실을 알리고 별도 요청이 없으면 사용자를 참조에 포함하며, 부여받은 권한을 벗어나는 작업은 사용자 승인을 받아야 한다.",
+              "article_ids": [
+                "867d3af0c73a9fb66fb0"
+              ],
+              "links": [
+                {
+                  "text": "참조",
+                  "article_id": "867d3af0c73a9fb66fb0"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI가 외부와 직접 소통하며 업무를 이어가는 방식은 편의를 높이지만, 발신 권한과 승인 범위를 어디까지 둘지에 대한 기준이 필요하다.",
+          "article_ids": [
+            "867d3af0c73a9fb66fb0"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "마이크로소프트, 기업 AI 전환 전략으로 '프런티어 생태계' 제시",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "한국마이크로소프트가 기업의 AI 전환 전략으로 모델 성능 경쟁을 넘어 기업 고유의 인텔리전스와 업무 환경을 결합한 '프런티어 생태계' 구축을 강조했다.",
+              "article_ids": [
+                "3d5ebd89d9de10544ca1"
+              ],
+              "links": [
+                {
+                  "text": "프런티어 생태계",
+                  "article_id": "3d5ebd89d9de10544ca1"
+                }
+              ]
+            },
+            {
+              "text": "마이크로소프트는 코파일럿을 업무를 위한 새로운 운영체제로 정의하고, 자연어로 의도만 전달하면 AI가 필요한 데이터와 도구를 연결해 업무를 수행하는 방향을 제시했다.",
+              "article_ids": [
+                "3d5ebd89d9de10544ca1"
+              ],
+              "links": [
+                {
+                  "text": "코파일럿",
+                  "article_id": "3d5ebd89d9de10544ca1"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "기업이 AI를 단순 도구가 아닌 운영체제로 도입하려면 데이터와 보안, 업무 맥락을 함께 연결하는 전략이 필요하다는 점을 시사한다.",
+          "article_ids": [
+            "3d5ebd89d9de10544ca1"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "1293fe02ba8c8e9594af",
+          "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+          "published_at": "2026-12-16T20:48:04+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+              "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "624afa75f327c5f9ad8d",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "published_at": "2026-12-16T16:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "google_ai",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+              "title": "Advancing frontier cyber defense with Gemini Titanium",
+              "name": "Google The Keyword / AI",
+              "role": "official"
+            },
+            {
+              "source_id": "deepmind",
+              "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+              "title": "Advancing frontier cyber defense with Gemini Titanium",
+              "name": "Google DeepMind Blog",
+              "role": "official_research"
+            }
+          ]
+        },
+        {
+          "id": "b226df7b07a6216a293b",
+          "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
+          "published_at": "2026-12-16T10:01:52+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43269",
+              "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "3d5ebd89d9de10544ca1",
+          "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
+          "published_at": "2026-12-16T09:49:54+00:00",
+          "sources": [
+            {
+              "source_id": "byline",
+              "url": "https://byline.network/2026/12/16-762",
+              "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
+              "name": "바이라인네트워크",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "867d3af0c73a9fb66fb0",
+          "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+          "published_at": "2026-12-16T09:02:12+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+              "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "a34e3aee79ad10ba0e35",
+          "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+          "published_at": "2026-12-16T08:50:39+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
+              "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "be7afde44b60192f82a82c8d8082ce1242fd1a4e1617bea3d9081424d7d2039a"
+    },
+    {
       "id": "2026-12-16",
       "day": "2026-12-16",
       "scheduled_at": "2026-12-15T21:30:00+00:00",
