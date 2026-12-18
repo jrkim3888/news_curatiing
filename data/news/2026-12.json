@@ -3,6 +3,522 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "077734a0e02a106a84ff",
+      "url": "https://github.com/x0doit/claude-codex-mcp",
+      "title": "Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app",
+      "original_title": "Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app",
+      "published_at": "2026-12-18T00:09:45+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/x0doit/claude-codex-mcp",
+          "title": "Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app",
+          "discussion_url": "https://news.ycombinator.com/item?id=50945072"
+        }
+      ]
+    },
+    {
+      "id": "a083d58b4f9228c1ac67",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
+      "title": "[AI리더의 서가] AI 네이티브",
+      "original_title": "[AI리더의 서가] AI 네이티브",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을 제시합니다. 지능 기반 경쟁에서 벗어나 안목, 통찰, 신념, 용기 같은 인간만의 역량으로 새로운 격차를 만…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
+          "title": "[AI리더의 서가] AI 네이티브"
+        }
+      ]
+    },
+    {
+      "id": "c733c6a635ab8fe9ea41",
+      "url": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
+      "title": "The year AI blindsided math [video]",
+      "original_title": "The year AI blindsided math [video]",
+      "published_at": "2026-12-17T23:54:03+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
+          "title": "The year AI blindsided math [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944882"
+        }
+      ]
+    },
+    {
+      "id": "7741bc3c4dc194912559",
+      "url": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act",
+      "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
+      "original_title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
+      "published_at": "2026-12-17T23:53:57+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act",
+          "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944875"
+        }
+      ]
+    },
+    {
+      "id": "cf7432069f3c02e6a9fd",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
+      "title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
+      "original_title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
+      "published_at": "2026-12-17T23:52:12+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
+          "title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944858"
+        }
+      ]
+    },
+    {
+      "id": "ad07f83f7b595b6083c8",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+      "original_title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+      "published_at": "2026-12-17T23:51:32+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+          "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944851"
+        }
+      ]
+    },
+    {
+      "id": "340b1e8b781b2c2ba266",
+      "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?reflink=desktopwebshare_permalink&st=4cKQwz",
+      "title": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+      "original_title": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+      "published_at": "2026-12-17T23:45:06+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Julie Jargon / Wall Street Journal : A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful d…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?reflink=desktopwebshare_permalink&st=4cKQwz",
+          "title": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261217/p63"
+        }
+      ]
+    },
+    {
+      "id": "26bf876358f1e7adae81",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "title": "Anthropic launches quick write universal dictation through Claude desktop app",
+      "original_title": "Anthropic launches quick write universal dictation through Claude desktop app",
+      "published_at": "2026-12-17T23:40:32+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "title": "Anthropic launches quick write universal dictation through Claude desktop app",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944732"
+        }
+      ]
+    },
+    {
+      "id": "1fa8ef127eda2cf8005f",
+      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand",
+      "title": "\"Using AI is mandatory. Refusing has consequences.\"",
+      "original_title": "\"Using AI is mandatory. Refusing has consequences.\"",
+      "published_at": "2026-12-17T23:38:19+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand",
+          "title": "\"Using AI is mandatory. Refusing has consequences.\"",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944706"
+        }
+      ]
+    },
+    {
+      "id": "2bd37fcca55740cb8703",
+      "url": "https://arxiv.org/abs/2612.18018",
+      "title": "No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference",
+      "original_title": "No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference",
+      "published_at": "2026-12-17T23:35:02+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arxiv.org/abs/2612.18018",
+          "title": "No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944667"
+        }
+      ]
+    },
+    {
+      "id": "c74c3680276a3ec5472c",
+      "url": "https://github.com/momonpya/eggshell",
+      "title": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
+      "original_title": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
+      "published_at": "2026-12-17T23:17:47+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/momonpya/eggshell",
+          "title": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944471"
+        }
+      ]
+    },
+    {
+      "id": "8e5dfcb6a28511a60af2",
+      "url": "https://www.feega.app/",
+      "title": "Feega – an open-source tool for the agentic era",
+      "original_title": "Feega – an open-source tool for the agentic era",
+      "published_at": "2026-12-17T23:13:57+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.feega.app/",
+          "title": "Feega – an open-source tool for the agentic era",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944426"
+        }
+      ]
+    },
+    {
+      "id": "43698d664d5df4102337",
+      "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+      "title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
+      "original_title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
+      "published_at": "2026-12-17T22:59:46+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+          "title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
+          "discussion_url": "https://news.ycombinator.com/item?id=50944255"
+        }
+      ]
+    },
+    {
+      "id": "2a314de7e8671607f3d5",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "original_title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "published_at": "2026-12-17T22:51:03+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+        }
+      ]
+    },
+    {
+      "id": "872a8b929c87769bee20",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "title": "UK mountains in the Grand Canyon",
+      "original_title": "UK mountains in the Grand Canyon",
+      "published_at": "2026-12-17T22:32:19+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if th…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+          "title": "UK mountains in the Grand Canyon"
+        }
+      ]
+    },
+    {
+      "id": "7229c1f3964c7c45827c",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "original_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "published_at": "2026-12-17T22:16:36+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal l…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+        }
+      ]
+    },
+    {
+      "id": "26ff5572f1252a1b6e1b",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+      "title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
+      "original_title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
+      "published_at": "2026-12-17T22:00:00+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "지난 몇년간 AI로 인해 대규모 실업 사태가 발생할 것이라는 전망이 잇따랐습니다. 하지만 '챗GPT'가 등장한 지 4년이 지난 지금도 미국의 전체 고용 통계에서는 AI로 인한 뚜렷한 실업 증가가 확인되지 않고 있습니다.사실 증기기관이나 전기, 컴퓨터, 인터넷 등 산업의 판도를 바꾼 기술들도 노동시장을 재편하기까지는 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+          "title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화"
+        }
+      ]
+    },
+    {
+      "id": "85bbee8419a9f73d67a4",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+      "original_title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+      "published_at": "2026-12-17T21:20:00+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Perplexity : Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task — A …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+          "discussion_url": "https://www.techmeme.com/261217/p58"
+        }
+      ]
+    },
+    {
+      "id": "5eb8bc720ff691b36f47",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+      "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+      "original_title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+      "published_at": "2026-12-17T21:09:19+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "앤트로픽이 컴퓨터의 각종 소프트웨어와 웹사이트에서 음성으로 글을 작성하고 편집할 수 있는 기능을 출시했다. 클로드를 특정 앱에 한정되지 않는 범용 AI 음성 입력 도구로 발전시킨 것으로, 오픈AI와 구글에 이어 음성 기반 AI 인터페이스 경쟁에 본격적으로 뛰어들었다.앤트로픽은 17일(현지시간) 공식 홈페이지를 통해 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+          "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로"
+        }
+      ]
+    },
+    {
+      "id": "1b4a1f6b47e4e7e45925",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "original_title": "Mercor acknowledges customers paused projects after security incident",
+      "published_at": "2026-12-17T20:58:38+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+          "title": "Mercor acknowledges customers paused projects after security incident"
+        }
+      ]
+    },
+    {
+      "id": "5956159c363735e0614b",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "original_title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "published_at": "2026-12-17T20:52:29+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national securit…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+        }
+      ]
+    },
+    {
+      "id": "5b22c120811876226d9e",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+      "original_title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+      "published_at": "2026-12-17T20:01:08+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Robert Hart / The Verge : Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and m…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+          "discussion_url": "https://www.techmeme.com/261217/p55"
+        }
+      ]
+    },
+    {
+      "id": "7c15b92f8f920c912c0e",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "original_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "published_at": "2026-12-17T19:55:41+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+        }
+      ]
+    },
+    {
+      "id": "2da0af027a4e18623f61",
+      "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+      "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+      "original_title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+      "published_at": "2026-12-17T19:45:01+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Jyoti Mann / The Information : Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and Whats…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+          "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+          "discussion_url": "https://www.techmeme.com/261217/p54"
+        }
+      ]
+    },
+    {
+      "id": "0d2866c6cda6ee4b5e20",
+      "url": "https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+      "title": "Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)",
+      "original_title": "Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)",
+      "published_at": "2026-12-17T19:35:01+00:00",
+      "collected_at": "2026-12-18T00:15:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Matt Egan / CNN : Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal — U…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+          "title": "Nvidia stock closes up 11.75%, its best day since Jensen Huang was reinstated as CEO, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)",
+          "discussion_url": "https://www.techmeme.com/261217/p53"
+        }
+      ]
+    },
+    {
       "id": "73e1e7dda6881f0af1b1",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
       "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -425,14 +941,14 @@
     {
       "id": "23899f6c7072b831ee13",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
-      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "title": "NVIDIA, PyTorch로 Nemotron 3.5 Decision 파인튜닝 레시피 공개",
       "original_title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
       "published_at": "2026-12-17T18:00:00+00:00",
       "collected_at": "2026-12-17T19:33:05+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a... Domain-specific wor…",
       "sources": [
         {
@@ -440,7 +956,16 @@
           "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
           "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch"
         }
-      ]
+      ],
+      "summary": "NVIDIA가 80억 파라미터 규모의 오픈 모델 Nemotron 3.5 Decision을 도메인별 작업에 맞게 파인튜닝하는 PyTorch 레시피를 공개했다. 금융 이벤트 주석 사례에서 LoRA와 전체 파인튜닝 모두 1에포크 만에 테스트 정확도를 54.9%에서 91% 이상으로 높였다고 밝혔다. 학습은 NVIDIA GB200 NVL72 컴퓨트 트레이 한 대에서 2시간 이내에 완료됐다.",
+      "why_it_matters": "이 레시피는 대형 모델의 결정을 80억 파라미터 모델로 증류하는 방법을 제시하며, 도메인 특화 분류 작업에 오픈 모델을 활용하는 실용적 경로를 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T00:16:06+00:00",
+        "input_hash": "7d34747fddb3c6002e87941d3942affffcd54b6beaaeb1c6293157018147811e",
+        "evidence_verified": true
+      }
     },
     {
       "id": "74381002deae7b415d8e",
@@ -466,14 +991,14 @@
     {
       "id": "ee706ac258555a120e84",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "title": "IBM, Granite Switch 4.1.2 공개…Decision 어댑터 성능 개선 및 프론티어 모델 지원",
       "original_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "published_at": "2026-12-17T17:52:43+00:00",
       "collected_at": "2026-12-17T19:33:05+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -481,7 +1006,16 @@
           "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
         }
-      ]
+      ],
+      "summary": "IBM이 Granite Switch 4.1.2를 발표하며 Decision 어댑터의 성능 개선과 에이전트 어댑터 기능을 공개했다. 회사에 따르면 30B LoRA는 Jev Decision Index에서 53.8에서 67.6으로, 8B LoRA는 48.2에서 64.4로 향상됐다. 또한 AskIBM의 라우팅 실험에서 Granite Switch 4.1 8B 기반 구성이 중앙값 3.65초를 기록해 Claude Sonnet 5의 8.5초보다 빠르게 동작했다고 밝혔다.",
+      "why_it_matters": "소형 모델과 어댑터 조합으로 프론티어 모델의 라우팅·보조 작업을 대체하거나 보완하려는 시도로, 에이전트 구조의 비용과 지연을 줄일 가능성을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T00:16:00+00:00",
+        "input_hash": "2b563195ee22867c72f55b654617757e6e22dbf5c15eb71ea771956f373d8edb",
+        "evidence_verified": true
+      }
     },
     {
       "id": "cd3547d0f3757a04673f",
@@ -548,14 +1082,14 @@
     {
       "id": "f21df165205341590815",
       "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
-      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "title": "NVIDIA, 비즈니스 맥락 제공하는 Auto-Ontology 공개",
       "original_title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
       "published_at": "2026-12-17T17:00:00+00:00",
       "collected_at": "2026-12-17T19:33:05+00:00",
       "published_precision": "time",
       "region": "global",
       "category": "개발·도구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the... An analytics agen…",
       "sources": [
         {
@@ -563,7 +1097,16 @@
           "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
           "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology"
         }
-      ]
+      ],
+      "summary": "NVIDIA가 Agent Knowledge Foundation의 일부로 Auto-Ontology를 공개했다. 이는 비즈니스 개념을 정의하고 데이터에 매핑하는 온톨로지를 통해 에이전트에 재사용 가능한 비즈니스 맥락을 제공하는 오픈 툴킷이다. 첫 사용 사례는 구조화된 데이터 분석으로, 에이전트가 대시보드와 동일한 정의를 조회해 SQL을 생성하고 답변 근거를 제시할 수 있다.",
+      "why_it_matters": "에이전트가 비즈니스 용어를 일관되게 해석하도록 돕는 온톨로지 접근은 데이터 분석 자동화의 신뢰성 문제를 다룬다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T00:15:58+00:00",
+        "input_hash": "baf2859fe0d22f307e70e30e85ad10a402be31da09c49735f25c61ee14a30ec0",
+        "evidence_verified": true
+      }
     },
     {
       "id": "87588e29dd0215bb9508",
