@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T00:55:43+00:00",
-  "collection_slot": "2026-12-17T21:00:00+00:00",
+  "updated_at": "2026-12-18T09:14:18+00:00",
+  "collection_slot": "2026-12-18T09:00:00+00:00",
   "news": {
     "2026-10": {
       "count": 1438,
@@ -71,8 +71,8 @@
       ]
     },
     "2026-12": {
-      "count": 1381,
-      "sha256": "9b2ece8d9661d16317e5302438bdeef3f36ffed8abc2192c898db8cb152344e4",
+      "count": 1430,
+      "sha256": "ed8e982f5eb3181f244c40dc43c654180bbced9edf1d14a1e0cbcf7e1fb0bbaa",
       "days": [
         "2026-12-01",
         "2026-12-02",
