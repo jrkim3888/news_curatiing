@@ -3,6 +3,450 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "9a358f57a4074d13f510",
+      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler",
+      "title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
+      "original_title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
+      "published_at": "2026-12-18T19:21:05+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler",
+          "title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50956116"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler",
+          "title": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)",
+          "discussion_url": "https://www.techmeme.com/261218/p26"
+        }
+      ]
+    },
+    {
+      "id": "2df7061f420079eb0b96",
+      "url": "https://text.npr.org/nx-s1-6082261",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "original_title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "published_at": "2026-12-18T19:15:09+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://text.npr.org/nx-s1-6082261",
+          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+          "discussion_url": "https://news.ycombinator.com/item?id=50956025"
+        }
+      ]
+    },
+    {
+      "id": "aadbed08b1488ca9107c",
+      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+      "title": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)",
+      "original_title": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)",
+      "published_at": "2026-12-18T19:15:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+          "title": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261218/p27"
+        }
+      ]
+    },
+    {
+      "id": "9b80d2703f42e93cb0c6",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "title": "Nvidia's Board Tells Congress It Had to Bring Jensen Huang Back",
+      "original_title": "Nvidia's Board Tells Congress It Had to Bring Jensen Huang Back",
+      "published_at": "2026-12-18T19:11:59+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+          "title": "Nvidia's Board Tells Congress It Had to Bring Jensen Huang Back",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955970"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+          "title": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
+          "discussion_url": "https://www.techmeme.com/261218/p23"
+        }
+      ]
+    },
+    {
+      "id": "6f9b8236255696871527",
+      "url": "https://lab.connorjdavis.com/posts/snarklens",
+      "title": "SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference",
+      "original_title": "SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference",
+      "published_at": "2026-12-18T19:10:32+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://lab.connorjdavis.com/posts/snarklens",
+          "title": "SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955953"
+        }
+      ]
+    },
+    {
+      "id": "511f80af0f67a51674c8",
+      "url": "https://www.evalshift.dev/blog/gpt-4o-to-gpt-6-luna",
+      "title": "Testing a GPT-4o to GPT-6 Luna migration on 15 tickets",
+      "original_title": "Testing a GPT-4o to GPT-6 Luna migration on 15 tickets",
+      "published_at": "2026-12-18T19:07:30+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.evalshift.dev/blog/gpt-4o-to-gpt-6-luna",
+          "title": "Testing a GPT-4o to GPT-6 Luna migration on 15 tickets",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955917"
+        }
+      ]
+    },
+    {
+      "id": "16bf5be57944c6ad9bd9",
+      "url": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb",
+      "title": "Build a better search for your AI agent with DuckDB",
+      "original_title": "Build a better search for your AI agent with DuckDB",
+      "published_at": "2026-12-18T19:02:20+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb",
+          "title": "Build a better search for your AI agent with DuckDB",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955846"
+        }
+      ]
+    },
+    {
+      "id": "071b6674fd4933b65239",
+      "url": "https://arcprize.org/results/deepseek-v4-1-flash-1214",
+      "title": "DeepSeek V4.1 Flash 1214 – ARC-AGI Results",
+      "original_title": "DeepSeek V4.1 Flash 1214 – ARC-AGI Results",
+      "published_at": "2026-12-18T19:00:08+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arcprize.org/results/deepseek-v4-1-flash-1214",
+          "title": "DeepSeek V4.1 Flash 1214 – ARC-AGI Results",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955810"
+        }
+      ]
+    },
+    {
+      "id": "5497f29b9e308db858aa",
+      "url": "https://chaty2k.com/",
+      "title": "ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff",
+      "original_title": "ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff",
+      "published_at": "2026-12-18T18:58:42+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://chaty2k.com/",
+          "title": "ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955783"
+        }
+      ]
+    },
+    {
+      "id": "8faa65fac2c472ac1338",
+      "url": "https://burrittcenter.com/insights/deepseek-1214-three-laptops/burritt-center-deepseek-three-laptops-engineering-brief.pdf",
+      "title": "DeepSeek 1214 (552B Q4) on an 8GB MacBook Neo, M1 Air and 2018 ThinkPad T480 [pdf]",
+      "original_title": "DeepSeek 1214 (552B Q4) on an 8GB MacBook Neo, M1 Air and 2018 ThinkPad T480 [pdf]",
+      "published_at": "2026-12-18T18:57:27+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://burrittcenter.com/insights/deepseek-1214-three-laptops/burritt-center-deepseek-three-laptops-engineering-brief.pdf",
+          "title": "DeepSeek 1214 (552B Q4) on an 8GB MacBook Neo, M1 Air and 2018 ThinkPad T480 [pdf]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955764"
+        }
+      ]
+    },
+    {
+      "id": "fbe8ec23d33c2fad248d",
+      "url": "https://twitter.com/arcprize/status/2133997306588348565",
+      "title": "DeepSeek v4.1 Flash 1214 results on ARC-AGI",
+      "original_title": "DeepSeek v4.1 Flash 1214 results on ARC-AGI",
+      "published_at": "2026-12-18T18:53:30+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/arcprize/status/2133997306588348565",
+          "title": "DeepSeek v4.1 Flash 1214 results on ARC-AGI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50955715"
+        }
+      ]
+    },
+    {
+      "id": "0727ffb73480d588eb80",
+      "url": "https://artificialanalysis.ai/articles/gemini-helium",
+      "title": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)",
+      "original_title": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)",
+      "published_at": "2026-12-18T17:55:01+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Artificial Analysis : Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydroge…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium",
+          "title": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)",
+          "discussion_url": "https://www.techmeme.com/261218/p24"
+        }
+      ]
+    },
+    {
+      "id": "01e93580bc305207fd6e",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+      "title": "NVIDIA Dynamo 1.8.0, 사이드카 배포 옵션 도입",
+      "original_title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization…",
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
+        }
+      ],
+      "summary": "NVIDIA가 Dynamo 1.8.0에서 추론 엔진을 수정 없이 자체 컨테이너에서 실행하는 사이드카 배포 옵션을 발표했다. Rust로 작성된 사이드카가 엔진의 공개 gRPC API를 통해 요청을 전달하고 토큰을 스트리밍하며, 기존 인프로세스 백엔드와 함께 제공된다. NVIDIA는 AgentX 벤치마크에서 높은 동시성 환경에서 사이드카가 인프로세스 Dynamo보다 20% 더 많은 토큰을 전달했다고 밝혔다.",
+      "why_it_matters": "추론 엔진과 Dynamo의 결합을 느슨하게 만들어 엔진 이미지와 Dynamo를 독립적으로 업그레이드할 수 있게 한다. 요청 처리 경로를 Rust로 옮겨 Python GIL 병목을 줄이려는 시도로 보인다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T19:32:40+00:00",
+        "input_hash": "fd3bcab40e56d54b6cc42033c747c4edc134317c37582258325777ad2a913196",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "0f66e3feb24c53e5cce0",
+      "url": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai",
+      "title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)",
+      "original_title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)",
+      "published_at": "2026-12-18T16:25:01+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Sabrina Ortiz / The Deep View : Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigr…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai",
+          "title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)",
+          "discussion_url": "https://www.techmeme.com/261218/p20"
+        }
+      ]
+    },
+    {
+      "id": "ce06094062895c588ad3",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)",
+      "original_title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)",
+      "published_at": "2026-12-18T16:17:32+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "MacKenzie Sigalos / CNBC : Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output t…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261218/p18"
+        }
+      ]
+    },
+    {
+      "id": "536ab1248283decb8eb5",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "original_title": "OpenAI adds live video chat to ChatGPT",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "title": "OpenAI adds live video chat to ChatGPT"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "title": "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)",
+          "discussion_url": "https://www.techmeme.com/261218/p22"
+        }
+      ]
+    },
+    {
+      "id": "acee331c74a111f11537",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
+      "title": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
+      "original_title": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
+      "published_at": "2026-12-18T15:51:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Steven Church / Bloomberg : A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harm…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
+          "title": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261218/p17"
+        }
+      ]
+    },
+    {
+      "id": "70ede44809349bac9333",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
+      "title": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
+      "original_title": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
+      "published_at": "2026-12-18T14:35:58+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Neil Callanan / Bloomberg : Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew fro…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
+          "title": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261218/p15"
+        }
+      ]
+    },
+    {
+      "id": "5dbe3aa90c44b2e62d3e",
+      "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+      "title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+      "original_title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+      "published_at": "2026-12-18T14:02:19+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Wall Street Journal : Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+          "title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261218/p14"
+        }
+      ]
+    },
+    {
+      "id": "ade1ae558f9d7f143789",
+      "url": "https://byline.network/2026/12/18_29182773-2",
+      "title": "[커머스BN] 카카오 비즈니스는 왜 AI에 공을 들이나",
+      "original_title": "[커머스BN] 카카오 비즈니스는 왜 AI에 공을 들이나",
+      "published_at": "2026-12-18T09:31:42+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "카카오는 이러한 변화 속에서도 소비자와 사업자가 만나는 공간이 카카오톡이 되도록 양측의 AI 에이전트를 연결하는 데 공을 들이고 있습니다. 지난 14일 카카오 비즈니스 페어와 ‘모두의 AI’ 발표, 16일 카나나 비즈니스 커넥트 출범식까지 일련의 행사를 관통하는 카카오의 비즈니스 전략입니다.…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/18_29182773-2",
+          "title": "[커머스BN] 카카오 비즈니스는 왜 AI에 공을 들이나"
+        }
+      ]
+    },
+    {
       "id": "a296e8f33882c8466c6e",
       "url": "https://blog.mantic.com/p/evaluating-long-horizon-ai-forecasting",
       "title": "Evaluating long-horizon AI forecasting without waiting",
@@ -291,6 +735,70 @@
           "title": "Quoting Hang Xu"
         }
       ]
+    },
+    {
+      "id": "88243b2551bd3a7bd598",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "OpenAI, ChatGPT용 Intelligent UI 응답 시스템 구축 방법 공개",
+      "original_title": "How we built Intelligent UI in ChatGPT",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "summarized",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "title": "How we built Intelligent UI in ChatGPT"
+        }
+      ],
+      "summary": "OpenAI가 ChatGPT에 더 풍부한 시각적·상호작용 응답을 제공하기 위한 Intelligent UI 시스템을 구축했다고 밝혔다. 이 시스템은 Markdown, JavaScript, JSX를 결합한 새로운 응답 형식을 도입하고, 서버 측 컴파일러와 클라이언트 런타임, 플랫폼 네이티브 렌더러를 포함한다. OpenAI는 이번 변경이 ChatGPT 응답 시스템의 가장 큰 업데이트 중 하나라고 설명했다.",
+      "why_it_matters": "ChatGPT가 텍스트 중심 응답에서 벗어나 맞춤형 인터페이스를 생성하는 방향으로 진화하고 있음을 보여준다. 이는 사용자 경험과 모델 활용 방식에 영향을 줄 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T19:32:36+00:00",
+        "input_hash": "258c07aad1fc6025d3c9c46ecf8dd7d38f6bfa60a4f1c716526f1b53f8bf1539",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "59a3bc9939b05d6be576",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "OpenAI, 실시간 영상 지원하는 음성 모델 GPT-Live-1.2 공개",
+      "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
+          "discussion_url": "https://www.techmeme.com/261218/p19"
+        }
+      ],
+      "summary": "OpenAI가 2026년 12월 18일 GPT-Live-1.2를 발표했다. 이 모델은 실시간 영상(full-duplex video)을 기본 지원해 듣기, 말하기, 보기를 동시에 수행할 수 있으며, ChatGPT의 Plus, Pro, Business, Enterprise 사용자를 위한 기본 음성 모델로 적용된다. 또한 iOS와 Android에서 실시간 영상 및 화면 공유 기능을 제공하고, API를 통해서도 개발자가 사용할 수 있다.",
+      "why_it_matters": "음성 AI가 실시간 영상 이해까지 결합되면서, 사용자가 카메라로 보여주는 상황에 대해 즉각적인 안내나 피드백을 받을 수 있는 새로운 상호작용 방식이 열릴 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T19:32:34+00:00",
+        "input_hash": "c04872d527f0577bd1a4c2db37bee9bb338b03ed7a0f190bd0683a522a1e2342",
+        "evidence_verified": true
+      }
     },
     {
       "id": "eafe5a693340c33c53a9",
@@ -1029,6 +1537,35 @@
       ]
     },
     {
+      "id": "d83a856607b58afde171",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "title": "OpenAI, 마케팅용 ChatGPT 플러그인 발표",
+      "original_title": "Market beyond your means",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "title": "Market beyond your means"
+        }
+      ],
+      "summary": "OpenAI가 2026년 12월 18일 ChatGPT for Marketing을 발표했다. 이 플러그인은 기존 마케팅 도구와 연결해 고객 리서치, 브랜드 가이드라인, 과거 캠페인을 활용해 기획·제작·측정을 돕는다고 회사는 밝혔다. 파트너 플러그인으로 Dropbox, Notion, Slack, Asana, Canva, Figma 등 여러 도구와 연동을 지원한다.",
+      "why_it_matters": "마케팅 업무에 생성형 AI를 통합하려는 시도가 구체적인 제품으로 이어지고 있다. 다만 실제 효과와 연동 범위는 요금제·지역·워크스페이스 설정에 따라 달라질 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T19:32:32+00:00",
+        "input_hash": "8a04402e056ff40c9adc49b0074ce9afecd7ed6466dd7365b6dc3942908c3817",
+        "evidence_verified": true
+      }
+    },
+    {
       "id": "a083d58b4f9228c1ac67",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
       "title": "[AI리더의 서가] AI 네이티브",
@@ -1047,6 +1584,35 @@
           "title": "[AI리더의 서가] AI 네이티브"
         }
       ]
+    },
+    {
+      "id": "69748ed582278ac19b50",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "Qwen4 하네스 어댑터 공개: 단일 LoRA로 모든 추론 수준 지원",
+      "original_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "collected_at": "2026-12-18T19:32:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "summarized",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+        }
+      ],
+      "summary": "허깅페이스 블로그에 Qwen4-35B-A3B-pi-adapted 하네스 어댑터가 공개됐다. 이 어댑터는 Pi 코딩 에이전트의 low, high, xhigh 세 추론 수준을 하나의 LoRA로 지원하도록 강화학습으로 훈련됐다. 작성진은 SWE-bench Pro Hard에서 high 추론 수준의 어댑터가 low 수준의 기본 모델보다 해결 시도당 출력 토큰을 21% 적게 사용했으며, 두 모델 모두 69.3%의 해결률(avg@3)을 기록했다고 밝혔다.",
+      "why_it_matters": "단일 어댑터가 여러 추론 수준에서 효율을 유지할 수 있다는 훈련 레시피 공유는 에이전트 코딩 모델의 실용적 배포 비용을 낮추는 방향을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-18T19:32:30+00:00",
+        "input_hash": "d10ded16dc58ec3e02c943f88bddfc50732d958cb308c356f70dbc59ca9bbeaa",
+        "evidence_verified": true
+      }
     },
     {
       "id": "c733c6a635ab8fe9ea41",
