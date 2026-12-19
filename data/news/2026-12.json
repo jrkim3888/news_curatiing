@@ -907,14 +907,14 @@
     {
       "id": "4f3661a5955767928c8c",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "title": "구글, 2026년 연구 성과 돌아보며 에이전트 시대 강조",
       "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "published_at": "2026-12-18T16:00:00+00:00",
       "collected_at": "2026-12-19T00:08:14+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "모델·연구",
+      "status": "summarized",
       "excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.…",
       "sources": [
         {
@@ -922,7 +922,17 @@
           "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
           "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
         }
-      ]
+      ],
+      "summary": "구글이 2026년 한 해 연구 성과를 정리하며 제미나이 모델과 맞춤형 하드웨어, 과학 도구 등 최신 연구 이정표를 소개했습니다. 구글은 이러한 발전이 의료 발견과 재난 경보 개선, 일상 업무의 안전한 도구 활용을 돕는다고 밝혔습니다.",
+      "why_it_matters": "대형 AI 기업이 연구 성과를 공개하며 에이전트 시대의 안전과 책임을 함께 강조하는 흐름을 보여줍니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T00:50:50+00:00",
+        "briefing_day": "2026-12-19",
+        "input_hash": "8460909a0fec996556c547367d0332e7be093cd3368e26a7dabcbbf693ad05a9",
+        "evidence_verified": true
+      }
     },
     {
       "id": "acee331c74a111f11537",
@@ -990,14 +1000,14 @@
     {
       "id": "88f5bfc0a828ea1a25fb",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title": "오픈AI, 에이전트 연구 과정의 인간 감독 실태 연구 공개",
       "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "published_at": "2026-12-18T11:30:00+00:00",
       "collected_at": "2026-12-19T00:08:14+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "모델·연구",
+      "status": "summarized",
       "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.…",
       "sources": [
         {
@@ -1005,7 +1015,17 @@
           "url": "https://openai.com/index/human-oversight-of-ai-research",
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
         }
-      ]
+      ],
+      "summary": "오픈AI는 연구 에이전트가 실험 수행을 넘어 연구 설계 결정을 내리는 비중이 커지고 있다며, 코드엑스의 연구 설계 결정 수가 4월부터 11월까지 16배 늘어 같은 기간 트래픽 증가율 8배를 웃돌았다고 밝혔습니다. 연구자들은 자신의 에이전트가 최근 코드엑스 세션에서 무엇을 했는지 묻는 문제에서 가장 중요하다고 평가한 결정을 51%만 정확히 골랐습니다.",
+      "why_it_matters": "AI 에이전트가 연구 설계까지 맡을수록 인간이 그 결정을 얼마나 이해하고 통제하는지가 안전과 신뢰의 핵심 변수가 됩니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T00:50:50+00:00",
+        "briefing_day": "2026-12-19",
+        "input_hash": "82854390c6c707c70ef9ca9385932ec0a4b489c55c0227c6f1eddb2569f3c8cb",
+        "evidence_verified": true
+      }
     },
     {
       "id": "ade1ae558f9d7f143789",
@@ -1093,14 +1113,14 @@
     {
       "id": "35c74c772bc992c46b1e",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43314",
-      "title": "SK네트웍스, 1280억원에 FSK L&S 지분 100% 인수…AI 산업 연계 물류 사업 확대",
+      "title": "SK네트웍스, 1280억원에 FSK L&S 인수",
       "original_title": "SK네트웍스, 1280억원에 FSK L&S 지분 100% 인수…AI 산업 연계 물류 사업 확대",
       "published_at": "2026-12-18T09:02:30+00:00",
       "collected_at": "2026-12-18T09:13:32+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "산업·비즈니스",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "SK네트웍스가 글로벌 통합물류 전문기업 FSK L&S 인수를 통해 인공지능(AI) 산업 가치사슬 내 물류 사업을 확대하고 수익 기반 강화에 나선다.SK네트웍스(대표 이호정)는 18일 이사회를 열고 SK스퀘어와 폭스콘의 물류 자회사 저스다(JUSDA)가 각각 60%, 40%씩 보유한 FSK L&S 지분 전량을 1280…",
       "sources": [
         {
@@ -1108,7 +1128,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43314",
           "title": "SK네트웍스, 1280억원에 FSK L&S 지분 100% 인수…AI 산업 연계 물류 사업 확대"
         }
-      ]
+      ],
+      "summary": "SK네트웍스가 SK스퀘어와 폭스콘의 물류 자회사 저스다가 보유한 FSK L&S 지분 전량을 1280억원에 인수하기로 이사회에서 의결했습니다. FSK L&S는 중국·미국·헝가리·베트남 등에 거점을 두고 반도체·이차전지·에너지·화학 분야 국제운송과 창고 관리를 수행하며, SK네트웍스는 AI 기반 주문·정산 자동화와 공급망 최적화로 사업을 확대할 계획입니다.",
+      "why_it_matters": "AI 인프라 확충이 반도체·에너지 물류 수요로 이어지면서 물류 기업이 AI 산업 가치사슬에 편입되는 사례가 늘고 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T00:50:50+00:00",
+        "briefing_day": "2026-12-19",
+        "input_hash": "91771419bd5eda0ca06ab0e819243317515eabb92ab07e6f625fb0e0f4ed45f4",
+        "evidence_verified": true
+      }
     },
     {
       "id": "26b02782ff8884fe1e3a",
@@ -1182,14 +1212,14 @@
     {
       "id": "29d601c960cb8f359d62",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
-      "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
+      "title": "정부, 에이전틱 AI 커넥트 2026 개최하고 2027년 정책 방향 논의",
       "original_title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
       "published_at": "2026-12-18T08:43:27+00:00",
       "collected_at": "2026-12-18T09:13:32+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "글로벌 인공지능(AI) 경쟁이 모델의 성능을 넘어 자율적으로 과업을 수행하고 다양한 서비스를 연결하는 에이전틱 AI(Agentic AI) 생태계 경쟁으로 전환되는 가운데 정부가 국내 AI 에이전트 산업의 경쟁력 확보와 서비스 시장 선점을 위한 지원에 본격적으로 나선다.과학기술정보통신부(부총리 겸 장관 배경훈)와 한국…",
       "sources": [
         {
@@ -1197,7 +1227,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
           "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화"
         }
-      ]
+      ],
+      "summary": "과학기술정보통신부와 한국지능정보사회진흥원이 18일 코엑스 마곡에서 600여 명이 참석한 에이전틱 AI 커넥트 2026을 열고 민관 협력 성과와 2027년 정책 방향을 논의했습니다. 정부는 2027년부터 AI 에이전트 오픈랩과 샌드박스를 운영해 성능·안전성·신뢰성을 검증하고, 커머스·결제 실증을 통해 신뢰 거버넌스를 정립할 계획입니다.",
+      "why_it_matters": "AI 에이전트가 결제와 외부 시스템 접근까지 맡게 되면서 행동과 권한을 검증하는 제도적 기반이 필요해졌습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T00:50:50+00:00",
+        "briefing_day": "2026-12-19",
+        "input_hash": "bd10e12e8073464a480ea2dd265b20772f167f0e758a7a28a90cebe8a3cd32a6",
+        "evidence_verified": true
+      }
     },
     {
       "id": "68471a98db4cf8660ebb",
@@ -1390,14 +1430,14 @@
     {
       "id": "eafe5a693340c33c53a9",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
-      "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+      "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴",
       "original_title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
       "published_at": "2026-12-18T07:56:50+00:00",
       "collected_at": "2026-12-18T09:13:32+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "AI가 433년 전 영국의 법률 문서에서 지금까지 알려지지 않았던 윌리엄 셰익스피어의 소송 기록을 찾아냈다. 셰익스피어의 초기 활동 시기를 재조명할 수 있는 발견으로, AI가 수학과 과학뿐 아니라 역사학에서도 새로운 연구 성과를 내고 있다.벤저민 브린 미국 캘리포니아대학교 샌타크루즈 역사학 교수는 16일(현지시간) …",
       "sources": [
         {
@@ -1405,7 +1445,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
           "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정"
         }
-      ]
+      ],
+      "summary": "캘리포니아대학교 샌타크루즈 역사학 교수 벤저민 브린이 앤트로픽의 클로드 페이블 5.2와 클로드 코드를 활용해 1593년 셰익스피어 소송 기록을 발견했다고 밝혔습니다. 클로드는 셰익스피어 이름의 수백 가지 변형 철자를 탐색하는 코드를 직접 작성해 약 1시간 만에 5만4132줄을 39건의 후보 기록으로 압축했으며, 브린 교수는 AI가 역사학 연구 범위를 넓힐 수 있지만 전문가 지식과 협업을 대체",
+      "why_it_matters": "AI가 고문서 판독과 검색을 보조하면서 역사학 같은 인문학 연구의 자료 탐색 방식도 바뀔 수 있습니다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T00:50:50+00:00",
+        "briefing_day": "2026-12-19",
+        "input_hash": "e8b92d2481a7480803d5046836d6d07a5df1a67272a70e9dc89d1e29b595d425",
+        "evidence_verified": true
+      }
     },
     {
       "id": "372432e5739f9af51d08",

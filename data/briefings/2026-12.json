@@ -3,6 +3,336 @@
   "month": "2026-12",
   "editions": [
     {
+      "id": "2026-12-19",
+      "day": "2026-12-19",
+      "scheduled_at": "2026-12-18T21:30:00+00:00",
+      "generated_at": "2026-12-19T00:50:50+00:00",
+      "window_start": "2026-12-17T21:00:00+00:00",
+      "window_end": "2026-12-18T21:00:00+00:00",
+      "status": "published",
+      "headline": "AI가 영상·연구·물류로 확장, 감독과 검증이 관건",
+      "takeaway": "오늘의 한 줄: AI가 음성·영상과 연구·물류로 쓰임새를 넓히는 만큼, 그 결정을 이해하고 검증하는 절차가 함께 필요해졌습니다.",
+      "overview": [
+        {
+          "text": "오픈AI가 듣기·말하기·보기를 동시에 처리하는 전이중 영상 음성 모델 GPT-Live-1.2를 공개하며 ChatGPT의 기본 음성 모델로 적용했습니다. 이 모델은 iOS와 안드로이드에서 실시간 영상과 화면 공유를 지원해 조립 안내나 번역처럼 시각 정보가 필요한 작업에 쓰일 수 있습니다. 다만 실제 사용 환경에서의 정확성과 개인정보 보호 방식은 별도로 확인해야 할 부분입니다.",
+          "issue_ids": [
+            "issue-1"
+          ]
+        },
+        {
+          "text": "정부는 2027년부터 AI 에이전트의 성능과 안전성, 신뢰성을 검증하는 오픈랩과 샌드박스를 운영하고 커머스·결제 실증도 추진하기로 했습니다. AI 에이전트가 상품 구매와 결제까지 대신 수행하려면 신원 확인과 권한 위임, 거래 이력 추적 같은 신뢰 체계가 함께 마련되어야 한다는 판단입니다. 오픈AI도 연구 에이전트가 내리는 설계 결정을 인간이 얼마나 정확히 파악하는지 조사하며 감독의 중요성을 제기했습니다.",
+          "issue_ids": [
+            "issue-2",
+            "issue-5"
+          ]
+        },
+        {
+          "text": "SK네트웍스는 1280억원에 FSK L&S 지분 전량을 인수하고 반도체·에너지저장장치 물류와 AI 기반 공급망 최적화를 확대할 계획이라고 밝혔습니다. 한 역사학 교수는 앤트로픽의 클로드 페이블 5.2와 클로드 코드를 활용해 1593년 셰익스피어 소송 기록을 찾아냈다고 전했습니다. AI가 산업 물류와 인문학 연구 양쪽에서 실제 업무를 보조하는 사례로 확인됩니다.",
+          "issue_ids": [
+            "issue-3",
+            "issue-4"
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "id": "issue-1",
+          "title": "오픈AI, 전이중 영상 지원 음성 모델 GPT-Live-1.2 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "오픈AI가 GPT-Live-1.2를 공개하며 듣기·말하기·보기를 동시에 수행하는 전이중 영상 기능을 기본 지원한다고 밝혔다.",
+              "article_ids": [
+                "59a3bc9939b05d6be576"
+              ],
+              "links": [
+                {
+                  "text": "GPT-Live-1.2",
+                  "article_id": "59a3bc9939b05d6be576"
+                },
+                {
+                  "text": "전이중 영상",
+                  "article_id": "59a3bc9939b05d6be576"
+                }
+              ]
+            },
+            {
+              "text": "GPT-Live-1.2는 ChatGPT의 Plus·Pro·Business·Enterprise 사용자 기본 음성 모델이 되었고, iOS·안드로이드에서 실시간 영상과 화면 공유를 지원한다.",
+              "article_ids": [
+                "59a3bc9939b05d6be576"
+              ],
+              "links": [
+                {
+                  "text": "Plus·Pro·Business·Enterprise",
+                  "article_id": "59a3bc9939b05d6be576"
+                },
+                {
+                  "text": "실시간 영상",
+                  "article_id": "59a3bc9939b05d6be576"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "음성 대화에 실시간 영상 이해가 결합되면 조립 안내나 번역처럼 시각 정보가 필요한 작업에서 AI 활용 범위가 넓어진다.",
+          "article_ids": [
+            "59a3bc9939b05d6be576"
+          ]
+        },
+        {
+          "id": "issue-2",
+          "title": "정부, 2027년 AI 에이전트 산업 육성과 안전 검증 인프라 추진",
+          "category": "정책·사회",
+          "facts": [
+            {
+              "text": "과학기술정보통신부와 한국지능정보사회진흥원이 18일 코엑스 마곡에서 600여 명이 참석한 '에이전틱 AI 커넥트 2026'을 개최하고 2027년 정책 방향을 논의했다.",
+              "article_ids": [
+                "29d601c960cb8f359d62"
+              ],
+              "links": [
+                {
+                  "text": "에이전틱 AI 커넥트 2026",
+                  "article_id": "29d601c960cb8f359d62"
+                }
+              ]
+            },
+            {
+              "text": "정부는 2027년부터 AI 에이전트의 성능·안전성·신뢰성을 검증하는 'AI 에이전트 오픈랩'을 운영하고 샌드박스 환경과 전문 컨설팅을 제공할 계획이다.",
+              "article_ids": [
+                "29d601c960cb8f359d62"
+              ],
+              "links": [
+                {
+                  "text": "AI 에이전트 오픈랩",
+                  "article_id": "29d601c960cb8f359d62"
+                },
+                {
+                  "text": "샌드박스",
+                  "article_id": "29d601c960cb8f359d62"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 에이전트가 결제와 외부 시스템 접근까지 맡게 되면서 성능뿐 아니라 권한과 행동을 검증하는 제도적 기반이 필요해졌다.",
+          "article_ids": [
+            "29d601c960cb8f359d62"
+          ]
+        },
+        {
+          "id": "issue-3",
+          "title": "SK네트웍스, 1280억원에 FSK L&S 인수해 AI 물류 확대",
+          "category": "산업·비즈니스",
+          "facts": [
+            {
+              "text": "SK네트웍스가 SK스퀘어와 폭스콘의 물류 자회사 저스다가 보유한 FSK L&S 지분 전량을 1280억원에 인수하기로 이사회에서 의결했다.",
+              "article_ids": [
+                "35c74c772bc992c46b1e"
+              ],
+              "links": [
+                {
+                  "text": "SK네트웍스",
+                  "article_id": "35c74c772bc992c46b1e"
+                },
+                {
+                  "text": "FSK L&S",
+                  "article_id": "35c74c772bc992c46b1e"
+                }
+              ]
+            },
+            {
+              "text": "SK네트웍스는 반도체 생산시설 확대와 AI 인프라 확충에 따른 에너지저장장치 등 산업 특화 물류 수요에 대응하고 AI 기반 주문·정산 자동화와 공급망 최적화를 확대할 계획이라고 밝혔다.",
+              "article_ids": [
+                "35c74c772bc992c46b1e"
+              ],
+              "links": [
+                {
+                  "text": "에너지저장장치",
+                  "article_id": "35c74c772bc992c46b1e"
+                },
+                {
+                  "text": "공급망 최적화",
+                  "article_id": "35c74c772bc992c46b1e"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 인프라 확충이 반도체·에너지 물류 수요로 이어지면서 물류 기업이 AI 산업 가치사슬에 편입되는 사례가 늘고 있다.",
+          "article_ids": [
+            "35c74c772bc992c46b1e"
+          ]
+        },
+        {
+          "id": "issue-4",
+          "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "캘리포니아대학교 샌타크루즈 역사학 교수 벤저민 브린이 앤트로픽의 '클로드 페이블 5.2'와 코딩 에이전트 '클로드 코드'를 활용해 1593년 셰익스피어 소송 기록을 발견했다고 밝혔다.",
+              "article_ids": [
+                "eafe5a693340c33c53a9"
+              ],
+              "links": [
+                {
+                  "text": "클로드 페이블 5.2",
+                  "article_id": "eafe5a693340c33c53a9"
+                },
+                {
+                  "text": "클로드 코드",
+                  "article_id": "eafe5a693340c33c53a9"
+                }
+              ]
+            },
+            {
+              "text": "클로드는 셰익스피어 이름의 수백 가지 변형 철자를 탐색하는 코드를 직접 작성해 약 1시간 만에 5만4132줄을 39건의 후보 기록으로 압축했고, 브린 교수는 AI가 역사학 연구 범위를 넓힐 수 있지만 전문가 지식과 협업을 대체해서는 안 된다고 강조했다.",
+              "article_ids": [
+                "eafe5a693340c33c53a9"
+              ],
+              "links": [
+                {
+                  "text": "5만4132줄",
+                  "article_id": "eafe5a693340c33c53a9"
+                },
+                {
+                  "text": "전문가 지식",
+                  "article_id": "eafe5a693340c33c53a9"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI가 고문서 판독과 검색을 보조하면서 역사학 같은 인문학 연구의 자료 탐색 방식도 바뀔 수 있다.",
+          "article_ids": [
+            "eafe5a693340c33c53a9"
+          ]
+        },
+        {
+          "id": "issue-5",
+          "title": "오픈AI, 에이전트 연구 과정의 인간 감독 실태 연구 공개",
+          "category": "모델·연구",
+          "facts": [
+            {
+              "text": "오픈AI는 연구 에이전트가 실험 수행을 넘어 연구 설계 결정을 내리는 비중이 커지고 있다며, 코드엑스의 연구 설계 결정 수가 4월부터 11월까지 16배 늘어 같은 기간 트래픽 증가율 8배를 웃돌았다고 밝혔다.",
+              "article_ids": [
+                "88f5bfc0a828ea1a25fb"
+              ],
+              "links": [
+                {
+                  "text": "코드엑스",
+                  "article_id": "88f5bfc0a828ea1a25fb"
+                },
+                {
+                  "text": "16배",
+                  "article_id": "88f5bfc0a828ea1a25fb"
+                }
+              ]
+            },
+            {
+              "text": "오픈AI 연구자들은 자신의 에이전트가 최근 코드엑스 세션에서 무엇을 했는지 묻는 문제에서 가장 중요하다고 평가한 결정을 51%만 정확히 골랐으며, 이는 무작위 기준선 33%를 웃도는 수준이었다.",
+              "article_ids": [
+                "88f5bfc0a828ea1a25fb"
+              ],
+              "links": [
+                {
+                  "text": "51%",
+                  "article_id": "88f5bfc0a828ea1a25fb"
+                },
+                {
+                  "text": "무작위 기준선 33%",
+                  "article_id": "88f5bfc0a828ea1a25fb"
+                }
+              ]
+            }
+          ],
+          "why_it_matters": "AI 에이전트가 연구 설계까지 맡을수록 인간이 그 결정을 얼마나 이해하고 통제하는지가 안전과 신뢰의 핵심 변수가 된다.",
+          "article_ids": [
+            "88f5bfc0a828ea1a25fb"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "88f5bfc0a828ea1a25fb",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "published_at": "2026-12-18T11:30:00+00:00",
+          "sources": [
+            {
+              "source_id": "openai",
+              "url": "https://openai.com/index/human-oversight-of-ai-research",
+              "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+              "name": "OpenAI News",
+              "role": "official"
+            }
+          ]
+        },
+        {
+          "id": "35c74c772bc992c46b1e",
+          "title": "SK네트웍스, 1280억원에 FSK L&S 지분 100% 인수…AI 산업 연계 물류 사업 확대",
+          "published_at": "2026-12-18T09:02:30+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43314",
+              "title": "SK네트웍스, 1280억원에 FSK L&S 지분 100% 인수…AI 산업 연계 물류 사업 확대",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "29d601c960cb8f359d62",
+          "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
+          "published_at": "2026-12-18T08:43:27+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes_kr",
+              "url": "https://www.aitimes.kr/news/articleView.html?idxno=43313",
+              "title": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
+              "name": "인공지능신문",
+              "role": "media"
+            }
+          ]
+        },
+        {
+          "id": "59a3bc9939b05d6be576",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "sources": [
+            {
+              "source_id": "openai",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "title": "Introducing GPT-Live-1.2 with full-duplex video",
+              "name": "OpenAI News",
+              "role": "official"
+            },
+            {
+              "source_id": "techmeme",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "title": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
+              "discussion_url": "https://www.techmeme.com/261218/p19",
+              "name": "Techmeme",
+              "role": "signal"
+            }
+          ]
+        },
+        {
+          "id": "eafe5a693340c33c53a9",
+          "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+          "published_at": "2026-12-18T07:56:50+00:00",
+          "sources": [
+            {
+              "source_id": "aitimes",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+              "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+              "name": "AI타임스",
+              "role": "media"
+            }
+          ]
+        }
+      ],
+      "reviewed_articles": 8,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "prompt_version": "daily-brief-v11",
+      "input_hash": "2de592b2cdcdae9ca1f18b1751e74067471cd251e882b81a66a4883ecd7d6b69"
+    },
+    {
       "id": "2026-12-18",
       "day": "2026-12-18",
       "scheduled_at": "2026-12-17T21:30:00+00:00",
