@@ -944,14 +944,14 @@
     {
       "id": "a631c66318cc491a61dc",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
-      "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+      "title": "MS, 양자내성암호 전환 2027년 말로 앞당겨",
       "original_title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
       "published_at": "2026-12-19T11:22:01+00:00",
       "collected_at": "2026-12-19T14:54:34+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다. AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추진하던 보안 체계 교체를 주요 기술 기업들이 서두르고 있다.마크 러시노비치 MS 애저 최고기술책임자(CTO)는 18일(현…",
       "sources": [
         {
@@ -959,19 +959,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
           "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축"
         }
-      ]
+      ],
+      "summary": "마이크로소프트가 핵심 제품과 서비스에 기존 암호와 양자내성암호를 결합한 하이브리드 체계를 2027년 말까지 적용하겠다고 밝혔다. 오픈AI와 앤트로픽이 미공개 모델로 암호 취약점을 발견해 미국 정부에 보고한 것이 계기가 됐고, 클라우드플레어와 아마존웹서비스 등도 전환 일정을 단축했다.",
+      "why_it_matters": "AI가 보안 체계 자체를 위협할 수 있다는 인식이 확산되면서 기업의 암호 전환 속도가 빨라지고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T23:58:35+00:00",
+        "briefing_day": "2026-12-20",
+        "input_hash": "de44eb884946c4e838e68ffea27555c27d075bbea1c2d003fa04c9d2cec0ea6a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "04fdc14ce94decba4e59",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
-      "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+      "title": "스페이스X, 루프 트랜스포머 적용한 그록 4.9 예고",
       "original_title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
       "published_at": "2026-12-19T11:05:35+00:00",
       "collected_at": "2026-12-19T14:54:34+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다. 동일한 신경망을 반복해서 사용하는 방식으로, 매개변수를 크게 늘리지 않고도 추론 능력을 높여 최상위 모델과의 격차를 좁힌다는 계획이다.머스크 CEO는 17일(현지시…",
       "sources": [
         {
@@ -979,19 +989,29 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
           "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시"
         }
-      ]
+      ],
+      "summary": "일론 머스크가 다음 주 그록 4.8을 출시하고 3~4주 뒤 루프 트랜스포머를 적용한 그록 4.9를 선보일 예정이라고 밝혔다. 그록 4.9의 매개변수는 1조8000억개로 그록 4.8보다 약 6% 늘어나는 데 그치지만, 모델 구조를 바꾸고 학습 데이터 품질을 개선했다.",
+      "why_it_matters": "매개변수를 크게 늘리지 않고 추론 능력을 높이는 모델 구조 경쟁이 본격화되고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T23:58:35+00:00",
+        "briefing_day": "2026-12-20",
+        "input_hash": "a4e8fc6dfae1f24551e736eeab1aa5b2fdfdaa31ebb395949608e7809dc1e77c",
+        "evidence_verified": true
+      }
     },
     {
       "id": "687ab0fc077397ed9b3a",
       "url": "https://byline.network/2026/12/19_kakao-2",
-      "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
+      "title": "카카오, AI 에이전트 마켓플레이스 베타 시작",
       "original_title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
       "published_at": "2026-12-19T10:52:02+00:00",
       "collected_at": "2026-12-19T14:54:34+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "AI 에이전트가 그렇게 일을 잘한다는데, 정작 AI 에이전트를 만드는 회사들은 다른 회사들을 찾아다니며 제휴를 맺느라 바쁘다. AI가 이용자를 대신해 할 수 있는 일을 늘리려면 다양한 서비스를 연결해야 하기 때문이다. 거꾸로 특정 업무에 특화된 에이전트나 AI 도구를 만들어 놓고도 이를 어디에 공급해야 할지 고민하는…",
       "sources": [
         {
@@ -999,7 +1019,17 @@
           "url": "https://byline.network/2026/12/19_kakao-2",
           "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나"
         }
-      ]
+      ],
+      "summary": "카카오가 한국지능정보사회진흥원과 함께 AI 에이전트 마켓플레이스 '비마이 에이전트' 베타 서비스를 시작했다. 에이전트 간 통신 규약인 A2A와 모델 컨텍스트 프로토콜 준수와 검수를 요구하고, 올해 연말까지 300건, 내년까지 누적 1000건의 AI 자산 등록을 목표로 세웠다.",
+      "why_it_matters": "AI 에이전트를 모아 검수·중개하는 플랫폼 경쟁이 시작되면서 에이전트 유통 구조가 바뀔 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T23:58:35+00:00",
+        "briefing_day": "2026-12-20",
+        "input_hash": "0ae9c75bccf09b92d61fce0e49698f21d90c5d9a04b20a68953bf1b341ff8b65",
+        "evidence_verified": true
+      }
     },
     {
       "id": "aa11cd67b12e6f1f01fc",
@@ -1025,14 +1055,14 @@
     {
       "id": "61eb1511697a6e17495d",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
-      "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+      "title": "엔비디아, AI 클라우드에 고객의 고객 확인 요구",
       "original_title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
       "published_at": "2026-12-19T10:25:56+00:00",
       "collected_at": "2026-12-19T14:54:34+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다. 미국 정부도 메가스피드 계열사를 수출통제 명단에 추가하는 등 중국의 AI 칩 우회 이용 차단에 나섰다.CNBC는 18일(현지시간) 엔비디아가 AI 컴퓨팅 자원을 임대하는 클라우드 전문 기업인 '네오클라우드'에 전달한 새로운 …",
       "sources": [
         {
@@ -1040,7 +1070,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
           "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재"
         }
-      ]
+      ],
+      "summary": "엔비디아가 AI 컴퓨팅 자원을 임대하는 네오클라우드 업체에 직접 계약 고객은 물론 그로부터 자원을 다시 빌려 쓰는 기업까지 확인하도록 요구했다. 미국 상무부는 메가스피드 인도네시아 법인 등 47곳을 수출통제 명단에 추가했고, 한국에서는 마인드에스제이가 포함됐다.",
+      "why_it_matters": "첨단 AI 칩의 우회 공급을 막기 위해 공급망 전 단계에서 이용자 확인이 의무화되고 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T23:58:35+00:00",
+        "briefing_day": "2026-12-20",
+        "input_hash": "f162e02afedd7de09b2bb79a505080ab0b45d9a3668eda37818ec90b0187eb37",
+        "evidence_verified": true
+      }
     },
     {
       "id": "895041ff7ad932c9531d",
@@ -1670,14 +1710,14 @@
     {
       "id": "cce4e06d01b4269f8900",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
-      "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
+      "title": "ITU 사무총장, 에이전틱 AI 시대 디지털 불평등 경고",
       "original_title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
       "published_at": "2026-12-19T03:02:02+00:00",
       "collected_at": "2026-12-19T08:56:08+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "세계 인구 약 20억명이 여전히 인터넷조차 이용하지 못하는 가운데 인공지능(AI)은 인간의 지시를 수행하는 도구를 넘어 스스로 판단하고 행동하는 에이전틱 AI로 진화하고 있다. 기술 발전의 혜택이 특정 국가와 기업에 집중되지 않고 인류 공동의 발전으로 이어지기 위해서는 디지털 인프라의 불평등 해소와 공평한 AI 접근…",
       "sources": [
         {
@@ -1685,7 +1725,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
           "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고"
         }
-      ]
+      ],
+      "summary": "국제전기통신연합 사무총장 도린 보그단 마틴이 세계 인구 약 20억명이 여전히 인터넷을 쓰지 못하는 가운데 에이전틱 AI가 진화하고 있다고 경고했다. 그는 단순한 연결을 넘어 의미 있는 연결성을 확보하고 AI 거버넌스 국제협력을 강화해야 한다고 강조했다.",
+      "why_it_matters": "AI 격차가 인터넷 접근 격차를 넘어 지식 생산과 경제적 가치 창출 능력의 차이로 확대될 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T23:58:35+00:00",
+        "briefing_day": "2026-12-20",
+        "input_hash": "8e2e5a2523c403a00f09aa2a0a40d74d13fdd0385c08dbe5410b46c726aeb9a1",
+        "evidence_verified": true
+      }
     },
     {
       "id": "4d64950f5aae908d19f0",
@@ -1710,14 +1760,14 @@
     {
       "id": "1fbc0bee2e7f6aa9521e",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43318",
-      "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
+      "title": "스토니브룩대·오픈AI, AI와 창의성 공동연구 착수",
       "original_title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
       "published_at": "2026-12-19T02:43:41+00:00",
       "collected_at": "2026-12-19T08:56:08+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "생성형 인공지능(AI)이 인간의 지적 활동과 창작 과정에 깊숙이 관여하면서 AI가 인간의 창의성을 대체하는 기술인지, 아니면 인간의 사고와 창의적 역량을 확장하는 기술인지에 대한 근본적인 질문이 제기되고 있다.미국 뉴욕주립대학교 스토니브룩대학교(Stony Brook University)는 18일(현지시간) 오픈AI(…",
       "sources": [
         {
@@ -1725,7 +1775,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43318",
           "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수"
         }
-      ]
+      ],
+      "summary": "미국 뉴욕주립대 스토니브룩대가 오픈AI와 인간과 AI의 협업이 아이디어 품질과 독창성에 미치는 영향을 규명하는 공동연구를 시작했다. 약 500명 수강생에게 오픈AI 프런티어 모델 이용 기회가 제공됐고, 인간 단독·AI 단독·협업 아이디어를 비교 분석한다.",
+      "why_it_matters": "AI가 인간 창의성을 대체하는지 확장하는지를 실증적으로 가리려는 연구로, 교육과 산업의 AI 활용 방향에 영향을 줄 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T23:58:35+00:00",
+        "briefing_day": "2026-12-20",
+        "input_hash": "bdfcb0b77bced4d3fd779da04de957f88442893838114e8633271867eba34364",
+        "evidence_verified": true
+      }
     },
     {
       "id": "d6aa18c5f02ff355fee8",
@@ -1791,14 +1851,14 @@
     {
       "id": "9300d3d15efafe4d2fb9",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43316",
-      "title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파",
+      "title": "알리바바, AI 모델·서비스 연간 반복 매출 300억위안 돌파",
       "original_title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파",
       "published_at": "2026-12-19T02:03:04+00:00",
       "collected_at": "2026-12-19T08:56:08+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "산업·비즈니스",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "중국 인공지능(AI) 산업이 모델 성능과 기술적 우위를 확보하기 위한 경쟁을 넘어 본격적인 수익화 경쟁에 돌입하고 있다. 알리바바(Alibaba)가 자체 AI 반도체와 클라우드 인프라, 파운데이션 모델, 에이전틱 AI 및 애플리케이션을 아우르는 풀스택 AI 전략을 기반으로 사업 성장을 가속화하고 있다.알리바바의 AI…",
       "sources": [
         {
@@ -1806,7 +1866,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43316",
           "title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파"
         }
-      ]
+      ],
+      "summary": "알리바바의 AI 모델 및 애플리케이션 서비스 연간 환산 반복 매출이 300억위안을 돌파해 2027년 3월 종료 회계연도 목표를 조기에 달성했다. AI 클라우드 매출은 전년 동기 대비 53% 증가했고, AI 관련 제품 매출은 13분기 연속 세 자릿수 성장률을 기록했다.",
+      "why_it_matters": "중국 AI 산업이 모델 성능 경쟁을 넘어 수익화 단계로 이동하고 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2026-12-19T23:58:35+00:00",
+        "briefing_day": "2026-12-20",
+        "input_hash": "ae1587397c90bda36409ee0da45512fd0697e61f3a9c87b16185511ded4e9feb",
+        "evidence_verified": true
+      }
     },
     {
       "id": "966933aac5cf7aa478e8",
