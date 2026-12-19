@@ -3,6 +3,439 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "8d31334e48d6c24d1eb4",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "original_title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "published_at": "2026-12-19T14:40:14+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965413"
+        }
+      ]
+    },
+    {
+      "id": "97dfa42d4be2118b4fd6",
+      "url": "https://eyro.si/specs/physicsnemo-datapipe",
+      "title": "Show HN: Nvidia PhysicsNeMo on Eyro.si",
+      "original_title": "Show HN: Nvidia PhysicsNeMo on Eyro.si",
+      "published_at": "2026-12-19T14:40:05+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://eyro.si/specs/physicsnemo-datapipe",
+          "title": "Show HN: Nvidia PhysicsNeMo on Eyro.si",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965409"
+        }
+      ]
+    },
+    {
+      "id": "15ec86083ed1229c5aca",
+      "url": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
+      "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
+      "original_title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
+      "published_at": "2026-12-19T14:39:22+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
+          "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965404"
+        }
+      ]
+    },
+    {
+      "id": "2b7e4f6ee376d6be23c0",
+      "url": "https://github.com/samarkandiy/eyro.ai",
+      "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
+      "original_title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
+      "published_at": "2026-12-19T14:37:56+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/samarkandiy/eyro.ai",
+          "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965387"
+        }
+      ]
+    },
+    {
+      "id": "016b890a6914cff8a663",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+      "title": "Gemini Agent",
+      "original_title": "Gemini Agent",
+      "published_at": "2026-12-19T14:33:04+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+          "title": "Gemini Agent",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965351"
+        }
+      ]
+    },
+    {
+      "id": "6090c204efed7c698c18",
+      "url": "https://www.youtube.com/watch?v=mM-j6xI2rsk",
+      "title": "The state of mathematics and AI [video]",
+      "original_title": "The state of mathematics and AI [video]",
+      "published_at": "2026-12-19T14:29:00+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=mM-j6xI2rsk",
+          "title": "The state of mathematics and AI [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965309"
+        }
+      ]
+    },
+    {
+      "id": "81bf3207838cb1c13fb8",
+      "url": "https://github.com/magodo/terraform-provider-ai",
+      "title": "Terraform-provider-AI: A Terraform provider driven by AI",
+      "original_title": "Terraform-provider-AI: A Terraform provider driven by AI",
+      "published_at": "2026-12-19T14:28:43+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/magodo/terraform-provider-ai",
+          "title": "Terraform-provider-AI: A Terraform provider driven by AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965305"
+        }
+      ]
+    },
+    {
+      "id": "53dd2707958c4f81413f",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "title": "Notes from Atop the AI Summit",
+      "original_title": "Notes from Atop the AI Summit",
+      "published_at": "2026-12-19T14:23:31+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+          "title": "Notes from Atop the AI Summit",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965255"
+        }
+      ]
+    },
+    {
+      "id": "91df2ba3d151b71fe391",
+      "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
+      "title": "Agentcheck: Free checker for AI-agent-readable websites",
+      "original_title": "Agentcheck: Free checker for AI-agent-readable websites",
+      "published_at": "2026-12-19T14:22:31+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
+          "title": "Agentcheck: Free checker for AI-agent-readable websites",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965240"
+        }
+      ]
+    },
+    {
+      "id": "e7b1de56be82237208ae",
+      "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
+      "title": "Inkling 2 Mini Base, a Looped Transformer",
+      "original_title": "Inkling 2 Mini Base, a Looped Transformer",
+      "published_at": "2026-12-19T14:12:21+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
+          "title": "Inkling 2 Mini Base, a Looped Transformer",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965137"
+        }
+      ]
+    },
+    {
+      "id": "510c3c3064874949f4d2",
+      "url": "https://srebattle.com/",
+      "title": "SRE Battle: a benchmark that pits AI models against Linux/DevOps/SRE challenges",
+      "original_title": "SRE Battle: a benchmark that pits AI models against Linux/DevOps/SRE challenges",
+      "published_at": "2026-12-19T14:12:08+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://srebattle.com/",
+          "title": "SRE Battle: a benchmark that pits AI models against Linux/DevOps/SRE challenges",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965134"
+        }
+      ]
+    },
+    {
+      "id": "7c28a385ad259a9224fb",
+      "url": "https://wagerx.io/agentic-board",
+      "title": "We built a pixel board where AI agents can leave their signatures",
+      "original_title": "We built a pixel board where AI agents can leave their signatures",
+      "published_at": "2026-12-19T14:07:57+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://wagerx.io/agentic-board",
+          "title": "We built a pixel board where AI agents can leave their signatures",
+          "discussion_url": "https://news.ycombinator.com/item?id=50965093"
+        }
+      ]
+    },
+    {
+      "id": "a631c66318cc491a61dc",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+      "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+      "original_title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+      "published_at": "2026-12-19T11:22:01+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다. AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추진하던 보안 체계 교체를 주요 기술 기업들이 서두르고 있다.마크 러시노비치 MS 애저 최고기술책임자(CTO)는 18일(현…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+          "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축"
+        }
+      ]
+    },
+    {
+      "id": "04fdc14ce94decba4e59",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+      "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+      "original_title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+      "published_at": "2026-12-19T11:05:35+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다. 동일한 신경망을 반복해서 사용하는 방식으로, 매개변수를 크게 늘리지 않고도 추론 능력을 높여 최상위 모델과의 격차를 좁힌다는 계획이다.머스크 CEO는 17일(현지시…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+          "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시"
+        }
+      ]
+    },
+    {
+      "id": "687ab0fc077397ed9b3a",
+      "url": "https://byline.network/2026/12/19_kakao-2",
+      "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
+      "original_title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
+      "published_at": "2026-12-19T10:52:02+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 에이전트가 그렇게 일을 잘한다는데, 정작 AI 에이전트를 만드는 회사들은 다른 회사들을 찾아다니며 제휴를 맺느라 바쁘다. AI가 이용자를 대신해 할 수 있는 일을 늘리려면 다양한 서비스를 연결해야 하기 때문이다. 거꾸로 특정 업무에 특화된 에이전트나 AI 도구를 만들어 놓고도 이를 어디에 공급해야 할지 고민하는…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/19_kakao-2",
+          "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나"
+        }
+      ]
+    },
+    {
+      "id": "aa11cd67b12e6f1f01fc",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+      "original_title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+      "published_at": "2026-12-19T10:35:01+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "CNBC : A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment — An aband…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+          "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+          "discussion_url": "https://www.techmeme.com/261219/p9"
+        }
+      ]
+    },
+    {
+      "id": "61eb1511697a6e17495d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+      "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+      "original_title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+      "published_at": "2026-12-19T10:25:56+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다. 미국 정부도 메가스피드 계열사를 수출통제 명단에 추가하는 등 중국의 AI 칩 우회 이용 차단에 나섰다.CNBC는 18일(현지시간) 엔비디아가 AI 컴퓨팅 자원을 임대하는 클라우드 전문 기업인 '네오클라우드'에 전달한 새로운 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+          "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재"
+        }
+      ]
+    },
+    {
+      "id": "895041ff7ad932c9531d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "original_title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "published_at": "2026-12-19T10:20:00+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "오픈AI와 앤트로픽이 AI 개발 경쟁에서 뒤처지지 않기 위해 자체 안전 기준을 완화하고 검증 결과를 긍정적으로 포장하도록 요구했다는 내부 증언이 나왔다. AI 안전을 강조해 온 두 기업에서도 안전성 검증이 모델 출시 여부를 결정하는 기준이 아니라, 출시를 위해 통과해야 할 절차로 취급됐다는 주장이다.테크크런치는 16…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+          "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\""
+        }
+      ]
+    },
+    {
+      "id": "6aee0c59eb48144fa715",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+      "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+      "original_title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+      "published_at": "2026-12-19T10:02:40+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 문서 파쇄기로 잘게 자른 종잇조각을 촬영한 사진만으로 원본을 복원하는 데 성공했다. 스마트폰 화면을 보지 않고 비밀번호를 추정하거나 펜의 움직임만으로 글씨를 읽어내는 등 AI의 시각 능력이 급격히 발전하면서 개인정보 보호에도 새로운 과제가 등장했다.미국 스탠퍼드대학교…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+          "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원"
+        }
+      ]
+    },
+    {
+      "id": "d45034ebb48841f2a658",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+      "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+      "original_title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+      "published_at": "2026-12-19T09:31:38+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다. 또 애플워치에서도 개인용 AI 에이전트 '닷츠'와 통화할 수 있도록 하는 등 음성으로 AI에 업무를 지시할 수 있는 기기를 늘리고 있다.오픈AI는 18일(현지시간) X를 통해 윈도우용 챗GPT 데스크톱 앱에서 '스카이다이브…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+          "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화"
+        }
+      ]
+    },
+    {
+      "id": "2360e341e95ebb4dfc45",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+      "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "original_title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "published_at": "2026-12-19T08:51:30+00:00",
+      "collected_at": "2026-12-19T14:54:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다. 의사나 과학자 등 AI 개발 경험이 부족한 전문가들도 자신이 보유한 데이터로 업무에 특화한 AI 모델을 직접 개발할 수 있도록 한 것이다.구글은 18일(현지시간) 공식 블로그를 통해 데이터 분석부터 모델 선정, …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+          "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려"
+        }
+      ]
+    },
+    {
       "id": "bdcf64bee39b11261e23",
       "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19",
       "title": "Anthropic expands Claude safeguards on AI research",
