@@ -3,6 +3,787 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "bdcf64bee39b11261e23",
+      "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19",
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "original_title": "Anthropic expands Claude safeguards on AI research",
+      "published_at": "2026-12-19T08:50:35+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19",
+          "title": "Anthropic expands Claude safeguards on AI research",
+          "discussion_url": "https://news.ycombinator.com/item?id=50963093"
+        }
+      ]
+    },
+    {
+      "id": "54c4d95a2c4a361e442a",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
+      "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+      "original_title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+      "published_at": "2026-12-19T08:34:39+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국의 대표적인 AI 모델인 '키미 K3'와 'GLM-5.3'이 자사 이전 모델보다 앤트로픽의 '클로드 페이블 5'와 더 유사한 문체를 보이는 것으로 나타났다. 미국 정부가 중국 기업들의 AI 모델 무단 증류 의혹을 제기한 가운데 독립적인 연구기관이 실제 모델의 답변을 분석해 이례적인 유사성을 확인했다.AI 연구기관…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
+          "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착"
+        }
+      ]
+    },
+    {
+      "id": "0d9486a863b15d8c0e26",
+      "url": "https://www.macremote.io/",
+      "title": "Show HN: Control AI agents on your Mac with iPhone",
+      "original_title": "Show HN: Control AI agents on your Mac with iPhone",
+      "published_at": "2026-12-19T08:27:15+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.macremote.io/",
+          "title": "Show HN: Control AI agents on your Mac with iPhone",
+          "discussion_url": "https://news.ycombinator.com/item?id=50962952"
+        }
+      ]
+    },
+    {
+      "id": "aebecd9b3aecce1c6c94",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218641",
+      "title": "FT, 앤트로픽 창업자 아모데이 남매 '올해의 인물' 선정",
+      "original_title": "FT, 앤트로픽 창업자 아모데이 남매 '올해의 인물' 선정",
+      "published_at": "2026-12-19T08:16:46+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽의 공동 창업자인 다리오 아모데이 CEO와 여동생 다니엘라 아모데이 사장이 파이낸셜타임스(FT)의 '올해의 인물'로 선정됐다. 다리오 CEO는 미국 시사주간지 타임에 이어 불과 8일 만에 또다시 올해의 인물로 이름을 올렸다.FT는 18일(현지시간) \"우리 시대 가장 중요한 기술의 발전 방향을 결정하는 데 주도…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218641",
+          "title": "FT, 앤트로픽 창업자 아모데이 남매 '올해의 인물' 선정"
+        }
+      ]
+    },
+    {
+      "id": "2190e3c93290c0c079d9",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218640",
+      "title": "엔비디아 이사회 \"젠슨 황 복귀, 회사와 주주 위한 결정\"...트럼프 개입엔 침묵",
+      "original_title": "엔비디아 이사회 \"젠슨 황 복귀, 회사와 주주 위한 결정\"...트럼프 개입엔 침묵",
+      "published_at": "2026-12-19T07:58:18+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "엔비디아 이사회가 젠슨 황 CEO를 사임 12일 만에 복귀시킨 것은 회사와 주주의 이익을 고려한 결정이었다고 밝혔다. 그러나 자신이 직접 이사회를 설득해 황 CEO를 복귀시켰다는 도널드 트럼프 대통령의 주장에 대해서는 언급하지 않았다.뉴욕타임스는 18일(현지시간) 엔비디아 이사회가 지난 16일 코리 부커 미국 민주당…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218640",
+          "title": "엔비디아 이사회 \"젠슨 황 복귀, 회사와 주주 위한 결정\"...트럼프 개입엔 침묵"
+        }
+      ]
+    },
+    {
+      "id": "6ef7f2f891bb65c00f30",
+      "url": "https://github.com/inoion/synthetic-stock-index",
+      "title": "Show HN: Measuring AI in stock photo search with two result counts",
+      "original_title": "Show HN: Measuring AI in stock photo search with two result counts",
+      "published_at": "2026-12-19T07:55:29+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/inoion/synthetic-stock-index",
+          "title": "Show HN: Measuring AI in stock photo search with two result counts",
+          "discussion_url": "https://news.ycombinator.com/item?id=50962740"
+        }
+      ]
+    },
+    {
+      "id": "6f6224e794b83090dbe7",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+      "title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
+      "original_title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
+      "published_at": "2026-12-19T07:50:55+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+          "title": "Young people fear AI is taking their jobs. Evidence suggests they're right",
+          "discussion_url": "https://news.ycombinator.com/item?id=50962712"
+        }
+      ]
+    },
+    {
+      "id": "cb791f7fe2910e4d7101",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218639",
+      "title": "앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로",
+      "original_title": "앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로",
+      "published_at": "2026-12-19T07:29:29+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "앤트로픽이 나스닥 상장 한달 만에 시가총액 2조달러를 돌파했다. 상장 직후 공모가까지 무너졌던 주가가 기업용 AI 시장의 성장 기대와 나스닥100 지수 편입에 힘입어 저점에서 두 배 이상 뛰었다.18일(현지시간) 미국 나스닥 시장에서 앤트로픽 주가는 전날 대비 12.78% 급등한 155.07달러로 사상 최고치를 기록…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218639",
+          "title": "앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로"
+        }
+      ]
+    },
+    {
+      "id": "5798a41b9f248c4028a8",
+      "url": "https://mlnews.fyi/",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "original_title": "Show HN: ML News – Hacker News for machine learning related content",
+      "published_at": "2026-12-19T07:25:36+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://mlnews.fyi/",
+          "title": "Show HN: ML News – Hacker News for machine learning related content",
+          "discussion_url": "https://news.ycombinator.com/item?id=50962553"
+        }
+      ]
+    },
+    {
+      "id": "8c15d89e747110bd4edf",
+      "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+      "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+      "original_title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+      "published_at": "2026-12-19T07:20:00+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Clara Murray / Financial Times : Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries acr…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+          "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261219/p7"
+        }
+      ]
+    },
+    {
+      "id": "7886329bcfb6fa866754",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
+      "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
+      "original_title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
+      "published_at": "2026-12-19T07:12:47+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 연구진을 대상으로 AI 에이전트의 의사결정에 대한 이해도를 조사한 결과, 핵심 결정에 관한 질문의 정답률이 51%에 그쳤다. AI가 차세대 AI 개발에 직접 관여하는 일이 늘어나면서 인간이 연구 과정을 제대로 이해하고 통제하기 어려워질 수 있다는 지적이다.오픈AI는 18일(현지시간) 자사 연구 환경에서 코…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
+          "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\""
+        }
+      ]
+    },
+    {
+      "id": "c8b63f733fb8c947dd29",
+      "url": "https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks",
+      "title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
+      "original_title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
+      "published_at": "2026-12-19T07:06:04+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks",
+          "title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
+          "discussion_url": "https://news.ycombinator.com/item?id=50962425"
+        }
+      ]
+    },
+    {
+      "id": "8c6efffe092c4eedd74c",
+      "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+      "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+      "original_title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+      "published_at": "2026-12-19T06:50:01+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Cristina Criddle / Financial Times : Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were s…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+          "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261219/p5"
+        }
+      ]
+    },
+    {
+      "id": "9a2a58b5b1026028d309",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "title": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
+      "original_title": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
+      "published_at": "2026-12-19T06:35:02+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Ann Cao / South China Morning Post : Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its Ha…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+          "title": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
+          "discussion_url": "https://www.techmeme.com/261219/p4"
+        }
+      ]
+    },
+    {
+      "id": "549e964d1cdebe0063ba",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218636",
+      "title": "AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견",
+      "original_title": "AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견",
+      "published_at": "2026-12-19T06:13:27+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI를 활용해 약 3000년 전 바빌로니아 서사시에서 사라진 120행을 복원했다. 바빌론의 수호신이 직접 자신의 나라를 파괴하라고 명령하는 구절이 발견되면서, 이 작품이 훗날 침략국의 정치적 선전물로 활용됐을 가능성도 제기됐다.독일 뮌헨 루트비히 막시밀리안대학교(LMU)는 16일(현지시간) 공식 발표를 통해 엔리케 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218636",
+          "title": "AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견"
+        }
+      ]
+    },
+    {
+      "id": "7d0fb4e703c7acc302d2",
+      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
+      "original_title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
+      "published_at": "2026-12-19T06:05:02+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Harriet Clarfelt / Financial Times : Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+          "title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261219/p3"
+        }
+      ]
+    },
+    {
+      "id": "658260ca2c9c31bc5c8c",
+      "url": "https://github.com/quantumkets385/btc-pq-antt",
+      "title": "Testing Anthropic's AnTT prover on a real Bitcoin BIP-363 bug (2M 56s on Mac)",
+      "original_title": "Testing Anthropic's AnTT prover on a real Bitcoin BIP-363 bug (2M 56s on Mac)",
+      "published_at": "2026-12-19T06:03:49+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/quantumkets385/btc-pq-antt",
+          "title": "Testing Anthropic's AnTT prover on a real Bitcoin BIP-363 bug (2M 56s on Mac)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50962040"
+        }
+      ]
+    },
+    {
+      "id": "626139e0571d5242aaeb",
+      "url": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
+      "title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi",
+      "original_title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi",
+      "published_at": "2026-12-19T05:56:50+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
+          "title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi",
+          "discussion_url": "https://news.ycombinator.com/item?id=50962000"
+        }
+      ]
+    },
+    {
+      "id": "0efbc1c99da5371a5ca8",
+      "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?reflink=desktopwebshare_permalink&st=oiByEH",
+      "title": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+      "original_title": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+      "published_at": "2026-12-19T05:55:14+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Wall Street Journal : Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to Novemb…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?reflink=desktopwebshare_permalink&st=oiByEH",
+          "title": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261219/p2"
+        }
+      ]
+    },
+    {
+      "id": "4bb05438376f8d1b525e",
+      "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+      "title": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)",
+      "original_title": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)",
+      "published_at": "2026-12-19T05:50:00+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Lee Harris / Financial Times : World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-dr…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+          "title": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261219/p1"
+        }
+      ]
+    },
+    {
+      "id": "04a6dcad00231239a338",
+      "url": "https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models",
+      "title": "Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models",
+      "original_title": "Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models",
+      "published_at": "2026-12-19T05:42:37+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models",
+          "title": "Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models",
+          "discussion_url": "https://news.ycombinator.com/item?id=50961908"
+        }
+      ]
+    },
+    {
+      "id": "900c1b11d95bb7de6c53",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+      "original_title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+      "published_at": "2026-12-19T05:29:31+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+          "discussion_url": "https://news.ycombinator.com/item?id=50961831"
+        }
+      ]
+    },
+    {
+      "id": "785c33158b324e6429a7",
+      "url": "https://www.youtube.com/watch?v=1bp12w_olDQ",
+      "title": "Why Anthropic's IPO Is So Dangerous [video]",
+      "original_title": "Why Anthropic's IPO Is So Dangerous [video]",
+      "published_at": "2026-12-19T05:29:18+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=1bp12w_olDQ",
+          "title": "Why Anthropic's IPO Is So Dangerous [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50961830"
+        }
+      ]
+    },
+    {
+      "id": "97826632e01da2160dcf",
+      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "title": "Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors",
+      "original_title": "Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors",
+      "published_at": "2026-12-19T05:24:38+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+          "title": "Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors",
+          "discussion_url": "https://news.ycombinator.com/item?id=50961798"
+        }
+      ]
+    },
+    {
+      "id": "073c18323f85a30851df",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?smid=url-share&unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42",
+      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+      "original_title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+      "published_at": "2026-12-19T04:05:06+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft — …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?smid=url-share&unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42",
+          "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+          "discussion_url": "https://www.techmeme.com/261218/p48"
+        }
+      ]
+    },
+    {
+      "id": "e831a1a448558f88c9be",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+      "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+      "original_title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
+      "published_at": "2026-12-19T03:10:06+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "메타가 노트북이나 개인용 PC에서 인터넷 연결 없이 구동할 수 있는 300억 매개변수 규모의 AI 모델을 상업적 활용까지 허용하는 오픈 웨이트 방식으로 공개했다. 전작과 동일한 크기를 유지하면서도 코딩과 AI 에이전트 성능을 대폭 끌어올려 매개변수가 30배 이상 많은 일부 모델까지 앞섰다.메타는 18일(현지시간) 공…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+          "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어"
+        }
+      ]
+    },
+    {
+      "id": "cce4e06d01b4269f8900",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
+      "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
+      "original_title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
+      "published_at": "2026-12-19T03:02:02+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "세계 인구 약 20억명이 여전히 인터넷조차 이용하지 못하는 가운데 인공지능(AI)은 인간의 지시를 수행하는 도구를 넘어 스스로 판단하고 행동하는 에이전틱 AI로 진화하고 있다. 기술 발전의 혜택이 특정 국가와 기업에 집중되지 않고 인류 공동의 발전으로 이어지기 위해서는 디지털 인프라의 불평등 해소와 공평한 AI 접근…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
+          "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고"
+        }
+      ]
+    },
+    {
+      "id": "4d64950f5aae908d19f0",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
+      "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
+      "original_title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
+      "published_at": "2026-12-19T02:46:13+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 보고 듣고 말하는 작업을 동시에 수행할 수 있는 최신 AI 모델을 출시했다. 구글이 유사한 모델을 공개한 지 이틀만으로, 사용자의 주변 상황을 실시간으로 파악하고 필요한 순간 먼저 도움을 주는 AI 비서 경쟁이 가열되고 있다.오픈AI는 18일(현지시간) 공식 블로그를 통해 실시간 영상과 화면 공유를 지원하…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
+          "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁"
+        }
+      ]
+    },
+    {
+      "id": "1fbc0bee2e7f6aa9521e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43318",
+      "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
+      "original_title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
+      "published_at": "2026-12-19T02:43:41+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성형 인공지능(AI)이 인간의 지적 활동과 창작 과정에 깊숙이 관여하면서 AI가 인간의 창의성을 대체하는 기술인지, 아니면 인간의 사고와 창의적 역량을 확장하는 기술인지에 대한 근본적인 질문이 제기되고 있다.미국 뉴욕주립대학교 스토니브룩대학교(Stony Brook University)는 18일(현지시간) 오픈AI(…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43318",
+          "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수"
+        }
+      ]
+    },
+    {
+      "id": "d6aa18c5f02ff355fee8",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+      "original_title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+      "published_at": "2026-12-19T02:41:56+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Sam McCandlish / Anthropic : Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+          "discussion_url": "https://www.techmeme.com/261218/p46"
+        }
+      ]
+    },
+    {
+      "id": "2a518e086cc79d03db21",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
+      "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+      "original_title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+      "published_at": "2026-12-19T02:26:14+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "구글 딥마인드의 핵심 연구원이 AI 개발 속도를 늦추는 데 전념하겠다며 사임했다. 오픈AI와 앤트로픽에 이어 구글에서도 AI 개발 경쟁의 위험성을 공개적으로 경고하며 회사를 떠나는 사례가 잇따르고 있다.닐 난다 구글 딥마인드 해석 가능성 연구팀장은 18일(현지시간) X를 통해 \"AI 개발은 너무 빠르다. 개발 속도는…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
+          "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고"
+        }
+      ]
+    },
+    {
+      "id": "a4e1812eebaced9ea97f",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43317",
+      "title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개",
+      "original_title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개",
+      "published_at": "2026-12-19T02:20:12+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능이 인간의 음성 지시에 응답하는 수준을 넘어 눈앞에서 일어나는 상황을 실시간으로 인식하고, 적절한 순간에 먼저 말을 건네며 문제 해결을 지원하는 기술로 진화하고 있다. 인간과 AI의 상호작용 방식이 텍스트와 음성 중심의 대화에서 시각과 청각을 결합한 실시간 소통으로 확장되는 것이다.오픈AI(OpenAI)는 1…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43317",
+          "title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개"
+        }
+      ]
+    },
+    {
+      "id": "9300d3d15efafe4d2fb9",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43316",
+      "title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파",
+      "original_title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파",
+      "published_at": "2026-12-19T02:03:04+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "중국 인공지능(AI) 산업이 모델 성능과 기술적 우위를 확보하기 위한 경쟁을 넘어 본격적인 수익화 경쟁에 돌입하고 있다. 알리바바(Alibaba)가 자체 AI 반도체와 클라우드 인프라, 파운데이션 모델, 에이전틱 AI 및 애플리케이션을 아우르는 풀스택 AI 전략을 기반으로 사업 성장을 가속화하고 있다.알리바바의 AI…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43316",
+          "title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파"
+        }
+      ]
+    },
+    {
+      "id": "966933aac5cf7aa478e8",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+      "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
+      "original_title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
+      "published_at": "2026-12-19T01:51:57+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "일본 정부와 주요 기업들이 추진하는 독자 AI 개발 사업에서 첫 대형언어모델(LLM) 2종이 나왔다. 본격적인 연구개발에 착수한 지 5개월 만으로, 자체 종합 평가에서 지난해 출시된 오픈AI의 'GPT-OSS'와 알리바바의 '큐원3'를 앞섰다.일본 AI 기업 노에트라(Noetra)는 18일 공식 발표를 통해 경제산업…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+          "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서"
+        }
+      ]
+    },
+    {
+      "id": "b79e13ce6f84d0e98deb",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43315",
+      "title": "\"AI, 추론 넘어 행동하고 과학을 발견하는 기술로\"…구글·딥마인드, 2026년 AI 연구 성과 총결산",
+      "original_title": "\"AI, 추론 넘어 행동하고 과학을 발견하는 기술로\"…구글·딥마인드, 2026년 AI 연구 성과 총결산",
+      "published_at": "2026-12-19T01:50:00+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능이 인간의 질문에 답하고 콘텐츠를 생성하는 기술을 넘어 스스로 추론하고 행동하며, 물리적 세계와 상호작용하고 새로운 과학적 발견을 이끌어내는 기술로 진화하고 있다. 특히 2026년은 AI의 지능적 역량이 디지털 공간에서 물리적 세계로 확장되고, 과학과 산업, 의료, 사회 전반의 문제 해결에 본격적으로 적용된 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43315",
+          "title": "\"AI, 추론 넘어 행동하고 과학을 발견하는 기술로\"…구글·딥마인드, 2026년 AI 연구 성과 총결산"
+        }
+      ]
+    },
+    {
+      "id": "625b821d41286d25b2a8",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
+      "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
+      "original_title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
+      "published_at": "2026-12-19T01:40:23+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 공익목적회사(PBC)로 전환한 이후 처음으로 공익 영향 보고서를 공개했다. AI 개발과 보급, 안전성 확보, 사회적 기여 및 환경 영향 등을 종합적으로 정리했다.오픈AI는 17일(현지시간) 2026년 공익 영향 보고서를 통해 AGI가 인류 전체에 혜택을 제공하도록 한다는 설립 취지에 따라 올해 추진한 주요…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
+          "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개"
+        }
+      ]
+    },
+    {
+      "id": "adec880f8d8667af1fb4",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218627",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기",
+      "original_title": "[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "글·그림 Dr. Alf…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218627",
+          "title": "[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기"
+        }
+      ]
+    },
+    {
+      "id": "720477a86a2a69146ae3",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
+      "original_title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ina Fried / Axios : Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new us…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+          "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
+          "discussion_url": "https://www.techmeme.com/261218/p43"
+        }
+      ]
+    },
+    {
       "id": "473eef4aa00d0185f514",
       "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?smid=url-share&unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe",
       "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
@@ -1014,6 +1795,12 @@
           "source_id": "openai",
           "url": "https://openai.com/index/human-oversight-of-ai-research",
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
+          "discussion_url": "https://www.techmeme.com/261218/p47"
         }
       ],
       "summary": "오픈AI는 연구 에이전트가 실험 수행을 넘어 연구 설계 결정을 내리는 비중이 커지고 있다며, 코드엑스의 연구 설계 결정 수가 4월부터 11월까지 16배 늘어 같은 기간 트래픽 증가율 8배를 웃돌았다고 밝혔습니다. 연구자들은 자신의 에이전트가 최근 코드엑스 세션에서 무엇을 했는지 묻는 문제에서 가장 중요하다고 평가한 결정을 51%만 정확히 골랐습니다.",
@@ -2287,6 +3074,35 @@
       }
     },
     {
+      "id": "5bd559d3620895a8d14f",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "소규모 자산관리사, ChatGPT·Codex·dots로 업무 자동화",
+      "original_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "collected_at": "2026-12-19T08:56:08+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+        }
+      ],
+      "summary": "어번던스 웰스 카운슬러스의 라이언 올슨 COO는 ChatGPT로 K-1 세금 양식 PDF 분할, 퇴직연금 이메일 데이터 전송, 고객 커뮤니케이션 기록 자동화를 구현했다. 또한 Codex로 자문사 회의 준비 도구와 인턴십 온보딩 플랫폼을 개발했으며, dots인 케이드를 통해 이메일 모니터링과 일정·업무 관리를 지원받고 있다. 회사는 AI 사용을 공개하고 고객 대면 자료는 반드시 두 사람이 검토하도록 하고 있다.",
+      "why_it_matters": "소규모 금융사가 AI를 행정 자동화부터 맞춤형 도구 개발, 실시간 이슈 감지까지 활용하는 사례는 중소기업의 AI 도입 가능성을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-19T08:56:36+00:00",
+        "input_hash": "88ad2b11d946a25d2868e1100286f367c45a35c3cefe286f5692b17522cebe04",
+        "evidence_verified": true
+      }
+    },
+    {
       "id": "30bc467cf00aa22895aa",
       "url": "https://openai.com/index/faster-inference-with-etched",
       "title": "From better models to faster inference with Etched",
@@ -2303,6 +3119,12 @@
           "source_id": "openai",
           "url": "https://openai.com/index/faster-inference-with-etched",
           "title": "From better models to faster inference with Etched"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
+          "discussion_url": "https://www.techmeme.com/261218/p44"
         }
       ]
     },
@@ -2540,14 +3362,14 @@
     {
       "id": "2a314de7e8671607f3d5",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "title": "NVIDIA, 에이전트 모델 핸드오프용 Nemotron 3.5 Decision 파인튜닝 공개",
       "original_title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "published_at": "2026-12-17T22:51:03+00:00",
       "collected_at": "2026-12-18T00:15:35+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "모델·연구",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -2555,7 +3377,16 @@
           "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
           "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
         }
-      ]
+      ],
+      "summary": "NVIDIA가 코딩 에이전트가 다른 모델로 실행을 넘길 시점을 예측하도록 Nemotron 3.5 Decision을 파인튜닝했다고 밝혔다. 회사에 따르면 Switchyard 핸드오프는 Terminal-Bench 2.1에서 유사한 해결률로 액터 API 비용을 44.2% 줄였고, DeepSWE 1.1에서는 해결률이 2.95%포인트 낮아지며 비용이 39.0% 감소했다. 학습에는 1,727개 코딩 궤적에서 만든 52,260개 예시가 쓰였고, 교사 모델이 각 궤적의 첫 적합 핸드오프 지점을 표시했다.",
+      "why_it_matters": "에이전트 실행 중 모델을 동적으로 교체해 비용을 줄이려는 시도로, 핸드오프 시점 예측이 실무적 변수임을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-19T08:56:33+00:00",
+        "input_hash": "f5957e9972dfb51cfcc515c2e909cc80131004d464222dc4d437034ff329d79a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "872a8b929c87769bee20",
@@ -2867,14 +3698,14 @@
     {
       "id": "26040c66e29ca444920f",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "title": "vLLM에 Molmo 3의 분할 및 텍스트 없는 포인팅 기능 추가하기",
       "original_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "published_at": "2026-12-17T19:24:18+00:00",
       "collected_at": "2026-12-17T19:33:05+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "개발·도구",
+      "status": "summarized",
       "excerpt": "",
       "sources": [
         {
@@ -2882,7 +3713,16 @@
           "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
         }
-      ]
+      ],
+      "summary": "AI2의 Christopher Clark은 Molmo 3의 포인팅 및 분할 헤드를 vLLM 추론 파이프라인에 이식한 과정을 설명했다. Molmo 3는 어텐션 기반 포인팅 헤드와 분할 헤드를 사용해 이미지 좌표를 텍스트 대신 위치 ID로 출력하며, vLLM의 구조적 제약을 우회하기 위해 토크나이저에 가짜 토큰을 추가하고 확장 텐서를 반환하는 등의 해킹을 사용했다. 이 과정에서 vLLM의 파이프라인 단계 간 의존성이 증가해 코드 인프라가 모델 설계에 영향을 미친다는 점이 논의되었다.",
+      "why_it_matters": "이 사례는 최적화된 추론 프레임워크가 새로운 모델 아키텍처를 수용할 때 발생하는 구조적 마찰을 보여주며, 코드 인프라가 AI 모델 설계에 미치는 영향을 시사한다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-19T08:56:31+00:00",
+        "input_hash": "b01ad9d4f63cde46b8cdca16401c3208da638a074c59cc13918c929887856325",
+        "evidence_verified": true
+      }
     },
     {
       "id": "13f29e9ef637c2321c23",
