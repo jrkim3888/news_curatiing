@@ -3,6 +3,547 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "473eef4aa00d0185f514",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?smid=url-share&unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe",
+      "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+      "original_title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+      "published_at": "2026-12-19T00:06:08+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?smid=url-share&unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe",
+          "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+          "discussion_url": "https://www.techmeme.com/261218/p42"
+        }
+      ]
+    },
+    {
+      "id": "5ecc768186111569073a",
+      "url": "https://www.youtube.com/watch?v=IodTq29rias",
+      "title": "How Apple Won the AI Race (By Skipping It) [video]",
+      "original_title": "How Apple Won the AI Race (By Skipping It) [video]",
+      "published_at": "2026-12-18T23:59:43+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=IodTq29rias",
+          "title": "How Apple Won the AI Race (By Skipping It) [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50959342"
+        }
+      ]
+    },
+    {
+      "id": "a6e5a764e5dc6f4a235d",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+      "original_title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+      "published_at": "2026-12-18T23:51:10+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jay Peters / The Verge : OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 — Op…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+          "discussion_url": "https://www.techmeme.com/261218/p41"
+        }
+      ]
+    },
+    {
+      "id": "ea2adad4b04c46929953",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "original_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+        }
+      ]
+    },
+    {
+      "id": "13d722a7a4cc9ffcb459",
+      "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "title": "Mistral 5 \"NemoChonk\" Nano Preview 95B-A7B (Unsloth GGUF)",
+      "original_title": "Mistral 5 \"NemoChonk\" Nano Preview 95B-A7B (Unsloth GGUF)",
+      "published_at": "2026-12-18T23:38:12+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+          "title": "Mistral 5 \"NemoChonk\" Nano Preview 95B-A7B (Unsloth GGUF)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50959078"
+        }
+      ]
+    },
+    {
+      "id": "501779953880397be5f8",
+      "url": "https://metr.org/blog/2026-12-15-monitorability",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "original_title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "published_at": "2026-12-18T23:35:48+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://metr.org/blog/2026-12-15-monitorability",
+          "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+          "discussion_url": "https://news.ycombinator.com/item?id=50959044"
+        }
+      ]
+    },
+    {
+      "id": "e2d09e4944a31e772977",
+      "url": "https://www.youtube.com/watch?v=HEcgfYmVHBw",
+      "title": "The future of compilers in the age of AI – a personal perspective, Kristof Beyls [video]",
+      "original_title": "The future of compilers in the age of AI – a personal perspective, Kristof Beyls [video]",
+      "published_at": "2026-12-18T23:26:25+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=HEcgfYmVHBw",
+          "title": "The future of compilers in the age of AI – a personal perspective, Kristof Beyls [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958934"
+        }
+      ]
+    },
+    {
+      "id": "62653ffbd287b23bfc59",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "title": "Doctors fear AI could hurt patients, but they're still training it",
+      "original_title": "Doctors fear AI could hurt patients, but they're still training it",
+      "published_at": "2026-12-18T23:22:14+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+          "title": "Doctors fear AI could hurt patients, but they're still training it",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958877"
+        }
+      ]
+    },
+    {
+      "id": "274b5567c95a22e2e74d",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "original_title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "published_at": "2026-12-18T23:17:36+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "title": "Customize GitHub Copilot in the cloud with dotfiles",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958826"
+        }
+      ]
+    },
+    {
+      "id": "316b1e8d862ccac3e672",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "original_title": "Three bugs in Anthropic's verified Rattle parser",
+      "published_at": "2026-12-18T23:17:24+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958822"
+        }
+      ]
+    },
+    {
+      "id": "139533886ece59163832",
+      "url": "https://github.com/moutasemalakkad/context-lift",
+      "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+      "original_title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+      "published_at": "2026-12-18T23:12:59+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/moutasemalakkad/context-lift",
+          "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958775"
+        }
+      ]
+    },
+    {
+      "id": "d0d786a72fd9b98481d0",
+      "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
+      "title": "Depth vs. Width and Transformer Bottlenecks – Stanford CS312 Lecture 9 [video]",
+      "original_title": "Depth vs. Width and Transformer Bottlenecks – Stanford CS312 Lecture 9 [video]",
+      "published_at": "2026-12-18T23:10:13+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
+          "title": "Depth vs. Width and Transformer Bottlenecks – Stanford CS312 Lecture 9 [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958736"
+        }
+      ]
+    },
+    {
+      "id": "14ad7b83b465f3d4a502",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzYzNDg1NiwiZXhwIjoxNzk4MjM5NjU2LCJhcnRpY2xlSWQiOiJUUTk3Sk5UOTZPU08wMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.OGay902D1TsWDR_yb7T19-xlNGwoEoAdlUOE8uL8eR0",
+      "title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+      "original_title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+      "published_at": "2026-12-18T23:10:00+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Emily Birnbaum / Bloomberg : Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzYzNDg1NiwiZXhwIjoxNzk4MjM5NjU2LCJhcnRpY2xlSWQiOiJUUTk3Sk5UOTZPU08wMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.OGay902D1TsWDR_yb7T19-xlNGwoEoAdlUOE8uL8eR0",
+          "title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261218/p40"
+        }
+      ]
+    },
+    {
+      "id": "681d263b7fa3a67a3df8",
+      "url": "https://github.com/citizenadam/kingbalancemusic",
+      "title": "Show HN: AI Music Self Hosted Studio",
+      "original_title": "Show HN: AI Music Self Hosted Studio",
+      "published_at": "2026-12-18T23:05:05+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/citizenadam/kingbalancemusic",
+          "title": "Show HN: AI Music Self Hosted Studio",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958682"
+        }
+      ]
+    },
+    {
+      "id": "a9c9bc15fc9b358c7c11",
+      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "original_title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "published_at": "2026-12-18T23:04:12+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+          "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958671"
+        }
+      ]
+    },
+    {
+      "id": "ffd356a741eaf93bb4ef",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "title": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+      "original_title": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+      "published_at": "2026-12-18T22:51:21+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chern…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "title": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+          "discussion_url": "https://www.techmeme.com/261218/p39"
+        }
+      ]
+    },
+    {
+      "id": "4f5141162926b6560ce4",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "original_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+        }
+      ]
+    },
+    {
+      "id": "fa3395f1ea17612a22e5",
+      "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+      "title": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
+      "original_title": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
+      "published_at": "2026-12-18T22:15:03+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Elad Gil / Elad Blog : AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarte…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+          "title": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
+          "discussion_url": "https://www.techmeme.com/261218/p38"
+        }
+      ]
+    },
+    {
+      "id": "3de7ff4ad96c1feaa7a6",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+      "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+      "original_title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+      "published_at": "2026-12-18T22:00:00+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성 AI 등장 이후 가장 강하게 반발해 온 산업 중 하나가 게임업계입니다. 그러나 AI의 게임 제작 능력이 급격하게 향상되면서 게임사 경영진과 개발자, 이용자 사이의 갈등도 새로운 국면에 접어들었습니다.논쟁에 불을 붙인 것은 세계적인 게임 개발사이자 게임 엔진 '언리얼 엔진'으로 유명한 에픽게임즈의 대니얼 보겔 최…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+          "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계"
+        }
+      ]
+    },
+    {
+      "id": "f0ace911b2db7d37baf7",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
+      "original_title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
+      "published_at": "2026-12-18T21:51:08+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ashley Capoot / CNBC : Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebou…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+          "title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261218/p37"
+        }
+      ]
+    },
+    {
+      "id": "7a1a22f8215ef804428f",
+      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+      "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+      "original_title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+      "published_at": "2026-12-18T21:45:02+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the sum…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+          "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261218/p36"
+        }
+      ]
+    },
+    {
+      "id": "544c7e6f6bc356a19d3f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "original_title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "published_at": "2026-12-18T21:07:52+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다. 여러 AI 에이전트를 동시에 가동하는 데 최적화한 것으로, 최근 국내에 무료로 출시한 '제미나이 에이전트'의 기본 모델로도 채택했다.구글 딥마인드는 18일(현지시간) 공식 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+          "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1"
+        }
+      ]
+    },
+    {
+      "id": "fa60cc525b0186adad5b",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "original_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increa…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+        }
+      ]
+    },
+    {
+      "id": "963044a5e3f64055ad10",
+      "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation",
+      "title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)",
+      "original_title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)",
+      "published_at": "2026-12-18T20:40:03+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Greg Otto / CyberScoop : Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end o…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation",
+          "title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)",
+          "discussion_url": "https://www.techmeme.com/261218/p33"
+        }
+      ]
+    },
+    {
+      "id": "948d6f10c8d561e0217f",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+      "title": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
+      "original_title": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
+      "published_at": "2026-12-18T20:00:49+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Allyson Versprille / Bloomberg : An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight s…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+          "title": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261218/p31"
+        }
+      ]
+    },
+    {
+      "id": "bde44126c32fe87616fc",
+      "url": "http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab",
+      "title": "Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)",
+      "original_title": "Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)",
+      "published_at": "2026-12-18T19:36:05+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Iain Martin / Forbes : Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valua…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab",
+          "title": "Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)",
+          "discussion_url": "https://www.techmeme.com/261218/p28"
+        }
+      ]
+    },
+    {
       "id": "9a358f57a4074d13f510",
       "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler",
       "title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
@@ -364,6 +905,26 @@
       ]
     },
     {
+      "id": "4f3661a5955767928c8c",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "original_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+        }
+      ]
+    },
+    {
       "id": "acee331c74a111f11537",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
       "title": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
@@ -423,6 +984,26 @@
           "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
           "title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
           "discussion_url": "https://www.techmeme.com/261218/p14"
+        }
+      ]
+    },
+    {
+      "id": "88f5bfc0a828ea1a25fb",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
         }
       ]
     },
@@ -589,6 +1170,12 @@
           "url": "https://hamel.dev/blog/posts/benchmarks",
           "title": "Lies, Damned Lies, and AI Benchmarks",
           "discussion_url": "https://news.ycombinator.com/item?id=50948647"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://hamel.dev/blog/posts/benchmarks",
+          "title": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
+          "discussion_url": "https://www.techmeme.com/261218/p34"
         }
       ]
     },
@@ -1553,6 +2140,12 @@
           "source_id": "openai",
           "url": "https://openai.com/index/market-beyond-your-means",
           "title": "Market beyond your means"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "title": "OpenAI Marketing Plugin",
+          "discussion_url": "https://news.ycombinator.com/item?id=50958706"
         }
       ],
       "summary": "OpenAI가 2026년 12월 18일 ChatGPT for Marketing을 발표했다. 이 플러그인은 기존 마케팅 도구와 연결해 고객 리서치, 브랜드 가이드라인, 과거 캠페인을 활용해 기획·제작·측정을 돕는다고 회사는 밝혔다. 파트너 플러그인으로 Dropbox, Notion, Slack, Asana, Canva, Figma 등 여러 도구와 연동을 지원한다.",
@@ -1562,6 +2155,35 @@
         "prompt_version": "ko-brief-v3",
         "generated_at": "2026-12-18T19:32:32+00:00",
         "input_hash": "8a04402e056ff40c9adc49b0074ce9afecd7ed6466dd7365b6dc3942908c3817",
+        "evidence_verified": true
+      }
+    },
+    {
+      "id": "cafa28babd98a68fd2cb",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo, GPT-5.6·GPT-6 적용 코드 리뷰 벤치마크 결과 공개",
+      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "summarized",
+      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+        }
+      ],
+      "summary": "Qodo가 GPT-5.6과 GPT-5.5를 비교한 자체 벤치마크에서 리뷰당 토큰 사용량이 약 절반으로 줄고 리뷰 속도가 1.5배 빨라졌다고 밝혔다. 또한 GPT-5.6에서 GPT-6로 전환한 뒤 사용자가 실제로 조치한 버그 발견 비율이 약 20% 상대적으로 증가했다고 회사 측이 발표했다. Qodo는 GPT-6 Sol이 버그 및 규칙 위반 탐지 재현율이 가장 높았고 GPT-6 Luna가 정밀도와 비용 면에서 가장 우수했다고 설명했다.",
+      "why_it_matters": "AI 코드 리뷰의 정확도와 비용 효율이 모델 버전에 따라 달라질 수 있음을 보여주는 사례로, 기업의 개발 거버넌스와 리뷰 자동화 도입 판단에 참고가 될 수 있다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-19T00:08:44+00:00",
+        "input_hash": "ca1ea9eabbe1e218bc1dcb55c3acbd2fba22f204d259d4962b25bf46f2582735",
         "evidence_verified": true
       }
     },
@@ -1613,6 +2235,26 @@
         "input_hash": "d10ded16dc58ec3e02c943f88bddfc50732d958cb308c356f70dbc59ca9bbeaa",
         "evidence_verified": true
       }
+    },
+    {
+      "id": "30bc467cf00aa22895aa",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "original_title": "From better models to faster inference with Etched",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "collected_at": "2026-12-19T00:08:14+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "title": "From better models to faster inference with Etched"
+        }
+      ]
     },
     {
       "id": "c733c6a635ab8fe9ea41",
