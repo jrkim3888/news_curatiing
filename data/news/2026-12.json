@@ -3,6 +3,320 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7fc0e48d1e7b93ae720e",
+      "url": "https://mectors.medium.com/introducing-the-ai-party-britains-first-agentic-mps-4ba937b9e4b5",
+      "title": "The AI Party: Britain's First Agentic MPs",
+      "original_title": "The AI Party: Britain's First Agentic MPs",
+      "published_at": "2026-12-19T18:53:32+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://mectors.medium.com/introducing-the-ai-party-britains-first-agentic-mps-4ba937b9e4b5",
+          "title": "The AI Party: Britain's First Agentic MPs",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968625"
+        }
+      ]
+    },
+    {
+      "id": "a2181e99545f69b02411",
+      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+      "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+      "original_title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+      "published_at": "2026-12-19T18:52:36+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+          "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968618"
+        }
+      ]
+    },
+    {
+      "id": "fa00d45b0e4c4b8d4b46",
+      "url": "https://economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+      "title": "AI will redraw the boundaries of companies",
+      "original_title": "AI will redraw the boundaries of companies",
+      "published_at": "2026-12-19T18:48:41+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+          "title": "AI will redraw the boundaries of companies",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968569"
+        }
+      ]
+    },
+    {
+      "id": "c962819519f5e4458411",
+      "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+      "title": "Interview with Depressed AI PM (Skit)",
+      "original_title": "Interview with Depressed AI PM (Skit)",
+      "published_at": "2026-12-19T18:41:38+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+          "title": "Interview with Depressed AI PM (Skit)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968498"
+        }
+      ]
+    },
+    {
+      "id": "766279f7d5d14c72f9c4",
+      "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+      "title": "One Account Stole CI Secrets from Gemini CLI, Supabase and Six More Projects",
+      "original_title": "One Account Stole CI Secrets from Gemini CLI, Supabase and Six More Projects",
+      "published_at": "2026-12-19T18:28:16+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+          "title": "One Account Stole CI Secrets from Gemini CLI, Supabase and Six More Projects",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968338"
+        }
+      ]
+    },
+    {
+      "id": "72ec745358d7084749b9",
+      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai",
+      "title": "Anthropic billionaire cofounder warns people to 'get some sleep over Christmas'",
+      "original_title": "Anthropic billionaire cofounder warns people to 'get some sleep over Christmas'",
+      "published_at": "2026-12-19T18:22:49+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai",
+          "title": "Anthropic billionaire cofounder warns people to 'get some sleep over Christmas'",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968270"
+        }
+      ]
+    },
+    {
+      "id": "95c23a709f970addfa5c",
+      "url": "https://guise.nightmode.dev/",
+      "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "original_title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "published_at": "2026-12-19T18:13:08+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://guise.nightmode.dev/",
+          "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968169"
+        }
+      ]
+    },
+    {
+      "id": "db1553715d9af1273246",
+      "url": "https://superdupersays.com/",
+      "title": "Show HN: Guess What AI's Think – Party Game",
+      "original_title": "Show HN: Guess What AI's Think – Party Game",
+      "published_at": "2026-12-19T18:06:28+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://superdupersays.com/",
+          "title": "Show HN: Guess What AI's Think – Party Game",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968092"
+        }
+      ]
+    },
+    {
+      "id": "e82677936a46b8554716",
+      "url": "https://arxiv.org/abs/2612.21973",
+      "title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+      "original_title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+      "published_at": "2026-12-19T18:05:30+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arxiv.org/abs/2612.21973",
+          "title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968076"
+        }
+      ]
+    },
+    {
+      "id": "6891cf2ea62c7342ae69",
+      "url": "https://github.com/kate8382/AURA",
+      "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+      "original_title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+      "published_at": "2026-12-19T18:05:19+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/kate8382/AURA",
+          "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968071"
+        }
+      ]
+    },
+    {
+      "id": "021d18d441d36120d7c9",
+      "url": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9",
+      "title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+      "original_title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+      "published_at": "2026-12-19T18:02:11+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9",
+          "title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968027"
+        }
+      ]
+    },
+    {
+      "id": "fcc3a1bf71a3471ab53d",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language",
+      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+      "original_title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+      "published_at": "2026-12-19T17:55:00+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://thenewstack.io/anthropic-rattle-verified-language",
+          "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+          "discussion_url": "https://www.techmeme.com/261219/p13"
+        }
+      ]
+    },
+    {
+      "id": "6cca9118be0c4ecd99ed",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+      "original_title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+      "published_at": "2026-12-19T16:20:01+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+          "discussion_url": "https://www.techmeme.com/261219/p12"
+        }
+      ]
+    },
+    {
+      "id": "bbfb1df68771068bd6cd",
+      "url": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e",
+      "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+      "original_title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+      "published_at": "2026-12-19T15:40:02+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Lee Harris / Financial Times : Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become “unavoidabl…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e",
+          "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261219/p11"
+        }
+      ]
+    },
+    {
+      "id": "50a4a3512d266476279b",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "original_title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "published_at": "2026-12-19T15:26:32+00:00",
+      "collected_at": "2026-12-19T19:00:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+          "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
+        }
+      ]
+    },
+    {
       "id": "8d31334e48d6c24d1eb4",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -762,6 +1076,12 @@
           "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
           "title": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
           "discussion_url": "https://www.techmeme.com/261219/p3"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+          "title": "US retail investors' exposure to AI stocks grows to more than a third",
+          "discussion_url": "https://news.ycombinator.com/item?id=50968446"
         }
       ]
     },
