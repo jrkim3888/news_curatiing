@@ -3,6 +3,543 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "795b50369620f14a8281",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652626027095",
+      "title": "Global environmental burdens of AI token activity",
+      "original_title": "Global environmental burdens of AI token activity",
+      "published_at": "2026-12-20T19:02:11+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652626027095",
+          "title": "Global environmental burdens of AI token activity",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980344"
+        }
+      ]
+    },
+    {
+      "id": "a13538b5d58f1420480a",
+      "url": "https://simonwillison.net/2026/Mar/18/llm-in-a-flash",
+      "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
+      "original_title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
+      "published_at": "2026-12-20T19:02:05+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://simonwillison.net/2026/Mar/18/llm-in-a-flash",
+          "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980343"
+        }
+      ]
+    },
+    {
+      "id": "77eba0436e77750eb514",
+      "url": "https://thenewstack.io/bun-javascript-aot-compiler",
+      "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+      "original_title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+      "published_at": "2026-12-20T18:55:01+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Paul Sawers / The New Stack : Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 4…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://thenewstack.io/bun-javascript-aot-compiler",
+          "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+          "discussion_url": "https://www.techmeme.com/261220/p16"
+        }
+      ]
+    },
+    {
+      "id": "d19cd2d14579cf797b4d",
+      "url": "https://decipher.sc/2026/12/20/a-very-serious-fact-check-of-timothee-chalamets-ai-speech",
+      "title": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
+      "original_title": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
+      "published_at": "2026-12-20T18:47:34+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://decipher.sc/2026/12/20/a-very-serious-fact-check-of-timothee-chalamets-ai-speech",
+          "title": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980189"
+        }
+      ]
+    },
+    {
+      "id": "92edf179f0618fc2e7d1",
+      "url": "https://github.com/pavelloca/taptrace",
+      "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
+      "original_title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
+      "published_at": "2026-12-20T18:45:10+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/pavelloca/taptrace",
+          "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980155"
+        }
+      ]
+    },
+    {
+      "id": "032ba6f8156099af8da4",
+      "url": "https://twitter.com/marksoares/status/2134413233960157263",
+      "title": "The Future Anthropic Wants",
+      "original_title": "The Future Anthropic Wants",
+      "published_at": "2026-12-20T18:40:18+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/marksoares/status/2134413233960157263",
+          "title": "The Future Anthropic Wants",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980105"
+        }
+      ]
+    },
+    {
+      "id": "5c2c584495bcd761a041",
+      "url": "https://tryhala.ai/",
+      "title": "Hala AI",
+      "original_title": "Hala AI",
+      "published_at": "2026-12-20T18:35:50+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://tryhala.ai/",
+          "title": "Hala AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980050"
+        }
+      ]
+    },
+    {
+      "id": "28b3a9cb10ad4d4aa1f5",
+      "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+      "title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+      "original_title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+      "published_at": "2026-12-20T18:25:01+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Aaron Tilley / The Information : Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+          "title": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+          "discussion_url": "https://www.techmeme.com/261220/p15"
+        }
+      ]
+    },
+    {
+      "id": "63aa306756dfee44eaa3",
+      "url": "https://github.com/MoonlightClarity/BLACKICE",
+      "title": "Blackice – Sovereign, Ambitious Agentic Harness",
+      "original_title": "Blackice – Sovereign, Ambitious Agentic Harness",
+      "published_at": "2026-12-20T18:03:03+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/MoonlightClarity/BLACKICE",
+          "title": "Blackice – Sovereign, Ambitious Agentic Harness",
+          "discussion_url": "https://news.ycombinator.com/item?id=50979661"
+        }
+      ]
+    },
+    {
+      "id": "4a203d979997a73f6ea8",
+      "url": "https://aivaluesquiz.github.io/",
+      "title": "AI Values Quiz",
+      "original_title": "AI Values Quiz",
+      "published_at": "2026-12-20T18:02:14+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://aivaluesquiz.github.io/",
+          "title": "AI Values Quiz",
+          "discussion_url": "https://news.ycombinator.com/item?id=50979649"
+        }
+      ]
+    },
+    {
+      "id": "baf5e9e877884a39e958",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "title": "Advancing Claude for Microsoft 365",
+      "original_title": "Advancing Claude for Microsoft 365",
+      "published_at": "2026-12-20T17:45:30+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "title": "Advancing Claude for Microsoft 365",
+          "discussion_url": "https://news.ycombinator.com/item?id=50979435"
+        }
+      ]
+    },
+    {
+      "id": "2e3cb685650596b8eb83",
+      "url": "https://blog.keyvan.net/p/ai-has-done-away-with-writing-as",
+      "title": "'AI has done away with writing as a proof of effort'",
+      "original_title": "'AI has done away with writing as a proof of effort'",
+      "published_at": "2026-12-20T17:41:18+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://blog.keyvan.net/p/ai-has-done-away-with-writing-as",
+          "title": "'AI has done away with writing as a proof of effort'",
+          "discussion_url": "https://news.ycombinator.com/item?id=50979372"
+        }
+      ]
+    },
+    {
+      "id": "e50df00e26f4eca504fd",
+      "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
+      "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+      "original_title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+      "published_at": "2026-12-20T17:35:00+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
+          "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+          "discussion_url": "https://news.ycombinator.com/item?id=50979287"
+        }
+      ]
+    },
+    {
+      "id": "030052648d12f39bad95",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "original_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+        }
+      ]
+    },
+    {
+      "id": "80ab4eac1ea7d438ce04",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+      "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+      "original_title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+      "published_at": "2026-12-20T17:25:01+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expe…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+          "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+          "discussion_url": "https://www.techmeme.com/261220/p14"
+        }
+      ]
+    },
+    {
+      "id": "c5633f2f30f3168f2243",
+      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+      "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+      "original_title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+      "published_at": "2026-12-20T17:01:19+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deal…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+          "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261220/p13"
+        }
+      ]
+    },
+    {
+      "id": "9fbc684402e294246fcf",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "original_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Scien…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+        }
+      ]
+    },
+    {
+      "id": "555ac2b7e4a60e5916a7",
+      "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab",
+      "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+      "original_title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+      "published_at": "2026-12-20T15:01:06+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Financial Times : Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automate…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab",
+          "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261220/p11"
+        }
+      ]
+    },
+    {
+      "id": "b02d023bba0ad660f824",
+      "url": "https://www.fastcompany.com/91659687/chan-zuckerberg-biohub",
+      "title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+      "original_title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+      "published_at": "2026-12-20T11:00:16+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Harry McCracken / Fast Company : A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven me…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.fastcompany.com/91659687/chan-zuckerberg-biohub",
+          "title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+          "discussion_url": "https://www.techmeme.com/261220/p10"
+        }
+      ]
+    },
+    {
+      "id": "62350e3e0afeab4bfc76",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "original_title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "published_at": "2026-12-20T10:57:17+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+          "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의"
+        }
+      ]
+    },
+    {
+      "id": "b99e7cd72845131032af",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+      "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+      "original_title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+      "published_at": "2026-12-20T10:36:04+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI에 과학 연구를 어디까지 맡길 수 있는지 검증하는 벤치마크가 잇달아 등장하고 있다. AI는 실험을 설계하고 장비를 조작하는 데 상당한 능력을 보였지만, 측정 오류를 발견하거나 실험 결과를 토대로 연구 방향을 수정하는 데는 공통적인 한계를 드러냈다.스케일 AI 산하 스케일 랩스는 16일(현지시간) 공식 블로그를 통…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+          "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐"
+        }
+      ]
+    },
+    {
+      "id": "7faf27711a980245c767",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+      "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+      "original_title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+      "published_at": "2026-12-20T10:33:17+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI타임스와 이스트에이드의 12월 셋째 주(12월12일~18일) 이슈 분석 결과, 조희대 대법원장 탄핵심판과 이상민 전 행정안전부 장관 징역형 확정, 장관 임명 논란 등 정치 이슈가 상위권을 차지했다. 정부의 '모두의 AI' 출시와 미국 정부기관을 겨냥한 대규모 AI 해킹도 관심을 모았다.이번 주 검색량 1위는 '조…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+          "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제"
+        }
+      ]
+    },
+    {
+      "id": "856c729cea433dd40a90",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "original_title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "published_at": "2026-12-20T09:40:38+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다. AI 에이전트의 통제 이탈과 핵심 기술 유출 의혹을 잇달아 겪으며 불거진 내부 갈등을 연구 부문 최고책임자가 직접 조율하는 체제로 돌아갔다.월스트리트저널(WSJ)은 18일(현지시간) 오픈AI가 최근 A…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+          "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등"
+        }
+      ]
+    },
+    {
+      "id": "668b40ace4d4614bccff",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43327",
+      "title": "\"AI가 수행한 과학 연구, 인간과 AI가 직접 검증한다\"…UC버클리, 개방형 연구 표준 플랫폼 오픈소스로",
+      "original_title": "\"AI가 수행한 과학 연구, 인간과 AI가 직접 검증한다\"…UC버클리, 개방형 연구 표준 플랫폼 오픈소스로",
+      "published_at": "2026-12-20T09:25:59+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "과학적 가설 수립부터 실험 설계, 데이터 분석, 논문 작성까지 인공지능(AI)의 역할이 확대되면서 연구 결과의 신뢰성과 재현성을 어떻게 확보할 것인가가 과학계의 핵심 과제로 부상하고 있다. 특히 에이전틱 AI가 과학 연구의 생산성을 높이는 속도만큼 인간과 AI가 연구 결과를 검증할 수 있는 기술적 인프라의 중요성도 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43327",
+          "title": "\"AI가 수행한 과학 연구, 인간과 AI가 직접 검증한다\"…UC버클리, 개방형 연구 표준 플랫폼 오픈소스로"
+        }
+      ]
+    },
+    {
+      "id": "c1325052ca3a266fbd14",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+      "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+      "original_title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+      "published_at": "2026-12-20T09:16:44+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국이 주도하고 38개국이 참여한 세계인공지능협력기구(WAICO)가 공식 활동에 들어갔다. 중국은 AI 기술로 국가 간 장벽을 세우는 '실리콘 커튼'에 반대하며, 회원국의 독자 AI 모델 개발에 기술과 자금을 지원하겠다고 밝혔다.왕이 중국 외교부장은 19일(현지시간) 상하이에서 열린 WAICO 첫 이사회 전체회의에서…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+          "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\""
+        }
+      ]
+    },
+    {
+      "id": "6b05ef383fd0473b4027",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43326",
+      "title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 프로",
+      "original_title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 프로",
+      "published_at": "2026-12-20T09:04:52+00:00",
+      "collected_at": "2026-12-20T19:06:22+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "LG전자가 16형 대화면 노트북의 무게를 1kg 미만으로 낮추고 온디바이스 인공지능(AI) 기능을 강화한 2027년형 ‘LG 그램 프로’를 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 공개한다.신제품 ‘LG 그램 프로 AI 2027(모델명 16Z99V)’은 항공기와 슈퍼카 등에 사용되는 경량 소재 에어…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43326",
+          "title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 프로"
+        }
+      ]
+    },
+    {
       "id": "3233ef81930f8f98f7f8",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43325",
       "title": "아델앤코콘텐츠랩, AI로 공공정책을 디자인하다…한국소비자원 홍보영상 440만 조회 돌파",
@@ -4816,14 +5353,14 @@
     {
       "id": "3ca93efdfa3c5790a25c",
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-      "title": "Quoting Gilad Edelman",
+      "title": "Gilad Edelman, AI 생성 글쓰기가 문학계 신뢰를 훼손한다고 비판",
       "original_title": "Quoting Gilad Edelman",
       "published_at": "2026-12-18T00:27:27+00:00",
       "collected_at": "2026-12-18T09:13:32+00:00",
       "published_precision": "time",
       "region": "global",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, on…",
       "sources": [
         {
@@ -4831,7 +5368,16 @@
           "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
           "title": "Quoting Gilad Edelman"
         }
-      ]
+      ],
+      "summary": "Gilad Edelman은 AI가 만든 글을 제출하는 행위로 인해 정직하게 글을 쓰는 작가들이 독자와 인정을 얻을 기회를 빼앗기고 있다고 지적했다. 그는 독자들이 문학 저널과 출판사의 심사에 기대하는 신뢰가 훼손되면 문학계 자체가 그 신뢰를 회복하기 어려울 것이라고 주장했다.",
+      "why_it_matters": "AI 글쓰기 확산이 문학 생태계의 신뢰와 공정성에 대한 논쟁을 촉발하고 있음을 보여준다.",
+      "summary_meta": {
+        "model": "deepseek/deepseek-v4.1-flash",
+        "prompt_version": "ko-brief-v3",
+        "generated_at": "2026-12-20T19:06:44+00:00",
+        "input_hash": "dacef92cae3d78a499db738532a0e7d9586a76d689d80c5ba12c6e1a52fa3583",
+        "evidence_verified": true
+      }
     },
     {
       "id": "b07b79e72a28d4057b62",
