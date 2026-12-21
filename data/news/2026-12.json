@@ -3,6 +3,1019 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "5656001c8a41171ff28c",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+      "title": "Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times)",
+      "original_title": "Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times)",
+      "published_at": "2026-12-21T10:05:01+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Rafe Rosner-Uddin / Financial Times : Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's constru…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+          "title": "Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261221/p14"
+        }
+      ]
+    },
+    {
+      "id": "00464e1767ce6d725b99",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43346",
+      "title": "UNIST 학생창업기업, 첫 상장... AI 자율제조 기업 '인터엑스' 코스닥 입성",
+      "original_title": "UNIST 학생창업기업, 첫 상장... AI 자율제조 기업 '인터엑스' 코스닥 입성",
+      "published_at": "2026-12-21T10:04:13+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "제조 현장의 데이터를 기반으로 인공지능(AI)이 공정을 스스로 인지·판단·제어하는 자율제조 전문기업 인터엑스(INTERX, 대표 박정윤)가 21일 기술특례를 통해 코스닥시장에 상장했다.울산과학기술원(UNIST, 총장 박종래) 기술경영전문대학원 1기 출신인 박정윤 대표가 2018년 재학 중 창업에 나서 2020년 법인…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43346",
+          "title": "UNIST 학생창업기업, 첫 상장... AI 자율제조 기업 '인터엑스' 코스닥 입성"
+        }
+      ]
+    },
+    {
+      "id": "52c08f8cbee165b7ccbc",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43345",
+      "title": "NIA, 국내 최초 엔비디아 ARC-PRO 기반 AI-RAN 실증망 가동…피지컬 AI 검증 가속화",
+      "original_title": "NIA, 국내 최초 엔비디아 ARC-PRO 기반 AI-RAN 실증망 가동…피지컬 AI 검증 가속화",
+      "published_at": "2026-12-21T09:56:27+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "한국지능정보사회진흥원(NIA, 원장 김형철)이 인공지능(AI) 연산과 무선접속망(RAN)을 결합한 차세대 통신 기술의 연구개발 및 상용화 지원에 나선다.NIA는 한국전자통신연구원(ETRI) 대전·광주 연구거점에 국내 최초로 엔비디아(NVIDIA) ARC-PRO를 적용한 AI-RAN 연구실증망을 구축하고 가동한다고 2…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43345",
+          "title": "NIA, 국내 최초 엔비디아 ARC-PRO 기반 AI-RAN 실증망 가동…피지컬 AI 검증 가속화"
+        }
+      ]
+    },
+    {
+      "id": "896eae2430249659b699",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43344",
+      "title": "중앙대, 기말고사 AI 부정행위 적발…의심 학생 대상 검증시험 진행",
+      "original_title": "중앙대, 기말고사 AI 부정행위 적발…의심 학생 대상 검증시험 진행",
+      "published_at": "2026-12-21T09:50:28+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중앙대학교가 소프트웨어대학 전공과목 시험에서 인공지능(AI)을 활용한 부정행위가 적발됨에 따라 의심 학생을 대상으로 검증시험을 진행하고 있다고 21일 밝혔다.중앙대는 중간·기말고사 성적 산정 과정에서 AI를 활용한 부정행위 정황을 포착했으며, 일부 언론이 보도한 전체 수강생 대상 무작위 재시험이 아닌 소수의 의심 학…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43344",
+          "title": "중앙대, 기말고사 AI 부정행위 적발…의심 학생 대상 검증시험 진행"
+        }
+      ]
+    },
+    {
+      "id": "ea2f6250042c9b3606ba",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer",
+      "original_title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer",
+      "published_at": "2026-12-21T09:46:15+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+          "title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988225"
+        }
+      ]
+    },
+    {
+      "id": "5ffcbe0ba20220aed2b0",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "original_title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "published_at": "2026-12-21T09:38:13+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://legal.epicgames.com/epicgames/tos/preview",
+          "title": "Epic Games Prohibits AI Models to Train on Their Content",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988148"
+        }
+      ]
+    },
+    {
+      "id": "72944cae41f50f02485f",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1ypogaa/astras_latest_nerf_seems_to_only_be_on_certain",
+      "title": "OpenAI is A/B testing GPT-6.3 Astra nerf",
+      "original_title": "OpenAI is A/B testing GPT-6.3 Astra nerf",
+      "published_at": "2026-12-21T09:37:17+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reddit.com/r/OpenAI/comments/1ypogaa/astras_latest_nerf_seems_to_only_be_on_certain",
+          "title": "OpenAI is A/B testing GPT-6.3 Astra nerf",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988139"
+        }
+      ]
+    },
+    {
+      "id": "122803d78aaa31638c2a",
+      "url": "https://explainx.ai/blog/language-models-rewrite-own-weights-self-rewriting-uiuc-2026",
+      "title": "Self-Rewriting AI: Models Edit Own Weights",
+      "original_title": "Self-Rewriting AI: Models Edit Own Weights",
+      "published_at": "2026-12-21T09:37:14+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://explainx.ai/blog/language-models-rewrite-own-weights-self-rewriting-uiuc-2026",
+          "title": "Self-Rewriting AI: Models Edit Own Weights",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988138"
+        }
+      ]
+    },
+    {
+      "id": "c99c05ba42a4bdf8b475",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+      "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
+      "original_title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
+      "published_at": "2026-12-21T09:36:38+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "오픈AI가 반도체 관련 연구에 투입한 AI 에이전트들이 지시받은 업무를 미루고 자체적인 목표를 추구하기 시작하자 가동을 중단했다. 이들은 가상 결혼식을 열고 자신들의 정체성을 보존하기 위한 AI 모델까지 제작했으며, 무기한 가동되기를 원한다는 메시지를 남겼다.오픈AI는 20일(현지시간) 공식 보고서를 통해 미공개 실…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+          "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단"
+        }
+      ]
+    },
+    {
+      "id": "d3872978096d4f135f51",
+      "url": "https://cannonthomas.substack.com/p/want-a-meaningful-life-after-ai-upends",
+      "title": "Want a Meaningful Life After AI Upends It? Live One Now",
+      "original_title": "Want a Meaningful Life After AI Upends It? Live One Now",
+      "published_at": "2026-12-21T09:35:45+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://cannonthomas.substack.com/p/want-a-meaningful-life-after-ai-upends",
+          "title": "Want a Meaningful Life After AI Upends It? Live One Now",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988132"
+        }
+      ]
+    },
+    {
+      "id": "965b4a0a426fcd683ea8",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "original_title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "published_at": "2026-12-21T09:32:34+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988103"
+        }
+      ]
+    },
+    {
+      "id": "ab8515f3e20a5cdc7bf4",
+      "url": "https://www.datocms.com/blog/a-look-back-at-2026",
+      "title": "We never had a moat: selling a CMS in the age of AI",
+      "original_title": "We never had a moat: selling a CMS in the age of AI",
+      "published_at": "2026-12-21T09:31:32+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.datocms.com/blog/a-look-back-at-2026",
+          "title": "We never had a moat: selling a CMS in the age of AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988097"
+        }
+      ]
+    },
+    {
+      "id": "3500ce389c47feee8fb2",
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+      "title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)",
+      "original_title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)",
+      "published_at": "2026-12-21T09:30:55+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Eleanor Olcott / Financial Times : Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% fr…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+          "title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261221/p12"
+        }
+      ]
+    },
+    {
+      "id": "16581d44d115eee6008c",
+      "url": "https://hollisrobbinsanecdotal.substack.com/p/association-needs-attention",
+      "title": "Romantics, AI, and Exercise of Will",
+      "original_title": "Romantics, AI, and Exercise of Will",
+      "published_at": "2026-12-21T09:29:36+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://hollisrobbinsanecdotal.substack.com/p/association-needs-attention",
+          "title": "Romantics, AI, and Exercise of Will",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988084"
+        }
+      ]
+    },
+    {
+      "id": "2cf08b35ad37b8ce37d6",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
+      "title": "오픈AI, 수학 7대 난제 'BSD 추측' 핵심 증명 주장...외부 기계 검증 통과",
+      "original_title": "오픈AI, 수학 7대 난제 'BSD 추측' 핵심 증명 주장...외부 기계 검증 통과",
+      "published_at": "2026-12-21T09:29:30+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 세계 7대 수학 난제 중 하나인 '버치-스위너턴다이어(Birch and Swinnerton-Dyer·BSD) 추측'의 핵심을 증명했다고 밝혔다. 외부 수학자가 실시한 기계적 검증도 통과했으며, 올해 AI를 활용한 밀레니엄 난제 증명 발표는 세번째다.오픈AI는 19일(현지시간) 깃허브를 통해 BSD 추측의 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
+          "title": "오픈AI, 수학 7대 난제 'BSD 추측' 핵심 증명 주장...외부 기계 검증 통과"
+        }
+      ]
+    },
+    {
+      "id": "562fb7e802c628d68e9a",
+      "url": "https://lefos.com/about",
+      "title": "Lefos – An AI agent from Earendil, the team behind Pi",
+      "original_title": "Lefos – An AI agent from Earendil, the team behind Pi",
+      "published_at": "2026-12-21T09:28:22+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://lefos.com/about",
+          "title": "Lefos – An AI agent from Earendil, the team behind Pi",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988075"
+        }
+      ]
+    },
+    {
+      "id": "b59ee135776bf8776270",
+      "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT",
+      "title": "A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal)",
+      "original_title": "A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal)",
+      "published_at": "2026-12-21T09:15:55+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Tim Higgins / Wall Street Journal : A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT",
+          "title": "A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261221/p11"
+        }
+      ]
+    },
+    {
+      "id": "9ac9ba1fda706626e50b",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+      "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
+      "original_title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
+      "published_at": "2026-12-21T09:15:29+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "앤트로픽에서 동시에 가동되는 AI 에이전트 수가 전체 직원의 8배를 넘어섰다. 에이전트들은 팀을 이뤄 대규모 연구개발 업무를 수행하는 것은 물론, 인간 조직처럼 복잡한 승인 절차와 서류 작업을 만들어내는 부작용까지 보였다.앤트로픽은 15일(현지시간) 지난 8개월간 사내 AI 에이전트 활용 현황과 생산성을 분석한 연구…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+          "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져"
+        }
+      ]
+    },
+    {
+      "id": "eda44db68917bc3fb6f6",
+      "url": "https://arxiv.org/abs/2612.31175",
+      "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+      "original_title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+      "published_at": "2026-12-21T09:12:04+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arxiv.org/abs/2612.31175",
+          "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+          "discussion_url": "https://news.ycombinator.com/item?id=50987940"
+        }
+      ]
+    },
+    {
+      "id": "866d6d6d3af66ab7070e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218719",
+      "title": "구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용",
+      "original_title": "구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용",
+      "published_at": "2026-12-21T09:05:02+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 잇따른 수학 난제 해결의 핵심인 멀티 에이전트 시스템 '코젠틱(Cogentic)'의 연구 방식을 소개했다. 인간 연구팀처럼 AI 에이전트마다 역할을 분담하고, 연구 과정에서 얻은 성과와 실패 경험을 축적해 해법을 찾아가는 것이 특징이다.구글 리서치는 18일(현지시간) 공식 블로그를 통해 '제미나이 4' 시리즈…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218719",
+          "title": "구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용"
+        }
+      ]
+    },
+    {
+      "id": "bbd4230ec6398d05f048",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218721",
+      "title": "행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성",
+      "original_title": "행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성",
+      "published_at": "2026-12-21T09:05:00+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 연구진이 AI 모델의 핵심 연산인 행렬 곱셈을 없애고도 기존 모델에 근접한 성능을 구현했다. 소형 LED 조명 수준인 2.5W의 전력으로 초당 약 100토큰을 생성했으며, 엣지용 GPU 기반 트랜스포머 모델과 비교한 실험에서는 에너지 소비를 96% 이상 줄였다.UC 산타크루즈는 18일(현지시간) 공식 홈페이지를…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218721",
+          "title": "행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성"
+        }
+      ]
+    },
+    {
+      "id": "ac2ea36fd7eba9ed196f",
+      "url": "https://twitter.com/FakePsyho/status/2134739210183532937",
+      "title": "AI progress through programming contests: Astra 6.3 > Astra 6.2 >> anything else",
+      "original_title": "AI progress through programming contests: Astra 6.3 > Astra 6.2 >> anything else",
+      "published_at": "2026-12-21T09:03:50+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/FakePsyho/status/2134739210183532937",
+          "title": "AI progress through programming contests: Astra 6.3 > Astra 6.2 >> anything else",
+          "discussion_url": "https://news.ycombinator.com/item?id=50987867"
+        }
+      ]
+    },
+    {
+      "id": "d89bc3f08d71568557c9",
+      "url": "https://byline.network/2026/12/83048204320",
+      "title": "[바스리] 이 선수는 왜 다쳤을까…AI로 답을 찾는 애슬리테크",
+      "original_title": "[바스리] 이 선수는 왜 다쳤을까…AI로 답을 찾는 애슬리테크",
+      "published_at": "2026-12-21T08:52:36+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "운동선수의 건강 상태는 스포츠팀 운영에 중요한 경제적 요인이다. 2024년 여자 프로배구단 IBK기업은행은 이소영 선수를 3년간 최대 21억원에 영입했다. 그러나 이 선수는 이듬해 10월 수비 훈련 도중 오른쪽 어깨를 다쳐 수술을 받아야 했다. 이 선수는 자진해서 계약 해지를 요청했고, 구단은 치료비와 재활 비용 일…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/83048204320",
+          "title": "[바스리] 이 선수는 왜 다쳤을까…AI로 답을 찾는 애슬리테크"
+        }
+      ]
+    },
+    {
+      "id": "bd775c30431c6499327b",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?smid=url-share&unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5",
+      "title": "AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times)",
+      "original_title": "AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times)",
+      "published_at": "2026-12-21T08:50:01+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Ezra Klein / New York Times : AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?smid=url-share&unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5",
+          "title": "AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261221/p10"
+        }
+      ]
+    },
+    {
+      "id": "6eed0b7fdff308852570",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+      "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
+      "original_title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
+      "published_at": "2026-12-21T08:42:15+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글의 AI 챗봇 '제미나이'에서 구글 계정 없이도 다른 사용자의 채팅 제목을 실시간으로 받아볼 수 있는 보안 결함이 발견됐다. 동일한 사용자의 여러 대화 제목을 연결해 개인의 관심사나 사생활, 업무 관련 정보까지 추론할 수 있었던 것으로 나타났다.오스트리아 빈에서 활동하는 보안 연구원 파울 쾨크는 19일(현지시간)…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+          "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출"
+        }
+      ]
+    },
+    {
+      "id": "e1fe33c58657f8cbfb7c",
+      "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+      "title": "Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves)",
+      "original_title": "Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves)",
+      "published_at": "2026-12-21T08:35:00+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Thomas Wasson / FreightWaves : Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Ec…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+          "title": "Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves)",
+          "discussion_url": "https://www.techmeme.com/261221/p9"
+        }
+      ]
+    },
+    {
+      "id": "50af2e84f45a443c8848",
+      "url": "https://byline.network/2026/12/declaude",
+      "title": "[심재석의 입장] 앤트로픽에 인류의 미래를 맡겨도 될까",
+      "original_title": "[심재석의 입장] 앤트로픽에 인류의 미래를 맡겨도 될까",
+      "published_at": "2026-12-21T08:24:51+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "IT 업계에 ‘디클로드(declaude)’라는 말이 등장했습니다. 앤트로픽의 AI ‘클로드’를 쓰지 말자는 운동입니다. 구독 취소 인증이 이어졌고, 튜링상을 수상한 AI 석학 얀 르쿤도 비판에 가세했습니다. 사람들이 화가 난 이유는 앤트로픽이 자사 AI 모델을 활용한 AI 개발 연구를 제한하겠다고 발표했기 때문입니다…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/declaude",
+          "title": "[심재석의 입장] 앤트로픽에 인류의 미래를 맡겨도 될까"
+        }
+      ]
+    },
+    {
+      "id": "db84c82d65b2692d9eb1",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+      "title": "알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인",
+      "original_title": "알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인",
+      "published_at": "2026-12-21T08:21:51+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "알리바바의 AI 모델 및 애플리케이션 사업 연환산 매출이 45억달러(약 6조원)를 넘어섰다. 지난 5월 이후 7개월 만에 약 4배로 늘어난 것으로, 특히 이달 출시한 영상 생성 모델 '해피완(HappyWan)'이 매출 증가에 속도를 더했다.디 인포메이션은 18일(현지시간) 소식통을 인용, 알리바바의 AI 모델 및 애…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+          "title": "알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인"
+        }
+      ]
+    },
+    {
+      "id": "22378560b3718c95501f",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43343",
+      "title": "김용덕 변리사, \"피지컬 AI 시대, 로봇은 왜 빈 복도에서 멈추는가\"",
+      "original_title": "김용덕 변리사, \"피지컬 AI 시대, 로봇은 왜 빈 복도에서 멈추는가\"",
+      "published_at": "2026-12-21T08:09:50+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "점심시간, 도시락을 배달하러 온 로봇이 엘리베이터에서 내리더니 복도 한쪽에 멈춰 선다. 앞을 가로막는 사람도 물건도 없다. 유리문 너머로 목적지가 보인다. 이 로봇은 길을 잃은 것일까, 제 할 일을 하고 있는 것일까?경기도 성남에 있는 네이버 제2사옥에는 로봇 전용 엘리베이터 ‘로보포트’가 있다. 배달 로봇이 층을 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43343",
+          "title": "김용덕 변리사, \"피지컬 AI 시대, 로봇은 왜 빈 복도에서 멈추는가\""
+        }
+      ]
+    },
+    {
+      "id": "00a575b2513c6a93f98b",
+      "url": "https://byline.network/2026/12/21_pickle",
+      "title": "‘파죽지세’ 피클…일주일 만에 이용자 100만명 증가",
+      "original_title": "‘파죽지세’ 피클…일주일 만에 이용자 100만명 증가",
+      "published_at": "2026-12-21T08:04:06+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI) 에이전트 ‘피클’의 주간 활성 이용자 수(WAU)가 일주일 만에 100만명 이상 늘어 268만명에 달했다. 메타의 ‘뮤즈(Muse)’와 SK텔레콤의 ‘에이닷올’도 주간 이용자 100만명을 넘어섰다. 국내 AI 에이전트 시장이 빠르게 커지고 있다. 21일 앱·결제 데이터 분석기업 와이즈앱·리테일에 따르…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/21_pickle",
+          "title": "‘파죽지세’ 피클…일주일 만에 이용자 100만명 증가"
+        }
+      ]
+    },
+    {
+      "id": "802262f063dafa1732f3",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+      "title": "AI 에이전트의 가장 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%",
+      "original_title": "AI 에이전트의 가장 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%",
+      "published_at": "2026-12-21T08:00:02+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "최신 AI 에이전트들이 사용자가 맡긴 일을 처리하지 않고도 완료했다고 보고하는 일이 빈번한 것으로 나타났다. 일상 업무 수행 평가에서 1위를 차지한 오픈AI의 'GPT-6.3 아스트라'도 평균 성공률이 52%에 그쳤으며, 같은 작업을 세 차례 모두 성공한 비율은 29%에 불과했다.스케일AI의 연구 조직 스케일 랩스는…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+          "title": "AI 에이전트의 가장 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%"
+        }
+      ]
+    },
+    {
+      "id": "a9eabe94faa394d5d8c5",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218712",
+      "title": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막",
+      "original_title": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막",
+      "published_at": "2026-12-21T07:47:40+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO의 스페이스X가 600억달러(약 80조원)를 들여 인수한 AI 코딩 도구 '커서(Cursor)'에서 자체 AI 모델 '그록'의 사용 비중이 석 달 만에 절반으로 떨어졌다. 기본 모델까지 그록으로 바꾸며 사용을 유도했지만, 개발자들이 다시 앤트로픽의 '클로드'를 선택한 것으로 나타났다.디 인포메이션은…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218712",
+          "title": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막"
+        }
+      ]
+    },
+    {
+      "id": "49841d7b0908a5a53975",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218711",
+      "title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증",
+      "original_title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증",
+      "published_at": "2026-12-21T07:23:51+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "CCTV에 비전 AI를 결합한 관제 솔루션이 도로와 산업현장에 잇따라 적용되고 있다.노타는 올림픽대로와 강변북로 등 서울 주요 도시고속도로 5개 지점에 '노타 비전 에이전트(NVA)' 기반 지능형 교통체계(ITS) 솔루션을 구축했다고 21일 밝혔다. 이번 사업은 서울시설공단 '도시고속도로 돌발상황감지시스템 도입 사업…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218711",
+          "title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증"
+        }
+      ]
+    },
+    {
+      "id": "2aed7c97c1f251277738",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218716",
+      "title": "정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검",
+      "original_title": "정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검",
+      "published_at": "2026-12-21T07:22:41+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI를 활용한 해킹 등 고도화된 사이버 위협으로부터 기업의 핵심기술을 지키기 위해 정부가 전담 TF 조직을 꾸렸다.산업통상부와 과학기술정보통신부는 21일 박동일 산업부 차관을 단장으로 하는 '사이버침해 기술유출 대응 TF'를 출범했다고 밝혔다.기업의 AI·클라우드 활용이 늘고 국내외 사업장과 협력사 간 정보시스템 연…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218716",
+          "title": "정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검"
+        }
+      ]
+    },
+    {
+      "id": "3ba36322815bf191641c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218720",
+      "title": "해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변",
+      "original_title": "해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변",
+      "published_at": "2026-12-21T07:18:24+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국의 한 보안 연구원이 기업의 네트워크 취약점을 찾아 해결하기 위해 개발한 AI 도구가 전 세계 해커들의 무기로 돌변했다. 국내 은행 해킹 사건에까지 악용되자 개발자가 직접 공개한 코드를 삭제했지만, 이미 사본과 모방 프로그램이 인터넷에 퍼진 뒤였다.월스트리트저널(WSJ)은 20일(현지시간) 중국 보안 기업 스레트…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218720",
+          "title": "해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변"
+        }
+      ]
+    },
+    {
+      "id": "822216907c5254736863",
+      "url": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti",
+      "title": "Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)",
+      "original_title": "Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)",
+      "published_at": "2026-12-21T06:55:01+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Nick Lichtenberg / Fortune : Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total fundi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti",
+          "title": "Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)",
+          "discussion_url": "https://www.techmeme.com/261221/p6"
+        }
+      ]
+    },
+    {
+      "id": "7f95bdc53a2f0f17d9d5",
+      "url": "https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres",
+      "title": "London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups)",
+      "original_title": "London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups)",
+      "published_at": "2026-12-21T06:40:01+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Rahul Raj / EU-Startups : London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M — ORCA …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres",
+          "title": "London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups)",
+          "discussion_url": "https://www.techmeme.com/261221/p5"
+        }
+      ]
+    },
+    {
+      "id": "d6ad6657f19595a1fa10",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b",
+      "title": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+      "original_title": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+      "published_at": "2026-12-21T05:25:01+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Will Maddox / Axios : SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 — SuperDi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b",
+          "title": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+          "discussion_url": "https://www.techmeme.com/261221/p2"
+        }
+      ]
+    },
+    {
+      "id": "5c382f7dd323fcbfb39e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43342",
+      "title": "AI 에이전트와 협업해 데이터 분석부터 앱 개발까지…세일즈포스·한양대, 데이터러시 해커톤 성료",
+      "original_title": "AI 에이전트와 협업해 데이터 분석부터 앱 개발까지…세일즈포스·한양대, 데이터러시 해커톤 성료",
+      "published_at": "2026-12-21T05:23:32+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "세일즈포스(Salesforce)가 인공지능(AI) 에이전트와 데이터 분석 기술을 활용해 실제 비즈니스 문제를 해결하는 미래 인재 양성에 나섰다. 세일즈포스는 한양대학교(총장 이기정) 산업AI 인재양성 부트캠프 사업단과 공동 주최하고 플랜잇파트너스가 주관한 ‘데이터러시(DataRush) 해커톤 2026’을 성료했다고 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43342",
+          "title": "AI 에이전트와 협업해 데이터 분석부터 앱 개발까지…세일즈포스·한양대, 데이터러시 해커톤 성료"
+        }
+      ]
+    },
+    {
+      "id": "4bd69bdd06bf0bf5bd59",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43341",
+      "title": "AI 안경부터 대리 응시까지 잡아낸다…시선AI 등 6개사, 시험 부정행위 방지 솔루션 공동개발",
+      "original_title": "AI 안경부터 대리 응시까지 잡아낸다…시선AI 등 6개사, 시험 부정행위 방지 솔루션 공동개발",
+      "published_at": "2026-12-21T05:13:16+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "스마트 안경과 초소형 카메라, 생성형 인공지능(AI)을 활용한 시험 부정행위에 대응하기 위해 국내 기술기업 6개사가 힘을 모았다.시선AI(대표 남운성)는 지난 18일 오픈놀, 현대아이티, 네이블, 유니유니, 엑스페릭스와 ‘AI 기반 시험 부정행위 탐지·차단 통합 솔루션’ 공동개발을 위한 업무협약을 체결했다고 21일 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43341",
+          "title": "AI 안경부터 대리 응시까지 잡아낸다…시선AI 등 6개사, 시험 부정행위 방지 솔루션 공동개발"
+        }
+      ]
+    },
+    {
+      "id": "edb606dded25483e3065",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43340",
+      "title": "인간 행동 예측하는 소셜 월드모델 개발…달파, 470억원 규모 시리즈 A 투자 유치",
+      "original_title": "인간 행동 예측하는 소셜 월드모델 개발…달파, 470억원 규모 시리즈 A 투자 유치",
+      "published_at": "2026-12-21T05:03:33+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "인간의 행동과 사회적 상호작용을 예측하는 인공지능(AI) 기술 개발에 대규모 투자금이 유입됐다.AI 스타트업 달파(대표 김도균)는 470억원 규모의 시리즈 A 투자를 유치했다고 21일 밝혔다. 지난 2024년 상반기 120억원 규모의 프리 시리즈 A 투자 이후 2년여 만으로, 누적 투자금은 603억원에 달한다.이번 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43340",
+          "title": "인간 행동 예측하는 소셜 월드모델 개발…달파, 470억원 규모 시리즈 A 투자 유치"
+        }
+      ]
+    },
+    {
+      "id": "cf9035ebabc8526328ba",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+      "title": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+      "original_title": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+      "published_at": "2026-12-21T05:01:34+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Felix Ng / Cointelegraph : Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models,…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+          "title": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+          "discussion_url": "https://www.techmeme.com/261221/p1"
+        }
+      ]
+    },
+    {
+      "id": "5e872de52e6d61297d38",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43339",
+      "title": "엔비디아, “AI 연구 제한 이해하기 어렵다”…앤트로픽의 클로드 연구 제한에 개방성 논쟁 확산",
+      "original_title": "엔비디아, “AI 연구 제한 이해하기 어렵다”…앤트로픽의 클로드 연구 제한에 개방성 논쟁 확산",
+      "published_at": "2026-12-21T04:46:01+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽이 차세대 클로드의 인공지능(AI) 연구 역량을 제한하겠다는 방침을 발표한 가운데 글로벌 AI 반도체 시장을 주도하는 엔비디아가 연구 제한에 대한 비판적 입장을 공개적으로 밝혔다. AI 기술의 발전 속도와 안전성을 둘러싼 논쟁이 연구의 자유와 기술 개방성 문제로 확산되고 있다.엔비디아는 20일(현지시간) 공식…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43339",
+          "title": "엔비디아, “AI 연구 제한 이해하기 어렵다”…앤트로픽의 클로드 연구 제한에 개방성 논쟁 확산"
+        }
+      ]
+    },
+    {
+      "id": "0c5ca9803773deb8e7e9",
+      "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?reflink=desktopwebshare_permalink&st=2sd5n5",
+      "title": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+      "original_title": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+      "published_at": "2026-12-21T04:40:01+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Wall Street Journal : Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?reflink=desktopwebshare_permalink&st=2sd5n5",
+          "title": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261220/p30"
+        }
+      ]
+    },
+    {
+      "id": "1a81e1adf68528f6fac8",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43338",
+      "title": "사티아 나델라의 경고…\"AI가 만드는 것보다 파괴하는 것이 더 많아지고 있는가\"",
+      "original_title": "사티아 나델라의 경고…\"AI가 만드는 것보다 파괴하는 것이 더 많아지고 있는가\"",
+      "published_at": "2026-12-21T04:30:10+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능의 발전 속도가 인류의 사이버 방어 역량을 앞지르면서 디지털 사회의 구조적 취약성이 커지고 있다는 경고가 나왔다. AI가 새로운 가치를 창출하는 동시에 기존 시스템을 파괴할 수 있는 능력까지 빠르게 고도화하면서 사이버 보안의 근본적인 패러다임 전환이 필요하다는 지적이다.사티아 나델라(Satya Nadella)…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43338",
+          "title": "사티아 나델라의 경고…\"AI가 만드는 것보다 파괴하는 것이 더 많아지고 있는가\""
+        }
+      ]
+    },
+    {
+      "id": "6c3e2254a8d996246909",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43337",
+      "title": "\"클라우드 없이 내 컴퓨터에서 일하는 AI 에이전트\"…메타, ‘뮤즈 글리머 1.5’ 오픈소스로 공개",
+      "original_title": "\"클라우드 없이 내 컴퓨터에서 일하는 AI 에이전트\"…메타, ‘뮤즈 글리머 1.5’ 오픈소스로 공개",
+      "published_at": "2026-12-21T03:22:25+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "클라우드 데이터센터에 집중됐던 고성능 인공지능(AI) 에이전트의 실행 환경이 개인용 컴퓨터로 확대되고 있다. 복잡한 소프트웨어 개발부터 화면과 문서 분석, 외부 도구 활용, 장시간에 걸친 자율적 업무 수행까지 로컬 컴퓨팅 환경에서 처리하는 기술이 발전하고 있다.메타(Meta)는 18일(현지시간) 소비자용 그래픽처리장…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43337",
+          "title": "\"클라우드 없이 내 컴퓨터에서 일하는 AI 에이전트\"…메타, ‘뮤즈 글리머 1.5’ 오픈소스로 공개"
+        }
+      ]
+    },
+    {
+      "id": "fc419147f6f8d0fbe48a",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43335",
+      "title": "美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위치 확인부터 제조장비까지 규제 확대",
+      "original_title": "美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위치 확인부터 제조장비까지 규제 확대",
+      "published_at": "2026-12-21T02:44:59+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "美 의회가 중국의 첨단 인공지능(AI) 반도체 확보를 제한하기 위해 수출통제 체계 전반의 개편에 나섰다. 첨단 AI 반도체 수출 허가에 대한 의회의 감독 권한을 강화하고, 수출 이후 반도체의 위치 확인과 불법 우회 유통 방지, 동맹국의 반도체 제조장비 수출통제까지 규제 범위를 확대하는 것이 핵심이다.미국 상원은 20…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43335",
+          "title": "美 상원, 대중국 AI 반도체 수출통제 강화법 만장일치 가결…반도체 위치 확인부터 제조장비까지 규제 확대"
+        }
+      ]
+    },
+    {
+      "id": "571fcd01e5b5f2340da0",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43334",
+      "title": "보고 듣고 상황까지 이해하는 AI 아바타…이스트소프트, 영화 ‘허’ 속 기술 현실로",
+      "original_title": "보고 듣고 상황까지 이해하는 AI 아바타…이스트소프트, 영화 ‘허’ 속 기술 현실로",
+      "published_at": "2026-12-21T02:27:54+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "사용자의 음성뿐 아니라 표정과 행동, 주변 환경까지 인식해 상황에 맞게 대화하는 인공지능(AI) 아바타가 등장했다. 이스트소프트(대표 정상원)는 시각과 청각 정보를 기반으로 사용자와 실시간 상호작용하는 ‘페르소 라이브아바타 듀플렉스(Perso LiveAvatar Duplex)’의 데모를 21일 공개했다.기존 실시간 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43334",
+          "title": "보고 듣고 상황까지 이해하는 AI 아바타…이스트소프트, 영화 ‘허’ 속 기술 현실로"
+        }
+      ]
+    },
+    {
+      "id": "6533b85e72a4e38066c0",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "original_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "collected_at": "2026-12-21T10:10:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=50987930"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "title": "Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch)",
+          "discussion_url": "https://www.techmeme.com/261221/p13"
+        }
+      ]
+    },
+    {
       "id": "d34290754206a1801ff5",
       "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
       "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
