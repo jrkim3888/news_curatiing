@@ -3,6 +3,402 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "d34290754206a1801ff5",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "original_title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "published_at": "2026-12-21T00:06:00+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+          "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983310"
+        }
+      ]
+    },
+    {
+      "id": "a9bd2cf15ef6224266de",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+      "title": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)",
+      "original_title": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)",
+      "published_at": "2026-12-21T00:05:00+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability — Af…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+          "title": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261220/p21"
+        }
+      ]
+    },
+    {
+      "id": "925bba83b37d6b33a2cd",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+      "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
+      "original_title": "[AI리더의 서가] LLMOps에서 AgentOps로",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "LLMOps에서 AgentOps로고정완·이나은·이준 | 프리렉2026년 12월 22일추천이유저자는 현장의 혼란에서 출발해 데모 수준의 에이전트를 신뢰할 수 있는 시스템으로 전환하는 실전 운영 기준을 제시합니다. 이 책은 사내 비서 에이전트 프로젝트를 통해 구축, 관측, 통제의 간극을 메우며 AI 백엔드 개발자와 플랫…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+          "title": "[AI리더의 서가] LLMOps에서 AgentOps로"
+        }
+      ]
+    },
+    {
+      "id": "6e238be7164b5f0005eb",
+      "url": "https://www.theguardian.com/technology/2025/jun/04/reddit-lawsuit-ai-startup-anthropic-data",
+      "title": "Anthropic turned out to be worse than OpenAI after all",
+      "original_title": "Anthropic turned out to be worse than OpenAI after all",
+      "published_at": "2026-12-20T23:58:05+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theguardian.com/technology/2025/jun/04/reddit-lawsuit-ai-startup-anthropic-data",
+          "title": "Anthropic turned out to be worse than OpenAI after all",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983258"
+        }
+      ]
+    },
+    {
+      "id": "2b167a3b8cac04a7827a",
+      "url": "https://verne.sh/goodbye-anthropic",
+      "title": "Goodbye, Anthropic",
+      "original_title": "Goodbye, Anthropic",
+      "published_at": "2026-12-20T23:50:36+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://verne.sh/goodbye-anthropic",
+          "title": "Goodbye, Anthropic",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983207"
+        }
+      ]
+    },
+    {
+      "id": "cf68469adf6b14997dd6",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+      "title": "Reducing Insider Risk at Frontier AI Labs",
+      "original_title": "Reducing Insider Risk at Frontier AI Labs",
+      "published_at": "2026-12-20T23:50:25+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+          "title": "Reducing Insider Risk at Frontier AI Labs",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983201"
+        }
+      ]
+    },
+    {
+      "id": "1435aec369ac66cf04d4",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "title": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+      "original_title": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+      "published_at": "2026-12-20T23:28:24+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "title": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983062"
+        }
+      ]
+    },
+    {
+      "id": "c658b2a64f27cc4bbdee",
+      "url": "https://peoplemakethings.com/diarize",
+      "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+      "original_title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+      "published_at": "2026-12-20T23:28:01+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://peoplemakethings.com/diarize",
+          "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983059"
+        }
+      ]
+    },
+    {
+      "id": "b352073183231102ed5d",
+      "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "title": "Using AI agents to test a bank's security",
+      "original_title": "Using AI agents to test a bank's security",
+      "published_at": "2026-12-20T23:12:52+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+          "title": "Using AI agents to test a bank's security",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982962"
+        }
+      ]
+    },
+    {
+      "id": "2f579436b5d1e9773b39",
+      "url": "https://www.youtube.com/watch?v=es0ezExKniE",
+      "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+      "original_title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+      "published_at": "2026-12-20T23:11:16+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=es0ezExKniE",
+          "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982945"
+        }
+      ]
+    },
+    {
+      "id": "2d2b584d545db760a115",
+      "url": "https://github.com/simoneamico-ux-dev/allowance",
+      "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+      "original_title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+      "published_at": "2026-12-20T23:09:01+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/simoneamico-ux-dev/allowance",
+          "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982926"
+        }
+      ]
+    },
+    {
+      "id": "27d2a3807d4f89254ec0",
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
+      "original_title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
+      "published_at": "2026-12-20T23:05:01+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Wall Street Journal : How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+          "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261220/p20"
+        }
+      ]
+    },
+    {
+      "id": "ff44529880cfd90e1edc",
+      "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai",
+      "title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+      "original_title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+      "published_at": "2026-12-20T23:00:27+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai",
+          "title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982851"
+        }
+      ]
+    },
+    {
+      "id": "28ae8fee79717ec93010",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "title": "Nvidia Nemotron-Labs Cascade-3-30B-A3B",
+      "original_title": "Nvidia Nemotron-Labs Cascade-3-30B-A3B",
+      "published_at": "2026-12-20T23:00:22+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "title": "Nvidia Nemotron-Labs Cascade-3-30B-A3B",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982849"
+        }
+      ]
+    },
+    {
+      "id": "6f5142bd03d46a5d257a",
+      "url": "https://github.com/tidert/anytok",
+      "title": "Anytok – Offline LLM token counter and context X-Ray in Rust",
+      "original_title": "Anytok – Offline LLM token counter and context X-Ray in Rust",
+      "published_at": "2026-12-20T22:58:38+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/tidert/anytok",
+          "title": "Anytok – Offline LLM token counter and context X-Ray in Rust",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982834"
+        }
+      ]
+    },
+    {
+      "id": "65fd48da1d69405944c2",
+      "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire",
+      "title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+      "original_title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+      "published_at": "2026-12-20T22:05:00+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Satya Nadella / sn scratchpad : AI's “new physics of cyber” favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire",
+          "title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+          "discussion_url": "https://www.techmeme.com/261220/p19"
+        }
+      ]
+    },
+    {
+      "id": "0862516e6ecb2380dda2",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "original_title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "\"If it replaces human creativity, then there's a problem.\"…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+          "title": "‘Dune’ director says ‘there’s no AI in the film’"
+        }
+      ]
+    },
+    {
+      "id": "998e9911033b9622b49a",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "title": "US Senate passes new chip export controls",
+      "original_title": "US Senate passes new chip export controls",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The House could take up the bill on Monday.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+          "title": "US Senate passes new chip export controls"
+        }
+      ]
+    },
+    {
+      "id": "e4bc135403e4f5bd3862",
+      "url": "https://tej.as/blog/who-controls-ai",
+      "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+      "original_title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+      "published_at": "2026-12-20T21:05:01+00:00",
+      "collected_at": "2026-12-21T00:14:46+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe,…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://tej.as/blog/who-controls-ai",
+          "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+          "discussion_url": "https://www.techmeme.com/261220/p18"
+        }
+      ]
+    },
+    {
       "id": "795b50369620f14a8281",
       "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652626027095",
       "title": "Global environmental burdens of AI token activity",
