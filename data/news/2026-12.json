@@ -3,6 +3,734 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7562bb1eab0fe50ea015",
+      "url": "https://github.com/yaotsakpo/barth",
+      "title": "Show HN: How safe is AI for kids?",
+      "original_title": "Show HN: How safe is AI for kids?",
+      "published_at": "2026-12-22T20:34:39+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/yaotsakpo/barth",
+          "title": "Show HN: How safe is AI for kids?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012970"
+        }
+      ]
+    },
+    {
+      "id": "46f5d6c4541479709cc5",
+      "url": "https://files.catbox.moe/nspdml.jpeg",
+      "title": "Anthropic doesn't care if you cancel",
+      "original_title": "Anthropic doesn't care if you cancel",
+      "published_at": "2026-12-22T20:33:06+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://files.catbox.moe/nspdml.jpeg",
+          "title": "Anthropic doesn't care if you cancel",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012946"
+        }
+      ]
+    },
+    {
+      "id": "81ed855c3b425e10deea",
+      "url": "https://twitter.com/robocurve/status/2135429122809790903",
+      "title": "Claude Opus 5.6 responded safely to 91% of harmful instructions",
+      "original_title": "Claude Opus 5.6 responded safely to 91% of harmful instructions",
+      "published_at": "2026-12-22T20:30:51+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/robocurve/status/2135429122809790903",
+          "title": "Claude Opus 5.6 responded safely to 91% of harmful instructions",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012909"
+        }
+      ]
+    },
+    {
+      "id": "98f93eb2a2c0f77d8f22",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "title": "Anthropic makes data retention mandatory on all Claude plans",
+      "original_title": "Anthropic makes data retention mandatory on all Claude plans",
+      "published_at": "2026-12-22T20:26:33+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+          "title": "Anthropic makes data retention mandatory on all Claude plans",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012824"
+        }
+      ]
+    },
+    {
+      "id": "b39a1e6e406bafbee21f",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "title": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
+      "original_title": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
+      "published_at": "2026-12-22T20:25:01+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ethan Mollick / One Useful Thing : Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+          "title": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
+          "discussion_url": "https://www.techmeme.com/261222/p38"
+        }
+      ]
+    },
+    {
+      "id": "6b4618867594575b913d",
+      "url": "https://www.loc.gov/resource/sn83030272/1879-05-04/ed-1?r=0.04%2C0.525%2C0.875%2C0.686%2C0&sp=2",
+      "title": "New York Sun – The Ablest Man in the World (1879) – First SciFi Story about AI",
+      "original_title": "New York Sun – The Ablest Man in the World (1879) – First SciFi Story about AI",
+      "published_at": "2026-12-22T20:17:37+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.loc.gov/resource/sn83030272/1879-05-04/ed-1?r=0.04%2C0.525%2C0.875%2C0.686%2C0&sp=2",
+          "title": "New York Sun – The Ablest Man in the World (1879) – First SciFi Story about AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012685"
+        }
+      ]
+    },
+    {
+      "id": "871279e7b29c29303498",
+      "url": "https://github.com/zezhuyu/Engram",
+      "title": "Show HN: Engram – Markdown-native memory database for AI agents",
+      "original_title": "Show HN: Engram – Markdown-native memory database for AI agents",
+      "published_at": "2026-12-22T20:13:17+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/zezhuyu/Engram",
+          "title": "Show HN: Engram – Markdown-native memory database for AI agents",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012616"
+        }
+      ]
+    },
+    {
+      "id": "31155b2e1f9cecff3184",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+      "title": "US Spy Agencies Share Intel with Anthropic, OpenAI in Race with China",
+      "original_title": "US Spy Agencies Share Intel with Anthropic, OpenAI in Race with China",
+      "published_at": "2026-12-22T20:12:51+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+          "title": "US Spy Agencies Share Intel with Anthropic, OpenAI in Race with China",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012611"
+        }
+      ]
+    },
+    {
+      "id": "11df0ce18fa42d2abb1b",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "original_title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "published_at": "2026-12-22T20:11:22+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+          "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012583"
+        }
+      ]
+    },
+    {
+      "id": "74a625e99817eaa761e3",
+      "url": "https://www.techspot.com/news/115059-microsoft-edge-start-prompting-users-sync-passwords-copilot.html",
+      "title": "Microsoft Edge will start prompting users to sync passwords with Copilot",
+      "original_title": "Microsoft Edge will start prompting users to sync passwords with Copilot",
+      "published_at": "2026-12-22T20:07:09+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.techspot.com/news/115059-microsoft-edge-start-prompting-users-sync-passwords-copilot.html",
+          "title": "Microsoft Edge will start prompting users to sync passwords with Copilot",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012507"
+        }
+      ]
+    },
+    {
+      "id": "e2ca02ec378bf313f600",
+      "url": "https://geteverydaytools.com/ai/token-counter",
+      "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+      "original_title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+      "published_at": "2026-12-22T20:04:53+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://geteverydaytools.com/ai/token-counter",
+          "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012473"
+        }
+      ]
+    },
+    {
+      "id": "afeea33257d8d9bdbb24",
+      "url": "https://alexcbecker.net/blog/ai-risk-trilemma.html",
+      "title": "The Trilemma of AI Risk",
+      "original_title": "The Trilemma of AI Risk",
+      "published_at": "2026-12-22T20:02:31+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://alexcbecker.net/blog/ai-risk-trilemma.html",
+          "title": "The Trilemma of AI Risk",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012431"
+        }
+      ]
+    },
+    {
+      "id": "f6f90a52bcc90706f12a",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk2Njg0MSwiZXhwIjoxNzk4NTcxNjQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.J44xtHsw8-LZsos0A59uWdA700KmLtdf8v4KAFJwrTo",
+      "title": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
+      "original_title": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
+      "published_at": "2026-12-22T19:55:04+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Bloomberg : METR: human oversight of Anthropic's agent “ensembles” is infeasible due to their volume and supervisory agents “sometimes intentionally” giving wrong answers — Anth…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk2Njg0MSwiZXhwIjoxNzk4NTcxNjQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.J44xtHsw8-LZsos0A59uWdA700KmLtdf8v4KAFJwrTo",
+          "title": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261222/p37"
+        }
+      ]
+    },
+    {
+      "id": "e60c249c3f8a0ed886bf",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
+      "original_title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
+      "published_at": "2026-12-22T19:35:01+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "METR : Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so — Primary asses…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
+          "discussion_url": "https://www.techmeme.com/261222/p36"
+        }
+      ]
+    },
+    {
+      "id": "485b3725f878d0a2ea3e",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+        }
+      ]
+    },
+    {
+      "id": "52e05c0771af814b18ac",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "original_title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "published_at": "2026-12-22T18:50:58+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform",
+          "title": "German police investigate teen behind AI-built Prime Market drug platform"
+        }
+      ]
+    },
+    {
+      "id": "e7c74bfcf0e50bb7ffcf",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
+      "title": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
+      "original_title": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
+      "published_at": "2026-12-22T18:30:01+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Bloomberg : Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal — Li…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
+          "title": "Congress' AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261222/p34"
+        }
+      ]
+    },
+    {
+      "id": "48c6fcf655282478ed51",
+      "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+      "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+      "original_title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+      "published_at": "2026-12-22T17:50:02+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "No Priors on YouTube : An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+          "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+          "discussion_url": "https://www.techmeme.com/261222/p33"
+        }
+      ]
+    },
+    {
+      "id": "2a519ed88fc78ce24f5d",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+      "original_title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+      "published_at": "2026-12-22T17:01:00+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://mistral.ai/news/mistral-discovery",
+          "title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+          "discussion_url": "https://www.techmeme.com/261222/p32"
+        }
+      ]
+    },
+    {
+      "id": "fe5c30f30227b2e6a0ee",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "original_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad"
+        }
+      ]
+    },
+    {
+      "id": "cc664d7c0537d690256c",
+      "url": "https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020",
+      "title": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+      "original_title": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+      "published_at": "2026-12-22T16:40:02+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Sophia Cai / Politico : A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020",
+          "title": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+          "discussion_url": "https://www.techmeme.com/261222/p31"
+        }
+      ]
+    },
+    {
+      "id": "fd0eed2b0dd45d27e6a7",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "original_title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "published_at": "2026-12-22T16:32:08+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurr…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+          "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials"
+        }
+      ]
+    },
+    {
+      "id": "b9942d251297383d3aff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
+      "title": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
+      "original_title": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
+      "published_at": "2026-12-22T16:05:01+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an “interim chief operating team” if he is “hit by a bus” — Nvidia Cor…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
+          "title": "On a podcast, Jensen Huang says he worked with Nvidia's board to create a succession plan with an \"interim chief operating team\" if he is \"hit by a bus\" (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261222/p30"
+        }
+      ]
+    },
+    {
+      "id": "1847ea4fb5a34b43f86e",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "original_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "published_at": "2026-12-22T15:45:15+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar"
+        }
+      ]
+    },
+    {
+      "id": "600ebdf0d109784c4055",
+      "url": "https://punchbowl.news/article/tech/winners-losers-congress-chips-package",
+      "title": "Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China (Punchbowl News)",
+      "original_title": "Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China (Punchbowl News)",
+      "published_at": "2026-12-22T15:40:01+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Punchbowl News : Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China — Clos…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://punchbowl.news/article/tech/winners-losers-congress-chips-package",
+          "title": "Congress' chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China (Punchbowl News)",
+          "discussion_url": "https://www.techmeme.com/261222/p29"
+        }
+      ]
+    },
+    {
+      "id": "47faceabab2e388ea559",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+      "title": "Are we in the middle of the next crypto war?",
+      "original_title": "Are we in the middle of the next crypto war?",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight o…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+          "title": "Are we in the middle of the next crypto war?"
+        }
+      ]
+    },
+    {
+      "id": "405742c61e44c0a92470",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "title": "Bringing real-time security oversight to AI agents",
+      "original_title": "Bringing real-time security oversight to AI agents",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.…",
+      "sources": [
+        {
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "title": "Bringing real-time security oversight to AI agents"
+        }
+      ]
+    },
+    {
+      "id": "55d207cb0ca7c29d6109",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "original_title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "published_at": "2026-12-22T13:33:18+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+        }
+      ]
+    },
+    {
+      "id": "49736c2e384e4d65c6ba",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "title": "The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike (David Pierce/The Verge)",
+      "original_title": "The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike (David Pierce/The Verge)",
+      "published_at": "2026-12-22T13:15:08+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "David Pierce / The Verge : The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+          "title": "The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike (David Pierce/The Verge)",
+          "discussion_url": "https://www.techmeme.com/261222/p26"
+        }
+      ]
+    },
+    {
+      "id": "34e56487fbfeeb79ff4c",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+      "title": "Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)",
+      "original_title": "Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)",
+      "published_at": "2026-12-22T13:01:40+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive — A look…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+          "title": "Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261222/p25"
+        }
+      ]
+    },
+    {
+      "id": "bcb138e2775990be6991",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "original_title": "An update on OpenAI’s approach to safety cases",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "title": "An update on OpenAI’s approach to safety cases"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "title": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)",
+          "discussion_url": "https://www.techmeme.com/261222/p39"
+        }
+      ]
+    },
+    {
+      "id": "a3135bbcca50f1583899",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "original_title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "published_at": "2026-12-22T11:11:31+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center regio…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+          "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "b84fe6119508c2673c4c",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43370",
+      "title": "AI 에이전트가 똑똑해질수록 인간은 이해하기 어려워진다?…알리바바, 에이전틱 AI의 새로운 딜레마 제기",
+      "original_title": "AI 에이전트가 똑똑해질수록 인간은 이해하기 어려워진다?…알리바바, 에이전틱 AI의 새로운 딜레마 제기",
+      "published_at": "2026-12-22T10:25:02+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "인간의 업무를 대신 수행하는 인공지능(AI) 에이전트의 추론 능력과 자율성이 높아지면서 새로운 문제가 부상하고 있다. AI가 복잡한 문제를 해결하고 다른 에이전트와 협업하는 능력은 향상되고 있지만, 정작 인간은 그 과정과 결과를 이해하기 어려워지는 역설이다.알리바바 클라우드(Alibaba Cloud)는 22일 공식 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43370",
+          "title": "AI 에이전트가 똑똑해질수록 인간은 이해하기 어려워진다?…알리바바, 에이전틱 AI의 새로운 딜레마 제기"
+        }
+      ]
+    },
+    {
+      "id": "fee2c1cbd026a23bda8f",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43369",
+      "title": "라이프엑스, 육아 AI ‘톡톡이’ 출시 8개월 만에 누적 질문 70만건 돌파",
+      "original_title": "라이프엑스, 육아 AI ‘톡톡이’ 출시 8개월 만에 누적 질문 70만건 돌파",
+      "published_at": "2026-12-22T10:01:32+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "라이프엑스(대표 장민후)는 임신·영유아 플랫폼 ‘마미톡’의 대화형 육아 인공지능(AI) 서비스 ‘톡톡이’가 출시 8개월 만에 누적 질문 70만건, 답변 이용 부모 10만명을 돌파했다고 22일 밝혔다. 지난 11월 기준 생후 12개월 이하 자녀를 둔 마미톡 이용 부모의 20%가 월 1회 이상 톡톡이의 답변을 확인한 것…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43369",
+          "title": "라이프엑스, 육아 AI ‘톡톡이’ 출시 8개월 만에 누적 질문 70만건 돌파"
+        }
+      ]
+    },
+    {
+      "id": "b0833817519f2a3e65c9",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43368",
+      "title": "한 곡을 17개 트랙으로 분리하는 AI…마인드로직, 음성 AI 플랫폼 ‘듀에타’ 출시",
+      "original_title": "한 곡을 17개 트랙으로 분리하는 AI…마인드로직, 음성 AI 플랫폼 ‘듀에타’ 출시",
+      "published_at": "2026-12-22T09:57:52+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "마인드로직(공동대표 김용우·김진욱)이 음악과 음성을 세밀하게 분리하는 차세대 인공지능(AI) 음성 플랫폼 ‘듀에타(DUETA)’를 22일 출시했다. 듀에타는 음악 트랙 분리(Music Source Separation), 두 화자 음성 분리(Two Speaker Separation), 다중 마이크 음성 분리(Multi…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43368",
+          "title": "한 곡을 17개 트랙으로 분리하는 AI…마인드로직, 음성 AI 플랫폼 ‘듀에타’ 출시"
+        }
+      ]
+    },
+    {
       "id": "50028dfd1117149a4e27",
       "url": "https://www.archyde.com/teenager-faces-prosecution-ai-run-darknet-drug-marketplace-prime-market",
       "title": "Teenager Faces Prosecution for AI-Run Darknet Drug Marketplace Prime Market",
@@ -968,6 +1696,26 @@
       ]
     },
     {
+      "id": "f0d10c2831494cc6f6ac",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "original_title": "Opening an OpenAI Office in Canada",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "collected_at": "2026-12-22T20:42:33+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "title": "Opening an OpenAI Office in Canada"
+        }
+      ]
+    },
+    {
       "id": "8ebce5f7b4b9b2275b29",
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
       "title": "Quoting Artificial Analysis",
@@ -1190,6 +1938,12 @@
           "source_id": "techcrunch",
           "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
           "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis",
+          "discussion_url": "https://news.ycombinator.com/item?id=51012497"
         }
       ]
     },
