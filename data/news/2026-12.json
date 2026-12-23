@@ -3,6 +3,608 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "15c223dd5c9ca169f44c",
+      "url": "https://gist.github.com/vittorioromeo/a4eb67f05dfab4ae24a9774fe738032a",
+      "title": "SDL3 AI-assisted bug audit",
+      "original_title": "SDL3 AI-assisted bug audit",
+      "published_at": "2026-12-23T20:08:42+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://gist.github.com/vittorioromeo/a4eb67f05dfab4ae24a9774fe738032a",
+          "title": "SDL3 AI-assisted bug audit",
+          "discussion_url": "https://news.ycombinator.com/item?id=51028245"
+        }
+      ]
+    },
+    {
+      "id": "716e91aec684f14f19b8",
+      "url": "https://ai-model-frontier.pages.dev/",
+      "title": "Show HN: 3D chart of AI model cost vs. task-time vs. intelligence",
+      "original_title": "Show HN: 3D chart of AI model cost vs. task-time vs. intelligence",
+      "published_at": "2026-12-23T20:07:52+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://ai-model-frontier.pages.dev/",
+          "title": "Show HN: 3D chart of AI model cost vs. task-time vs. intelligence",
+          "discussion_url": "https://news.ycombinator.com/item?id=51028238"
+        }
+      ]
+    },
+    {
+      "id": "af2e248fe0dadfbff2cd",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "original_title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "published_at": "2026-12-23T19:56:25+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "discussion_url": "https://news.ycombinator.com/item?id=51028083"
+        }
+      ]
+    },
+    {
+      "id": "635f48dd891ad05c5646",
+      "url": "https://github.com/Meenic/firing-order",
+      "title": "I asked Claude Opus 5.6 for realistic engine sounds in pure C++",
+      "original_title": "I asked Claude Opus 5.6 for realistic engine sounds in pure C++",
+      "published_at": "2026-12-23T19:53:29+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/Meenic/firing-order",
+          "title": "I asked Claude Opus 5.6 for realistic engine sounds in pure C++",
+          "discussion_url": "https://news.ycombinator.com/item?id=51028038"
+        }
+      ]
+    },
+    {
+      "id": "f6163d172afe3b07a334",
+      "url": "https://sin-music.netlify.app/",
+      "title": "Show HN: Sin - Agentic music editor with musical theory support features",
+      "original_title": "Show HN: Sin - Agentic music editor with musical theory support features",
+      "published_at": "2026-12-23T19:53:21+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://sin-music.netlify.app/",
+          "title": "Show HN: Sin - Agentic music editor with musical theory support features",
+          "discussion_url": "https://news.ycombinator.com/item?id=51028034"
+        }
+      ]
+    },
+    {
+      "id": "758da2557eeb6a4263fc",
+      "url": "https://www.nature.com/articles/d41586-026-03980-6",
+      "title": "Frontier AI labs must follow the norms of science",
+      "original_title": "Frontier AI labs must follow the norms of science",
+      "published_at": "2026-12-23T19:52:44+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.nature.com/articles/d41586-026-03980-6",
+          "title": "Frontier AI labs must follow the norms of science",
+          "discussion_url": "https://news.ycombinator.com/item?id=51028021"
+        }
+      ]
+    },
+    {
+      "id": "06e8db2f8d7b98b10fab",
+      "url": "https://muse.jhu.edu/verify?r=4101261&url=%2Fpub%2F1%2Farticle%2F1010131",
+      "title": "The Ideological Totalism of AI Eschatology",
+      "original_title": "The Ideological Totalism of AI Eschatology",
+      "published_at": "2026-12-23T19:48:10+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://muse.jhu.edu/verify?r=4101261&url=%2Fpub%2F1%2Farticle%2F1010131",
+          "title": "The Ideological Totalism of AI Eschatology",
+          "discussion_url": "https://news.ycombinator.com/item?id=51027969"
+        }
+      ]
+    },
+    {
+      "id": "ef3e4823884982e5469a",
+      "url": "https://www.doit.com/blog/code-graphs-cut-inference-costs",
+      "title": "Do code graphs cut inference costs for AI coding agents?",
+      "original_title": "Do code graphs cut inference costs for AI coding agents?",
+      "published_at": "2026-12-23T19:45:48+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.doit.com/blog/code-graphs-cut-inference-costs",
+          "title": "Do code graphs cut inference costs for AI coding agents?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51027942"
+        }
+      ]
+    },
+    {
+      "id": "f438e4ac5ffd758af585",
+      "url": "https://schulz81.gumroad.com/l/claude-workflow-kit",
+      "title": "Claude Code Workflow Kit: 10 slash-commands for the full dev loop",
+      "original_title": "Claude Code Workflow Kit: 10 slash-commands for the full dev loop",
+      "published_at": "2026-12-23T19:42:28+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://schulz81.gumroad.com/l/claude-workflow-kit",
+          "title": "Claude Code Workflow Kit: 10 slash-commands for the full dev loop",
+          "discussion_url": "https://news.ycombinator.com/item?id=51027897"
+        }
+      ]
+    },
+    {
+      "id": "77ab9b200e51bdabb8cf",
+      "url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase",
+      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+      "original_title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+      "published_at": "2026-12-23T19:41:22+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase",
+          "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+          "discussion_url": "https://news.ycombinator.com/item?id=51027884"
+        }
+      ]
+    },
+    {
+      "id": "0dbbe20137b1a95d40aa",
+      "url": "https://github.com/FarmerPo/Leswi",
+      "title": "An AI team with verbatim long-term memory, plus role-play from real chat logs",
+      "original_title": "An AI team with verbatim long-term memory, plus role-play from real chat logs",
+      "published_at": "2026-12-23T19:37:15+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/FarmerPo/Leswi",
+          "title": "An AI team with verbatim long-term memory, plus role-play from real chat logs",
+          "discussion_url": "https://news.ycombinator.com/item?id=51027834"
+        }
+      ]
+    },
+    {
+      "id": "9c2a573a316959e0588a",
+      "url": "https://gpumart.com/listings",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "original_title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "published_at": "2026-12-23T19:34:22+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://gpumart.com/listings",
+          "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51027798"
+        }
+      ]
+    },
+    {
+      "id": "4b4906a090f1007b7dc5",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+      "original_title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+      "published_at": "2026-12-23T19:25:01+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Meir Orbach / CTech : Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+          "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+          "discussion_url": "https://www.techmeme.com/261223/p29"
+        }
+      ]
+    },
+    {
+      "id": "e6b031edacd42ec55fc4",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "original_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from ind…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+        }
+      ]
+    },
+    {
+      "id": "cd4390baaf8150d66b88",
+      "url": "https://x.com/saprmarks/status/2135505059924656192",
+      "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+      "original_title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+      "published_at": "2026-12-23T17:05:13+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Samuel Marks / @saprmarks : An Anthropic researcher describes a “shadow company” of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargo…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/saprmarks/status/2135505059924656192",
+          "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+          "discussion_url": "https://www.techmeme.com/261223/p26"
+        }
+      ]
+    },
+    {
+      "id": "208aef7a332faa93d62d",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "original_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+        }
+      ]
+    },
+    {
+      "id": "cfdc2aec2efadadfca71",
+      "url": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment",
+      "title": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
+      "original_title": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
+      "published_at": "2026-12-23T16:40:01+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Buck Shlegeris / Redwood Research : METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigat…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment",
+          "title": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
+          "discussion_url": "https://www.techmeme.com/261223/p25"
+        }
+      ]
+    },
+    {
+      "id": "accf81769315018f8532",
+      "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents",
+      "title": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
+      "original_title": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
+      "published_at": "2026-12-23T16:35:01+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Jeremy Kahn / Fortune : METR: Anthropic's AI agent “ensembles” use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents",
+          "title": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
+          "discussion_url": "https://www.techmeme.com/261223/p24"
+        }
+      ]
+    },
+    {
+      "id": "5a90346610c010f641ed",
+      "url": "https://byline.network/2026/12/23_2918737",
+      "title": "AI가 직접 예약할 수 있는데, 왜 제휴가 필요할까",
+      "original_title": "AI가 직접 예약할 수 있는데, 왜 제휴가 필요할까",
+      "published_at": "2026-12-23T16:02:42+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI) 에이전트에 식당 예약을 부탁하면 어떤 일이 벌어질까. 어떤 AI 에이전트는 사람처럼 인터넷 브라우저를 열고 예약 사이트에 접속해 날짜와 시간을 선택한다. 또 다른 AI 에이전트는 예약 서비스의 시스템에 직접 예약을 요청한다.…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/23_2918737",
+          "title": "AI가 직접 예약할 수 있는데, 왜 제휴가 필요할까"
+        }
+      ]
+    },
+    {
+      "id": "12e8114589503195689b",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)",
+      "original_title": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)",
+      "published_at": "2026-12-23T15:46:09+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "J.D. Capelouto / Semafor : Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbyi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "title": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)",
+          "discussion_url": "https://www.techmeme.com/261223/p23"
+        }
+      ]
+    },
+    {
+      "id": "793ae5573437cc0b8e35",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "original_title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "published_at": "2026-12-23T15:00:10+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agent…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
+          "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
+        }
+      ]
+    },
+    {
+      "id": "947b321fb5868afa0cf2",
+      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+      "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+      "original_title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+      "published_at": "2026-12-23T14:50:00+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Sherif Saed / Eurogamer.net : Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+          "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+          "discussion_url": "https://www.techmeme.com/261223/p22"
+        }
+      ]
+    },
+    {
+      "id": "ff2b33b4c3239e4bff37",
+      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+      "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+      "original_title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+      "published_at": "2026-12-23T14:35:01+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "SemiAnalysis : Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data — Po…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+          "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+          "discussion_url": "https://www.techmeme.com/261223/p21"
+        }
+      ]
+    },
+    {
+      "id": "bb0b6eec352ff0e637ed",
+      "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276",
+      "title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+      "original_title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+      "published_at": "2026-12-23T12:55:02+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidi…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276",
+          "title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261223/p19"
+        }
+      ]
+    },
+    {
+      "id": "9ccf2d392435448ca995",
+      "url": "https://byline.network/2026/12/1223-5",
+      "title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는",
+      "original_title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는",
+      "published_at": "2026-12-23T12:47:25+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "이달 들어 디지털자산 가격이 큰 폭으로 떨어졌다. 지난달 말부터 열흘 남짓한 사이 미국 인공지능(AI) 기업 앤트로픽의 암호학자 소집, 미국 국가안보국(NSA)의 양자내성암호 전환 권고, 이더리움 재단의 전쟁 모드(War Mode) 선언이 연달아 터져 나왔기 때문이다.…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/1223-5",
+          "title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는"
+        }
+      ]
+    },
+    {
+      "id": "c9b28a3dafa31d18d7a9",
+      "url": "https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12",
+      "title": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider)",
+      "original_title": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider)",
+      "published_at": "2026-12-23T12:20:00+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Arielle Pardes / Business Insider : Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrolog…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12",
+          "title": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider)",
+          "discussion_url": "https://www.techmeme.com/261223/p17"
+        }
+      ]
+    },
+    {
+      "id": "15693d65d1c1ea90e6b7",
+      "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+      "title": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
+      "original_title": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
+      "published_at": "2026-12-23T12:10:01+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Sam Sabin / Axios : Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroug…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+          "title": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
+          "discussion_url": "https://www.techmeme.com/261223/p16"
+        }
+      ]
+    },
+    {
+      "id": "fde318c80e4b4db026c5",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "title": "Quoting Boris Cherny",
+      "original_title": "Quoting Boris Cherny",
+      "published_at": "2026-12-23T10:29:47+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s …",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+          "title": "Quoting Boris Cherny"
+        }
+      ]
+    },
+    {
+      "id": "183a2a1180590b8d2652",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43400",
+      "title": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개",
+      "original_title": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개",
+      "published_at": "2026-12-23T10:08:25+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "한 대의 휴머노이드가 경험한 성공과 실패를 수백 대의 로봇이 공유하고, 이를 기반으로 개선된 인공지능(AI) 모델을 전체 로봇에 다시 배포하는 대규모 피지컬 AI 학습체계가 등장했다. 인간처럼 시행착오를 통해 학습하면서도 개별 경험을 집단의 지능으로 확장하는 새로운 로봇 학습 방식이다.미국 휴머노이드 로봇 기업 피규…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43400",
+          "title": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개"
+        }
+      ]
+    },
+    {
       "id": "573d9b0b44cb77610fcb",
       "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43",
       "title": "England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times)",
@@ -20,6 +622,26 @@
           "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43",
           "title": "England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times)",
           "discussion_url": "https://www.techmeme.com/261223/p8"
+        }
+      ]
+    },
+    {
+      "id": "146517d8f7b14e066528",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "original_title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "published_at": "2026-12-23T09:34:17+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+          "title": "ServiceNow warns of AI Platform zero-day exploited in attacks"
         }
       ]
     },
@@ -1329,6 +1951,26 @@
           "source_id": "aitimes_kr",
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43372",
           "title": "한국, 제조 분야 피지컬 AI 국제표준 개발 주도…ETRI, ISO 기술보고서 개발 승인"
+        }
+      ]
+    },
+    {
+      "id": "7c825765ca7384c2b9af",
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "original_title": "Animating worlds",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "collected_at": "2026-12-23T20:28:15+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.…",
+      "sources": [
+        {
+          "source_id": "openai",
+          "url": "https://openai.com/index/animating-worlds",
+          "title": "Animating worlds"
         }
       ]
     },
