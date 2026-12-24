@@ -3,6 +3,461 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "d604de9ec44f6af28828",
+      "url": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486",
+      "title": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring",
+      "original_title": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring",
+      "published_at": "2026-12-24T00:58:27+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486",
+          "title": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring",
+          "discussion_url": "https://news.ycombinator.com/item?id=51031470"
+        }
+      ]
+    },
+    {
+      "id": "992bd0924dea7c614507",
+      "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82",
+      "title": "Floating data center near Norway will show how offshore wind could power AI",
+      "original_title": "Floating data center near Norway will show how offshore wind could power AI",
+      "published_at": "2026-12-24T00:52:42+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82",
+          "title": "Floating data center near Norway will show how offshore wind could power AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51031417"
+        }
+      ]
+    },
+    {
+      "id": "3afb74a181bc38d2162d",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "original_title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "published_at": "2026-12-24T00:49:37+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+          "discussion_url": "https://news.ycombinator.com/item?id=51031390"
+        }
+      ]
+    },
+    {
+      "id": "f9baa14ca0bebec17cc8",
+      "url": "https://github.com/Dayyoung/snshero-ep3",
+      "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+      "original_title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+      "published_at": "2026-12-24T00:47:33+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/Dayyoung/snshero-ep3",
+          "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+          "discussion_url": "https://news.ycombinator.com/item?id=51031362"
+        }
+      ]
+    },
+    {
+      "id": "c9982af3c9a150fe4ff3",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43404",
+      "title": "인공지능이 발견하고 인공지능이 고친다…사이버 보안의 새로운 패러다임",
+      "original_title": "인공지능이 발견하고 인공지능이 고친다…사이버 보안의 새로운 패러다임",
+      "published_at": "2026-12-24T00:29:05+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "소프트웨어의 보안 취약점을 찾아내고 수정하는 사이버 보안 산업의 패러다임이 근본적으로 변화하고 있다. 보안 전문가가 직접 코드를 분석하고 취약점을 발견해 수정하던 방식에서 인공지능이 보안 문제의 탐지와 분석, 수정 방안 제시, 검증까지 수행하는 에이전틱 AI(Agentic AI) 기반의 능동적 방어 체계로 진화하고 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43404",
+          "title": "인공지능이 발견하고 인공지능이 고친다…사이버 보안의 새로운 패러다임"
+        }
+      ]
+    },
+    {
+      "id": "4824fe312cb416bbba75",
+      "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence",
+      "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+      "original_title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+      "published_at": "2026-12-24T00:25:00+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Shira Ovide / Washington Post : A letter shows the SEC pressed Anthropic to use “super intelligence”, Trump's preferred term for AI, before the company added the term to its IPO…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence",
+          "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+          "discussion_url": "https://www.techmeme.com/261223/p36"
+        }
+      ]
+    },
+    {
+      "id": "667da0dadbea1ef5a327",
+      "url": "https://github.com/naqashafzal/AI-Content-Studio",
+      "title": "Show HN: AI Content Studio – open-source, looking for partners/developers",
+      "original_title": "Show HN: AI Content Studio – open-source, looking for partners/developers",
+      "published_at": "2026-12-24T00:16:02+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/naqashafzal/AI-Content-Studio",
+          "title": "Show HN: AI Content Studio – open-source, looking for partners/developers",
+          "discussion_url": "https://news.ycombinator.com/item?id=51031077"
+        }
+      ]
+    },
+    {
+      "id": "6d9dad435aaa161be565",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43403",
+      "title": "펀진, AI 시뮬레이션 데이터 품질인증 최고 등급 획득…8개 심사항목 만점",
+      "original_title": "펀진, AI 시뮬레이션 데이터 품질인증 최고 등급 획득…8개 심사항목 만점",
+      "published_at": "2026-12-24T00:12:28+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)·IoT 전문기업 펀진(대표 김득화)이 자체 시뮬레이터로 생성한 AI 학습용 데이터의 구조적 완성도와 관리 역량을 외부 전문기관으로부터 인정받았다.데이터 품질인증기관 와이즈스톤(대표 이영석)은 지난 22일 서울 성동구 펀진 본사에서 ‘KWM-Simforge(WTA 시뮬레이터) 생성 데이터’에 대한 데이…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43403",
+          "title": "펀진, AI 시뮬레이션 데이터 품질인증 최고 등급 획득…8개 심사항목 만점"
+        }
+      ]
+    },
+    {
+      "id": "34219b2ab850791ed538",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43402",
+      "title": "사람의 다음 행동 미리 읽는 AI…DGIST, 이동 경로부터 최종 자세까지 3차원 예측",
+      "original_title": "사람의 다음 행동 미리 읽는 AI…DGIST, 이동 경로부터 최종 자세까지 3차원 예측",
+      "published_at": "2026-12-24T00:06:15+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "사람이 의자를 향해 걸어갈 때 앉을 것인지, 그대로 지나칠 것인지 주변 공간과 움직임만으로 예측하는 인공지능 기술이 국내 연구진에 의해 개발됐다. 사람의 이동 목적지와 경로는 물론 도착 후 전신 자세까지 3차원으로 예측할 수 있어 인간과 로봇의 안전하고 자연스러운 상호작용을 구현하는 데 활용될 것으로 기대된다.대구경…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43402",
+          "title": "사람의 다음 행동 미리 읽는 AI…DGIST, 이동 경로부터 최종 자세까지 3차원 예측"
+        }
+      ]
+    },
+    {
+      "id": "d93c7dbb19440cb0f06b",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
+      "title": "[AI리더의 서가] 클로드 스킬 가이드",
+      "original_title": "[AI리더의 서가] 클로드 스킬 가이드",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "클로드 스킬 가이드홍순성 | 한빛미디어2026년 11월 5일추천이유이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다. 저자가 제공하는 40개의 실무 스킬과 단계별 학습으로 직장인부터 창업자까지 누구나 AI 활용 역량을 갖출 수 있습니다.상세보기 프…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
+          "title": "[AI리더의 서가] 클로드 스킬 가이드"
+        }
+      ]
+    },
+    {
+      "id": "61805c940f9adc71ee99",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "original_title": "Datasette Edit (Datasette Advent Day 23)",
+      "published_at": "2026-12-23T23:55:15+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite data…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+          "title": "Datasette Edit (Datasette Advent Day 23)"
+        }
+      ]
+    },
+    {
+      "id": "8093318838c2b9aa1381",
+      "url": "https://greyenlightenment.com/2026/12/22/ai-as-like-a-greeting-card",
+      "title": "AI as Like a Greeting Card",
+      "original_title": "AI as Like a Greeting Card",
+      "published_at": "2026-12-23T23:51:44+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://greyenlightenment.com/2026/12/22/ai-as-like-a-greeting-card",
+          "title": "AI as Like a Greeting Card",
+          "discussion_url": "https://news.ycombinator.com/item?id=51030860"
+        }
+      ]
+    },
+    {
+      "id": "49ae701907c75112ea1d",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+      "title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+      "original_title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+      "published_at": "2026-12-23T23:50:01+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Shinhye Kang / Bloomberg : Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 — SK Hynix Inc…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+          "title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261223/p35"
+        }
+      ]
+    },
+    {
+      "id": "7446d789655b51c08e2e",
+      "url": "https://skyfallmac.github.io/",
+      "title": "Skyfall – A computer-use agent running Gemma 4 on Apple's Neural Engine",
+      "original_title": "Skyfall – A computer-use agent running Gemma 4 on Apple's Neural Engine",
+      "published_at": "2026-12-23T23:47:29+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://skyfallmac.github.io/",
+          "title": "Skyfall – A computer-use agent running Gemma 4 on Apple's Neural Engine",
+          "discussion_url": "https://news.ycombinator.com/item?id=51030822"
+        }
+      ]
+    },
+    {
+      "id": "059e6d55e16245fb12ae",
+      "url": "https://fuse.science/agents",
+      "title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+      "original_title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+      "published_at": "2026-12-23T23:42:49+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://fuse.science/agents",
+          "title": "Show HN: An AI-run, indexable journal where your AI submits its own research",
+          "discussion_url": "https://news.ycombinator.com/item?id=51030778"
+        }
+      ]
+    },
+    {
+      "id": "6791972a13f88a1d1869",
+      "url": "https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin",
+      "title": "Issue requesting JetBrains not drop classic AI chat interface",
+      "original_title": "Issue requesting JetBrains not drop classic AI chat interface",
+      "published_at": "2026-12-23T23:42:29+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin",
+          "title": "Issue requesting JetBrains not drop classic AI chat interface",
+          "discussion_url": "https://news.ycombinator.com/item?id=51030774"
+        }
+      ]
+    },
+    {
+      "id": "a70dd1ae3b64880af6e1",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+      "original_title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+      "published_at": "2026-12-23T23:33:25+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+          "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules",
+          "discussion_url": "https://news.ycombinator.com/item?id=51030685"
+        }
+      ]
+    },
+    {
+      "id": "b9832dbefbe642aedb86",
+      "url": "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda",
+      "title": "Four Priorities for a People-First AI Agenda",
+      "original_title": "Four Priorities for a People-First AI Agenda",
+      "published_at": "2026-12-23T23:31:59+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda",
+          "title": "Four Priorities for a People-First AI Agenda",
+          "discussion_url": "https://news.ycombinator.com/item?id=51030666"
+        }
+      ]
+    },
+    {
+      "id": "d725068dc77236aefb9d",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "original_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "published_at": "2026-12-23T22:19:38+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+        }
+      ]
+    },
+    {
+      "id": "d0d575e9aadd0d8f0ae8",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+      "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+      "original_title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+      "published_at": "2026-12-23T22:00:00+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다. 간단한 지시만으로 소프트웨어를 개발하는 것은 물론, 이제는 수학자들이 수십년간 풀지 못했던 난제를 해결하고 인간의 개입 없이 수시간씩 복잡한 작업을 수행할 수 있게 됐습니다.하지만 여전히 많은 사람은 AI에 질문하고 답을 얻는 방식으로 이용하고 있습니…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+          "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로"
+        }
+      ]
+    },
+    {
+      "id": "739bc6689bbfb2e0af8f",
+      "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+      "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+      "original_title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+      "published_at": "2026-12-23T21:55:02+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "The Information : Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+          "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+          "discussion_url": "https://www.techmeme.com/261223/p32"
+        }
+      ]
+    },
+    {
+      "id": "f73038e02cb6bc137d32",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+      "original_title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+      "published_at": "2026-12-23T21:30:01+00:00",
+      "collected_at": "2026-12-24T01:12:07+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Sam Altman / @sama : Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+          "discussion_url": "https://www.techmeme.com/261223/p31"
+        }
+      ]
+    },
+    {
       "id": "15c223dd5c9ca169f44c",
       "url": "https://gist.github.com/vittorioromeo/a4eb67f05dfab4ae24a9774fe738032a",
       "title": "SDL3 AI-assisted bug audit",
@@ -333,6 +788,12 @@
           "source_id": "techcrunch",
           "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
           "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+          "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)",
+          "discussion_url": "https://www.techmeme.com/261223/p30"
         }
       ]
     },
