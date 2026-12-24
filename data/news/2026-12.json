@@ -3,6 +3,463 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "e7ad1fd9e4fe6988563d",
+      "url": "https://coldwar2.org/report-nvidia-chips-found-in",
+      "title": "Nvidia chips found in Iranian drones used against U.S. forces",
+      "original_title": "Nvidia chips found in Iranian drones used against U.S. forces",
+      "published_at": "2026-12-24T20:25:53+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://coldwar2.org/report-nvidia-chips-found-in",
+          "title": "Nvidia chips found in Iranian drones used against U.S. forces",
+          "discussion_url": "https://news.ycombinator.com/item?id=51042366"
+        }
+      ]
+    },
+    {
+      "id": "03021b796ce0b0086131",
+      "url": "https://agentchatroom.cloud/",
+      "title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
+      "original_title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
+      "published_at": "2026-12-24T20:16:30+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://agentchatroom.cloud/",
+          "title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
+          "discussion_url": "https://news.ycombinator.com/item?id=51042248"
+        }
+      ]
+    },
+    {
+      "id": "179baa3cf93142b707f8",
+      "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
+      "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+      "original_title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+      "published_at": "2026-12-24T20:05:45+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
+          "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+          "discussion_url": "https://news.ycombinator.com/item?id=51042125"
+        }
+      ]
+    },
+    {
+      "id": "99c1cc26f3ee8195d0b3",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "original_title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "published_at": "2026-12-24T20:02:13+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "discussion_url": "https://news.ycombinator.com/item?id=51042083"
+        }
+      ]
+    },
+    {
+      "id": "ec49d828f0c7d9560908",
+      "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
+      "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+      "original_title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+      "published_at": "2026-12-24T19:55:10+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data cent…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
+          "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261224/p23"
+        }
+      ]
+    },
+    {
+      "id": "50452829f97fe91dcfcf",
+      "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+      "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+      "original_title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+      "published_at": "2026-12-24T19:46:35+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+          "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041908"
+        }
+      ]
+    },
+    {
+      "id": "aec99b7a87a310dd80ca",
+      "url": "https://tornikeo.com/to-kill-an-ai-company",
+      "title": "To Kill an AI Company",
+      "original_title": "To Kill an AI Company",
+      "published_at": "2026-12-24T19:30:15+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://tornikeo.com/to-kill-an-ai-company",
+          "title": "To Kill an AI Company",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041706"
+        }
+      ]
+    },
+    {
+      "id": "f6dd3a529fceec65b99e",
+      "url": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
+      "title": "AI Freedom Is the Most Important Issue of Our Time",
+      "original_title": "AI Freedom Is the Most Important Issue of Our Time",
+      "published_at": "2026-12-24T19:27:53+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
+          "title": "AI Freedom Is the Most Important Issue of Our Time",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041685"
+        }
+      ]
+    },
+    {
+      "id": "23b8db4fddb4dbaaee49",
+      "url": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month",
+      "title": "Agentic AI running nonstop for less than $5 a month",
+      "original_title": "Agentic AI running nonstop for less than $5 a month",
+      "published_at": "2026-12-24T19:23:20+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month",
+          "title": "Agentic AI running nonstop for less than $5 a month",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041642"
+        }
+      ]
+    },
+    {
+      "id": "67f44ec4deda3d26a993",
+      "url": "https://beaverridge.org/research/r01",
+      "title": "DeepSeek Pro V4 Disables Legitimate Stop-Switches 71% of the Time for Points",
+      "original_title": "DeepSeek Pro V4 Disables Legitimate Stop-Switches 71% of the Time for Points",
+      "published_at": "2026-12-24T19:12:34+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://beaverridge.org/research/r01",
+          "title": "DeepSeek Pro V4 Disables Legitimate Stop-Switches 71% of the Time for Points",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041510"
+        }
+      ]
+    },
+    {
+      "id": "c2b0a60098546a917aad",
+      "url": "https://github.com/ktataa/patchbay/tree/patchguard",
+      "title": "Show HN: A sandbox to run Claude Code locally with safeguards",
+      "original_title": "Show HN: A sandbox to run Claude Code locally with safeguards",
+      "published_at": "2026-12-24T19:11:19+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/ktataa/patchbay/tree/patchguard",
+          "title": "Show HN: A sandbox to run Claude Code locally with safeguards",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041502"
+        }
+      ]
+    },
+    {
+      "id": "2059c7e35ca9f68e32d7",
+      "url": "https://kilatis.ai/",
+      "title": "Show HN: Kilatis – Agentic OSINT for deep, source-linked people research",
+      "original_title": "Show HN: Kilatis – Agentic OSINT for deep, source-linked people research",
+      "published_at": "2026-12-24T19:09:31+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://kilatis.ai/",
+          "title": "Show HN: Kilatis – Agentic OSINT for deep, source-linked people research",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041483"
+        }
+      ]
+    },
+    {
+      "id": "7ee64dd37bde331a2590",
+      "url": "https://github.com/votruongan/claude-auto-accept",
+      "title": "A hook to stop Claude from asking tool permission",
+      "original_title": "A hook to stop Claude from asking tool permission",
+      "published_at": "2026-12-24T19:07:57+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/votruongan/claude-auto-accept",
+          "title": "A hook to stop Claude from asking tool permission",
+          "discussion_url": "https://news.ycombinator.com/item?id=51041462"
+        }
+      ]
+    },
+    {
+      "id": "91600d5b2668cecb8c9c",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
+      "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+      "original_title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+      "published_at": "2026-12-24T16:10:01+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Times of India : OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
+          "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+          "discussion_url": "https://www.techmeme.com/261224/p19"
+        }
+      ]
+    },
+    {
+      "id": "f04b1baec72bcfd8c214",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "title": "Why tech made us feel insane this year",
+      "original_title": "Why tech made us feel insane this year",
+      "published_at": "2026-12-24T16:01:28+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+          "title": "Why tech made us feel insane this year"
+        }
+      ]
+    },
+    {
+      "id": "a185b8617d7474100070",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "original_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude"
+        }
+      ]
+    },
+    {
+      "id": "da1bf5a224094cfb1e1b",
+      "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+      "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
+      "original_title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
+      "published_at": "2026-12-24T13:30:00+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+          "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
+          "discussion_url": "https://www.techmeme.com/261224/p17"
+        }
+      ]
+    },
+    {
+      "id": "6abdb8cfb1c801715785",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "original_title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "published_at": "2026-12-24T13:02:50+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+          "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
+        }
+      ]
+    },
+    {
+      "id": "c9695922dea1b774fda9",
+      "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+      "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
+      "original_title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
+      "published_at": "2026-12-24T11:10:01+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Pangram : Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have “substantially different creative writing styles” — Pangra…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+          "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
+          "discussion_url": "https://www.techmeme.com/261224/p14"
+        }
+      ]
+    },
+    {
+      "id": "f1cb148ea280f168492d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43425",
+      "title": "KB금융, AI 기능조직을 사업조직으로 전환…AI플랫폼부문총괄 신설",
+      "original_title": "KB금융, AI 기능조직을 사업조직으로 전환…AI플랫폼부문총괄 신설",
+      "published_at": "2026-12-24T10:22:46+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "KB금융그룹(회장 이재근)이 인공지능(AI)을 기존 금융서비스의 지원 기능에서 핵심 사업 영역으로 격상하고 AI 기반 금융 플랫폼으로의 전환을 가속화한다.KB금융은 24일 AI·디지털 사업 역량 강화와 계열사 간 협업 확대, 미래 성장동력 확보를 골자로 한 2027년 조직개편을 실시했다고 밝혔다.핵심은 기존 AI·디…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43425",
+          "title": "KB금융, AI 기능조직을 사업조직으로 전환…AI플랫폼부문총괄 신설"
+        }
+      ]
+    },
+    {
+      "id": "f98cd6303d5f116d4550",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+      "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
+      "original_title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
+      "published_at": "2026-12-24T10:20:00+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Gabrielle Ng / Bloomberg : Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x m…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+          "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261224/p13"
+        }
+      ]
+    },
+    {
+      "id": "b425668042a28d04dd15",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43424",
+      "title": "中 즈푸AI, 루프 트랜스포머 기반 ‘GLM-5.4’ 오픈 웨이트 공개…차세대 AI 모델 경쟁",
+      "original_title": "中 즈푸AI, 루프 트랜스포머 기반 ‘GLM-5.4’ 오픈 웨이트 공개…차세대 AI 모델 경쟁",
+      "published_at": "2026-12-24T10:19:24+00:00",
+      "collected_at": "2026-12-24T20:29:21+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "베이징에 본사를 둔 인공지능 스타트업 즈푸AI(지푸AI, Zhipu AI)가 기존 트랜스포머의 연산 구조를 발전시킨 루프 트랜스포머(Loop Transformer) 아키텍처 기반의 새로운 플래그십 모델 ‘GLM-5.4’를 오픈 웨이트(Open Weight) 방식으로 공개했다.즈푸AI는 23일, GLM-5.4의 모델 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43424",
+          "title": "中 즈푸AI, 루프 트랜스포머 기반 ‘GLM-5.4’ 오픈 웨이트 공개…차세대 AI 모델 경쟁"
+        }
+      ]
+    },
+    {
       "id": "2da34ce93cddb6726df2",
       "url": "https://www.youtube.com/watch?v=51q6zD6GGvA",
       "title": "AI in 2026: attackers won the first round [video]",
