@@ -3,6 +3,276 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "757fd7cd6f8ebba1cee6",
+      "url": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
+      "title": "We built an AI growth department and became its first customer",
+      "original_title": "We built an AI growth department and became its first customer",
+      "published_at": "2026-12-25T20:22:55+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
+          "title": "We built an AI growth department and became its first customer",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053448"
+        }
+      ]
+    },
+    {
+      "id": "453438652b1351267bc1",
+      "url": "https://github.com/mkh01/agent-supervisor",
+      "title": "A local dashboard for Claude Code sessions",
+      "original_title": "A local dashboard for Claude Code sessions",
+      "published_at": "2026-12-25T20:20:45+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/mkh01/agent-supervisor",
+          "title": "A local dashboard for Claude Code sessions",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053421"
+        }
+      ]
+    },
+    {
+      "id": "1259f653ad5863e4995a",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "original_title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "published_at": "2026-12-25T19:58:31+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053188"
+        }
+      ]
+    },
+    {
+      "id": "45e8fffd69ed3725d8af",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
+      "title": "Building a Private AI Homelab",
+      "original_title": "Building a Private AI Homelab",
+      "published_at": "2026-12-25T19:46:29+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
+          "title": "Building a Private AI Homelab",
+          "discussion_url": "https://news.ycombinator.com/item?id=51053076"
+        }
+      ]
+    },
+    {
+      "id": "4f1b11b27d154af6499d",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1ytch4o/approved_for_anthropic_cvp_defense_access_at_406",
+      "title": "Approved for Anthropic CVP at 4 AM, banned same day; backup Ultra banned in 8h",
+      "original_title": "Approved for Anthropic CVP at 4 AM, banned same day; backup Ultra banned in 8h",
+      "published_at": "2026-12-25T19:33:39+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1ytch4o/approved_for_anthropic_cvp_defense_access_at_406",
+          "title": "Approved for Anthropic CVP at 4 AM, banned same day; backup Ultra banned in 8h",
+          "discussion_url": "https://news.ycombinator.com/item?id=51052951"
+        }
+      ]
+    },
+    {
+      "id": "9cbcc421544dceaeb527",
+      "url": "https://github.com/Gonzaa21/flowreplay",
+      "title": "FlowReplay – Record and replay AI agent tool calls",
+      "original_title": "FlowReplay – Record and replay AI agent tool calls",
+      "published_at": "2026-12-25T19:25:28+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/Gonzaa21/flowreplay",
+          "title": "FlowReplay – Record and replay AI agent tool calls",
+          "discussion_url": "https://news.ycombinator.com/item?id=51052881"
+        }
+      ]
+    },
+    {
+      "id": "6808078777b577340b48",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "title": "Pelican brass band Christmas carols",
+      "original_title": "Pelican brass band Christmas carols",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Do…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+          "title": "Pelican brass band Christmas carols"
+        }
+      ]
+    },
+    {
+      "id": "6c87001ff23d05e06380",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367&shareType=enterprise",
+      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "original_title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "published_at": "2026-12-25T15:35:01+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367&shareType=enterprise",
+          "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261225/p10"
+        }
+      ]
+    },
+    {
+      "id": "823e62c053800ce4934c",
+      "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+      "original_title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+      "published_at": "2026-12-25T13:05:01+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "The Information : Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work — …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+          "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+          "discussion_url": "https://www.techmeme.com/261225/p7"
+        }
+      ]
+    },
+    {
+      "id": "fbc09f0517e78e9e3643",
+      "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+      "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+      "original_title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+      "published_at": "2026-12-25T11:50:00+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customer…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+          "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+          "discussion_url": "https://www.techmeme.com/261225/p6"
+        }
+      ]
+    },
+    {
+      "id": "ab31e03bd1d23021b73e",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "original_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter tem…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)"
+        }
+      ]
+    },
+    {
+      "id": "202faf320b11d1484342",
+      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
+      "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+      "original_title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+      "published_at": "2026-12-25T10:55:01+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Joshua McElwee / Reuters : Pope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power”…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
+          "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+          "discussion_url": "https://www.techmeme.com/261225/p4"
+        }
+      ]
+    },
+    {
+      "id": "c3d6c506e0b9dd0cbaf6",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
+      "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+      "original_title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+      "published_at": "2026-12-25T10:04:19+00:00",
+      "collected_at": "2026-12-25T20:26:10+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화에 4500만달러(약 600억원)를 투입하고도 배급을 포기한 것으로 밝혀졌다. 영화 제작 기간 오픈AI와 대규모 투자 및 클라우드 계약을 체결한 가운데, 앤디 재시 아마존 CEO가 직접 영화를 관람한 뒤 배급 포기를 논의한 것으로 알려졌다.월스트리트저널(WS…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
+          "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의"
+        }
+      ]
+    },
+    {
       "id": "818fa6a1494fd025046e",
       "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?smid=nytcore-ios-share&unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I",
       "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
@@ -41,6 +311,12 @@
           "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25",
           "title": "South Korea says suspected AI hack exposes data of 860k travellers",
           "discussion_url": "https://news.ycombinator.com/item?id=51047881"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25",
+          "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261225/p5"
         }
       ]
     },
