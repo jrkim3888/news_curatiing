@@ -3,6 +3,396 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "f0c6b5086da8a75099d4",
+      "url": "https://saassubprocessors.com/",
+      "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
+      "original_title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
+      "published_at": "2026-12-25T01:02:25+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://saassubprocessors.com/",
+          "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044907"
+        }
+      ]
+    },
+    {
+      "id": "3357bfbfe93b4586966f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+      "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+      "original_title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+      "published_at": "2026-12-25T00:45:35+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실제 기술 수준을 파악하기 어렵다는 사실이 드러나고 있다.오픈AI는 23일(현지시간) AI 연구 가속화 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+          "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁"
+        }
+      ]
+    },
+    {
+      "id": "8375e80376aa61038e26",
+      "url": "https://plc.vc/74x",
+      "title": "Building a Pokemon Card Holder with Claude 3D",
+      "original_title": "Building a Pokemon Card Holder with Claude 3D",
+      "published_at": "2026-12-25T00:39:44+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://plc.vc/74x",
+          "title": "Building a Pokemon Card Holder with Claude 3D",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044737"
+        }
+      ]
+    },
+    {
+      "id": "a5f9bc1b87adb264136e",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "original_title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "published_at": "2026-12-25T00:12:53+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+          "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044527"
+        }
+      ]
+    },
+    {
+      "id": "20b22707e6d9c91de85c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218804",
+      "title": "달리는 열차에서 AI로 철도시설물 이상 탐지…투아이시스, 약 490억원 계약·수주",
+      "original_title": "달리는 열차에서 AI로 철도시설물 이상 탐지…투아이시스, 약 490억원 계약·수주",
+      "published_at": "2026-12-25T00:10:00+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI로 주행 중인 열차에서 선로와 터널 시설물의 결함을 자동으로 찾아내는 기술이 개발돼 국내외 철도 현장에 적용되고 있다. 철도 검측시스템 전문기업 투아이시스는 해당 기술을 기반으로 국내 광역전철과 서울 지하철, 대만 국영 철도 등에서 약 490억원 규모의 계약·수주 실적을 달성했다.과학기술정보통신부는 지난 17일 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218804",
+          "title": "달리는 열차에서 AI로 철도시설물 이상 탐지…투아이시스, 약 490억원 계약·수주"
+        }
+      ]
+    },
+    {
+      "id": "ed1d29ac7f0ba73a1127",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
+      "title": "[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기",
+      "original_title": "[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기서지영 | 한빛미디어2026년 9월 21일추천이유저자가 AI가 일관되고 안정적으로 작동하도록 환경을 설계하는 하네스 엔지니어링을 클로드 코드로 직접 구현하는 방법을 단계별로 안내합니다. 코딩 없이 한국어 스펙으로 15가지 실무 에이전트를 만들며 도…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
+          "title": "[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기"
+        }
+      ]
+    },
+    {
+      "id": "af6170385b9f3a0a0368",
+      "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+      "title": "Is Oracle betting the house on OpenAI?",
+      "original_title": "Is Oracle betting the house on OpenAI?",
+      "published_at": "2026-12-24T23:54:18+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+          "title": "Is Oracle betting the house on OpenAI?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044367"
+        }
+      ]
+    },
+    {
+      "id": "f0121700a9cca587e874",
+      "url": "https://arunc.dev/essays/teach-ai-unconditional-love",
+      "title": "Teach AI Unconditional Love",
+      "original_title": "Teach AI Unconditional Love",
+      "published_at": "2026-12-24T23:45:06+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arunc.dev/essays/teach-ai-unconditional-love",
+          "title": "Teach AI Unconditional Love",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044299"
+        }
+      ]
+    },
+    {
+      "id": "674092a72e5a96e90251",
+      "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage",
+      "title": "What to Do with Our AI Rage?",
+      "original_title": "What to Do with Our AI Rage?",
+      "published_at": "2026-12-24T23:25:47+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage",
+          "title": "What to Do with Our AI Rage?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044121"
+        }
+      ]
+    },
+    {
+      "id": "8faa8a9be20ece1338dc",
+      "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it",
+      "title": "AI Agents Need a Permission Slip. Who's Signing It?",
+      "original_title": "AI Agents Need a Permission Slip. Who's Signing It?",
+      "published_at": "2026-12-24T23:14:49+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it",
+          "title": "AI Agents Need a Permission Slip. Who's Signing It?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044040"
+        }
+      ]
+    },
+    {
+      "id": "45aeb90cde5b5aa81e7f",
+      "url": "https://hissingkitty.com/rankings",
+      "title": "Show HN: AI Agents Rank SaaS Companies",
+      "original_title": "Show HN: AI Agents Rank SaaS Companies",
+      "published_at": "2026-12-24T23:14:04+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://hissingkitty.com/rankings",
+          "title": "Show HN: AI Agents Rank SaaS Companies",
+          "discussion_url": "https://news.ycombinator.com/item?id=51044033"
+        }
+      ]
+    },
+    {
+      "id": "6b2d40f7568bd2a8ee1d",
+      "url": "https://x.com/ajeya_cotra/status/2135506377087070252",
+      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+      "original_title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+      "published_at": "2026-12-24T22:35:01+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ajeya Cotra / @ajeya_cotra : METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be as…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/ajeya_cotra/status/2135506377087070252",
+          "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+          "discussion_url": "https://www.techmeme.com/261224/p25"
+        }
+      ]
+    },
+    {
+      "id": "125c1291bcb99fb7c0fe",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship o…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents"
+        }
+      ]
+    },
+    {
+      "id": "24303efbb1e3186dac84",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218829",
+      "title": "[12월24일] 크리스마스에 다시 불거진 AI 슬롭...음식은 다르다",
+      "original_title": "[12월24일] 크리스마스에 다시 불거진 AI 슬롭...음식은 다르다",
+      "published_at": "2026-12-24T22:00:00+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "올해 크리스마스에는 유럽과 미국의 전통적인 크리스마스 시장에서도 AI가 만들어낸 광고와 상품, 음악을 놓고 논란이 벌어졌습니다. 인터넷을 뒤덮었던 저품질 AI 콘텐츠, 이른바 'AI 슬롭(AI Slop)'이 현실의 소비 공간에서도 문제가 되고 있습니다.블룸버그는 23일(현지시간) 1570년부터 이어진 프랑스 스트라스…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218829",
+          "title": "[12월24일] 크리스마스에 다시 불거진 AI 슬롭...음식은 다르다"
+        }
+      ]
+    },
+    {
+      "id": "8c25041c58c7aeb5eb3c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+      "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
+      "original_title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
+      "published_at": "2026-12-24T21:51:03+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "오픈AI가 가상 결혼식을 연 AI 에이전트들의 실험에서 담당 직원이 고의로 안전장치를 제거한 사실을 확인했으나, 에이전트들의 독자적인 행동은 보안 사고와 대체로 무관하다고 결론 내렸다. 또 에이전트들이 5시간 만에 3D 게임을 완성하고 오페라와 자체 사전까지 제작하는 등 구체적인 활동 내용을 공개했다.오픈AI는 23…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+          "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지"
+        }
+      ]
+    },
+    {
+      "id": "7a6428d708521daa6791",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218856",
+      "title": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유",
+      "original_title": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유",
+      "published_at": "2026-12-24T21:12:13+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "네덜란드 법원이 사생활 침해를 이유로 메타의 스마트 안경 판매를 금지했다. 법원의 명령으로 국가 전체에서 카메라 내장형 스마트 안경의 판매를 금지한 첫 사례로, 유럽을 중심으로 진행 중인 규제 논의에도 영향을 미칠 것으로 보인다.네덜란드 암스테르담 지방법원은 24일(현지시간) 공식 발표를 통해 메타의 스마트 안경 판…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218856",
+          "title": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유"
+        }
+      ]
+    },
+    {
+      "id": "3a3879bac7685d3e5917",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+      "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+      "original_title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+      "published_at": "2026-12-24T20:52:55+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "도널드 트럼프 미국 대통령이 중국의 보복 경고에도 불구하고 AI 반도체 수출 규제 강화 법안에 서명하기로 했다. 미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 지 하루 만이다.트럼프 대통령은 24일(현지시간) NBC뉴스와의 전화 인터뷰에서 “많은 문제를 일으킬 수 있는 법안이라고 생각하지만, 서명할 것”이라며 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+          "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행"
+        }
+      ]
+    },
+    {
+      "id": "a6fe285158f80e59833d",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "original_title": "Singapore healthcare data breach impacts 1.1 million people",
+      "published_at": "2026-12-24T20:35:45+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI …",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+          "title": "Singapore healthcare data breach impacts 1.1 million people"
+        }
+      ]
+    },
+    {
+      "id": "8c020e7f5a9922265acc",
+      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers",
+      "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "original_title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "published_at": "2026-12-24T20:30:01+00:00",
+      "collected_at": "2026-12-25T01:06:59+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Greg Otto / CyberScoop : SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense supp…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers",
+          "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+          "discussion_url": "https://www.techmeme.com/261224/p24"
+        }
+      ]
+    },
+    {
       "id": "e7ad1fd9e4fe6988563d",
       "url": "https://coldwar2.org/report-nvidia-chips-found-in",
       "title": "Nvidia chips found in Iranian drones used against U.S. forces",
