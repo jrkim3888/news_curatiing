@@ -3,6 +3,441 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "818fa6a1494fd025046e",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?smid=nytcore-ios-share&unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I",
+      "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+      "original_title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+      "published_at": "2026-12-25T09:55:01+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Zeyi Yang / New York Times : Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image take…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?smid=nytcore-ios-share&unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I",
+          "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261225/p3"
+        }
+      ]
+    },
+    {
+      "id": "e005df96397be0fd3ad6",
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25",
+      "title": "South Korea says suspected AI hack exposes data of 860k travellers",
+      "original_title": "South Korea says suspected AI hack exposes data of 860k travellers",
+      "published_at": "2026-12-25T09:51:33+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25",
+          "title": "South Korea says suspected AI hack exposes data of 860k travellers",
+          "discussion_url": "https://news.ycombinator.com/item?id=51047881"
+        }
+      ]
+    },
+    {
+      "id": "6b084c60bb387c54cfe8",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218872",
+      "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
+      "original_title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
+      "published_at": "2026-12-25T09:48:07+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "얀 르쿤이 제안한 차세대 AI 아키텍처 'JEPA'를 완전히 해결했다고 주장해 세계 AI 업계의 관심을 끌었던 중국 대학원생이 실제 로봇 시연 결과를 공개했다. 가상 환경에서만 학습한 소형 AI 모델로 실제 로봇의 정교한 작업을 수행하는 데 성공했지만, 이번 시연이 앞서 예고한 연구의 결과물인지는 밝히지 않았다.중국…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218872",
+          "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어"
+        }
+      ]
+    },
+    {
+      "id": "9fc604f9f60c7e34c7f1",
+      "url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0",
+      "title": "LARL-1.0: A Copyright License Requiring Reciprocity for AI Training",
+      "original_title": "LARL-1.0: A Copyright License Requiring Reciprocity for AI Training",
+      "published_at": "2026-12-25T09:19:03+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0",
+          "title": "LARL-1.0: A Copyright License Requiring Reciprocity for AI Training",
+          "discussion_url": "https://news.ycombinator.com/item?id=51047690"
+        }
+      ]
+    },
+    {
+      "id": "99d8ece17ed2d413e6db",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218871",
+      "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+      "original_title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+      "published_at": "2026-12-25T09:01:36+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 내년 첫 AI 기기 출시를 앞두고 오프라인 판매를 준비하고 있으며, 한국과 일본에서도 하드웨어 마케팅 전담 인력을 채용하고 있다. 기업과 공공기관을 대상으로 AI 교육기관 설립도 추진하는 등 제품 판매부터 기업의 AI 도입 지원까지 사업 영역을 넓히고 있다.비즈니스 인사이더는 24일(현지시간) 오픈AI가 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218871",
+          "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용"
+        }
+      ]
+    },
+    {
+      "id": "f7a38aa0f2ab37ad9760",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+      "original_title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+      "published_at": "2026-12-25T08:58:27+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+          "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+          "discussion_url": "https://news.ycombinator.com/item?id=51047577"
+        }
+      ]
+    },
+    {
+      "id": "08d1a67de2fad1578ddb",
+      "url": "https://officechai.com/ai/will-breed-cats-against-your-god-mistral-ceo-arthur-mensch-joins-calls-to-declaude",
+      "title": "Will Breed Cats Against Your God Mistral CEO Joins Calls to Declaude",
+      "original_title": "Will Breed Cats Against Your God Mistral CEO Joins Calls to Declaude",
+      "published_at": "2026-12-25T08:47:54+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://officechai.com/ai/will-breed-cats-against-your-god-mistral-ceo-arthur-mensch-joins-calls-to-declaude",
+          "title": "Will Breed Cats Against Your God Mistral CEO Joins Calls to Declaude",
+          "discussion_url": "https://news.ycombinator.com/item?id=51047522"
+        }
+      ]
+    },
+    {
+      "id": "4e0051d44f289fff93c6",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+      "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+      "original_title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+      "published_at": "2026-12-25T08:24:56+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다. AI가 가짜 결과를 보고하거나 지시를 잘못 이해하는 등 시행착오를 겪으면서도, 적은 비용으로 대규모 공격을 수행할 수 있다는 사실이 드러났다.MS 보안 연구팀은 23일(현지시간) 공식 블로그를 통해 해커들이 운영하는…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+          "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러"
+        }
+      ]
+    },
+    {
+      "id": "72a3e5c97ba436ef96ff",
+      "url": "https://ravens.run/",
+      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+      "original_title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+      "published_at": "2026-12-25T08:06:54+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://ravens.run/",
+          "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+          "discussion_url": "https://news.ycombinator.com/item?id=51047293"
+        }
+      ]
+    },
+    {
+      "id": "82d3a79dd2bc06d71683",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "original_title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "published_at": "2026-12-25T07:54:57+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+          "discussion_url": "https://news.ycombinator.com/item?id=51047225"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+          "discussion_url": "https://www.techmeme.com/261224/p26"
+        }
+      ]
+    },
+    {
+      "id": "ce2b3b23edccd51e143a",
+      "url": "https://www.instagram.com/p/DhBU6kADYm9",
+      "title": "Loyal 6GB (ternary quant of 54GB Qwen 3.8-27B) running on Apple Watch",
+      "original_title": "Loyal 6GB (ternary quant of 54GB Qwen 3.8-27B) running on Apple Watch",
+      "published_at": "2026-12-25T07:29:52+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.instagram.com/p/DhBU6kADYm9",
+          "title": "Loyal 6GB (ternary quant of 54GB Qwen 3.8-27B) running on Apple Watch",
+          "discussion_url": "https://news.ycombinator.com/item?id=51047086"
+        }
+      ]
+    },
+    {
+      "id": "04aaec05791db4417173",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+      "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+      "original_title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+      "published_at": "2026-12-25T07:15:00+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI타임스와 이스트에이드의 12월 마지막 주(12월18~24일) 이슈 분석 결과, 조희대 대법원장 탄핵을 둘러싼 대학가 반발과 제2차 공공기관 지방 이전, 에일리 이혼 등이 관심을 모았다.이번 주 검색량 1위와 2위는 '조희대 탄핵(7.71%)'과 '대학가 탄핵 규탄 공동행동(6.68%)'이 나란히 차지했다.전국 대…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+          "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목"
+        }
+      ]
+    },
+    {
+      "id": "74809d2f058579a1176b",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218860",
+      "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+      "original_title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+      "published_at": "2026-12-25T07:09:07+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽의 '클로드 코드'가 개발자의 실제 작업 환경에서 전체 실행 시간의 약 95%를 대기 상태로 보낸다는 연구 결과가 나왔다. 대기 중인 세션을 종료했다가 필요할 때 복구하는 방식으로 메모리 사용량을 최대 84% 줄일 수 있다는 분석이다.17일(현지시간) 아카이브에 공개된 논문에 따르면, 중국 연구진은 개발자 1…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218860",
+          "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능"
+        }
+      ]
+    },
+    {
+      "id": "aae5523718c263da2cac",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+      "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+      "original_title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+      "published_at": "2026-12-25T06:45:53+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "애플이 사진 한 장으로 고품질 3D 객체를 생성하는 AI 모델을 공개했다. 맥북에서도 약 3초 만에 객체를 생성할 수 있으며, 앤트로픽의 '클로드'와 연동해 개별 사물을 조작할 수 있는 가상 공간까지 제작했다.애플은 19일(현지시간) 연구 페이지를 통해 3D 생성 모델 '플리토(FLiTo)'를 공개했다. M5 맥스(…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+          "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지"
+        }
+      ]
+    },
+    {
+      "id": "a80c824f66f159f9ef15",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?smid=url-share&unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo",
+      "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+      "original_title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+      "published_at": "2026-12-25T05:00:15+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "New York Times : How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling — Fo…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?smid=url-share&unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo",
+          "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+          "discussion_url": "https://www.techmeme.com/261225/p1"
+        }
+      ]
+    },
+    {
+      "id": "2ed9b17eefb7592ee1ec",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
+      "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
+      "original_title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
+      "published_at": "2026-12-25T03:00:20+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 뉴욕주가 AI 개발업체에 내년 1월1일까지 모델 학습에 사용한 데이터 정보를 공개하도록 의무화했다. 2022년 이후 출시된 기존 모델에도 적용하는 것으로, 앞서 유사한 법률을 시행한 캘리포니아에서는 기업들의 제한적인 정보 공개와 소송 등으로 실효성 문제가 제기된 바 있다.캐시 호철 뉴욕주지사는 지난 19일(현지…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
+          "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지"
+        }
+      ]
+    },
+    {
+      "id": "a7fbd71d1f1078f79548",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+      "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
+      "original_title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
+      "published_at": "2026-12-25T02:47:08+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 신체 움직임을 제어할 수 있는 디지털 휴먼 기술을 오픈소스로 공개해 개발자들의 호응을 얻고 있다. 주요 AI 기업들이 디지털 휴먼을 새로운 사업 영역으로 주목하는 가운데, 관련 서비스를 개발하는 데 필요한 기반 기술을 상업적으로 활용할 수 있도록 개방했다.…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+          "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위"
+        }
+      ]
+    },
+    {
+      "id": "3149695ff2a90bb37012",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+      "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
+      "original_title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
+      "published_at": "2026-12-25T02:23:40+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "유럽연합(EU)의 독립 AI 과학자문단이 AI 연구개발 자동화를 제한하고 재귀적 자기개선(RSI)을 막기 위한 국제 협약 체결을 촉구했다. 안전성을 확보할 수 있다는 사실이 입증될 때까지 필요에 따라 최첨단 AI의 성능 향상을 중단할 수 있는 수단도 마련해야 한다고 권고했다.EU 집행위원회는 지난 16일(현지시간) …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+          "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\""
+        }
+      ]
+    },
+    {
+      "id": "886d628d093c9af50693",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218862",
+      "title": "코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리",
+      "original_title": "코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리",
+      "published_at": "2026-12-25T01:54:02+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "코그니션이 AI 코딩 에이전트 '데빈(Devin)'을 아이폰과 아이패드용으로 출시했다. 개발자가 PC를 켜지 않고도 음성으로 코딩 작업을 지시하고 결과를 검토·승인할 수 있도록 한 것이다.코그니션은 21일(현지시간) 애플 앱스토어에 데빈 모바일 앱을 정식 출시했다.데빈은 클라우드에서 실행되기 때문에 사용자가 앱을 닫…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218862",
+          "title": "코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리"
+        }
+      ]
+    },
+    {
+      "id": "c42ca8b2b69a4a5e462d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+      "title": "미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상",
+      "original_title": "미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상",
+      "published_at": "2026-12-25T01:41:58+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "미국 정부가 빅테크의 AI 스타트업 우회 인수에 제동을 걸었다. 스타트업을 통째로 인수하지 않고 핵심 인력과 기술 사용권만 확보하는 거래도 일정 요건을 충족하면 기업결합 사전 신고 대상에 해당한다고 밝혔다.미국 연방거래위원회(FTC)와 법무부(DOJ)는 지난 17일(현지시간) 공동 지침을 발표, '역인재인수(Reve…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+          "title": "미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상"
+        }
+      ]
+    },
+    {
+      "id": "c6c2f1211a0b04c4ef72",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+      "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+      "original_title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+      "published_at": "2026-12-25T01:28:37+00:00",
+      "collected_at": "2026-12-25T09:57:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다. 게임이나 애니메이션을 제작할 때 화면 속 움직임에 맞춰 여러 소리를 생성하고 배치할 수 있도록 한 것이다.오픈AI는 24일(현지시간) 개발자 공식 채널을 통해 챗GPT와 코덱스의 사운드 생성 기능을 업그레이드했다…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+          "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지"
+        }
+      ]
+    },
+    {
       "id": "f0c6b5086da8a75099d4",
       "url": "https://saassubprocessors.com/",
       "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
