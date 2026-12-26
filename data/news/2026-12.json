@@ -3,6 +3,375 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "ad15fb2909699eed435e",
+      "url": "https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer",
+      "title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
+      "original_title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
+      "published_at": "2026-12-26T19:16:10+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer",
+          "title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
+          "discussion_url": "https://news.ycombinator.com/item?id=51065320"
+        }
+      ]
+    },
+    {
+      "id": "4d66c01b00b7f4cb63f9",
+      "url": "https://chinatter.com/p/weibo-5380508830925115",
+      "title": "Caixin: Hackers used AI to break into bank links at 50 Chinese payment firms",
+      "original_title": "Caixin: Hackers used AI to break into bank links at 50 Chinese payment firms",
+      "published_at": "2026-12-26T19:15:52+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://chinatter.com/p/weibo-5380508830925115",
+          "title": "Caixin: Hackers used AI to break into bank links at 50 Chinese payment firms",
+          "discussion_url": "https://news.ycombinator.com/item?id=51065316"
+        }
+      ]
+    },
+    {
+      "id": "c01d10538dfb3b2c79c1",
+      "url": "https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents",
+      "title": "Kray: An open-source K8s CLI for AI agents",
+      "original_title": "Kray: An open-source K8s CLI for AI agents",
+      "published_at": "2026-12-26T18:57:25+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents",
+          "title": "Kray: An open-source K8s CLI for AI agents",
+          "discussion_url": "https://news.ycombinator.com/item?id=51065054"
+        }
+      ]
+    },
+    {
+      "id": "5bea4848327daaa01b6f",
+      "url": "https://orasik.github.io/ai-zeitgeist-2026",
+      "title": "AI Zeitgeist 2026",
+      "original_title": "AI Zeitgeist 2026",
+      "published_at": "2026-12-26T18:44:43+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://orasik.github.io/ai-zeitgeist-2026",
+          "title": "AI Zeitgeist 2026",
+          "discussion_url": "https://news.ycombinator.com/item?id=51064886"
+        }
+      ]
+    },
+    {
+      "id": "c342217317bff1dbca4d",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "published_at": "2026-12-26T18:25:12+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+        }
+      ]
+    },
+    {
+      "id": "900b5241344fe9ed89ba",
+      "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "original_title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "published_at": "2026-12-26T18:01:17+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt ov…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+          "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261226/p8"
+        }
+      ]
+    },
+    {
+      "id": "70818d1d19fd632eca75",
+      "url": "https://www.youtube.com/watch?v=JPr3IV1Ww9Q",
+      "title": "The AI Guide for People Who Don't Trust AI Companies",
+      "original_title": "The AI Guide for People Who Don't Trust AI Companies",
+      "published_at": "2026-12-26T17:49:37+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=JPr3IV1Ww9Q",
+          "title": "The AI Guide for People Who Don't Trust AI Companies",
+          "discussion_url": "https://news.ycombinator.com/item?id=51064180"
+        }
+      ]
+    },
+    {
+      "id": "0402b4ed348e2770de48",
+      "url": "https://artex.lol/ai-penetration-testing",
+      "title": "ARTEX: AI Penetration Testing",
+      "original_title": "ARTEX: AI Penetration Testing",
+      "published_at": "2026-12-26T17:47:13+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://artex.lol/ai-penetration-testing",
+          "title": "ARTEX: AI Penetration Testing",
+          "discussion_url": "https://news.ycombinator.com/item?id=51064137"
+        }
+      ]
+    },
+    {
+      "id": "4eab40438d6eb0bac93a",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "original_title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "published_at": "2026-12-26T16:49:38+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT system…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+          "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "f056c5ff5691a4c9054f",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "original_title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "published_at": "2026-12-26T15:55:00+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients p…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+          "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+          "discussion_url": "https://www.techmeme.com/261226/p7"
+        }
+      ]
+    },
+    {
+      "id": "7721ec779cc5f2aac059",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
+      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "original_title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "published_at": "2026-12-26T12:30:16+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, an…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
+          "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261226/p6"
+        }
+      ]
+    },
+    {
+      "id": "3baacda590a4953577d2",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+      "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+      "original_title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+      "published_at": "2026-12-26T11:52:36+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 텍사스주에서 AI의 결혼과 재산 소유, 독립적인 계약 체결 등을 금지하는 법안이 발의됐다. AI가 인간처럼 자율적으로 행동하거나 실제로 의식을 갖추더라도 법적 인격을 인정하지 않고, 피해 발생 시 개인과 기업에 책임을 묻겠다는 취지다.텍사스주 의회에 따르면 공화당 소속 앤절라 팩스턴 주 상원의원은 지난 18일(…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+          "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\""
+        }
+      ]
+    },
+    {
+      "id": "dd8ae6bdbc40c35d9ada",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+      "original_title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+      "published_at": "2026-12-26T11:33:58+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "젠슨 황 엔비디아 CEO가 자체 언어 모델 '네모트론(Nemotron)'의 성능을 세계 최고 수준에 근접하도록 끌어올리겠다고 밝혔다. 오픈AI나 앤트로픽 등과 범용 AI로 정면 경쟁하는 대신, 협력사들이 특정 분야에서 범용 모델을 능가하는 AI를 개발할 수 있도록 지원한다는 전략이다.황 CEO는 22일(현지시간) 공…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+          "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\""
+        }
+      ]
+    },
+    {
+      "id": "9a211b6df2cd7ab0da87",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+      "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+      "original_title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+      "published_at": "2026-12-26T11:12:05+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "북한 해커들이 피해자 유인부터 악성코드 제작, 탈취한 데이터 분석까지 범행 전반에 미국산 AI를 활용한 것으로 나타났다. 실제 해킹 조직의 1년치 인터넷 사용 기록을 통해 AI가 조직적인 사이버 범죄에 활용되는 실태가 드러났다.월스트리트저널(WSJ)은 25일(현지시간) 북한 해킹 조직과 관련된 서버에서 유출된 데이터…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+          "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용"
+        }
+      ]
+    },
+    {
+      "id": "e64a4b3160330ca3c192",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+      "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+      "original_title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+      "published_at": "2026-12-26T10:58:25+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "외부 AI 에이전트의 접근을 차단해 온 아마존이 인스팅트(Instinct)와 첫 제휴를 맺은 데 이어 오픈AI, 메타와도 쇼핑 서비스 연동을 협의 중인 것으로 알려졌다. 광고 수익과 고객 데이터에 대한 통제권을 지키는 것도 중요하지만, AI를 통해 상품을 검색하고 구매하는 소비자를 놓칠 수 없다는 판단으로 풀이된다.…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+          "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다"
+        }
+      ]
+    },
+    {
+      "id": "ce65e2e9264c4132cfbc",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+      "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+      "original_title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+      "published_at": "2026-12-26T10:46:47+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "오픈AI에 646억달러(약 87조원)를 투자한 소프트뱅크가 AI 데이터센터 자회사 SB에너지의 기업공개(IPO) 계획을 보류했다. 대규모 AI 투자로 차입 부담이 커진 가운데, 손정의 회장이 추진하는 5000억달러(약 670조원) 규모의 오하이오 데이터센터 사업도 자금 조달에 어려움을 겪고 있다.블룸버그는 25일(현…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+          "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져"
+        }
+      ]
+    },
+    {
+      "id": "610a7c987c7f69a4eb02",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+      "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+      "original_title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+      "published_at": "2026-12-26T10:22:31+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "세계 7대 수학 난제인 '밀레니엄 문제'를 선정한 클레이 수학연구소(CMI)가 AI를 활용한 증명 결과가 공개된 난제 3개를 미해결 문제 목록에서 제외했다. 해결을 공식 인정한 것은 아니지만, AI의 연구 성과를 기존 미해결 문제와 구분하고 인간 수학자들의 후속 검증 과정을 주시하기로 했다.클레이 연구소는 23일(현…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+          "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외"
+        }
+      ]
+    },
+    {
+      "id": "543d89be8fcbe4dd3efe",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+      "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축",
+      "original_title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축",
+      "published_at": "2026-12-26T09:38:07+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽이 AI를 활용해 양자 위상수학 분야의 주요 연구 성과를 7700만줄의 코드로 구현했다. AI가 개별 수학 난제를 해결하는 것을 넘어 한 학문 분야의 지식을 컴퓨터로 검증하고 후속 연구에 재활용할 수 있는 체계를 구축한 것이다.앤트로픽은 23일(현지시간) 공식 블로그를 통해 양자 위상수학 전문가인 데이비드 조…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+          "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축"
+        }
+      ]
+    },
+    {
       "id": "905a1807e9d4dca99c1a",
       "url": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en",
       "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
@@ -62,6 +431,26 @@
           "url": "https://github.com/uniteonline/claude-ru-bridge",
           "title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
           "discussion_url": "https://news.ycombinator.com/item?id=51059018"
+        }
+      ]
+    },
+    {
+      "id": "9e487baae301150283ea",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+      "title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\"",
+      "original_title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\"",
+      "published_at": "2026-12-26T08:53:02+00:00",
+      "collected_at": "2026-12-26T19:18:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI가 58년 전 아폴로 8호에서 촬영한 지구 사진에서 중국의 핵실험으로 추정되는 섬광을 찾아냈다. 전문가들의 검증 결과 섬광의 위치와 촬영 시점이 당시 핵실험 기록과 부합하는 것으로 나타났으며, 사실로 확인된다면 우주에서 촬영한 핵폭발 순간의 유일한 공개 사진일 가능성이 있다.앤트로픽의 AI 연구원 니타르샨 라지쿠…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+          "title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\""
         }
       ]
     },
