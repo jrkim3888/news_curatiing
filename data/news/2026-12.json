@@ -3,6 +3,191 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "b85c44364a479b27dced",
+      "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+      "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+      "original_title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+      "published_at": "2026-12-26T00:24:43+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+          "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+          "discussion_url": "https://news.ycombinator.com/item?id=51055593"
+        }
+      ]
+    },
+    {
+      "id": "c8166988990c0a49eeb1",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "title": "Hardening Neural Networks for Space",
+      "original_title": "Hardening Neural Networks for Space",
+      "published_at": "2026-12-26T00:19:57+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+          "title": "Hardening Neural Networks for Space",
+          "discussion_url": "https://news.ycombinator.com/item?id=51055548"
+        }
+      ]
+    },
+    {
+      "id": "81b1e10c1c4f3e634c75",
+      "url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
+      "title": "Hottest AI safety job pays up to $688,000, field still can't hire fast enough",
+      "original_title": "Hottest AI safety job pays up to $688,000, field still can't hire fast enough",
+      "published_at": "2026-12-25T23:45:56+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
+          "title": "Hottest AI safety job pays up to $688,000, field still can't hire fast enough",
+          "discussion_url": "https://news.ycombinator.com/item?id=51055256"
+        }
+      ]
+    },
+    {
+      "id": "b41328d61c54e8206323",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "original_title": "2026 was the year AI pace-quitting became a thing",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race tow…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "title": "2026 was the year AI pace-quitting became a thing"
+        }
+      ]
+    },
+    {
+      "id": "3d54103b99bfac05cc3f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+      "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+      "original_title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+      "published_at": "2026-12-25T22:59:52+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다. 최근 최신 AI 모델 도입과 모바일 앱 출시, 무료 클라우드 에이전트 제공 등 잇달아 기능을 추가하며 개발자는 물론 일반 사용자 확보에도 나서고 있다.구글은 25일(현지시간) 안티그래비티 공식 X 계정을 통해 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+          "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원"
+        }
+      ]
+    },
+    {
+      "id": "a68c2200641f13586619",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "original_title": "The path to an AI-native SDLC: where and how to start",
+      "published_at": "2026-12-25T22:45:13+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+          "title": "The path to an AI-native SDLC: where and how to start",
+          "discussion_url": "https://news.ycombinator.com/item?id=51054733"
+        }
+      ]
+    },
+    {
+      "id": "345283da27809b07101e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+      "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
+      "original_title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
+      "published_at": "2026-12-25T22:40:15+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "교황 레오 14세와 영국 찰스 3세 국왕이 나란히 성탄절 메시지를 통해 AI 시대의 인간 존엄성을 강조했다. 기술이 경제적 이익과 권력 추구의 수단으로 인간을 지배해서는 안 되며, 인간성을 지키는 방향으로 발전해야 한다는 것이다.교황 레오 14세는 25일(현지시간) 바티칸 성 베드로 대성전에서 열린 성탄절 미사 강론…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+          "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\""
+        }
+      ]
+    },
+    {
+      "id": "4e639a40175e543c9e76",
+      "url": "https://x.com/wufang40615703/status/2136311263143874671",
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "original_title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "published_at": "2026-12-25T22:40:00+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafet…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/wufang40615703/status/2136311263143874671",
+          "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+          "discussion_url": "https://www.techmeme.com/261225/p14"
+        }
+      ]
+    },
+    {
+      "id": "15eba6cd281bc23b400e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+      "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+      "original_title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+      "published_at": "2026-12-25T21:52:28+00:00",
+      "collected_at": "2026-12-26T00:57:06+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "관세청의 여행자 휴대품 세관신고 시스템이 AI를 활용한 것으로 추정되는 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 파악됐다. 관세청은 긴급 대응에 나섰으나, AI가 해킹에 어떤 방식으로 활용됐는지는 공개하지 않았다.관세청은 25일 보도자료를 통해 지난 22일 여행자 휴대품 세관신고 웹에서 AI를 활용한…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+          "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출"
+        }
+      ]
+    },
+    {
       "id": "757fd7cd6f8ebba1cee6",
       "url": "https://strideinnovate.com/guides/ai-growth-department-first-customer",
       "title": "We built an AI growth department and became its first customer",
