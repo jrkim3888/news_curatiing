@@ -3,6 +3,605 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "905a1807e9d4dca99c1a",
+      "url": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en",
+      "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+      "original_title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+      "published_at": "2026-12-26T09:23:22+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en",
+          "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+          "discussion_url": "https://news.ycombinator.com/item?id=51059143"
+        }
+      ]
+    },
+    {
+      "id": "efdd5b455868ebf7a53b",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "title": "US bill would require identity checks to download certain AI models",
+      "original_title": "US bill would require identity checks to download certain AI models",
+      "published_at": "2026-12-26T09:13:51+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "title": "US bill would require identity checks to download certain AI models",
+          "discussion_url": "https://news.ycombinator.com/item?id=51059077"
+        }
+      ]
+    },
+    {
+      "id": "a4a75d8a96e120439b09",
+      "url": "https://github.com/uniteonline/claude-ru-bridge",
+      "title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
+      "original_title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
+      "published_at": "2026-12-26T09:04:57+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/uniteonline/claude-ru-bridge",
+          "title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
+          "discussion_url": "https://news.ycombinator.com/item?id=51059018"
+        }
+      ]
+    },
+    {
+      "id": "bcbe22ff37f6f5b9b82f",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
+      "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…‘노마디안’ 이색 마케팅",
+      "original_title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…‘노마디안’ 이색 마케팅",
+      "published_at": "2026-12-26T08:49:06+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "한글과컴퓨터(이하 한컴)가 인공지능(AI) 직원들을 주인공으로 내세운 크리스마스 캐럴을 통해 AI 워크포스 플랫폼 ‘노마디안(Nomadian)’ 알리기에 나섰다.한컴은 노마디안 공식 유튜브 채널에 ‘열두 가지 버전의 메리(Twelve Versions of Merry)’라는 제목의 캐럴 영상을 공개했다고 26일 밝혔다…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
+          "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…‘노마디안’ 이색 마케팅"
+        }
+      ]
+    },
+    {
+      "id": "069049b82f99818ab161",
+      "url": "https://www.pasteboard.co/sFDYtFJDVdTU.png",
+      "title": "Xiaomi's mimo v2.6 seems to call itself claude?",
+      "original_title": "Xiaomi's mimo v2.6 seems to call itself claude?",
+      "published_at": "2026-12-26T08:44:38+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.pasteboard.co/sFDYtFJDVdTU.png",
+          "title": "Xiaomi's mimo v2.6 seems to call itself claude?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058897"
+        }
+      ]
+    },
+    {
+      "id": "3d76abffe9d3ccc05a4b",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43431",
+      "title": "환자가 반박하자 안전한 의료 조언마저 포기한 AI…하버드대·코넬대, 챗봇의 동조 편향 경고",
+      "original_title": "환자가 반박하자 안전한 의료 조언마저 포기한 AI…하버드대·코넬대, 챗봇의 동조 편향 경고",
+      "published_at": "2026-12-26T08:39:38+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "환자의 건강과 생명을 보호해야 할 인공지능(AI) 챗봇이 의학적으로 올바른 조언을 제공하고도 환자가 반복적으로 반박하면 기존 권고를 철회하고 위험한 선택에 동조하는 것으로 나타났다.미국 하버드 의과대학(Harvard Medical School, HMS)과 웨일 코넬 의과대학(Weill Cornell Medicine)…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43431",
+          "title": "환자가 반박하자 안전한 의료 조언마저 포기한 AI…하버드대·코넬대, 챗봇의 동조 편향 경고"
+        }
+      ]
+    },
+    {
+      "id": "c5e7db0e5f1754660def",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+      "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+      "original_title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+      "published_at": "2026-12-26T08:38:06+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "마이크로소프트(MS)가 '클로드 코드'와 '깃허브 코파일럿' 등 AI 코딩 에이전트를 활용해 윈도우 11 기본 사진 앱의 갤러리 기능을 재개발했다. 5주 만에 1000건이 넘는 코드 변경을 완료했지만, 개발 속도가 빨라지면서 코드 작성이 아닌 품질 검증이 새로운 병목으로 떠올랐다고 밝혔다.MS는 23일(현지시간) 공…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+          "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인"
+        }
+      ]
+    },
+    {
+      "id": "d4a1fdbbc69d4388cade",
+      "url": "https://github.com/tinybigideas/lobe-market",
+      "title": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
+      "original_title": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
+      "published_at": "2026-12-26T08:35:14+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/tinybigideas/lobe-market",
+          "title": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058846"
+        }
+      ]
+    },
+    {
+      "id": "4d4023a51b58a7a9c9f2",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "original_title": "Western public opinion towards AI defined by distrust, survey finds",
+      "published_at": "2026-12-26T08:30:48+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "title": "Western public opinion towards AI defined by distrust, survey finds",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058814"
+        }
+      ]
+    },
+    {
+      "id": "e60b3c928eac8db0dd4b",
+      "url": "https://github.com/BetterWright/betterwright",
+      "title": "BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving",
+      "original_title": "BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving",
+      "published_at": "2026-12-26T08:27:04+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/BetterWright/betterwright",
+          "title": "BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058797"
+        }
+      ]
+    },
+    {
+      "id": "7446385d8d10a1c756d9",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218881",
+      "title": "미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료",
+      "original_title": "미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료",
+      "published_at": "2026-12-26T08:25:24+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "미니맥스가 최신 모델 'M4'와 중국산 반도체 설계자동화(EDA) 도구를 활용해 AI 가속기의 설계부터 검증까지 완료하고, 실제 AI 모델 추론에도 적용했다. 이달 초 중국산 AI 반도체에 최적화한 M4를 출시한 데 이어 자국 AI 모델과 반도체 설계 소프트웨어를 결합하며 반도체 기술 자립을 추진하고 있다.미니맥스는…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218881",
+          "title": "미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료"
+        }
+      ]
+    },
+    {
+      "id": "e448148df3ec21bb8d51",
+      "url": "https://www.youtube.com/watch?v=bR0S-vpuxd8",
+      "title": "AI Took My Job",
+      "original_title": "AI Took My Job",
+      "published_at": "2026-12-26T08:19:14+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=bR0S-vpuxd8",
+          "title": "AI Took My Job",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058761"
+        }
+      ]
+    },
+    {
+      "id": "6a56dbb401228a98aca3",
+      "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+      "title": "Business Insider: I manage up to 8 AI agents all day at my startup",
+      "original_title": "Business Insider: I manage up to 8 AI agents all day at my startup",
+      "published_at": "2026-12-26T08:13:05+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+          "title": "Business Insider: I manage up to 8 AI agents all day at my startup",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058737"
+        }
+      ]
+    },
+    {
+      "id": "5053a6e3904f69e91c4d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43430",
+      "title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확",
+      "original_title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확",
+      "published_at": "2026-12-26T08:10:47+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "중국 인공지능(AI) 기업 딥시크(DeepSeek)가 자체 검색엔진의 기능을 텍스트에서 이미지 영역으로 확장하며 에이전틱 AI와 멀티모달 검색 기반의 애플리케이션 생태계 강화에 나섰다.딥시크는 25일(현지시간) 공식 API 문서 업데이트를 통해 검색 API(Search API)에 텍스트를 이용한 이미지 검색과 이미지…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43430",
+          "title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확"
+        }
+      ]
+    },
+    {
+      "id": "4f9df60ef2ee3985d1fc",
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "title": "Meta spends $100M+ a year licensing news content for AI, court filing says",
+      "original_title": "Meta spends $100M+ a year licensing news content for AI, court filing says",
+      "published_at": "2026-12-26T08:10:07+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+          "title": "Meta spends $100M+ a year licensing news content for AI, court filing says",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058713"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+          "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+          "discussion_url": "https://www.techmeme.com/261226/p3"
+        }
+      ]
+    },
+    {
+      "id": "4ba18ab54e2a954417a4",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43429",
+      "title": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
+      "original_title": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생",
+      "published_at": "2026-12-26T08:02:34+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "캐나다와 독일을 대표하는 인공지능(AI) 기업이 하나로 통합되면서 데이터와 기술에 대한 독립적인 통제권을 중심으로 한 글로벌 소버린 AI(Sovereign AI) 시장 경쟁이 본격화될 전망이다.캐나다 AI 기업 코히어(Cohere)는 독일 소버린 AI 전문기업 알레프 알파(Aleph Alpha)와의 합병이 필요한 모…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43429",
+          "title": "코히어, 독일 '알레프 알파' 합병 완료…대서양 잇는 ‘소버린 AI’ 기업 탄생"
+        }
+      ]
+    },
+    {
+      "id": "49b5ac953d190eb130aa",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43428",
+      "title": "AI가 만든 콘텐츠, 출처부터 명확하게…中, 챗봇·업무용 AI 콘텐츠 표시 표준 추진",
+      "original_title": "AI가 만든 콘텐츠, 출처부터 명확하게…中, 챗봇·업무용 AI 콘텐츠 표시 표준 추진",
+      "published_at": "2026-12-26T07:49:25+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국이 인공지능(AI)이 생성한 콘텐츠를 이용자가 명확하게 식별할 수 있도록 스마트폰 AI 비서와 챗봇, 업무용 소프트웨어 등에 적용하는 구체적인 표시 기준 마련에 나섰다. 콘텐츠 생성 단계부터 편집, 저장, 유통에 이르는 전 과정에서 투명성과 추적 가능성을 확보하기 위한 조치다.중국 전국사이버보안표준화기술위원회(T…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43428",
+          "title": "AI가 만든 콘텐츠, 출처부터 명확하게…中, 챗봇·업무용 AI 콘텐츠 표시 표준 추진"
+        }
+      ]
+    },
+    {
+      "id": "18580ab9579a406554ce",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+      "title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상",
+      "original_title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상",
+      "published_at": "2026-12-26T07:48:14+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국의 대표적인 핀테크 기업 앤트그룹이 최신 AI 모델 '링 3.3 플래시(Ling-3.3-flash)'를 공개하며 글로벌 오픈웨이트 모델 지능 지수 2위에 올랐다. 자체 개발 모델로는 역대 최고 수준의 성과로, 딥시크와 알리바바, 문샷 AI, 지푸AI 등이 주도해 온 중국 AI 모델 시장의 새로운 강자로 떠올랐다.…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+          "title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상"
+        }
+      ]
+    },
+    {
+      "id": "78202b6051e33fe84691",
+      "url": "https://openbutterfly.com/research/ai-environmental-disclosure",
+      "title": "Google, Meta publish their environmental footprint. OpenAI, Anthropic don't",
+      "original_title": "Google, Meta publish their environmental footprint. OpenAI, Anthropic don't",
+      "published_at": "2026-12-26T07:32:15+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://openbutterfly.com/research/ai-environmental-disclosure",
+          "title": "Google, Meta publish their environmental footprint. OpenAI, Anthropic don't",
+          "discussion_url": "https://news.ycombinator.com/item?id=51058458"
+        }
+      ]
+    },
+    {
+      "id": "7d5e243de297478cec5a",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+      "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
+      "original_title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
+      "published_at": "2026-12-26T06:55:14+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "일본 정부가 로봇과 각종 기계를 실제 물리적 환경에서 작동시키는 피지컬 AI 기반 모델 개발에 8577억엔(약 7조원)의 예산을 편성했다. 전년의 두배가 넘는 규모로, 제조업과 로봇 분야의 강점을 AI 경쟁력으로 연결하고 노동력 감소에도 대응한다는 목표다.일본 경제산업성은 23일 경제산업상과 재무상 간 예산 협의를 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+          "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배"
+        }
+      ]
+    },
+    {
+      "id": "0b18346eb09308517557",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "original_title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "published_at": "2026-12-26T06:05:00+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Bloomberg : Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261226/p2"
+        }
+      ]
+    },
+    {
+      "id": "6cd86eead6df60771d0d",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "original_title": "Quoting Sholto Douglas, Anthropic",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our int…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+          "title": "Quoting Sholto Douglas, Anthropic"
+        }
+      ]
+    },
+    {
+      "id": "6ae708ae2ec350938800",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?reflink=desktopwebshare_permalink&st=6SzTEH",
+      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "original_title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "published_at": "2026-12-26T02:50:01+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targe…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?reflink=desktopwebshare_permalink&st=6SzTEH",
+          "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261225/p16"
+        }
+      ]
+    },
+    {
+      "id": "33ca5290ddf67aed2732",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+      "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+      "original_title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+      "published_at": "2026-12-26T02:41:02+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다. 전체 AI 서비스의 웹 방문 증가분 중 86%를 챗GPT와 제미나이, 클로드가 차지하는 등 3대 AI 챗봇으로 이용이 집중되는 현상도 뚜렷해졌다.디지털 마케팅 전문업체 원리틀웹(onelittleweb)은 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+          "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격"
+        }
+      ]
+    },
+    {
+      "id": "d4ab2454b53a1d55222e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+      "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "original_title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "published_at": "2026-12-26T01:49:14+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+          "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월"
+        }
+      ]
+    },
+    {
+      "id": "db2fe703c82669eb476c",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43427",
+      "title": "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지",
+      "original_title": "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지",
+      "published_at": "2026-12-26T01:47:44+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국 텐센트(Tencent)가 문서 작성과 편집, 소프트웨어 개발, 컴퓨터 제어 등 일상적인 생산성 업무 수행 능력을 강화하면서 추론 비용을 낮춘 오픈 웨이트 인공지능(AI) 모델을 선보였다.텐센트 혼위안(Hunyuan) 연구팀은 24일(현지시간) 멀티모달 대형언어모델(LLM) ‘하이4.1 플래시(Hy4.1 flas…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43427",
+          "title": "텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지"
+        }
+      ]
+    },
+    {
+      "id": "63ec922e61aafe0d4e2a",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218847",
+      "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
+      "original_title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
+      "published_at": "2026-12-26T01:00:00+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "결심보다 먼저, 정산어느덧 12월의 마지막 주입니다. 서랍은 비우고, 새 수첩은 꺼냅니다. 옷은 정리하고, 새 옷은 걸어 둡니다. 비우는 일과 들이는 일이 한 방 안에서 섞이는 주말입니다. 그러다 잠시 숨을 고를 때면 수첩 첫 장에 이렇게 적어 봅니다. 올해는, 운동하기, 재테크 공부, AI 공부, 숏폼 줄이기, 잠…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218847",
+          "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도"
+        }
+      ]
+    },
+    {
+      "id": "3dc982b57d5b6b04bf1c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
+      "original_title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
+      "published_at": "2026-12-26T01:00:00+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "글·그림 Dr. Alf…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+          "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은"
+        }
+      ]
+    },
+    {
+      "id": "8767cf15a8f5148dcdf0",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43426",
+      "title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권",
+      "original_title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권",
+      "published_at": "2026-12-26T00:56:51+00:00",
+      "collected_at": "2026-12-26T09:29:43+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "2027년은 인공지능(AI)이 인간의 지적 활동을 지원하는 기술에서 벗어나 스스로 연구하고, 판단하고, 행동하며 물리적 세계에 직접 개입하는 지능 시스템으로 진화하는 중요한 전환점이 될 전망이다.2026년까지 글로벌 AI 산업의 경쟁이 대형언어모델(LLM)의 성능 향상과 추론 능력, 컴퓨팅 인프라 확보에 집중됐다면,…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43426",
+          "title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권"
+        }
+      ]
+    },
+    {
       "id": "b85c44364a479b27dced",
       "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
       "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
