@@ -3,6 +3,172 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "89bad518b0972eb38958",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+      "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "original_title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "published_at": "2026-12-27T00:02:00+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+          "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\""
+        }
+      ]
+    },
+    {
+      "id": "bc9ecc684db2b37f0fb9",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "original_title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "published_at": "2026-12-26T23:33:23+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/boristsr/buncha.ai",
+          "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+          "discussion_url": "https://news.ycombinator.com/item?id=51068182"
+        }
+      ]
+    },
+    {
+      "id": "e97bdca7d711ddd6a394",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+      "original_title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+      "published_at": "2026-12-26T23:01:31+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+          "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+          "discussion_url": "https://news.ycombinator.com/item?id=51067864"
+        }
+      ]
+    },
+    {
+      "id": "c15b90e3fae5242d5000",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "original_title": "Can AI Do Your Taxes? Not Quite Yet",
+      "published_at": "2026-12-26T22:49:13+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+          "title": "Can AI Do Your Taxes? Not Quite Yet",
+          "discussion_url": "https://news.ycombinator.com/item?id=51067754"
+        }
+      ]
+    },
+    {
+      "id": "f920505f4af81481b1db",
+      "url": "https://www.youtube.com/watch?v=ECtdDr007Ao",
+      "title": "Generative AI, 9 years ago",
+      "original_title": "Generative AI, 9 years ago",
+      "published_at": "2026-12-26T22:38:21+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=ECtdDr007Ao",
+          "title": "Generative AI, 9 years ago",
+          "discussion_url": "https://news.ycombinator.com/item?id=51067650"
+        }
+      ]
+    },
+    {
+      "id": "f074421b8662fa92c368",
+      "url": "https://wisdomtable.ai/story.html",
+      "title": "What 25,000 visiters taught an 80-year-old about building with AI",
+      "original_title": "What 25,000 visiters taught an 80-year-old about building with AI",
+      "published_at": "2026-12-26T21:44:25+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://wisdomtable.ai/story.html",
+          "title": "What 25,000 visiters taught an 80-year-old about building with AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51067083"
+        }
+      ]
+    },
+    {
+      "id": "61370bd397a66a471166",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "original_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "published_at": "2026-12-26T21:30:32+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five …",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+        }
+      ]
+    },
+    {
+      "id": "e7303f4598385f62eeee",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "original_title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "published_at": "2026-12-26T20:10:03+00:00",
+      "collected_at": "2026-12-27T00:24:23+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will f…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+          "discussion_url": "https://www.techmeme.com/261226/p9"
+        }
+      ]
+    },
+    {
       "id": "ad15fb2909699eed435e",
       "url": "https://llazzaro.itch.io/pixeldrawer/devlog/1915891/how-to-keep-pixel-art-stable-with-an-ai-agent-in-pixeldrawer",
       "title": "PixelDrawer: Giving AI agents pixel-level control over sprite animations",
@@ -124,6 +290,12 @@
           "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
           "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
           "discussion_url": "https://www.techmeme.com/261226/p8"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+          "title": "Small businesses fuel rise in AI slop on the high street",
+          "discussion_url": "https://news.ycombinator.com/item?id=51068546"
         }
       ]
     },
