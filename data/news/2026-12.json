@@ -3,6 +3,258 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "6a91f453d22cfea2c8c0",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "title": "Things AI won't do in 2027",
+      "original_title": "Things AI won't do in 2027",
+      "published_at": "2026-12-27T19:18:59+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "title": "Things AI won't do in 2027",
+          "discussion_url": "https://news.ycombinator.com/item?id=51077159"
+        }
+      ]
+    },
+    {
+      "id": "6fda9bfb6b987db86f23",
+      "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+      "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+      "original_title": "In an experiment, an AI model produced 52 citations. Only two were real",
+      "published_at": "2026-12-27T19:14:19+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+          "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+          "discussion_url": "https://news.ycombinator.com/item?id=51077114"
+        }
+      ]
+    },
+    {
+      "id": "5b51121c92a80e002aa4",
+      "url": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design",
+      "title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
+      "original_title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
+      "published_at": "2026-12-27T18:46:04+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design",
+          "title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
+          "discussion_url": "https://news.ycombinator.com/item?id=51076853"
+        }
+      ]
+    },
+    {
+      "id": "8ef91e9b7c7a0f9d8c7a",
+      "url": "https://wrapped2026.artfish.ai/",
+      "title": "Show HN: 2026 AI Wrapped – An interactive calendar of the year in AI",
+      "original_title": "Show HN: 2026 AI Wrapped – An interactive calendar of the year in AI",
+      "published_at": "2026-12-27T18:12:43+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://wrapped2026.artfish.ai/",
+          "title": "Show HN: 2026 AI Wrapped – An interactive calendar of the year in AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51076544"
+        }
+      ]
+    },
+    {
+      "id": "c35754e170ee60530a80",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "original_title": "Asia-Pacific ends 2026 on high cyber alert",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at …",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+          "title": "Asia-Pacific ends 2026 on high cyber alert"
+        }
+      ]
+    },
+    {
+      "id": "626a9cf1fa76876d35b8",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "original_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "title": "Dedicated cryptanalysis safeguards for Gemini"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+          "discussion_url": "https://www.techmeme.com/261227/p9"
+        }
+      ]
+    },
+    {
+      "id": "f3ea9dd112376ba6bb47",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?smid=url-share&unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q",
+      "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+      "original_title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+      "published_at": "2026-12-27T13:00:13+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Humza Jilani / New York Times : Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their A…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?smid=url-share&unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q",
+          "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261227/p8"
+        }
+      ]
+    },
+    {
+      "id": "e47576676425218ae7ec",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "title": "Endings and Beginnings",
+      "original_title": "Endings and Beginnings",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I s…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+          "title": "Endings and Beginnings"
+        }
+      ]
+    },
+    {
+      "id": "9e068f846346c461f1ee",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+      "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+      "original_title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+      "published_at": "2026-12-27T10:47:27+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI가 자신의 실행 환경인 '하네스(Harness)'를 스스로 수정하고, 개선된 환경에서 다시 자기개선을 진행해 성능을 높일 수 있다는 연구 결과가 나왔다. 실험에 참여한 주요 AI 모델 7종 모두 성능이 향상됐으며, 앤트로픽의 '클로드 오퍼스 5'가 가장 큰 개선 효과를 보였다.캐나다 워털루대학교와 브리티시컬럼비아…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+          "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공"
+        }
+      ]
+    },
+    {
+      "id": "5605eca335dbfedaccdb",
+      "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
+      "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
+      "original_title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
+      "published_at": "2026-12-27T10:01:03+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Tabby Kinder / Financial Times : Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red team…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
+          "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261227/p7"
+        }
+      ]
+    },
+    {
+      "id": "409d8103f2cc7e8dc6de",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43436",
+      "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
+      "original_title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
+      "published_at": "2026-12-27T10:00:14+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "SK하이닉스가 차세대 인공지능(AI)용 고대역폭메모리(HBM)인 ‘HBM4E’ 개발을 완료하고 양산에 돌입했다고 27일 밝혔다.양산 제품은 32Gb(기가비트) D램 칩 8개를 적층한 32GB(기가바이트) 용량의 HBM4E 8단 제품이다. AI 가속기의 대규모 확산에 따라 8단 제품 중심으로 재편되는 고객 수요에 선제…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43436",
+          "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현"
+        }
+      ]
+    },
+    {
+      "id": "3c7b06af07d3fc11643c",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+      "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+      "original_title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+      "published_at": "2026-12-27T09:46:39+00:00",
+      "collected_at": "2026-12-27T19:27:42+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "유럽연합(EU)의 지원을 받아 개발 중인 독자 AI 모델 '유로파(EUROPA)'가 수개월 내 초기 버전을 선보일 예정이다. 유럽은 제조업 등 기존 강점 분야의 AI 도입에 집중해 왔지만, 산업 경쟁력과 기술 주권을 확보하려면 기반이 되는 최첨단 AI 모델 경쟁도 포기해서는 안 된다는 목소리가 커지고 있다.파이낸셜 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+          "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전"
+        }
+      ]
+    },
+    {
       "id": "3d555aef275b17438b3f",
       "url": "https://trinkle23897.github.io/beating-neural-nets",
       "title": "Beating Neural Nets with Code",
@@ -911,6 +1163,12 @@
           "source_id": "bleepingcomputer",
           "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
           "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+        },
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+          "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
+          "discussion_url": "https://www.techmeme.com/261227/p10"
         }
       ]
     },
@@ -932,6 +1190,12 @@
           "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
           "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
           "discussion_url": "https://www.techmeme.com/261226/p7"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+          "title": "Doctors worried after AI found to abandon medical advice as patients push back",
+          "discussion_url": "https://news.ycombinator.com/item?id=51076428"
         }
       ]
     },
