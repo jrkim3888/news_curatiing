@@ -3,6 +3,405 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "816423bf013262927eda",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218906",
+      "title": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충",
+      "original_title": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충",
+      "published_at": "2026-12-28T00:35:51+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO가 출시를 앞둔 '그록 4.8'의 내부 성능 평가 결과를 공개했다. 기존 모델보다 종합 지능 평가 순위가 20계단 상승한 것으로, 최근 기업용 AI와 코딩 시장에서 경쟁사에 밀린 그록의 반전을 꾀하고 있다.머스크 CEO는 27일(한국시간) X를 통해 아티피셜 애널리시스(AA)의 종합 지능 지수를 기…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218906",
+          "title": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충"
+        }
+      ]
+    },
+    {
+      "id": "ebaceb0c663db51e0402",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43440",
+      "title": "미소정보기술, 온톨로지 기반 지식 운영 플랫폼 ‘온토플로우’ GS인증 1등급 획득",
+      "original_title": "미소정보기술, 온톨로지 기반 지식 운영 플랫폼 ‘온토플로우’ GS인증 1등급 획득",
+      "published_at": "2026-12-28T00:34:05+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "멀티모달 데이터 플랫폼 및 AI 전문기업 미소정보기술(대표 남상도)은 자사의 온톨로지 기반 지식 운영 플랫폼 ‘온토플로우(OntoFlow)’가 한국산업기술시험원(KTL)으로부터 소프트웨어 품질인증인 GS(Good Software)인증 1등급을 획득했다고 28일 밝혔다.GS인증은 국제표준(ISO/IEC)을 기반으로 실…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43440",
+          "title": "미소정보기술, 온톨로지 기반 지식 운영 플랫폼 ‘온토플로우’ GS인증 1등급 획득"
+        }
+      ]
+    },
+    {
+      "id": "a22bfa4272c07438daef",
+      "url": "https://echo.ls/smb1-ace",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "original_title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "published_at": "2026-12-28T00:21:13+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://echo.ls/smb1-ace",
+          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079811"
+        }
+      ]
+    },
+    {
+      "id": "72209a6e923f295fd9a8",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "original_title": "AI in 2050: Three obsessions and a utopia",
+      "published_at": "2026-12-28T00:19:36+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079804"
+        }
+      ]
+    },
+    {
+      "id": "4612e4661399859c93ee",
+      "url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "title": "Can America beat China in open AI models?",
+      "original_title": "Can America beat China in open AI models?",
+      "published_at": "2026-12-28T00:12:41+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "title": "Can America beat China in open AI models?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079760"
+        }
+      ]
+    },
+    {
+      "id": "7bba698e06b332624e02",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "original_title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "published_at": "2026-12-28T00:07:54+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079731"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079241"
+        }
+      ]
+    },
+    {
+      "id": "cf6b118002c3619c5224",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
+      "title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+      "original_title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "백엔드 개발자를 위한 시스템 설계 with 클로드 코드손경덕 | 영진닷컴2026년 12월 18일추천이유저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인 주도 설계의 실제 적용 방법을 보여줍니다. 독자는 아키텍처 선택, 이벤트 기반 연동, 동시성 설계 등 실무 문제를 해결…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
+          "title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드"
+        }
+      ]
+    },
+    {
+      "id": "f06d3d6f5996dc7261c9",
+      "url": "https://kylemcdonald.github.io/neural-clouds",
+      "title": "Neural Cloud Shader",
+      "original_title": "Neural Cloud Shader",
+      "published_at": "2026-12-27T23:45:41+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://kylemcdonald.github.io/neural-clouds",
+          "title": "Neural Cloud Shader",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079583"
+        }
+      ]
+    },
+    {
+      "id": "061354fa7fa0716048f7",
+      "url": "https://goalkicker.app/",
+      "title": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
+      "original_title": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
+      "published_at": "2026-12-27T23:44:26+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://goalkicker.app/",
+          "title": "Show HN: GoalKicker, so the goal you planned with Claude or ChatGPT gets done",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079573"
+        }
+      ]
+    },
+    {
+      "id": "9230feba62c26ba04d39",
+      "url": "https://peoplemakethings.com/not-literally",
+      "title": "Why AI still misses half the jokes in a phone call",
+      "original_title": "Why AI still misses half the jokes in a phone call",
+      "published_at": "2026-12-27T23:41:45+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://peoplemakethings.com/not-literally",
+          "title": "Why AI still misses half the jokes in a phone call",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079545"
+        }
+      ]
+    },
+    {
+      "id": "929465d754ff1b105476",
+      "url": "https://versyx.digital/versyxdesk",
+      "title": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
+      "original_title": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
+      "published_at": "2026-12-27T23:38:50+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://versyx.digital/versyxdesk",
+          "title": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079527"
+        }
+      ]
+    },
+    {
+      "id": "24d1b5f80cb0bfdec471",
+      "url": "https://deltaduck.club/scouts",
+      "title": "AI Stock Investment Scouts",
+      "original_title": "AI Stock Investment Scouts",
+      "published_at": "2026-12-27T23:37:45+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://deltaduck.club/scouts",
+          "title": "AI Stock Investment Scouts",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079517"
+        }
+      ]
+    },
+    {
+      "id": "42146409c91b9c4c5d8a",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43437",
+      "title": "이스트소프트, 파일 미리보기·변환 통합 유틸리티 ‘알퀵뷰’ 출시",
+      "original_title": "이스트소프트, 파일 미리보기·변환 통합 유틸리티 ‘알퀵뷰’ 출시",
+      "published_at": "2026-12-27T23:36:04+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI) 서비스 전문 기업 이스트소프트(대표 정상원)는 다양한 형식의 파일을 별도 프로그램 실행 없이 확인하고 변환할 수 있는 알툴즈 신규 유틸리티 ‘알퀵뷰(ALQuickView)’를 정식 출시했다고 28일 밝혔다.알퀵뷰는 파일을 선택한 뒤 스페이스바를 누르면 한글(HWP·HWPX), PDF, 오피스 문서, …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43437",
+          "title": "이스트소프트, 파일 미리보기·변환 통합 유틸리티 ‘알퀵뷰’ 출시"
+        }
+      ]
+    },
+    {
+      "id": "fb42f268b9c13315c196",
+      "url": "https://feednex.us/",
+      "title": "FeedNexus: Live Data Feeds for AI and Humans",
+      "original_title": "FeedNexus: Live Data Feeds for AI and Humans",
+      "published_at": "2026-12-27T23:24:18+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://feednex.us/",
+          "title": "FeedNexus: Live Data Feeds for AI and Humans",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079401"
+        }
+      ]
+    },
+    {
+      "id": "26467b8150c2cccf6697",
+      "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "original_title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "published_at": "2026-12-27T23:15:04+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "discussion_url": "https://news.ycombinator.com/item?id=51079320"
+        }
+      ]
+    },
+    {
+      "id": "fd0c5be87a29bbd9a719",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+      "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+      "original_title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+      "published_at": "2026-12-27T23:05:00+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Albertina Torsoli / Bloomberg : Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and se…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+          "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261227/p14"
+        }
+      ]
+    },
+    {
+      "id": "7f526381658765fe3047",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+        }
+      ]
+    },
+    {
+      "id": "3cfe295f23021aa834e6",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+      "original_title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+      "published_at": "2026-12-27T20:15:00+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261227/p11"
+        }
+      ]
+    },
+    {
+      "id": "20ffc8394e1413d47cb2",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "original_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "collected_at": "2026-12-28T00:40:35+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+        }
+      ]
+    },
+    {
       "id": "6a91f453d22cfea2c8c0",
       "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "title": "Things AI won't do in 2027",
