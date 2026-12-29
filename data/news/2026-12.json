@@ -3,6 +3,670 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "9959a17548a9c6a4a54d",
+      "url": "https://cuebump.com/get-started.html",
+      "title": "Show HN: CueBump – One Set of Agent Rules for Claude Code, Codex, and Cursor",
+      "original_title": "Show HN: CueBump – One Set of Agent Rules for Claude Code, Codex, and Cursor",
+      "published_at": "2026-12-29T21:42:45+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://cuebump.com/get-started.html",
+          "title": "Show HN: CueBump – One Set of Agent Rules for Claude Code, Codex, and Cursor",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110556"
+        }
+      ]
+    },
+    {
+      "id": "609cebb46ac5f0e07c34",
+      "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+      "title": "FBI Investigates Hack That Stole Code from Google's Most Powerful AI Model",
+      "original_title": "FBI Investigates Hack That Stole Code from Google's Most Powerful AI Model",
+      "published_at": "2026-12-29T21:27:32+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+          "title": "FBI Investigates Hack That Stole Code from Google's Most Powerful AI Model",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110319"
+        }
+      ]
+    },
+    {
+      "id": "01b6f42716a729dce751",
+      "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+      "title": "The AI encryption scare, explained with a minimum of math and jargon",
+      "original_title": "The AI encryption scare, explained with a minimum of math and jargon",
+      "published_at": "2026-12-29T21:25:52+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+          "title": "The AI encryption scare, explained with a minimum of math and jargon",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110286"
+        }
+      ]
+    },
+    {
+      "id": "b4a574e82852cc8fe78c",
+      "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "title": "How Claude Code's compaction changed and what it means for your context",
+      "original_title": "How Claude Code's compaction changed and what it means for your context",
+      "published_at": "2026-12-29T21:22:36+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+          "title": "How Claude Code's compaction changed and what it means for your context",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110228"
+        }
+      ]
+    },
+    {
+      "id": "2a2e4a9da66462c10dd5",
+      "url": "https://inzuapp.com/en",
+      "title": "Show HN: Inzuapp – AI assistant for restaurant pricing and profitability",
+      "original_title": "Show HN: Inzuapp – AI assistant for restaurant pricing and profitability",
+      "published_at": "2026-12-29T21:16:45+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://inzuapp.com/en",
+          "title": "Show HN: Inzuapp – AI assistant for restaurant pricing and profitability",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110139"
+        }
+      ]
+    },
+    {
+      "id": "fbf593d9443ca866ff13",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?smid=url-share&unlocked_article_code=1.blE.BjzB._eFMBRVCrqY2",
+      "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
+      "original_title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
+      "published_at": "2026-12-29T21:15:04+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Cade Metz / New York Times : At an event this summer, Alexandr Wang said AI will create “incredible abundance”, build better businesses than humans, show “capitalism is a false …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?smid=url-share&unlocked_article_code=1.blE.BjzB._eFMBRVCrqY2",
+          "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261229/p18"
+        }
+      ]
+    },
+    {
+      "id": "2b92fecdc645f3449ad8",
+      "url": "https://blog.isquaredsoftware.com/2026/12/ai-thoughts-part-3-more-opinions",
+      "title": "My Thoughts on AI, Part 3: Experiences, Evolution, and More Opinions",
+      "original_title": "My Thoughts on AI, Part 3: Experiences, Evolution, and More Opinions",
+      "published_at": "2026-12-29T21:14:44+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://blog.isquaredsoftware.com/2026/12/ai-thoughts-part-3-more-opinions",
+          "title": "My Thoughts on AI, Part 3: Experiences, Evolution, and More Opinions",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110111"
+        }
+      ]
+    },
+    {
+      "id": "7062111a418a09d81661",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699",
+      "title": "Amazon's AI health assistant can be tricked into exposing own security flaws",
+      "original_title": "Amazon's AI health assistant can be tricked into exposing own security flaws",
+      "published_at": "2026-12-29T21:13:25+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699",
+          "title": "Amazon's AI health assistant can be tricked into exposing own security flaws",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110099"
+        }
+      ]
+    },
+    {
+      "id": "f1a701c72a8c1fe7ebcd",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "title": "Predictions for AI in 2027",
+      "original_title": "Predictions for AI in 2027",
+      "published_at": "2026-12-29T21:10:48+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+          "title": "Predictions for AI in 2027",
+          "discussion_url": "https://news.ycombinator.com/item?id=51110060"
+        }
+      ]
+    },
+    {
+      "id": "0b53bdf1f609dd30f1f9",
+      "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
+      "title": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
+      "original_title": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
+      "published_at": "2026-12-29T21:05:10+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
+          "title": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
+          "discussion_url": "https://news.ycombinator.com/item?id=51109973"
+        }
+      ]
+    },
+    {
+      "id": "0580b77c04b7f876f590",
+      "url": "https://www.gameaipro.com/",
+      "title": "Collected Wisdom of Game AI Professionals (2021)",
+      "original_title": "Collected Wisdom of Game AI Professionals (2021)",
+      "published_at": "2026-12-29T21:02:59+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.gameaipro.com/",
+          "title": "Collected Wisdom of Game AI Professionals (2021)",
+          "discussion_url": "https://news.ycombinator.com/item?id=51109934"
+        }
+      ]
+    },
+    {
+      "id": "1ba7849069e277240b05",
+      "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+      "title": "Google Is Banning Gmail API Scripts with Claude Code and Codex",
+      "original_title": "Google Is Banning Gmail API Scripts with Claude Code and Codex",
+      "published_at": "2026-12-29T20:59:12+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+          "title": "Google Is Banning Gmail API Scripts with Claude Code and Codex",
+          "discussion_url": "https://news.ycombinator.com/item?id=51109874"
+        }
+      ]
+    },
+    {
+      "id": "dd69ac9bbb30784c7db6",
+      "url": "https://www.kernel.org/doc/html/next/process/coding-assistants.html",
+      "title": "Linux Kernel guidelines for AI-assisted contributions",
+      "original_title": "Linux Kernel guidelines for AI-assisted contributions",
+      "published_at": "2026-12-29T20:57:10+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.kernel.org/doc/html/next/process/coding-assistants.html",
+          "title": "Linux Kernel guidelines for AI-assisted contributions",
+          "discussion_url": "https://news.ycombinator.com/item?id=51109848"
+        }
+      ]
+    },
+    {
+      "id": "ddc590b3cc6ac236e964",
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?smid=url-share&unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah",
+      "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
+      "original_title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
+      "published_at": "2026-12-29T20:50:00+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "New York Times : Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?smid=url-share&unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah",
+          "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
+          "discussion_url": "https://www.techmeme.com/261229/p17"
+        }
+      ]
+    },
+    {
+      "id": "05ae997afa8534001ef9",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "original_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to f…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
+        }
+      ]
+    },
+    {
+      "id": "603a3abd7fcc33fbc564",
+      "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai",
+      "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+      "original_title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+      "published_at": "2026-12-29T19:45:11+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Joseph Howlett / Scientific American : An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's “grand unified theory”; an ongoing aud…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai",
+          "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+          "discussion_url": "https://www.techmeme.com/261229/p16"
+        }
+      ]
+    },
+    {
+      "id": "50ff8fd4110b293730bc",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "original_title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "published_at": "2026-12-29T19:17:32+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+        }
+      ]
+    },
+    {
+      "id": "95849759b7ea6505098b",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29",
+      "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+      "original_title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+      "published_at": "2026-12-29T18:55:01+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Reuters : Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a “security incident” — A hac…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29",
+          "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261229/p15"
+        }
+      ]
+    },
+    {
+      "id": "cbbbcc75cc1d93fea77d",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
+      "original_title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
+      "published_at": "2026-12-29T16:50:01+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Axios : Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China — Anthrop…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+          "title": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
+          "discussion_url": "https://www.techmeme.com/261229/p13"
+        }
+      ]
+    },
+    {
+      "id": "410813efb31a7a331ce8",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+      "original_title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+      "published_at": "2026-12-29T16:35:01+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Jess Weatherbed / The Verge : Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no c…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+          "discussion_url": "https://www.techmeme.com/261229/p12"
+        }
+      ]
+    },
+    {
+      "id": "6536d302aea5fd52a3d6",
+      "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting",
+      "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
+      "original_title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
+      "published_at": "2026-12-29T16:25:01+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Amar &Cacuteemanovi&cacute / CyberInsider : Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting",
+          "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)",
+          "discussion_url": "https://www.techmeme.com/261229/p11"
+        }
+      ]
+    },
+    {
+      "id": "f6f85c35d8b09c59f7e2",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+      "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+      "original_title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jeff Stone / Bloomberg : Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or train…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+          "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261229/p10"
+        }
+      ]
+    },
+    {
+      "id": "1b541ee49c9594c2a85f",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "original_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+        }
+      ]
+    },
+    {
+      "id": "6d3173b1ab3261762fd5",
+      "url": "https://x.com/addyosmani/status/2137782466043654191",
+      "title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+      "original_title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+      "published_at": "2026-12-29T15:50:26+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Addy Osmani / @addyosmani : Anthropic's Addy Osmani apologizes for Claude's “system fingerprinting”, says its code was “broader than it needed to be”, and vows stronger pre-rele…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/addyosmani/status/2137782466043654191",
+          "title": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+          "discussion_url": "https://www.techmeme.com/261229/p9"
+        }
+      ]
+    },
+    {
+      "id": "74533c66aa4ec120df46",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "original_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "published_at": "2026-12-29T15:45:00+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete an…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027"
+        }
+      ]
+    },
+    {
+      "id": "9ced09dc9fa1ae52d761",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?smid=nytcore-ios-share&unlocked_article_code=1.blE.qIo_.0vIxBxT5zDO0",
+      "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
+      "original_title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
+      "published_at": "2026-12-29T15:15:01+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safe…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?smid=nytcore-ios-share&unlocked_article_code=1.blE.qIo_.0vIxBxT5zDO0",
+          "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
+          "discussion_url": "https://www.techmeme.com/261229/p8"
+        }
+      ]
+    },
+    {
+      "id": "b90e212675a7f9659b6f",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "original_title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "published_at": "2026-12-29T15:00:16+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [..…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        }
+      ]
+    },
+    {
+      "id": "e69ef195ac7c92080dfb",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "title": "The latest AI news we announced in December 2026",
+      "original_title": "The latest AI news we announced in December 2026",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Here are Google’s latest AI updates from December 2026…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+          "title": "The latest AI news we announced in December 2026"
+        }
+      ]
+    },
+    {
+      "id": "cfa353ab78cfbcc42a22",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "title": "60 of our biggest announcements in 2026",
+      "original_title": "60 of our biggest announcements in 2026",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+          "title": "60 of our biggest announcements in 2026"
+        }
+      ]
+    },
+    {
+      "id": "a086fe2d2e529233f5ae",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "title": "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment (Google)",
+      "original_title": "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment (Google)",
+      "published_at": "2026-12-29T14:52:33+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Google : Google says an attacker used a flaw involving an employee credential to steal “copies of code” from Gemini 4 Hydrogen and Carbon models in a testing environment — Secur…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "title": "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment (Google)",
+          "discussion_url": "https://www.techmeme.com/261229/p7"
+        }
+      ]
+    },
+    {
+      "id": "9aa0689f1940411da773",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "original_title": "Hidden Claude Code data collector used on less than 10% of users",
+      "published_at": "2026-12-29T14:43:10+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+          "title": "Hidden Claude Code data collector used on less than 10% of users"
+        }
+      ]
+    },
+    {
+      "id": "0d95c41ad5ec8c3ce81c",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+      "title": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)",
+      "original_title": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)",
+      "published_at": "2026-12-29T14:21:01+00:00",
+      "collected_at": "2026-12-29T21:45:29+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Minxiao Chang / South China Morning Post : MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed “penetration speed far …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+          "title": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)",
+          "discussion_url": "https://www.techmeme.com/261229/p6"
+        }
+      ]
+    },
+    {
       "id": "cb5d32ca082dd15c3929",
       "url": "https://nxl.redata.dev/benchmarks/mistral-5-nano-vs-mistral-5-flash-nxl-v1.html",
       "title": "Fine-tuned LFM3 1.7B model solved six tasks that Mistral 5 Nano and Flash missed",
