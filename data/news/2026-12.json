@@ -3,6 +3,502 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "26c0dbe9914be27dfe8e",
+      "url": "https://woodfromeden.substack.com/p/ai-is-the-internet-on-steroids",
+      "title": "AI Is the Internet on Steroids",
+      "original_title": "AI Is the Internet on Steroids",
+      "published_at": "2026-12-28T23:56:44+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://woodfromeden.substack.com/p/ai-is-the-internet-on-steroids",
+          "title": "AI Is the Internet on Steroids",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096626"
+        }
+      ]
+    },
+    {
+      "id": "aee40ad89eeb7dd8fd30",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "original_title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "published_at": "2026-12-28T23:38:45+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
+          "title": "American companies must protect 'open-weight' AI from regulatory capture",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096430"
+        }
+      ]
+    },
+    {
+      "id": "c13ff7bc00a2f8cceffa",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43458",
+      "title": "AI 답변의 근거를 원기록까지 추적한다…와이와이소프트, 과기정통부 ICT 혁신제품 지정",
+      "original_title": "AI 답변의 근거를 원기록까지 추적한다…와이와이소프트, 과기정통부 ICT 혁신제품 지정",
+      "published_at": "2026-12-28T23:36:05+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성형 인공지능(Generative AI)의 답변 정확성을 넘어 판단 근거와 데이터의 신뢰성을 확보하는 기술이 공공시장에 진출한다.시맨틱 AI 전문기업 와이와이소프트(대표 양홍현)는 자체 개발한 ‘KFT 의약품 공급망 신뢰 보장 AI 솔루션’이 지난 24일, 과학기술정보통신부 ICT기술마켓 혁신제품으로 지정됐다고 2…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43458",
+          "title": "AI 답변의 근거를 원기록까지 추적한다…와이와이소프트, 과기정통부 ICT 혁신제품 지정"
+        }
+      ]
+    },
+    {
+      "id": "3abb384caf101973818d",
+      "url": "https://github.com/awesome-vale/awesome-vale",
+      "title": "Vale: Tools for checking Docs and AI writing",
+      "original_title": "Vale: Tools for checking Docs and AI writing",
+      "published_at": "2026-12-28T23:35:21+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/awesome-vale/awesome-vale",
+          "title": "Vale: Tools for checking Docs and AI writing",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096384"
+        }
+      ]
+    },
+    {
+      "id": "82d9863547098fe3604f",
+      "url": "https://rentry.co/nx6trqkd",
+      "title": "DeepSeek operations engineer Liu Shengyu on progress in 2026",
+      "original_title": "DeepSeek operations engineer Liu Shengyu on progress in 2026",
+      "published_at": "2026-12-28T23:33:15+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://rentry.co/nx6trqkd",
+          "title": "DeepSeek operations engineer Liu Shengyu on progress in 2026",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096353"
+        }
+      ]
+    },
+    {
+      "id": "0302b443e5c86a2db1c6",
+      "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+      "title": "Amazon is discussing AI shopping deals with Meta and OpenAI",
+      "original_title": "Amazon is discussing AI shopping deals with Meta and OpenAI",
+      "published_at": "2026-12-28T23:32:08+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+          "title": "Amazon is discussing AI shopping deals with Meta and OpenAI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096342"
+        }
+      ]
+    },
+    {
+      "id": "cb9e3a3c71304c8c6f33",
+      "url": "https://github.com/roman01la/nvgpu-apple-kext",
+      "title": "Apple Silicon driver for Nvidia eGPUs",
+      "original_title": "Apple Silicon driver for Nvidia eGPUs",
+      "published_at": "2026-12-28T23:20:58+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/roman01la/nvgpu-apple-kext",
+          "title": "Apple Silicon driver for Nvidia eGPUs",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096195"
+        }
+      ]
+    },
+    {
+      "id": "2ef93fd6fb251cdae0b2",
+      "url": "https://cacm.acm.org/blogcacm/ai-agents-cant-talk",
+      "title": "AI Agents Can't Talk",
+      "original_title": "AI Agents Can't Talk",
+      "published_at": "2026-12-28T23:12:57+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://cacm.acm.org/blogcacm/ai-agents-cant-talk",
+          "title": "AI Agents Can't Talk",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096089"
+        }
+      ]
+    },
+    {
+      "id": "35f98f0ae2953ecfcf77",
+      "url": "https://mikecaulfield.substack.com/p/another-way-to-look-at-the-openai",
+      "title": "Another way to look at the OpenAI \"Wedding\"",
+      "original_title": "Another way to look at the OpenAI \"Wedding\"",
+      "published_at": "2026-12-28T23:04:02+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://mikecaulfield.substack.com/p/another-way-to-look-at-the-openai",
+          "title": "Another way to look at the OpenAI \"Wedding\"",
+          "discussion_url": "https://news.ycombinator.com/item?id=51095970"
+        }
+      ]
+    },
+    {
+      "id": "193c36199a8c79daf536",
+      "url": "https://twitter.com/satyanadella/status/2137211713187713495",
+      "title": "Nadella on AI: \"wonder whether any of this will leave people better off\"",
+      "original_title": "Nadella on AI: \"wonder whether any of this will leave people better off\"",
+      "published_at": "2026-12-28T23:01:45+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/satyanadella/status/2137211713187713495",
+          "title": "Nadella on AI: \"wonder whether any of this will leave people better off\"",
+          "discussion_url": "https://news.ycombinator.com/item?id=51095943"
+        }
+      ]
+    },
+    {
+      "id": "758f553da310a2db4593",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "original_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber t…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch"
+        }
+      ]
+    },
+    {
+      "id": "7c8448844ccaf2344501",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218913",
+      "title": "[12월28일] \"AI가 발전하는 동안 잠이나 자라\"...'대수면 이론'이 화제인 이유",
+      "original_title": "[12월28일] \"AI가 발전하는 동안 잠이나 자라\"...'대수면 이론'이 화제인 이유",
+      "published_at": "2026-12-28T22:00:00+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI의 발전 속도가 너무 빨라 지금 열심히 일하는 것보다 차라리 잠을 자고 다음 모델을 기다리는 것이 낫다는 '대수면 이론(Big Sleep Theory)'이 화제입니다. 중국에서 인터넷 밈으로 시작한 이 말은 실리콘밸리 개발자들의 공감을 얻었으며, 이를 수학적으로 분석한 논문까지 등장했습니다.계기는 지난 12일 중…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218913",
+          "title": "[12월28일] \"AI가 발전하는 동안 잠이나 자라\"...'대수면 이론'이 화제인 이유"
+        }
+      ]
+    },
+    {
+      "id": "f1ea883f120616cf9f3e",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "title": "Can a word-guessing game keep AI under control?",
+      "original_title": "Can a word-guessing game keep AI under control?",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+          "title": "Can a word-guessing game keep AI under control?"
+        }
+      ]
+    },
+    {
+      "id": "20ef8f16fc8bf7619158",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "original_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed …",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+        }
+      ]
+    },
+    {
+      "id": "e143f37f1f3dc9a80431",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
+      "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+      "original_title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+      "published_at": "2026-12-28T19:05:20+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Zac Hall / 9to5Mac : OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcod…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
+          "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+          "discussion_url": "https://www.techmeme.com/261228/p20"
+        }
+      ]
+    },
+    {
+      "id": "2962f1a0774c099d51eb",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "original_title": "6 ways to stick to your 2027 resolutions with Search",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.…",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+          "title": "6 ways to stick to your 2027 resolutions with Search"
+        }
+      ]
+    },
+    {
+      "id": "26bdf62190383578cced",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "original_title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "published_at": "2026-12-28T15:45:22+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials"
+        }
+      ]
+    },
+    {
+      "id": "b97ad33d208085b4d5af",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "original_title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "published_at": "2026-12-28T15:23:54+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Fi…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+          "title": "Anthropic removes Claude app system scanner after privacy backlash"
+        }
+      ]
+    },
+    {
+      "id": "b4b1fbe27c3dc09a4811",
+      "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "original_title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "published_at": "2026-12-28T13:55:00+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer call…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+          "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+          "discussion_url": "https://www.techmeme.com/261228/p15"
+        }
+      ]
+    },
+    {
+      "id": "960f96c65de6da2eb365",
+      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&syn-25a6b1a6=1&token=eb633f90-86cf-4368-ad49-0d7955a5122a",
+      "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+      "original_title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+      "published_at": "2026-12-28T13:25:01+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Financial Times : Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&syn-25a6b1a6=1&token=eb633f90-86cf-4368-ad49-0d7955a5122a",
+          "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261228/p14"
+        }
+      ]
+    },
+    {
+      "id": "694efcc5da32222bf1da",
+      "url": "https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients?itid=gfta&pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk4MjYxMjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5NjQzNTk5LCJpYXQiOjE3OTgyNjEyMDAsImp0aSI6ImU4NDc0ZDQyLTVhNTYtNDM4Zi04ODRlLTVkMmYwODU5ZDlhZCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9oZWFsdGgvMjAyNi8xMi8yNi9ob3ctZG9jdG9ycy1haS1ub3RlLXRha2Vycy1jYW4tZ2VuZXJhdGUtc3VycHJpc2UtYmlsbHMtcGF0aWVudHMvIn0.ZVkKslam_mWTenXhLf-OzB4ufyhcf0at7in8fjxpBbs",
+      "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+      "original_title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+      "published_at": "2026-12-28T12:05:01+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Elisabeth Rosenthal / Washington Post : A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year e…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients?itid=gfta&pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk4MjYxMjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5NjQzNTk5LCJpYXQiOjE3OTgyNjEyMDAsImp0aSI6ImU4NDc0ZDQyLTVhNTYtNDM4Zi04ODRlLTVkMmYwODU5ZDlhZCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9oZWFsdGgvMjAyNi8xMi8yNi9ob3ctZG9jdG9ycy1haS1ub3RlLXRha2Vycy1jYW4tZ2VuZXJhdGUtc3VycHJpc2UtYmlsbHMtcGF0aWVudHMvIn0.ZVkKslam_mWTenXhLf-OzB4ufyhcf0at7in8fjxpBbs",
+          "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+          "discussion_url": "https://www.techmeme.com/261228/p12"
+        }
+      ]
+    },
+    {
+      "id": "a0e1f2537ba8f87cd29d",
+      "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
+      "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+      "original_title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+      "published_at": "2026-12-28T11:35:02+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Geoff Weiss / Business Insider : Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow m…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
+          "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+          "discussion_url": "https://www.techmeme.com/261228/p11"
+        }
+      ]
+    },
+    {
+      "id": "0c8cf7df93bbf18c2431",
+      "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack",
+      "title": "Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's \"no evidence that research records have been impacted\" (Victoria Forster/Forbes)",
+      "original_title": "Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's \"no evidence that research records have been impacted\" (Victoria Forster/Forbes)",
+      "published_at": "2026-12-28T11:20:00+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Victoria Forster / Forbes : Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's “no evidence that research records have been …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack",
+          "title": "Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's \"no evidence that research records have been impacted\" (Victoria Forster/Forbes)",
+          "discussion_url": "https://www.techmeme.com/261228/p10"
+        }
+      ]
+    },
+    {
+      "id": "bad109ecf7d279c82b3f",
+      "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+      "title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
+      "original_title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
+      "published_at": "2026-12-28T11:15:01+00:00",
+      "collected_at": "2026-12-29T00:05:27+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Claudia Chong / The Information : Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet s…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+          "title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
+          "discussion_url": "https://www.techmeme.com/261228/p9"
+        }
+      ]
+    },
+    {
       "id": "fad964091a416c82a0af",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks",
       "title": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg)",
@@ -41,6 +537,12 @@
           "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28",
           "title": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
           "discussion_url": "https://www.techmeme.com/261228/p7"
+        },
+        {
+          "source_id": "hackernews",
+          "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28",
+          "title": "Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount",
+          "discussion_url": "https://news.ycombinator.com/item?id=51096054"
         }
       ]
     },
