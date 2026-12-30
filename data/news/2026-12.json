@@ -3,6 +3,1087 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "a5bd5b134ee03d233dd7",
+      "url": "https://stratechery.com/2026/ai-computers",
+      "title": "AI Computers",
+      "original_title": "AI Computers",
+      "published_at": "2026-12-30T10:21:53+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://stratechery.com/2026/ai-computers",
+          "title": "AI Computers",
+          "discussion_url": "https://news.ycombinator.com/item?id=51117037"
+        }
+      ]
+    },
+    {
+      "id": "d15760ae670bd7e7ce3e",
+      "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?reflink=desktopwebshare_permalink&st=Yf7uYN",
+      "title": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)",
+      "original_title": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)",
+      "published_at": "2026-12-30T10:15:02+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Ben Cohen / Wall Street Journal : Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?reflink=desktopwebshare_permalink&st=Yf7uYN",
+          "title": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261230/p14"
+        }
+      ]
+    },
+    {
+      "id": "06b74d99d1a377a62092",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2026/03/24/ai-for-nuclear-energy-powering-an-intelligent-resilient-future",
+      "title": "AI for nuclear energy: Powering an intelligent, resilient future",
+      "original_title": "AI for nuclear energy: Powering an intelligent, resilient future",
+      "published_at": "2026-12-30T10:09:33+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2026/03/24/ai-for-nuclear-energy-powering-an-intelligent-resilient-future",
+          "title": "AI for nuclear energy: Powering an intelligent, resilient future",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116935"
+        }
+      ]
+    },
+    {
+      "id": "a7431640162aabcdbe5f",
+      "url": "https://www.kaggle.com/writeups/elijahgodsil/maslow-separating-language-interpretation-from-st",
+      "title": "Maslow – Can a small AI recall a fact without running its neural network again?",
+      "original_title": "Maslow – Can a small AI recall a fact without running its neural network again?",
+      "published_at": "2026-12-30T09:54:59+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.kaggle.com/writeups/elijahgodsil/maslow-separating-language-interpretation-from-st",
+          "title": "Maslow – Can a small AI recall a fact without running its neural network again?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116823"
+        }
+      ]
+    },
+    {
+      "id": "0be9881be843c0b119ac",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43498",
+      "title": "\"500번 옷 바꿔도 모나리자의 미소는 그대로\"…알리바바, ‘큐웬 이미지 3.5’ 공개",
+      "original_title": "\"500번 옷 바꿔도 모나리자의 미소는 그대로\"…알리바바, ‘큐웬 이미지 3.5’ 공개",
+      "published_at": "2026-12-30T09:53:28+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "이미지를 생성하는 능력을 넘어 시각적 맥락을 이해하고 추론하며, 수백 차례에 걸친 반복 편집에서도 원본의 세부 특징을 유지하는 인공지능(AI) 모델이 등장했다.알리바바(Alibaba)의 큐웬(Qwen) 개발팀은 30일(현지시간) 이미지 생성과 편집을 통합하고 시각적 이해력과 정밀 제어 능력을 강화한 차세대 AI 모델…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43498",
+          "title": "\"500번 옷 바꿔도 모나리자의 미소는 그대로\"…알리바바, ‘큐웬 이미지 3.5’ 공개"
+        }
+      ]
+    },
+    {
+      "id": "d8024d360524639a235d",
+      "url": "https://tweakers.net/nieuws/256006/almelo-laat-copilot-bijstand-bepalen-man-krijgt-een-bord-vork-mes-en-lepel.html",
+      "title": "Dutch municipality used Copilot to set welfare grant: one plate, one fork, €67",
+      "original_title": "Dutch municipality used Copilot to set welfare grant: one plate, one fork, €67",
+      "published_at": "2026-12-30T09:38:22+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://tweakers.net/nieuws/256006/almelo-laat-copilot-bijstand-bepalen-man-krijgt-een-bord-vork-mes-en-lepel.html",
+          "title": "Dutch municipality used Copilot to set welfare grant: one plate, one fork, €67",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116694"
+        }
+      ]
+    },
+    {
+      "id": "02d78b67744f666d5580",
+      "url": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "original_title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "published_at": "2026-12-30T09:37:15+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card",
+          "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116685"
+        }
+      ]
+    },
+    {
+      "id": "c30038041ab23805baea",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
+      "title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
+      "original_title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
+      "published_at": "2026-12-30T09:37:07+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "AI 에이전트가 토큰 소비의 주역으로 떠오르면서 저렴한 오픈 모델의 이용도 급증한 것으로 나타났다. AI 모델 중개 플랫폼 오픈라우터에서 에이전트의 토큰 사용 비중은 1년 사이 19%에서 79%로, 오픈 웨이트 모델의 비중은 31%에서 78%로 늘었다.오픈라우터가 지난 8일 공개한 '2026년 AI 현황(State …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
+          "title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로"
+        }
+      ]
+    },
+    {
+      "id": "b15ed5262554c12727a5",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+      "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+      "original_title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+      "published_at": "2026-12-30T09:35:02+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Mark Anderson / Bloomberg : Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+          "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261230/p13"
+        }
+      ]
+    },
+    {
+      "id": "d22fbc967ec9fa80791a",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219003",
+      "title": "제미나이로 41년 전 '슈퍼 마리오'에 AI 구현...2KB서 언어 모델도 구동",
+      "original_title": "제미나이로 41년 전 '슈퍼 마리오'에 AI 구현...2KB서 언어 모델도 구동",
+      "published_at": "2026-12-30T09:26:40+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글의 '제미나이'를 활용해 41년 전 출시된 닌텐도의 고전 게임 '슈퍼 마리오 브라더스' 내부에 AI를 구현, 스스로 게임을 플레이하도록 하는 데 성공했다. 당시 게임기의 환경을 재현한 에뮬레이터에서 불과 2KB의 메모리로 GPT와 유사한 초소형 언어 모델도 구동했다.개발자 윌리엄 에콜스는 27일(현지시간) 개인 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219003",
+          "title": "제미나이로 41년 전 '슈퍼 마리오'에 AI 구현...2KB서 언어 모델도 구동"
+        }
+      ]
+    },
+    {
+      "id": "05f16bb220d1b8e67ec3",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "title": "Qwen-Image-3.5",
+      "original_title": "Qwen-Image-3.5",
+      "published_at": "2026-12-30T09:21:53+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "title": "Qwen-Image-3.5",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116555"
+        }
+      ]
+    },
+    {
+      "id": "eb1d83d96df40d4e1938",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
+      "title": "AI로 닷새 만에 만든 103분짜리 '귀멸의 칼날'...소니, 저작권 신고로 삭제",
+      "original_title": "AI로 닷새 만에 만든 103분짜리 '귀멸의 칼날'...소니, 저작권 신고로 삭제",
+      "published_at": "2026-12-30T09:20:37+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "개인 창작자가 AI 도구를 이용해 닷새 만에 약 2000달러(약 267만원)를 들여 제작한 103분 분량의 일본 애니메이션 '귀멸의 칼날' 팬 영상이 삭제됐다. 아직 공식 애니메이션으로 공개되지 않은 원작의 최종장을 구현한 영상으로, X에서 1700만회 이상의 조회수를 기록했다.버라이어티 등에 따르면 소니뮤직엔터테인…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
+          "title": "AI로 닷새 만에 만든 103분짜리 '귀멸의 칼날'...소니, 저작권 신고로 삭제"
+        }
+      ]
+    },
+    {
+      "id": "a895f62bf43ba804ae00",
+      "url": "https://magazine.crimsoncircle.com/2701-art-will-save-the-world",
+      "title": "OpenAI Agents Change Tack",
+      "original_title": "OpenAI Agents Change Tack",
+      "published_at": "2026-12-30T09:12:42+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://magazine.crimsoncircle.com/2701-art-will-save-the-world",
+          "title": "OpenAI Agents Change Tack",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116482"
+        }
+      ]
+    },
+    {
+      "id": "ce34014720544d529710",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)",
+      "original_title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)",
+      "published_at": "2026-12-30T09:10:00+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Mustafa Suleyman / @mustafasuleyman : AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an “intelligence takeoff,” open-weight models fall beh…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)",
+          "discussion_url": "https://www.techmeme.com/261230/p12"
+        }
+      ]
+    },
+    {
+      "id": "26c2f380a65c7f848d16",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219014",
+      "title": "중국, AI 숏드라마 이어 'AI 예능' 열풍...주요 방송사도 제작 나서",
+      "original_title": "중국, AI 숏드라마 이어 'AI 예능' 열풍...주요 방송사도 제작 나서",
+      "published_at": "2026-12-30T09:08:41+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국에서 AI로 등장인물과 상황을 구현한 예능 프로그램이 인기를 끌고 있다. 개인 창작자들이 선보인 AI 예능이 수백만회의 조회수를 기록하자 텐센트 비디오와 저장위성TV 등 주요 방송·동영상 플랫폼도 잇따라 제작에 뛰어들었다. AI 숏드라마에 이어 예능까지 AI 콘텐츠의 영역이 빠르게 확장되는 모습이다.중국 동영상 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219014",
+          "title": "중국, AI 숏드라마 이어 'AI 예능' 열풍...주요 방송사도 제작 나서"
+        }
+      ]
+    },
+    {
+      "id": "ce553f9c473464e79416",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
+      "title": "구글, '차세대 AI 히트작' 찾기...엔지니어 1~2명씩 투입해 신제품 개발",
+      "original_title": "구글, '차세대 AI 히트작' 찾기...엔지니어 1~2명씩 투입해 신제품 개발",
+      "published_at": "2026-12-30T08:59:30+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "구글이 소규모 개발팀을 통해 '제미나이' 기반의 차세대 AI 서비스 발굴에 나섰다. AI 모델 성능 경쟁을 넘어 일상에서 이용자들이 반복적으로 사용하는 서비스를 확보하는 것이 목표다.블룸버그는 29일(현지시간) 구글이 실험적인 제품 개발 조직인 '구글 랩스'를 앞세워 차세대 주력 서비스를 물색하고 있다고 전했다.이미…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
+          "title": "구글, '차세대 AI 히트작' 찾기...엔지니어 1~2명씩 투입해 신제품 개발"
+        }
+      ]
+    },
+    {
+      "id": "6aeb6c2b596f484dba75",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43496",
+      "title": "대한민국, 독자 AI 넘어 '프런티어 AI'로…민·관 11조원대 출자 추진, 세계 최고 지능에 도전",
+      "original_title": "대한민국, 독자 AI 넘어 '프런티어 AI'로…민·관 11조원대 출자 추진, 세계 최고 지능에 도전",
+      "published_at": "2026-12-30T08:58:28+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "대한민국이 독자 인공지능(AI) 모델 확보를 넘어 세계 최고 수준의 프런티어 AI(Frontier AI)를 지속적으로 개발할 수 있는 국가적 역량 확보에 나선다. 일반 컨소시엄 기준 2030년까지 최소 11조6130억원 규모의 민관 공동 출자를 추진하고, 글로벌 AI 기술 패권 경쟁을 이끌 민간 주도의 프런티어 AI…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43496",
+          "title": "대한민국, 독자 AI 넘어 '프런티어 AI'로…민·관 11조원대 출자 추진, 세계 최고 지능에 도전"
+        }
+      ]
+    },
+    {
+      "id": "2c89237240a1a91b2f90",
+      "url": "https://github.com/aiwarded",
+      "title": "Show HN: I spent $89 having 17 AI LLMs vote on the best of 2026",
+      "original_title": "Show HN: I spent $89 having 17 AI LLMs vote on the best of 2026",
+      "published_at": "2026-12-30T08:57:14+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/aiwarded",
+          "title": "Show HN: I spent $89 having 17 AI LLMs vote on the best of 2026",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116362"
+        }
+      ]
+    },
+    {
+      "id": "21aca13a679639b9be75",
+      "url": "https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy",
+      "title": "If AI Killed Coding, Why Am I So Busy?",
+      "original_title": "If AI Killed Coding, Why Am I So Busy?",
+      "published_at": "2026-12-30T08:47:52+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy",
+          "title": "If AI Killed Coding, Why Am I So Busy?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116277"
+        }
+      ]
+    },
+    {
+      "id": "5e5b66d76e4e634feda2",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43495",
+      "title": "딥테크 사업화 이끌 민간 연구개발 거점 육성…과기정통부, 우수 기업부설연구소 30곳 지정",
+      "original_title": "딥테크 사업화 이끌 민간 연구개발 거점 육성…과기정통부, 우수 기업부설연구소 30곳 지정",
+      "published_at": "2026-12-30T08:45:30+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "정부가 인공지능(AI), 반도체, 미래 모빌리티, 첨단 바이오 등 딥테크 분야의 기술사업화를 선도할 민간 연구개발(R&D) 거점 육성에 나선다. 과학기술정보통신부(부총리 겸 장관 배경훈)는 2026년 하반기 우수 기업부설연구소 30곳을 지정하고 30일 피스앤파크 컨벤션에서 지정서 수여식을 개최했다.2017년 도입돼 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43495",
+          "title": "딥테크 사업화 이끌 민간 연구개발 거점 육성…과기정통부, 우수 기업부설연구소 30곳 지정"
+        }
+      ]
+    },
+    {
+      "id": "b043e98347c7bceebb39",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219020",
+      "title": "앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화",
+      "original_title": "앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화",
+      "published_at": "2026-12-30T08:40:00+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽이 최신 모델 '클로드 오퍼스 5.6'의 API 이용 고객에게 원칙적으로 30일간 데이터 보관을 요구하면서 기업 고객의 반발이 일고 있다. AI 연구 기능 제한과 비공개 사용자 기기 정보 수집에 이어 기업 고객과의 신뢰 문제까지 불거지면서, 경쟁사인 오픈AI에는 고객을 확보할 기회가 될 수 있다는 분석이 나왔…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219020",
+          "title": "앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화"
+        }
+      ]
+    },
+    {
+      "id": "9c32e781adf6d1724730",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "original_title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "published_at": "2026-12-30T08:22:38+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "discussion_url": "https://news.ycombinator.com/item?id=51116077"
+        }
+      ]
+    },
+    {
+      "id": "15789f9f2ceb7eb39a21",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219031",
+      "title": "채널코퍼레이션, AI 비서 서비스 '모모' 출시",
+      "original_title": "채널코퍼레이션, AI 비서 서비스 '모모' 출시",
+      "published_at": "2026-12-30T08:21:09+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "채널코퍼레이션(대표 최시원)은 내년 1월 개인용 AI 에이전트 '모모(MOMO)'를 선보인다고 30일 밝혔다.모모는 전화·예약·검색 등 기본 기능에 채널톡 25만여 고객사의 상담 경험을 기반으로 교환·환불과 예약 변경 등 후속 업무에 특화된 것이 특징이다.모모는 채널코퍼레이션의 기업용 상담 AI 에이전트 '알프(AL…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219031",
+          "title": "채널코퍼레이션, AI 비서 서비스 '모모' 출시"
+        }
+      ]
+    },
+    {
+      "id": "f924bde457ad7a2450b2",
+      "url": "https://byline.network/2026/12/30-665",
+      "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+      "original_title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+      "published_at": "2026-12-30T08:21:08+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "정부가 내년 엔비디아 B200 GPU 기준으로 3만3000장 규모의 AI 컴퓨팅 자원을 국내 산업계·학계·연구계와 정부 AI 사업에 공급한다. 올해보다 2만4000장 늘었다. 프론티어 AI와 독자 AI 모델 개발에 1만3000장을 우선 배정하고, 중소기업과 스타트업의 GPU 이용료 부담을 낮춰 산업 전반의 AI 전환…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/30-665",
+          "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장"
+        }
+      ]
+    },
+    {
+      "id": "ba9b2597ab1da9e9f36f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219033",
+      "title": "영국 금융당국 \"AI 에이전트에 은행 비밀번호 알려주지 말라\"",
+      "original_title": "영국 금융당국 \"AI 에이전트에 은행 비밀번호 알려주지 말라\"",
+      "published_at": "2026-12-30T08:20:16+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "영국 금융당국이 개인용 AI 에이전트에 은행 비밀번호나 로그인 정보를 제공하지 말라고 경고했다. 성인 8명 중 1명이 개별 거래를 승인하지 않고도 AI에 투자를 맡길 의향이 있다는 조사 결과가 나온 데 따른 것이다.영국 금융행위감독청(FCA)은 29일(현지시간) 공식 홈페이지를 통해 이달 성인 667명을 대상으로 실…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219033",
+          "title": "영국 금융당국 \"AI 에이전트에 은행 비밀번호 알려주지 말라\""
+        }
+      ]
+    },
+    {
+      "id": "48e6889d6dcd939d9212",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43494",
+      "title": "전국 1370여 산업단지 AI 전환 본격화…정부·기관·대학, 제조 AI 혁신에 힘 모은다",
+      "original_title": "전국 1370여 산업단지 AI 전환 본격화…정부·기관·대학, 제조 AI 혁신에 힘 모은다",
+      "published_at": "2026-12-30T08:14:57+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "정부가 기존 13개 인공지능(AI) 전환 실증 산업단지를 넘어 전국 1370여 산업단지로 제조 AI 전환(Manufacturing AX, M.AX)을 확산한다. AI·로봇 기업과 공동 인프라를 집적한 제조 AI 혁신 클러스터를 조성하고 지역 대학의 전문인력을 활용한 기업별 맞춤형 지원체계도 구축한다.산업통상부(장관 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43494",
+          "title": "전국 1370여 산업단지 AI 전환 본격화…정부·기관·대학, 제조 AI 혁신에 힘 모은다"
+        }
+      ]
+    },
+    {
+      "id": "7095eea13037ded6d353",
+      "url": "https://twitter.com/kevinnbass/status/2138167966814347594",
+      "title": "Tech wanted rules for AI, Trump admin was resisting. So they went to church",
+      "original_title": "Tech wanted rules for AI, Trump admin was resisting. So they went to church",
+      "published_at": "2026-12-30T08:12:42+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/kevinnbass/status/2138167966814347594",
+          "title": "Tech wanted rules for AI, Trump admin was resisting. So they went to church",
+          "discussion_url": "https://news.ycombinator.com/item?id=51115985"
+        }
+      ]
+    },
+    {
+      "id": "9b1308056d125321b10e",
+      "url": "https://byline.network/2026/12/30-664",
+      "title": "정부, 2T급 프론티어 AI 개발 기업 만든다",
+      "original_title": "정부, 2T급 프론티어 AI 개발 기업 만든다",
+      "published_at": "2026-12-30T08:10:33+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "정부가 4조6450억원을 출자해 글로벌 프론티어급 AI 모델을 개발할 민간 주도의 AI 기업을 내년 출범시키기로 했다. 기존 독자 AI 파운데이션 모델 개발 사업보다 투자 규모를 대폭 확대하고, 민간 자본을 결합해 글로벌 빅테크와 지속적으로 경쟁할 수 있는 AI 개발 체계를 구축한다는 계획이다. 과학기술정보통신부는 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/30-664",
+          "title": "정부, 2T급 프론티어 AI 개발 기업 만든다"
+        }
+      ]
+    },
+    {
+      "id": "01facd61325783bfa067",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219027",
+      "title": "텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용",
+      "original_title": "텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용",
+      "published_at": "2026-12-30T08:10:24+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "텐센트가 앤트로픽의 클로드 코드와 오픈AI의 코덱스 등 AI 코딩 에이전트의 실행 구조를 로봇 제어에 적용한 기술을 공개했다. 소프트웨어 개발을 비롯한 디지털 작업에 활용하던 범용 AI 에이전트의 능력을 물리 세계로 확장하려는 시도다.텐센트는 27일 공식 홈페이지를 통해 로봇 제어용 AI 에이전트 프레임워크 '하이파…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219027",
+          "title": "텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용"
+        }
+      ]
+    },
+    {
+      "id": "e0540cd86516ad13807f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219032",
+      "title": "포스코DX·더존비즈온, 공장 데이터와 ERP 잇는 제조 AX 공조",
+      "original_title": "포스코DX·더존비즈온, 공장 데이터와 ERP 잇는 제조 AX 공조",
+      "published_at": "2026-12-30T08:01:10+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "포스코DX와 더존비즈온이 공장 데이터와 경영 정보를 하나로 잇는 제조기업용 AX 사업에 함께 나선다.두 회사는 30일 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약(MOU)을 체결했다고 밝혔다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장 등이 참석했다.협력의 핵…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219032",
+          "title": "포스코DX·더존비즈온, 공장 데이터와 ERP 잇는 제조 AX 공조"
+        }
+      ]
+    },
+    {
+      "id": "5913c5345664101450ce",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219025",
+      "title": "바이트댄스 AI 에이전트, 보안 패치 반년째 미배포...해킹 공격 포착",
+      "original_title": "바이트댄스 AI 에이전트, 보안 패치 반년째 미배포...해킹 공격 포착",
+      "published_at": "2026-12-30T08:00:15+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "바이트댄스의 오픈소스 AI 에이전트에서 최고 등급의 보안 취약점이 발견돼 실제 공격에 악용되고 있는 것으로 나타났다. 바이트댄스는 약 6개월 전 소스 코드를 수정했지만 이용자에게 수정본을 배포하지 않은 채 프로젝트의 깃허브 저장소를 읽기 전용으로 전환, 사실상 유지·관리를 중단했다.보안업체 플루토 시큐리티는 28일(…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219025",
+          "title": "바이트댄스 AI 에이전트, 보안 패치 반년째 미배포...해킹 공격 포착"
+        }
+      ]
+    },
+    {
+      "id": "3c08b43ec0aa0a4dc39e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219026",
+      "title": "중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개",
+      "original_title": "중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개",
+      "published_at": "2026-12-30T07:47:13+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "중국에서 사용자와 실시간으로 대화를 나누면서 동시에 작업을 수행하는 멀티모달 AI 에이전트가 오픈소스로 등장했다. 특히 경량화 기술을 적용해 M4 칩을 탑재한 아이패드에서도 모델을 구동할 수 있다는 것이 특징이다.중국 AI 스타트업 모델베스트(ModelBest)와 오픈소스 프로젝트 오픈BMB(OpenBMB)는 29일…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219026",
+          "title": "중국, 아이패드서도 대화하며 일하는 AI 에이전트 오픈소스 공개"
+        }
+      ]
+    },
+    {
+      "id": "517b0cc7eda30c22aa87",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets.\" (Shikhar Gupta/CNBC)",
+      "original_title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets.\" (Shikhar Gupta/CNBC)",
+      "published_at": "2026-12-30T07:30:00+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Shikhar Gupta / CNBC : Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, “Trust. Earned in drips. Lost in buc…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets.\" (Shikhar Gupta/CNBC)",
+          "discussion_url": "https://www.techmeme.com/261230/p10"
+        }
+      ]
+    },
+    {
+      "id": "16e390410c6d47385ac7",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43493",
+      "title": "어드밴텍·인하대, 글로벌 산학협력 ‘이노웍스’ 2026년 하반기 과정 성료",
+      "original_title": "어드밴텍·인하대, 글로벌 산학협력 ‘이노웍스’ 2026년 하반기 과정 성료",
+      "published_at": "2026-12-30T07:15:17+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "산업용 컴퓨터·IoT·임베디드 플랫폼 기업 어드밴텍(Advantech)이 인하대학교와 공동 운영한 글로벌 산학협력 프로그램 ‘이노웍스(InnoWorks)’ 2026년 하반기 과정을 마무리했다고 밝혔다.‘이노웍스’는 어드밴텍의 ESG 실천 로드맵 일환으로 전 세계 주요 대학과 협력해 운영하는 인재 양성 프로그램이다. …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43493",
+          "title": "어드밴텍·인하대, 글로벌 산학협력 ‘이노웍스’ 2026년 하반기 과정 성료"
+        }
+      ]
+    },
+    {
+      "id": "18ad0859723189ac03f5",
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29",
+      "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+      "original_title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+      "published_at": "2026-12-30T07:00:40+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals — A mont…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29",
+          "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261230/p7"
+        }
+      ]
+    },
+    {
+      "id": "813d5db0bf3d5f6c6a4a",
+      "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
+      "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+      "original_title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+      "published_at": "2026-12-30T06:50:01+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Financial Times : Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
+          "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261230/p6"
+        }
+      ]
+    },
+    {
+      "id": "1e1ebf641847a0886897",
+      "url": "https://byline.network/2026/12/30-662",
+      "title": "네이버클라우드, 새해부터 보안 특파모 현장에 조기 투입",
+      "original_title": "네이버클라우드, 새해부터 보안 특파모 현장에 조기 투입",
+      "published_at": "2026-12-30T06:48:05+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "네이버클라우드(대표 김유원)가 개발 중인 사이버보안 특화 인공지능(AI) 파운데이션 모델(보안 특파모)의 중간 버전을 새해부터 보안 현장에 조기 투입한다. 30일 네이버클라우드에 따르면 중간 버전의 현장 투입은 내년 1월 시작된다. 네이버클라우드 관계자는 “시범 적용 단계이지만, 최근 사이버 위협의 심각성을 고려해 …",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/30-662",
+          "title": "네이버클라우드, 새해부터 보안 특파모 현장에 조기 투입"
+        }
+      ]
+    },
+    {
+      "id": "ba3236329aa26e8dbcdc",
+      "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30",
+      "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
+      "original_title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
+      "published_at": "2026-12-30T06:45:01+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Reuters : China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain — Chin…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30",
+          "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
+          "discussion_url": "https://www.techmeme.com/261230/p5"
+        }
+      ]
+    },
+    {
+      "id": "1ddc4f329b0a648f7ac2",
+      "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+      "title": "Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+      "original_title": "Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+      "published_at": "2026-12-30T06:10:16+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "The Information : Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+          "title": "Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+          "discussion_url": "https://www.techmeme.com/261230/p4"
+        }
+      ]
+    },
+    {
+      "id": "93221e0ab433b0a4c689",
+      "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080",
+      "title": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+      "original_title": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+      "published_at": "2026-12-30T05:55:00+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Cristina Criddle / Financial Times : The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080",
+          "title": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/261230/p2"
+        }
+      ]
+    },
+    {
+      "id": "410855d1e52dcd1d1a39",
+      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+      "title": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+      "original_title": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+      "published_at": "2026-12-30T04:50:01+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Meir Orbach / CTech : Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+          "title": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+          "discussion_url": "https://www.techmeme.com/261229/p28"
+        }
+      ]
+    },
+    {
+      "id": "066fce5800baa992c162",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43492",
+      "title": "산업부, 로봇·반도체·AI 등 28개 기업 사업재편 승인…1693억원 투자",
+      "original_title": "산업부, 로봇·반도체·AI 등 28개 기업 사업재편 승인…1693억원 투자",
+      "published_at": "2026-12-30T04:44:19+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "정부가 중소·중견기업의 신산업 진출과 산업 경쟁력 강화를 위한 선제적 사업재편을 지원한다.산업통상부(장관 김정관)는 제55차 사업재편계획 심의위원회를 개최하고 로봇, 반도체, 인공지능(AI), 친환경 소재, 우주·방산 등 28개 기업의 사업재편계획을 승인했다. 승인 기업들은 향후 5년간 총 1693억원을 투자하고 4…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43492",
+          "title": "산업부, 로봇·반도체·AI 등 28개 기업 사업재편 승인…1693억원 투자"
+        }
+      ]
+    },
+    {
+      "id": "4b975316310c20170fc2",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43491",
+      "title": "개인과 기업의 AI 에이전트가 직접 소통한다…채널코퍼레이션, ‘모모’ 출사표",
+      "original_title": "개인과 기업의 AI 에이전트가 직접 소통한다…채널코퍼레이션, ‘모모’ 출사표",
+      "published_at": "2026-12-30T03:46:09+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "개인과 기업의 인공지능 에이전트가 직접 소통하며 상품 문의부터 예약, 구매, 교환·환불까지 처리하는 새로운 고객 상담 생태계가 구축된다.고객 AI 플랫폼 ‘채널톡’ 운영사 채널코퍼레이션(대표 최시원)은 개인용 AI 에이전트 ‘모모(MOMO)’를 중심으로 9개 기업과 파트너십을 추진하며 개인용 AI 시장 공략에 나선다…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43491",
+          "title": "개인과 기업의 AI 에이전트가 직접 소통한다…채널코퍼레이션, ‘모모’ 출사표"
+        }
+      ]
+    },
+    {
+      "id": "8f5f8a0b7b644d3b8658",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43490",
+      "title": "반디캠, AI 콘텐츠 제작 과정도 자산으로…‘AI 플로우’ 공개",
+      "original_title": "반디캠, AI 콘텐츠 제작 과정도 자산으로…‘AI 플로우’ 공개",
+      "published_at": "2026-12-30T03:41:25+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "생성형 인공지능(AI)으로 만든 콘텐츠뿐만 아니라 제작 과정 자체를 저장하고 재사용할 수 있는 서비스가 등장했다. 반디캠컴퍼니(대표 오철욱)는 AI 콘텐츠 제작 서비스 ‘반디캠 AI 스튜디오’에 이미지·영상·음악 제작 과정을 통합한 ‘AI 플로우(AI Flow)’를 출시했다고 30일 밝혔다.AI 플로우는 작업 단계별…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43490",
+          "title": "반디캠, AI 콘텐츠 제작 과정도 자산으로…‘AI 플로우’ 공개"
+        }
+      ]
+    },
+    {
+      "id": "1dc89c07053970ad9e73",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43489",
+      "title": "퍼펙트, 챗GPT에 뷰티·패션 AI 에이전트 탑재…추천부터 가상 체험·사진 보정까지",
+      "original_title": "퍼펙트, 챗GPT에 뷰티·패션 AI 에이전트 탑재…추천부터 가상 체험·사진 보정까지",
+      "published_at": "2026-12-30T03:31:49+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "뷰티와 패션 분야의 스타일 상담부터 가상 체험, 이미지 보정까지 챗GPT 대화창에서 한 번에 수행할 수 있게 됐다.퍼펙트(Perfect)는 자체 인공지능(AI) 사진 편집기 ‘유캠 온라인 에디터(YouCam Online Editor)’의 AI 에이전트를 기반으로 한 플러그인 ‘유캠 포 챗GPT(YouCam for C…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43489",
+          "title": "퍼펙트, 챗GPT에 뷰티·패션 AI 에이전트 탑재…추천부터 가상 체험·사진 보정까지"
+        }
+      ]
+    },
+    {
+      "id": "733a16f4c8991df3c550",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43488",
+      "title": "AI가 농약 사용량 절반 이상 줄였다…유엔개발계획, 지속가능한 농업 혁신 본격화",
+      "original_title": "AI가 농약 사용량 절반 이상 줄였다…유엔개발계획, 지속가능한 농업 혁신 본격화",
+      "published_at": "2026-12-30T03:03:03+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "농작물의 병해충 발생을 사전에 감지하고 예측하는 인공지능(AI) 기술이 실제 농업 현장에서 농약 사용량을 50% 이상 줄이는 성과를 거뒀다. 농업 생산성 향상을 넘어 환경보호와 식량안보, 농촌 경제의 지속가능성을 확보하는 수단으로 AI의 활용 가치가 확대되고 있다.유엔개발계획(United Nations Develop…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43488",
+          "title": "AI가 농약 사용량 절반 이상 줄였다…유엔개발계획, 지속가능한 농업 혁신 본격화"
+        }
+      ]
+    },
+    {
+      "id": "f765e4adabfb9ba7cc20",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43487",
+      "title": "구글도 뚫렸다…프런티어 AI ‘제미나이 4’ 모델 2종 코드 탈취",
+      "original_title": "구글도 뚫렸다…프런티어 AI ‘제미나이 4’ 모델 2종 코드 탈취",
+      "published_at": "2026-12-30T02:50:21+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "글로벌 인공지능(AI) 기술 패권 경쟁이 치열해지는 가운데 구글의 프런티어 AI 모델 코드가 사이버 공격으로 유출되는 사건이 발생했다. AI 모델 자체가 사이버 공격의 핵심 표적으로 부상하면서 기술 자산 보호와 AI 개발 인프라의 보안 문제가 새로운 산업적 과제로 떠오르고 있다.구글은 29일(현지시간) 공식 발표를 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43487",
+          "title": "구글도 뚫렸다…프런티어 AI ‘제미나이 4’ 모델 2종 코드 탈취"
+        }
+      ]
+    },
+    {
+      "id": "8e821c5f795c65e1a83d",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43486",
+      "title": "인공지능은 공격 수단이자 공격 대상이다…AI 시대 국가안보의 이중 위협",
+      "original_title": "인공지능은 공격 수단이자 공격 대상이다…AI 시대 국가안보의 이중 위협",
+      "published_at": "2026-12-30T02:31:48+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "사이버공격의 패러다임이 근본적으로 변화하고 있다. 인공지능(AI)이 인간의 공격 능력을 보완하는 도구에서 자율적으로 사이버공격을 수행하는 수단으로 진화하는 동시에 AI 기술 자체가 사이버공격의 핵심 표적으로 부상하고 있다.미국 지방정부들이 잇따른 사이버공격으로 비상사태를 선포한 가운데 구글의 최신 AI 모델 관련 코…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43486",
+          "title": "인공지능은 공격 수단이자 공격 대상이다…AI 시대 국가안보의 이중 위협"
+        }
+      ]
+    },
+    {
+      "id": "7576effde48e39524747",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "title": "Jarvis",
+      "original_title": "Jarvis",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jar…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+          "title": "Jarvis"
+        }
+      ]
+    },
+    {
+      "id": "2e3587f8971567adad58",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "title": "Quoting Amos Wenger",
+      "original_title": "Quoting Amos Wenger",
+      "published_at": "2026-12-30T01:19:23+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entit…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+          "title": "Quoting Amos Wenger"
+        }
+      ]
+    },
+    {
+      "id": "1f64f98f177b76a29ce3",
+      "url": "https://byline.network/2026/12/30-645",
+      "title": "구글 해킹으로 제미나이 4 모델 2종 코드 유출",
+      "original_title": "구글 해킹으로 제미나이 4 모델 2종 코드 유출",
+      "published_at": "2026-12-30T01:04:28+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "구글이 해킹을 당해 최신 인공지능(AI) 모델 2종의 코드가 유출됐다. 유출 대상에는 소프트웨어 취약점을 찾아내고 공격 코드를 개발하는 등 고도의 사이버 역량을 갖춘 프런티어 AI 모델도 포함됐다. 구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 자사 AI 모델을 구동하는 독립형 클라우드 테스트 환경에…",
+      "sources": [
+        {
+          "source_id": "byline",
+          "url": "https://byline.network/2026/12/30-645",
+          "title": "구글 해킹으로 제미나이 4 모델 2종 코드 유출"
+        }
+      ]
+    },
+    {
+      "id": "307960b2b7004a7526bd",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "original_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "published_at": "2026-12-30T00:02:26+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+        }
+      ]
+    },
+    {
+      "id": "38c697830291ac26fc78",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "original_title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "published_at": "2026-12-29T23:23:56+00:00",
+      "collected_at": "2026-12-30T10:23:32+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026"
+        }
+      ]
+    },
+    {
       "id": "9959a17548a9c6a4a54d",
       "url": "https://cuebump.com/get-started.html",
       "title": "Show HN: CueBump – One Set of Agent Rules for Claude Code, Codex, and Cursor",
