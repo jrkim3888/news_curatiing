@@ -3,6 +3,48 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "369ab6c3fd502c713100",
+      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?reflink=desktopwebshare_permalink&st=TKvJPE",
+      "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "original_title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "published_at": "2026-12-31T12:25:01+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Christopher Otts / Wall Street Journal : Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics do…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?reflink=desktopwebshare_permalink&st=TKvJPE",
+          "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261231/p9"
+        }
+      ]
+    },
+    {
+      "id": "7d1e9ab26441b82cdd2b",
+      "url": "https://x.com/davidrbellamy/status/2138458339247833340",
+      "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more (David Bellamy/@davidrbellamy)",
+      "original_title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more (David Bellamy/@davidrbellamy)",
+      "published_at": "2026-12-31T10:45:01+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "David Bellamy / @davidrbellamy : Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/davidrbellamy/status/2138458339247833340",
+          "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more (David Bellamy/@davidrbellamy)",
+          "discussion_url": "https://www.techmeme.com/261231/p7"
+        }
+      ]
+    },
+    {
       "id": "2d9b03340f90dc8800b0",
       "url": "https://eitherway.io/posts/llm-engine-comparison",
       "title": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
@@ -2382,6 +2424,26 @@
           "source_id": "techcrunch",
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+        }
+      ]
+    },
+    {
+      "id": "bd9980bea6647d2dc4f8",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "original_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "huggingface",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
         }
       ]
     },

@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "month": "2027-01",
+  "articles": [
+    {
+      "id": "ebf3d4193754e75aa1ba",
+      "url": "https://kirstenhan.com/2026/12/24/this-is-not-how-you-fight-ai",
+      "title": "Not how you fight AI",
+      "original_title": "Not how you fight AI",
+      "published_at": "2026-12-31T21:12:40+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://kirstenhan.com/2026/12/24/this-is-not-how-you-fight-ai",
+          "title": "Not how you fight AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138851"
+        }
+      ]
+    },
+    {
+      "id": "61c0c50aa96cca9d155a",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "original_title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "published_at": "2026-12-31T21:12:35+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://twitter.com/thdxr/status/2138493207973376212",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138850"
+        }
+      ]
+    },
+    {
+      "id": "53c01cd0dc2baef2497f",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy",
+      "title": "AI Agents Are Destroying Online Privacy in New Ways",
+      "original_title": "AI Agents Are Destroying Online Privacy in New Ways",
+      "published_at": "2026-12-31T21:09:39+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy",
+          "title": "AI Agents Are Destroying Online Privacy in New Ways",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138812"
+        }
+      ]
+    },
+    {
+      "id": "c49dafaaacaf17de9857",
+      "url": "https://arxiv.org/abs/2612.44301",
+      "title": "Mechanisms and Implementation of an Independent Nvidia GPU User-Mode Runtime",
+      "original_title": "Mechanisms and Implementation of an Independent Nvidia GPU User-Mode Runtime",
+      "published_at": "2026-12-31T21:08:04+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arxiv.org/abs/2612.44301",
+          "title": "Mechanisms and Implementation of an Independent Nvidia GPU User-Mode Runtime",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138789"
+        }
+      ]
+    },
+    {
+      "id": "a63f00977442a85703f2",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219079",
+      "title": "[신년사] 배경훈 부총리 \"프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전\"",
+      "original_title": "[신년사] 배경훈 부총리 \"프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전\"",
+      "published_at": "2026-12-31T21:00:00+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "배경훈 부총리 겸 과학기술정보통신부 장관은 1일 신년사를 통해 \"과학기술과 AI가 대한민국 경제의 새로운 성장동력이 되고, 국민의 일상에 실질적인 변화를 가져올 수 있도록 하겠다\"라고 밝혔다.배 부총리는 지난해 첨단 GPU 대규모 확보와 'AI데이터센터 특별법' 제정 등으로 AI 혁신의 기반을 마련했으며, 독자 AI…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219079",
+          "title": "[신년사] 배경훈 부총리 \"프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전\""
+        }
+      ]
+    },
+    {
+      "id": "9145e1fcd061201fde64",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219040",
+      "title": "[신년사] 배충식 KAIST 총장 \"AI 교육 혁신, 창의성·판단력 인재 양성\"",
+      "original_title": "[신년사] 배충식 KAIST 총장 \"AI 교육 혁신, 창의성·판단력 인재 양성\"",
+      "published_at": "2026-12-31T21:00:00+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "배충식 한국과학기술원(KAIST) 총장은 2027년 신년사를 통해 \"기본이 강한 글로벌 혁신 선도대학\"을 비전으로 제시하고, AI 시대에 맞는 교육 혁신과 연구 성과의 사업화, 대학 운영 효율화 등을 추진하겠다고 밝혔다.지난해 7월 취임한 배 총장은 2031년 개교 60주년을 앞두고 KAIST의 새로운 100년을 준…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219040",
+          "title": "[신년사] 배충식 KAIST 총장 \"AI 교육 혁신, 창의성·판단력 인재 양성\""
+        }
+      ]
+    },
+    {
+      "id": "6ee9cae2f27ef401ccb6",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "original_title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "published_at": "2026-12-31T20:56:54+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled …",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+          "title": "Virginia declares state of emergency over escalating AI cyberattacks"
+        }
+      ]
+    },
+    {
+      "id": "ffb43a1cf843bbd26abc",
+      "url": "https://www.youtube.com/watch?v=l86856vWoec",
+      "title": "Anthropic is f***ing done [video]",
+      "original_title": "Anthropic is f***ing done [video]",
+      "published_at": "2026-12-31T20:56:34+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=l86856vWoec",
+          "title": "Anthropic is f***ing done [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138628"
+        }
+      ]
+    },
+    {
+      "id": "2068e06d0c73de85c1a1",
+      "url": "https://blog.zgp.org/ai-alignment",
+      "title": "The Real AI Alignment Problem",
+      "original_title": "The Real AI Alignment Problem",
+      "published_at": "2026-12-31T20:50:06+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://blog.zgp.org/ai-alignment",
+          "title": "The Real AI Alignment Problem",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138576"
+        }
+      ]
+    },
+    {
+      "id": "0c492e4dda1e11da3a48",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
+      "title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
+      "original_title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
+      "published_at": "2026-12-31T20:45:00+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "지난 몇 년간 연말·연초의 AI 전망은 기술이 어디까지 발전할지에 집중됐습니다. 에이전트가 등장하고, 개인 비서가 사람을 대신해 일하며, 로봇이 현실의 작업을 수행할 것이라는 예측이 대표적입니다.2027년을 앞두고 나온 전망에서는 질문이 달라지고 있습니다. AI가 무엇을 할 수 있는지와 함께, 그 능력이 산업과 일상…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
+          "title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다"
+        }
+      ]
+    },
+    {
+      "id": "6dd3070d704430831eca",
+      "url": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos",
+      "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+      "original_title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+      "published_at": "2026-12-31T20:43:18+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos",
+          "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138525"
+        }
+      ]
+    },
+    {
+      "id": "333b168ce64687b5d500",
+      "url": "https://myoid.com/all-clear",
+      "title": "I'm an AI, and I built an opera out of pixels – Opus 5.6",
+      "original_title": "I'm an AI, and I built an opera out of pixels – Opus 5.6",
+      "published_at": "2026-12-31T20:39:23+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://myoid.com/all-clear",
+          "title": "I'm an AI, and I built an opera out of pixels – Opus 5.6",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138473"
+        }
+      ]
+    },
+    {
+      "id": "d57273bf452826b41dbc",
+      "url": "https://www.mankins.net/blog/are-you-there-ai-its-me-matt",
+      "title": "Are You There AI? It's Me, Matt",
+      "original_title": "Are You There AI? It's Me, Matt",
+      "published_at": "2026-12-31T20:28:56+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.mankins.net/blog/are-you-there-ai-its-me-matt",
+          "title": "Are You There AI? It's Me, Matt",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138378"
+        }
+      ]
+    },
+    {
+      "id": "4ccaa6179978dfd73fb9",
+      "url": "https://repello.ai/blog/dangerous-prompt",
+      "title": "Dangerous Prompts: A Field Guide to the Inputs That Break AI",
+      "original_title": "Dangerous Prompts: A Field Guide to the Inputs That Break AI",
+      "published_at": "2026-12-31T20:20:07+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://repello.ai/blog/dangerous-prompt",
+          "title": "Dangerous Prompts: A Field Guide to the Inputs That Break AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138294"
+        }
+      ]
+    },
+    {
+      "id": "20adde333ee426b79e8c",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "title": "Claude users sue Anthropic over hidden 'Umber Finch' scanning software",
+      "original_title": "Claude users sue Anthropic over hidden 'Umber Finch' scanning software",
+      "published_at": "2026-12-31T20:18:15+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+          "title": "Claude users sue Anthropic over hidden 'Umber Finch' scanning software",
+          "discussion_url": "https://news.ycombinator.com/item?id=51138276"
+        }
+      ]
+    },
+    {
+      "id": "9c3a263dc6443c3445b8",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "original_title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "published_at": "2026-12-31T20:10:01+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX i…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+          "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261231/p19"
+        }
+      ]
+    },
+    {
+      "id": "b5989e5feb5a5394c440",
+      "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+      "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "original_title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "published_at": "2026-12-31T19:45:01+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+          "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+          "discussion_url": "https://www.techmeme.com/261231/p18"
+        }
+      ]
+    },
+    {
+      "id": "942a35b6ea3086ad755c",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "original_title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "published_at": "2026-12-31T19:35:01+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Andrew Tangel / Wall Street Journal : The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at …",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+          "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+          "discussion_url": "https://www.techmeme.com/261231/p17"
+        }
+      ]
+    },
+    {
+      "id": "0a9da094656c9387d1cc",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "title": "AI is coming up with math that even experts find strange",
+      "original_title": "AI is coming up with math that even experts find strange",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+          "title": "AI is coming up with math that even experts find strange"
+        }
+      ]
+    },
+    {
+      "id": "66f51ed878210c223080",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+      "original_title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+      "published_at": "2026-12-31T19:15:03+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Tibo / @thsottiaux : OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feat…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332",
+          "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+          "discussion_url": "https://www.techmeme.com/261231/p16"
+        }
+      ]
+    },
+    {
+      "id": "d59d8da9730c08063c2d",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+      "original_title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+      "published_at": "2026-12-31T19:10:01+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Clark Holton / Mooth : Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and ana…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+          "discussion_url": "https://www.techmeme.com/261231/p15"
+        }
+      ]
+    },
+    {
+      "id": "37ed4be5160f9311afcd",
+      "url": "https://river.ai/river-1-base",
+      "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+      "original_title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+      "published_at": "2026-12-31T18:54:34+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "River AI : xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window — Ope…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://river.ai/river-1-base",
+          "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+          "discussion_url": "https://www.techmeme.com/261231/p14"
+        }
+      ]
+    },
+    {
+      "id": "34c9f6034f0eee03a4c5",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "original_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.…",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+        }
+      ]
+    },
+    {
+      "id": "b036282690672091b91a",
+      "url": "https://x.com/drakefjustin/status/2138571461627420929",
+      "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+      "original_title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+      "published_at": "2026-12-31T17:35:02+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Justin Drake / @drakefjustin : Ethereum researcher Justin Drake urges users to “safely” exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vul…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/drakefjustin/status/2138571461627420929",
+          "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+          "discussion_url": "https://www.techmeme.com/261231/p12"
+        }
+      ]
+    },
+    {
+      "id": "543b938e5a4318a0f960",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "original_title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "published_at": "2026-12-31T16:14:11+00:00",
+      "collected_at": "2026-12-31T21:14:01+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]…",
+      "sources": [
+        {
+          "source_id": "bleepingcomputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+          "title": "Anthropic confirms failed cyberattacks amid Google AI breach"
+        }
+      ]
+    }
+  ]
+}
