@@ -3,6 +3,824 @@
   "month": "2027-01",
   "articles": [
     {
+      "id": "a6a02c7fe40ce59f2330",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+      "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+      "original_title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+      "published_at": "2027-01-01T10:43:05+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국에서 자동차 구매 가격 협상을 AI에 맡겨 리스 비용을 1000달러나 줄인 사례가 등장했다. 환불이나 서비스 해지를 대신 요청하는 AI 때문에 고객센터 상담원들이 애를 먹는 데 이어 자동차 딜러들도 지치지 않는 AI 협상가를 상대하게 됐다.월스트리트저널(WSJ)은 30일(현지시간) AI 에이전트의 등장으로 달라지…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+          "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감"
+        }
+      ]
+    },
+    {
+      "id": "728974c7425866b94e74",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+      "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현",
+      "original_title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현",
+      "published_at": "2027-01-01T10:42:12+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 코딩 에이전트를 활용해 부품 교체 없이 기존 모니터의 성능을 개선하고, 신형 제품에만 제공되던 기능까지 구현한 사례가 등장했다. AI의 활용 범위가 일반 소프트웨어 개발을 넘어 전자기기의 기능 개선과 하드웨어 설계, 반도체 개발까지 넓어지고 있다.하드웨어 전문 매체 테크파워업은 지난달 27일(현지시간) 한 개발…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+          "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현"
+        }
+      ]
+    },
+    {
+      "id": "e0bc78ac000d9312c215",
+      "url": "https://github.com/zerotrustiq/umberwatch",
+      "title": "Show HN: Umberwatch – see what AI desktop apps sent from your machine",
+      "original_title": "Show HN: Umberwatch – see what AI desktop apps sent from your machine",
+      "published_at": "2027-01-01T10:34:42+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/zerotrustiq/umberwatch",
+          "title": "Show HN: Umberwatch – see what AI desktop apps sent from your machine",
+          "discussion_url": "https://news.ycombinator.com/item?id=51145126"
+        }
+      ]
+    },
+    {
+      "id": "191634b1f1e167489c15",
+      "url": "https://github.com/akon47/claude-account-switcher-windows",
+      "title": "Show HN: Claude Account Switcher for Windows",
+      "original_title": "Show HN: Claude Account Switcher for Windows",
+      "published_at": "2027-01-01T10:24:45+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/akon47/claude-account-switcher-windows",
+          "title": "Show HN: Claude Account Switcher for Windows",
+          "discussion_url": "https://news.ycombinator.com/item?id=51145050"
+        }
+      ]
+    },
+    {
+      "id": "65fbb409c7ea05ed7fb1",
+      "url": "https://github.com/Parad0x-Labs/vool",
+      "title": "VOOL Goblin – A 68K SLOC native AI workstation with zero NPM dependencies",
+      "original_title": "VOOL Goblin – A 68K SLOC native AI workstation with zero NPM dependencies",
+      "published_at": "2027-01-01T10:11:11+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/Parad0x-Labs/vool",
+          "title": "VOOL Goblin – A 68K SLOC native AI workstation with zero NPM dependencies",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144952"
+        }
+      ]
+    },
+    {
+      "id": "23974494b62211f90546",
+      "url": "https://www.bestaifilms.com/",
+      "title": "A Curated Archive of AI Films Handpicked by Humans",
+      "original_title": "A Curated Archive of AI Films Handpicked by Humans",
+      "published_at": "2027-01-01T10:08:14+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.bestaifilms.com/",
+          "title": "A Curated Archive of AI Films Handpicked by Humans",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144934"
+        }
+      ]
+    },
+    {
+      "id": "206e12c7a90fcd10ee5f",
+      "url": "https://github.com/hecker/steuern",
+      "title": "Show HN: Steuern – German VAT returns with an AI agent, maths in tested code",
+      "original_title": "Show HN: Steuern – German VAT returns with an AI agent, maths in tested code",
+      "published_at": "2027-01-01T09:59:58+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/hecker/steuern",
+          "title": "Show HN: Steuern – German VAT returns with an AI agent, maths in tested code",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144877"
+        }
+      ]
+    },
+    {
+      "id": "30014f1dac7868301306",
+      "url": "https://embarko.ai/",
+      "title": "AI Hosting Platform",
+      "original_title": "AI Hosting Platform",
+      "published_at": "2027-01-01T09:59:41+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://embarko.ai/",
+          "title": "AI Hosting Platform",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144873"
+        }
+      ]
+    },
+    {
+      "id": "ef49a71594f4ad771618",
+      "url": "https://go.ai/",
+      "title": "The AI Gateway",
+      "original_title": "The AI Gateway",
+      "published_at": "2027-01-01T09:54:49+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://go.ai/",
+          "title": "The AI Gateway",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144836"
+        }
+      ]
+    },
+    {
+      "id": "2a06eec5527f3e2dc9ec",
+      "url": "https://noteai.com/s/8TrMMnbD9IhOlh",
+      "title": "Claude vs. Codex solving identical physics tasks",
+      "original_title": "Claude vs. Codex solving identical physics tasks",
+      "published_at": "2027-01-01T09:54:35+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://noteai.com/s/8TrMMnbD9IhOlh",
+          "title": "Claude vs. Codex solving identical physics tasks",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144833"
+        }
+      ]
+    },
+    {
+      "id": "ef554e1a2ce63053d388",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "title": "Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]",
+      "original_title": "Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]",
+      "published_at": "2027-01-01T09:32:12+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+          "title": "Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144657"
+        }
+      ]
+    },
+    {
+      "id": "790ef022749e596d2a79",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts",
+      "title": "What prompts did this social scientist use to create this AI-written paper?",
+      "original_title": "What prompts did this social scientist use to create this AI-written paper?",
+      "published_at": "2027-01-01T09:17:42+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts",
+          "title": "What prompts did this social scientist use to create this AI-written paper?",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144570"
+        }
+      ]
+    },
+    {
+      "id": "d651501073c0b98c9ffe",
+      "url": "https://www.youtube.com/watch?v=NEU1LLmMOqw",
+      "title": "How Frontier AI Training Works [video]",
+      "original_title": "How Frontier AI Training Works [video]",
+      "published_at": "2027-01-01T09:12:49+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.youtube.com/watch?v=NEU1LLmMOqw",
+          "title": "How Frontier AI Training Works [video]",
+          "discussion_url": "https://news.ycombinator.com/item?id=51144547"
+        }
+      ]
+    },
+    {
+      "id": "7afce9f0fe9b87f94d57",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219102",
+      "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+      "original_title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+      "published_at": "2027-01-01T09:05:28+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO와 xAI를 공동 창업한 이고르 바부쉬킨의 AI 스타트업이 연구진 4명으로 60여일 만에 2조6600억개의 매개변수를 갖춘 초대형 오픈 모델을 개발했다. 딥시크의 최첨단 오픈 모델 대비 절반 수준의 학습 연산량으로 코딩과 수학, 과학 분야에서 앞선 성능을 기록했다는 설명이다.미국 AI 스타트업 리버…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219102",
+          "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발"
+        }
+      ]
+    },
+    {
+      "id": "9b900402f45f4b5b416f",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219098",
+      "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어",
+      "original_title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어",
+      "published_at": "2027-01-01T08:24:14+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI를 활용한 사이버 공격이 잇따르면서 미국에서 비상사태를 선포한 주가 5곳으로 늘어났다. 실업급여 등 주민 생활에 직결된 공공 서비스가 중단되고, 주방위군까지 동원하는 상황에 이르렀다.애비게일 스팬버거 버지니아주 주지사는 31일(현지시간) 공식 홈페이지를 통해 주정부 기관을 대상으로 한 연쇄 사이버 공격에 대응하기…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219098",
+          "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어"
+        }
+      ]
+    },
+    {
+      "id": "8be0864f503b289c832d",
+      "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?smid=url-share&unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34",
+      "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "original_title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "published_at": "2027-01-01T07:30:01+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Cade Metz / New York Times : Many longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?smid=url-share&unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34",
+          "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+          "discussion_url": "https://www.techmeme.com/270101/p4"
+        }
+      ]
+    },
+    {
+      "id": "bb29bfff13785b43f3d8",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+      "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+      "original_title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+      "published_at": "2027-01-01T07:13:42+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "베스핀글로벌(대표 허양호)이 2027년 AI 투자를 기업의 실질적인 성과로 연결하는 데 집중한다. 기업별 AX 전략 수립부터 에이전트 구축, 운영 및 보안까지 지원하는 실행형 AX 파트너로 도약한다는 계획이다.허양호 베스핀글로벌 대표는 1일 신년사를 통해 지난해 AI 시장의 관심이 '얼마나 도입했는가'에서 '무엇을 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+          "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\""
+        }
+      ]
+    },
+    {
+      "id": "09fdb06be14a1f06b486",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219096",
+      "title": "[신년사] 엑스엘에이트 \"AI 통번역, 정확도 넘어 사용성...아시아 공략\"",
+      "original_title": "[신년사] 엑스엘에이트 \"AI 통번역, 정확도 넘어 사용성...아시아 공략\"",
+      "published_at": "2027-01-01T07:05:46+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "엑스엘에이트(XL8, 대표 정영훈·이상은)는 신년사를 통해 실시간 통번역 서비스 ‘이벤트캣(EventCAT)’을 분야별로 개편하고, 아시아 사업을 확대한다고 1일 밝혔다.올해 개편의 기준은 ‘현장을 가장 잘 아는 사람이 직접 운영할 수 있는가’다. 전문용어와 고유명사를 정확하게 옮기는 것은 기본으로 삼고, 현장 담당…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219096",
+          "title": "[신년사] 엑스엘에이트 \"AI 통번역, 정확도 넘어 사용성...아시아 공략\""
+        }
+      ]
+    },
+    {
+      "id": "c6f5f7ad981f184814cf",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219095",
+      "title": "[신년사] 이정수 플리토 대표 \"데이터로 AI 진화 이끌고, 솔루션으로 세계 연결\"",
+      "original_title": "[신년사] 이정수 플리토 대표 \"데이터로 AI 진화 이끌고, 솔루션으로 세계 연결\"",
+      "published_at": "2027-01-01T07:04:56+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "플리토(대표 이정수)가 2027년 고부가가치 AI 데이터 시장 공략과 AI 통번역 솔루션 ‘보글(Vogl)’의 글로벌 사업 확대에 나선다고 1일 밝혔다.이정수 플리토 대표는 신년사를 통해 AI 산업의 경쟁력이 단순 모델의 성능을 넘어 실제 산업 현장에서의 업무 수행 능력과 기술에 대한 신뢰로 확장되고 있다고 진단했다…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219095",
+          "title": "[신년사] 이정수 플리토 대표 \"데이터로 AI 진화 이끌고, 솔루션으로 세계 연결\""
+        }
+      ]
+    },
+    {
+      "id": "7047b7c5a9ff6fa91076",
+      "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+      "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+      "original_title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+      "published_at": "2027-01-01T06:55:04+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Collin Binkley / Associated Press : Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, fo…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+          "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+          "discussion_url": "https://www.techmeme.com/270101/p3"
+        }
+      ]
+    },
+    {
+      "id": "ec008d72caa6004a8867",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219093",
+      "title": "[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”",
+      "original_title": "[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”",
+      "published_at": "2027-01-01T06:41:11+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "정재헌 SK텔레콤 대표가 2027년 신년사를 통해 전 구성원이 ‘따뜻한 패기’를 갖고 원팀(One Team)으로 뭉쳐, AI가 여는 새로운 기회를 통신 혁신과 AI 사업화 결실로 이어가자고 1일 밝혔다.따뜻한 패기는 스스로 한계를 두지 않고 과감하게 도전하는 한편, 동료가 용기 내어 나설 때는 경험과 지혜를 보태고 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219093",
+          "title": "[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”"
+        }
+      ]
+    },
+    {
+      "id": "41c3766f55ee9110d2f1",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+      "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+      "original_title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+      "published_at": "2027-01-01T06:38:38+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "마이크로소프트(MS)가 오픈AI의 'GPT-6 사이버'에 근접한 보안 취약점 탐지 성능을 구현하면서 추론 비용은 9분의 1로 낮춘 AI 모델을 출시했다. AI를 활용한 사이버 공격 비용이 급격하게 낮아지는 상황에서 방어 비용도 줄이겠다는 전략이다.MS는 31일(현지시간) 공식 블로그를 통해 사이버 보안 특화 모델 '…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+          "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1"
+        }
+      ]
+    },
+    {
+      "id": "e6978ba961e7c06690da",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+      "title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+      "original_title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+      "published_at": "2027-01-01T06:07:48+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽이 '클로드' 데스크톱 앱에 사용자의 동의 없이 기기 정보를 수집하는 기능을 탑재한 문제로 집단소송에 직면했다. 앤트로픽은 논란이 일자 해당 기능을 제거하고 수집한 정보를 삭제하기로 했지만, 이용자들은 손해배상과 재발 방지 조치를 요구하고 나섰다.30일(현지시간) 미국 캘리포니아 북부 연방지방법원에는 앤트로픽…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+          "title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기"
+        }
+      ]
+    },
+    {
+      "id": "1e636df64e973d277df9",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43524",
+      "title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전",
+      "original_title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전",
+      "published_at": "2027-01-01T05:04:12+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "대한민국이 사상 처음으로 연간 수출 1조달러 시대를 열었다. 글로벌 인공지능(AI) 산업의 성장과 데이터센터 투자 확대에 따른 반도체 수요 급증이 한국의 수출 구조를 근본적으로 변화시키며 세계 4위 수출 강국으로의 도약 가능성을 높였다.산업통상부(장관 김정관)가 1일 발표한 ‘2026년 12월 및 연간 수출입 동향’…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43524",
+          "title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전"
+        }
+      ]
+    },
+    {
+      "id": "159cb52bae795ecda9c2",
+      "url": "https://x.com/anthropicai/status/2138823724597948788",
+      "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "original_title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "published_at": "2027-01-01T04:15:02+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "@anthropicai : Anthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices —…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://x.com/anthropicai/status/2138823724597948788",
+          "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+          "discussion_url": "https://www.techmeme.com/261231/p27"
+        }
+      ]
+    },
+    {
+      "id": "4b3b622ea3c5671c4bad",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43523",
+      "title": "인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발",
+      "original_title": "인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발",
+      "published_at": "2027-01-01T04:00:13+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "미국 매사추세츠공과대학교(MIT) 연구진이 인공지능(AI)을 활용해 핵융합 발전의 핵심 부품인 고온 초전도 자석의 성능을 향상시킬 수 있는 새로운 소재 설계 기술을 개발했다.연구진은 강화학습(Reinforcement Learning)과 물리학 기반 시뮬레이션을 결합해 초전도 박막 내부의 미세구조 결함을 최적화한 결과…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43523",
+          "title": "인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발"
+        }
+      ]
+    },
+    {
+      "id": "5f6c911cf654e3204670",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43522",
+      "title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속",
+      "original_title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속",
+      "published_at": "2027-01-01T03:33:13+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "기업용 인공지능(AI) 솔루션 기업 브레인크루(대표 이경록)가 인사이트에퀴티파트너스로부터 25억원 규모의 시리즈 A 투자를 유치했다고 1일 밝혔다. 브레인크루는 금융, 제조, 통신, 에너지, 공공 등 12개 산업에서 50여 개의 AI 에이전트를 구축했으며, SK텔레콤, SK하이닉스, GS칼텍스, 현대오토에버, KOT…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43522",
+          "title": "브레인크루, 25억원 시리즈 A 투자 유치…기업용 AI 에이전트 시장 공략 가속"
+        }
+      ]
+    },
+    {
+      "id": "1b422346c30cf60572f0",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43521",
+      "title": "인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다",
+      "original_title": "인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다",
+      "published_at": "2027-01-01T03:24:07+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "2027년 새해를 맞아 글로벌 인공지능(AI) 산업의 경쟁 구도가 새로운 국면으로 접어들고 있다. 지난 수년간 AI 기업들이 모델의 지능과 추론 능력, 연산 인프라 확보에 집중했다면, 앞으로는 AI가 무엇을 학습했으며 그 지식은 어디에서 비롯됐는지, 학습에 사용된 데이터에 대한 권리는 누구에게 있는지가 중요한 경쟁 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43521",
+          "title": "인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경쟁력이 된다"
+        }
+      ]
+    },
+    {
+      "id": "9a25654eaa1c378e7f87",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+      "title": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반",
+      "original_title": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반",
+      "published_at": "2027-01-01T02:55:06+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "테슬라가 원격 조종 없이 축구를 하거나 물체를 운반하는 휴머노이드 로봇 '옵티머스(Optimus)' 3세대 모델을 공개했다. 로봇 스스로 다양한 환경에 적응하고 작업 실패에도 대응할 수 있도록 자율 제어 기술을 강화했다.테슬라는 31일(현지시간) 옵티머스 3세대 시연 영상을 공개했다. 영상에는 두 대의 로봇이 야외 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+          "title": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반"
+        }
+      ]
+    },
+    {
+      "id": "c343703493a7f9dcf815",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219082",
+      "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지",
+      "original_title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지",
+      "published_at": "2027-01-01T02:46:26+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽이 '클로드' 데스크톱 앱에서 사용자의 비공개 대화 제목과 기기 정보 등을 외부 업체에 전송한 사실이 드러났다. 최근 중단한 비공개 기기 정보 수집 기능과는 별개로, 개인 건강 상담처럼 민감한 정보까지 전달됐으며 기업 고객도 추적 대상에서 제외되지 않은 것으로 조사됐다.AI 연구원 데이비드 벨라미는 31일(현…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219082",
+          "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지"
+        }
+      ]
+    },
+    {
+      "id": "479c50a9296e98b10a63",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43520",
+      "title": "\"AI 에이전트도 통신 가입자가 된다\"…버라이즌 슐먼 CEO, 인공지능 전용 요금제 구상",
+      "original_title": "\"AI 에이전트도 통신 가입자가 된다\"…버라이즌 슐먼 CEO, 인공지능 전용 요금제 구상",
+      "published_at": "2027-01-01T02:38:56+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "미국 주요 이동통신 사업자 버라이즌(Verizon)이 인간과 사물인터넷(IoT) 기기를 넘어 인공지능(AI) 에이전트를 새로운 통신 서비스 이용 주체로 확보하는 미래 사업 구상을 제시했다. AI 에이전트 전용 통신요금제와 디지털 신원 인증, 안전한 실행 환경, 보안 서비스를 결합해 기존 연결성 중심의 통신산업을 재정…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43520",
+          "title": "\"AI 에이전트도 통신 가입자가 된다\"…버라이즌 슐먼 CEO, 인공지능 전용 요금제 구상"
+        }
+      ]
+    },
+    {
+      "id": "2d4a8269abd926463cf0",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43519",
+      "title": "2027년, 인공지능의 발전은 인류에게 무엇을 남길 것인가?",
+      "original_title": "2027년, 인공지능의 발전은 인류에게 무엇을 남길 것인가?",
+      "published_at": "2027-01-01T02:07:08+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "2027년 새해, 인류는 스스로 창조한 인공지능(AI)이 인간의 능력을 확장하는 도구를 넘어 사회의 운영 원리와 문명의 방향까지 변화시키는 시대를 맞이하고 있다. 인공지능은 더 이상 하나의 기술이나 산업에 머물지 않는다. 인간의 노동과 지식, 자본과 생산, 국가의 안보와 주권, 사회의 가치체계를 재편하는 문명적 전환…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43519",
+          "title": "2027년, 인공지능의 발전은 인류에게 무엇을 남길 것인가?"
+        }
+      ]
+    },
+    {
+      "id": "5091b25e497510a50fc6",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43518",
+      "title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개",
+      "original_title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개",
+      "published_at": "2027-01-01T01:50:51+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "아마존웹서비스(AWS)와 엔비디아(NVIDIA)가 디바이스와 클라우드를 넘나들며 자율적으로 업무를 수행하는 인공지능(AI) 에이전트의 개발부터 배포, 보안, 운영 최적화까지 아우르는 통합 기술 아키텍처를 제시했다.AWS는 기업이 AI 에이전트의 이동성과 확장성을 확보하면서 실행 권한과 자율적 행동을 효과적으로 통제할…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43518",
+          "title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개"
+        }
+      ]
+    },
+    {
+      "id": "18dd20263ae70348c40c",
+      "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+      "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "original_title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "published_at": "2027-01-01T01:35:01+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Ashley Gold / Semafor : DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI sa…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+          "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+          "discussion_url": "https://www.techmeme.com/261231/p25"
+        }
+      ]
+    },
+    {
+      "id": "335c7ed03e8ed3df892e",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43517",
+      "title": "최태원 SK 회장 “상득익창의 지혜로 AI 플라이휠 성장 이어가자”…AI 모델·서비스로 사업 확장",
+      "original_title": "최태원 SK 회장 “상득익창의 지혜로 AI 플라이휠 성장 이어가자”…AI 모델·서비스로 사업 확장",
+      "published_at": "2027-01-01T01:34:39+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "최태원 SK그룹 회장이 1일, 2027년 신년사를 통해 ‘상득익창(相得益彰·서로 어우러져 각자의 가치가 더욱 빛난다)’의 지혜를 바탕으로 인공지능(AI) 시대의 새로운 성장과 도약을 강조했다.최 회장은 하나의 사업 성과가 다음 성장의 동력이 되는 선순환 구조인 ‘AI 플라이휠(Flywheel)’을 실현하기 위해 성장…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43517",
+          "title": "최태원 SK 회장 “상득익창의 지혜로 AI 플라이휠 성장 이어가자”…AI 모델·서비스로 사업 확장"
+        }
+      ]
+    },
+    {
+      "id": "6f1c98d2e7d0f289233a",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43516",
+      "title": "정재헌 SKT CEO 신년사…“통신 혁신 넘어 AI 사업화 결실 맺자”",
+      "original_title": "정재헌 SKT CEO 신년사…“통신 혁신 넘어 AI 사업화 결실 맺자”",
+      "published_at": "2027-01-01T01:28:27+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "정재헌 SK텔레콤 최고경영자(CEO)가 1일 2027년 신년사를 통해 ‘따뜻한 패기’를 바탕으로 통신 혁신과 인공지능(AI) 사업화의 실질적인 성과 창출을 강조했다.정 CEO는 지난해를 고객 신뢰 회복과 실적 개선의 기반을 다지고 AI 사업 및 데이터센터의 기틀을 마련한 해로 평가하며, 올해 경영의 3대 추진 방향을…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43516",
+          "title": "정재헌 SKT CEO 신년사…“통신 혁신 넘어 AI 사업화 결실 맺자”"
+        }
+      ]
+    },
+    {
+      "id": "2514e79fee586f898134",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
+      "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+      "original_title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+      "published_at": "2026-12-31T23:50:01+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "Bloomberg : How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tok…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
+          "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+          "discussion_url": "https://www.techmeme.com/261231/p24"
+        }
+      ]
+    },
+    {
+      "id": "1ccd002b76f4572a309a",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "title": "Grok 5 and River-1-Base",
+      "original_title": "Grok 5 and River-1-Base",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+          "title": "Grok 5 and River-1-Base"
+        }
+      ]
+    },
+    {
+      "id": "982abc292cee1db809c6",
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+      "original_title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+      "published_at": "2026-12-31T21:40:01+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Ne…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://artificialanalysis.ai/articles/grok-5",
+          "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+          "discussion_url": "https://www.techmeme.com/261231/p22"
+        }
+      ]
+    },
+    {
+      "id": "861eeb682fc6250444ce",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access",
+      "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+      "original_title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+      "published_at": "2026-12-31T21:20:01+00:00",
+      "collected_at": "2027-01-01T10:45:28+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the be…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access",
+          "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+          "discussion_url": "https://www.techmeme.com/261231/p21"
+        }
+      ]
+    },
+    {
       "id": "ebf3d4193754e75aa1ba",
       "url": "https://kirstenhan.com/2026/12/24/this-is-not-how-you-fight-ai",
       "title": "Not how you fight AI",
