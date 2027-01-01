@@ -154,10 +154,12 @@ def run_daily(args, *, fetch_source=collect_source, generate_briefing=briefings.
     old = {'version': 1, 'editions': store.read('briefings', month)}
     changed_ids, revised_editions = store.editorial_changes(editorial)
     history = briefings.apply_editorial(old, editorial)
+    codex_bin = os.getenv("BRIEFING_CODEX_BIN")
+    model = "codex-cli" if codex_bin else os.getenv("OPENROUTER_MODEL")
     report = {"started_at": now.isoformat(), "llm_requests": 0, "summary_failures": 0,
               "briefing": {"day": day, "result": "disabled", "retry_requested": retry,
                            "recovery_requested": recover},
-              "llm": {"model": os.getenv("OPENROUTER_MODEL"), "max_tokens": budget}, "coverage_llm": {},
+              "llm": {"model": model, "max_tokens": budget}, "coverage_llm": {},
               "result": "unchanged"}
     runtime = Path(args.runtime_dir)
     updated_news = {}
@@ -193,9 +195,9 @@ def run_daily(args, *, fetch_source=collect_source, generate_briefing=briefings.
         return finish("already_published")
     if args.dry_run:
         return finish("dry_run", window_start=start.isoformat(), window_end=end.isoformat(), scheduled_at=scheduled.isoformat())
-    key, model = os.getenv("OPENROUTER_API_KEY"), os.getenv("OPENROUTER_MODEL")
+    key = os.getenv("OPENROUTER_API_KEY")
     cap = max(0, int(os.getenv("MAX_SUMMARIES_PER_RUN", "1")))
-    if args.no_llm or not key or not model or cap == 0:
+    if args.no_llm or (not codex_bin and (not key or not model)) or cap == 0:
         return finish("disabled")
     attempts_path = runtime / "summary-attempts.json"
     attempts = json.loads(attempts_path.read_text()) if attempts_path.exists() else {}
@@ -224,6 +226,8 @@ def run_daily(args, *, fetch_source=collect_source, generate_briefing=briefings.
         report["briefing"]["previous_attempt_at"] = attempts[attempt_key]
     slot = store.catalog.get("collection_slot")
     if not slot or datetime.fromisoformat(slot) < end:
+        if codex_bin:
+            raise RuntimeError("Waiting for GitHub Actions to publish the morning collection")
         # Shared workflow concurrency + the shell flock serialize this recovery with collection.
         recovery_args = argparse.Namespace(**vars(args))
         recovery_args.no_llm, recovery_args.summarize_articles, recovery_args.summarize_english = True, False, False

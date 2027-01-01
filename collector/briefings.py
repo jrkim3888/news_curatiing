@@ -338,6 +338,10 @@ def review_coverage(inputs, key, model, *, recent_coverage, diagnostics=None):
 
 def request_json(payload, key, model, token_budget, diagnostics):
     diagnostics = diagnostics if diagnostics is not None else {}
+    if model == "codex-cli":
+        from .codex_briefings import request_with_codex
+
+        return request_with_codex(payload, diagnostics)
     payload.update(MODEL_OPTIONS.get(model, {}))
     payload['provider'].update(PROVIDER_OPTIONS.get(model, {}))
     base = {'provider_routing': dict(payload['provider']), 'model': model, 'max_tokens': token_budget}
