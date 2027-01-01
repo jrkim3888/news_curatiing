@@ -403,14 +403,14 @@
     {
       "id": "bbb66786a9b276d687b1",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43526",
-      "title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업의 도전…'리버AI', 2조6600억 매개변수 모델 공개",
+      "title": "리버 AI 공개 모델의 매개변수 구조와 학습 규모",
       "original_title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업의 도전…'리버AI', 2조6600억 매개변수 모델 공개",
       "published_at": "2027-01-01T12:15:36+00:00",
       "collected_at": "2027-01-01T21:36:44+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "딥시크(DeepSeek)와 알리바바(Alibaba), 문샷AI(Moonshot AI) 등 중국 기업들이 강세를 보여온 대규모 오픈 웨이트 인공지능(AI) 모델 시장에 미국 스타트업이 도전장을 던졌다.美 AI 스타트업 리버AI(River AI)는 지난달 31일(현지시간) 4명의 개발 인력으로 약 60일 만에 개발했다고…",
       "sources": [
         {
@@ -418,19 +418,29 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43526",
           "title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업의 도전…'리버AI', 2조6600억 매개변수 모델 공개"
         }
-      ]
+      ],
+      "summary": "인공지능신문은 리버 AI의 가중치 공개 기본 모델이 토큰을 처리할 때 전체 매개변수 가운데 528억 개를 활성화한다고 설명했다. 이 모델은 최대 100만 토큰을 한 번에 다룰 수 있으며, 사전학습에는 15조4200억 토큰이 쓰였다.",
+      "why_it_matters": "도입을 검토하는 개발자가 실제 연산에 쓰이는 매개변수 규모와 한 번에 다룰 수 있는 입력 길이를 따로 살필 수 있다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T22:31:37+00:00",
+        "briefing_day": "2027-01-02",
+        "input_hash": "d0ee3aab2397289717d51864c866c9fcb6c058beb8e611e8f32da6b9d9ea592e",
+        "evidence_verified": true
+      }
     },
     {
       "id": "514c9c556e31328ec454",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43525",
-      "title": "일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 '그록 5’ 공개",
+      "title": "스페이스X가 밝힌 그록 5의 학습 규모",
       "original_title": "일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 '그록 5’ 공개",
       "published_at": "2027-01-01T11:22:23+00:00",
       "collected_at": "2027-01-01T21:36:44+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "스페이스X 슈퍼 인텔리전스(SpaceX Super Intelligence·옛 xAI)가 엔비디아(NVIDIA) 그래픽처리장치(GPU) 22만장을 활용해 단 11일 만에 학습했다고 밝힌 차세대 프런티어 인공지능(AI) 모델 ‘그록 5(Grok 5)’를 공개했다.지난달 31일(현지시간) 공개된 그록 5는 전체 매개변수 …",
       "sources": [
         {
@@ -438,7 +448,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43525",
           "title": "일론 머스크, “세계 1위로 가는 명확한 길 열렸다”…스페이스X, GPU 22만장으로 단 11일 만에 학습 '그록 5’ 공개"
         }
-      ]
+      ],
+      "summary": "스페이스X 슈퍼 인텔리전스가 전체 매개변수 1조8000억 개를 갖춘 차세대 인공지능 모델 그록 5를 공개했다. 회사는 이 모델을 학습하는 데 엔비디아 그래픽처리장치 22만 장을 활용했으며, 학습을 11일 만에 마쳤다고 밝혔다.",
+      "why_it_matters": "공개된 장치 수와 학습 기간은 대형 모델을 개발하는 데 회사가 투입한 연산 인프라 규모를 가늠할 자료다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T22:31:37+00:00",
+        "briefing_day": "2027-01-02",
+        "input_hash": "45a9b2042bdf09301b30377689de7ca781a1291c06593fd6782d4f8870ee0210",
+        "evidence_verified": true
+      }
     },
     {
       "id": "35fce6cf4e1a535b55c9",
@@ -484,14 +504,14 @@
     {
       "id": "a6a02c7fe40ce59f2330",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
-      "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+      "title": "디트로이트 자동차 판매점과 이메일로 협상한 인공지능",
       "original_title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
       "published_at": "2027-01-01T10:43:05+00:00",
       "collected_at": "2027-01-01T10:45:28+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "미국에서 자동차 구매 가격 협상을 AI에 맡겨 리스 비용을 1000달러나 줄인 사례가 등장했다. 환불이나 서비스 해지를 대신 요청하는 AI 때문에 고객센터 상담원들이 애를 먹는 데 이어 자동차 딜러들도 지치지 않는 AI 협상가를 상대하게 됐다.월스트리트저널(WSJ)은 30일(현지시간) AI 에이전트의 등장으로 달라지…",
       "sources": [
         {
@@ -499,7 +519,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
           "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감"
         }
-      ]
+      ],
+      "summary": "은퇴한 로봇 기업 임원 닐 듀웨케는 원하는 색상의 스포티지 하이브리드를 구하면서 인공지능에 가격 협상을 맡겼다. 인공지능은 디트로이트 지역 기아 판매점 다섯 곳과 며칠 동안 수십 통의 이메일을 주고받았고, 차량의 3년 리스 비용을 약 1000달러 줄였다.",
+      "why_it_matters": "차량 구매자가 여러 판매점의 조건을 비교할 때 이메일 문의와 후속 협상까지 인공지능에 맡길 수 있음을 보여주는 사례다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T22:31:37+00:00",
+        "briefing_day": "2027-01-02",
+        "input_hash": "69e226b0fa1b72fbf8bd6039e3498c9c46a1fecdd8832c652b510a0042a42f94",
+        "evidence_verified": true
+      }
     },
     {
       "id": "728974c7425866b94e74",
@@ -755,14 +785,14 @@
     {
       "id": "7afce9f0fe9b87f94d57",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219102",
-      "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+      "title": "리버 AI 기본 모델의 과학 추론 성적과 평가 한계",
       "original_title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
       "published_at": "2027-01-01T09:05:28+00:00",
       "collected_at": "2027-01-01T10:45:28+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "모델·연구",
+      "status": "summarized",
       "excerpt": "일론 머스크 CEO와 xAI를 공동 창업한 이고르 바부쉬킨의 AI 스타트업이 연구진 4명으로 60여일 만에 2조6600억개의 매개변수를 갖춘 초대형 오픈 모델을 개발했다. 딥시크의 최첨단 오픈 모델 대비 절반 수준의 학습 연산량으로 코딩과 수학, 과학 분야에서 앞선 성능을 기록했다는 설명이다.미국 AI 스타트업 리버…",
       "sources": [
         {
@@ -770,7 +800,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=219102",
           "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발"
         }
-      ]
+      ],
+      "summary": "리버 AI가 가중치를 공개한 기본 모델은 대학원 수준의 과학 추론 시험에서 57.1%를 기록했으나 일반 상식과 사실 회상에서는 딥시크에 뒤처졌다. 기사는 공개된 모델이 사후학습 전 단계이며 독립적인 성능 평가는 아직 이뤄지지 않았다고 전했다.",
+      "why_it_matters": "기본 모델을 활용하려는 개발자는 과학 추론 시험의 성적과 일상적인 사실 질의에서의 성능을 구분해 판단할 수 있다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T22:31:37+00:00",
+        "briefing_day": "2027-01-02",
+        "input_hash": "94304d1a6baa880b991db2add0931946343e7fd6a243b6a87a761a87ca4dfa7c",
+        "evidence_verified": true
+      }
     },
     {
       "id": "9b900402f45f4b5b416f",
@@ -957,14 +997,14 @@
     {
       "id": "1e636df64e973d277df9",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43524",
-      "title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전",
+      "title": "컴퓨터 수출에서 저장장치가 차지한 비중",
       "original_title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전",
       "published_at": "2027-01-01T05:04:12+00:00",
       "collected_at": "2027-01-01T10:45:28+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "대한민국이 사상 처음으로 연간 수출 1조달러 시대를 열었다. 글로벌 인공지능(AI) 산업의 성장과 데이터센터 투자 확대에 따른 반도체 수요 급증이 한국의 수출 구조를 근본적으로 변화시키며 세계 4위 수출 강국으로의 도약 가능성을 높였다.산업통상부(장관 김정관)가 1일 발표한 ‘2026년 12월 및 연간 수출입 동향’…",
       "sources": [
         {
@@ -972,7 +1012,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43524",
           "title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전"
         }
-      ]
+      ],
+      "summary": "인공지능신문은 한국의 연간 컴퓨터 수출액이 전년보다 357.7% 늘어난 628억7000만 달러였다고 보도했다. 이 가운데 솔리드스테이트드라이브 수출액은 600억7000만 달러였고, 반도체와 컴퓨터를 합하면 전체 수출액의 절반 수준이었다.",
+      "why_it_matters": "컴퓨터 수출을 세부 품목으로 나눠 보면 저장장치가 해당 수출 실적에서 차지하는 비중을 파악할 수 있다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T22:31:37+00:00",
+        "briefing_day": "2027-01-02",
+        "input_hash": "3435b1d9e1deb396b90b0d916e24e16f7a2d7b63a4c3a2f122d83f6583676bc4",
+        "evidence_verified": true
+      }
     },
     {
       "id": "159cb52bae795ecda9c2",
@@ -998,14 +1048,14 @@
     {
       "id": "4b3b622ea3c5671c4bad",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43523",
-      "title": "인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발",
+      "title": "초전도 박막의 결함 배치를 탐색하는 인공지능",
       "original_title": "인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발",
       "published_at": "2027-01-01T04:00:13+00:00",
       "collected_at": "2027-01-01T10:45:28+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "모델·연구",
+      "status": "summarized",
       "excerpt": "미국 매사추세츠공과대학교(MIT) 연구진이 인공지능(AI)을 활용해 핵융합 발전의 핵심 부품인 고온 초전도 자석의 성능을 향상시킬 수 있는 새로운 소재 설계 기술을 개발했다.연구진은 강화학습(Reinforcement Learning)과 물리학 기반 시뮬레이션을 결합해 초전도 박막 내부의 미세구조 결함을 최적화한 결과…",
       "sources": [
         {
@@ -1013,7 +1063,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43523",
           "title": "인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발"
         }
-      ]
+      ],
+      "summary": "미국 매사추세츠공대 연구진은 초전도체의 물리적 특성을 계산하는 시뮬레이션에 강화학습을 결합했다. 인공지능이 초전도 박막의 결함을 추가하거나 없애고 위치도 바꾸면, 시뮬레이션으로 각 설계의 임계전류밀도를 평가하는 방식이다.",
+      "why_it_matters": "박막을 실험실에서 제작하기 전에 어떤 결함 배치를 시험할지 좁히는 데 활용할 수 있는 연구 방법이다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T22:31:37+00:00",
+        "briefing_day": "2027-01-02",
+        "input_hash": "99078c30f659fd6de1fec06c3478af9f9c9cf785d0532a688b971e8912392499",
+        "evidence_verified": true
+      }
     },
     {
       "id": "5f6c911cf654e3204670",
