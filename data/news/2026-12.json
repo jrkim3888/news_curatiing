@@ -152,14 +152,14 @@
     {
       "id": "b8e13fa679365e73bbe1",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43515",
-      "title": "순차적 토큰 생성의 한계 넘는다…앤트그룹, 3.27배 빠른 오픈 웨이트 디퓨전 AI 공개",
+      "title": "인클루전AI, 병렬 생성 방식의 추론 속도 비교 공개",
       "original_title": "순차적 토큰 생성의 한계 넘는다…앤트그룹, 3.27배 빠른 오픈 웨이트 디퓨전 AI 공개",
       "published_at": "2026-12-31T09:22:53+00:00",
       "collected_at": "2026-12-31T10:17:37+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "중국 앤트그룹(Ant Group)이 기존 대형언어모델(LLM)의 순차적 토큰 생성 방식과 여러 토큰을 병렬로 생성하는 디퓨전(Diffusion) 방식을 결합해 추론 속도를 대폭 높인 오픈 웨이트(Open Weight) 기반 멀티모달 인공지능(AI) 모델을 선보였다.앤트그룹의 AI 연구조직 인클루전AI(inclusio…",
       "sources": [
         {
@@ -167,7 +167,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43515",
           "title": "순차적 토큰 생성의 한계 넘는다…앤트그룹, 3.27배 빠른 오픈 웨이트 디퓨전 AI 공개"
         }
-      ]
+      ],
+      "summary": "인클루전AI는 같은 모델을 사용해 16개 벤치마크에서 뽑은 일부 샘플로 두 생성 방식을 비교했다. 연구팀에 따르면 자기추측 디코딩의 전체 처리 속도는 기존 자기회귀 방식 대비 일반 작업에서 3.27배, 시각언어 작업에서 2.58배였다.",
+      "why_it_matters": "같은 모델에서도 생성 방식에 따라 응답 속도가 달라질 수 있음을 보여주는 제한된 조건의 비교다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T11:30:53+00:00",
+        "briefing_day": "2027-01-01",
+        "input_hash": "58ffb64d70c31608ffac8282ef7f8c3d3d20c4b73463da4a57e0130378615b02",
+        "evidence_verified": true
+      }
     },
     {
       "id": "d23832c105221de41a25",
@@ -235,14 +245,14 @@
     {
       "id": "7eac1d13469b433bdce5",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43514",
-      "title": "처음 보는 환경에서도 200개 작업 척척…샤오미, 범용 로봇 파운데이션 모델 공개",
+      "title": "샤오미, 전기차 공장에서 로봇 모델 연속 운전 실증",
       "original_title": "처음 보는 환경에서도 200개 작업 척척…샤오미, 범용 로봇 파운데이션 모델 공개",
       "published_at": "2026-12-31T08:56:09+00:00",
       "collected_at": "2026-12-31T10:17:37+00:00",
       "published_precision": "time",
       "region": "kr",
       "category": "모델·연구",
-      "status": "link",
+      "status": "summarized",
       "excerpt": "중국 샤오미(Xiaomi)가 학습 과정에서 경험하지 못한 새로운 환경에서도 사람의 자연어 지시를 이해하고 다양한 작업을 수행하는 범용 로봇 파운데이션 모델을 선보이며 피지컬 AI(Physical AI) 기술 경쟁에 속도를 높이고 있다.샤오미 로보틱스 연구팀은 30일(현지시간) 실세계 환경에서 로봇의 범용성과 자율성,…",
       "sources": [
         {
@@ -250,7 +260,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43514",
           "title": "처음 보는 환경에서도 200개 작업 척척…샤오미, 범용 로봇 파운데이션 모델 공개"
         }
-      ]
+      ],
+      "summary": "샤오미 전기차 공장에서 샤오미 로보틱스 2를 탑재한 로봇 두 대가 20시간 동안 자율 운전하며 상자 3294개를 접었다. 기사는 작업 도중 상자 위치가 어긋나고 시야가 일부 가려지는 등 실제 공정에서 생기는 변수에도 대응했다고 전했다.",
+      "why_it_matters": "실제 생산 공정에서 조건이 달라지는 상황을 견디며 동일 작업을 장시간 반복한 사례를 제시했다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T11:30:53+00:00",
+        "briefing_day": "2027-01-01",
+        "input_hash": "ad547cd88f11d8758d25c9ca44dcb1e06a28e0c35a5510d0653a3dde7924bb87",
+        "evidence_verified": true
+      }
     },
     {
       "id": "9e8543dd05f14d928f39",
@@ -317,14 +337,14 @@
     {
       "id": "d746c60f23c8c1af9823",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43513",
-      "title": "\"인공지능, 기존 암호체계를 위협한다\"…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
+      "title": "미국 정부, 후속 성명에서 양자내성암호 전환 촉구",
       "original_title": "\"인공지능, 기존 암호체계를 위협한다\"…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
       "published_at": "2026-12-31T08:39:34+00:00",
       "collected_at": "2026-12-31T10:17:37+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "프런티어 인공지능(AI)의 수학적 추론 능력이 기존 디지털 암호체계의 안전성을 위협하는 수준으로 발전하면서 미국 정부가 국가 차원의 암호 보안체계 전환에 속도를 높이고 있다.美 국가안보국(NSA), 국가정보국장실(ODNI), 국가사이버국장실(ONCD), 사이버보안·인프라보안국(CISA), 국립표준기술연구소(NIST)…",
       "sources": [
         {
@@ -332,19 +352,29 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43513",
           "title": "\"인공지능, 기존 암호체계를 위협한다\"…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구"
         }
-      ]
+      ],
+      "summary": "미국 정부 기관들은 후속 공동성명에서 양자내성암호로의 전환을 앞당길 것을 촉구했다. 공동성명은 미국의 첨단 인공지능 연구기관들이 이룬 새로운 수학적 발견이 기존 공개키 암호의 일부에 위험을 초래할 수 있다고 설명했다.",
+      "why_it_matters": "공개키 암호에 의존하는 시스템을 운영하는 조직이 암호 전환 계획의 우선순위를 살펴볼 계기다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T11:30:53+00:00",
+        "briefing_day": "2027-01-01",
+        "input_hash": "1ea4ee36b2068789c138487d432eed900bb92c5f0890d23c14c7a943cdc3fa3a",
+        "evidence_verified": true
+      }
     },
     {
       "id": "1ae0280d1d5924df2165",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
-      "title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련",
+      "title": "카카오, 외부 출시 AI 서비스에 안전 체크리스트 적용",
       "original_title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련",
       "published_at": "2026-12-31T08:20:00+00:00",
       "collected_at": "2026-12-31T10:17:37+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "개발·도구",
-      "status": "link",
+      "category": "정책·사회",
+      "status": "summarized",
       "excerpt": "카카오가 인공지능(AI) 에이전트의 자율적 판단과 행동에 대한 안전 관리 체계를 강화하고 이용자의 실질적인 통제권을 보장하기 위한 새로운 AI 윤리 기준을 마련했다.카카오(대표이사 정신아)는 그룹의 새로운 AI 윤리 원칙과 이행 체계, 계열사별 실천 성과를 담은 ‘2026 카카오 그룹 AI·기술윤리 보고서’를 발간했…",
       "sources": [
         {
@@ -352,7 +382,17 @@
           "url": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
           "title": "“AI가 어디까지 행동할 것인가”…카카오, 자율 에이전트 시대 새로운 AI 윤리 원칙 마련"
         }
-      ]
+      ],
+      "summary": "카카오는 11월부터 외부에 출시하는 인공지능 서비스에 새 안전 체크리스트를 적용하고 있다. 자율 에이전트의 목적과 자율성 수준, 외부 시스템 연결 여부 등을 미리 기록하고 결제나 계약, 데이터 삭제는 사람의 승인을 받도록 했다.",
+      "why_it_matters": "서비스 운영자가 자율 에이전트에 어떤 권한을 줄지 결정하고 위험한 작업에 개입할 기준을 구체화했다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T11:30:53+00:00",
+        "briefing_day": "2027-01-01",
+        "input_hash": "3926fcc988a46306a4389c1dd1ea9471718abf9b980aa5d6c76c2882c3b1adca",
+        "evidence_verified": true
+      }
     },
     {
       "id": "6e72c19cc29050e3d284",
@@ -438,14 +478,14 @@
     {
       "id": "036a1b6f2e4d6b8fe520",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219075",
-      "title": "중국 생성 AI 이용자 7억1100만명...전체 인구 절반 넘어",
+      "title": "중국 생성형 AI 보급률 50.6%로 집계",
       "original_title": "중국 생성 AI 이용자 7억1100만명...전체 인구 절반 넘어",
       "published_at": "2026-12-31T07:07:16+00:00",
       "collected_at": "2026-12-31T10:17:37+00:00",
       "published_precision": "time",
       "region": "kr",
-      "category": "모델·연구",
-      "status": "link",
+      "category": "산업·비즈니스",
+      "status": "summarized",
       "excerpt": "중국의 생성 AI 이용자가 7억1100만명에 달해 전체 인구의 절반을 넘어선 것으로 나타났다. 올해 들어 9개월 만에 이용자가 1억명 이상 늘었으며, 중장년층의 AI 이용도 꾸준히 증가하고 있다.중국 인터넷정보센터(CNNIC)는 23일 제58차 중국 인터넷 발전 현황 통계 보고서를 통해 지난 9월 기준 생성 AI 이…",
       "sources": [
         {
@@ -453,7 +493,17 @@
           "url": "https://www.aitimes.com/news/articleView.html?idxno=219075",
           "title": "중국 생성 AI 이용자 7억1100만명...전체 인구 절반 넘어"
         }
-      ]
+      ],
+      "summary": "중국의 생성형 인공지능 이용자는 직전 12월보다 1억900만 명 늘었고, 전체 인구 대비 보급률은 42.9%에서 50.6%로 높아졌다. 기사에 제시된 전체 인터넷 이용자 규모를 기준으로 보면 인터넷 이용자 열 명 중 여섯 명 이상이 생성형 인공지능을 쓰는 셈이다.",
+      "why_it_matters": "전체 인구와 인터넷 이용자라는 두 기준으로 보급 규모를 비교할 수 있어 이용 범위를 파악하는 데 도움이 된다.",
+      "summary_meta": {
+        "model": "codex-cli",
+        "prompt_version": "daily-brief-v11",
+        "generated_at": "2027-01-01T11:30:53+00:00",
+        "briefing_day": "2027-01-01",
+        "input_hash": "49b8a8a00b5ebb0df2d63746b5f83ea2d3250844a9a7f1758564acb1212bd9c9",
+        "evidence_verified": true
+      }
     },
     {
       "id": "9518a910821031b71f19",
