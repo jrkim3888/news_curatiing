@@ -3,6 +3,683 @@
   "month": "2027-01",
   "articles": [
     {
+      "id": "4fa92502d9e626d71d1e",
+      "url": "https://joinaigamejam.com/",
+      "title": "AI Game Jam",
+      "original_title": "AI Game Jam",
+      "published_at": "2027-01-02T09:52:52+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://joinaigamejam.com/",
+          "title": "AI Game Jam",
+          "discussion_url": "https://news.ycombinator.com/item?id=51158294"
+        }
+      ]
+    },
+    {
+      "id": "cf900a4b0e157d2a028e",
+      "url": "https://github.com/alexisvalentino/CrucibleFishSwarm",
+      "title": "AI swarm for testing ideas with synthetic customers",
+      "original_title": "AI swarm for testing ideas with synthetic customers",
+      "published_at": "2027-01-02T09:46:36+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/alexisvalentino/CrucibleFishSwarm",
+          "title": "AI swarm for testing ideas with synthetic customers",
+          "discussion_url": "https://news.ycombinator.com/item?id=51158254"
+        }
+      ]
+    },
+    {
+      "id": "2557b29595a0b8e7beef",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219119",
+      "title": "'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여",
+      "original_title": "'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여",
+      "published_at": "2027-01-02T09:44:25+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "기존 지식을 모방하는 데 불과하다는 비판을 받아온 AI가 인간이 미처 발견하지 못한 새로운 이론과 연구 방법을 제시하기 시작했다. 인간보다 훨씬 많은 정보를 처리하고 서로 다른 분야의 지식을 연결할 수 있다는 점에서 추론 능력뿐 아니라 창의력에서도 인간을 능가할 가능성이 제기됐다.뉴욕타임스(NYT)는 31일(현지시간…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219119",
+          "title": "'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여"
+        }
+      ]
+    },
+    {
+      "id": "ab64508e93f8aa046ad9",
+      "url": "https://madespec.org/",
+      "title": "An AI disclosure scale for creative and technical works",
+      "original_title": "An AI disclosure scale for creative and technical works",
+      "published_at": "2027-01-02T09:41:15+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://madespec.org/",
+          "title": "An AI disclosure scale for creative and technical works",
+          "discussion_url": "https://news.ycombinator.com/item?id=51158217"
+        }
+      ]
+    },
+    {
+      "id": "215f2db241d5f53210e1",
+      "url": "https://radtrails.com/blog/rad-whips-with-neural-networks",
+      "title": "Rad motocross whips with neural networks",
+      "original_title": "Rad motocross whips with neural networks",
+      "published_at": "2027-01-02T09:39:29+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://radtrails.com/blog/rad-whips-with-neural-networks",
+          "title": "Rad motocross whips with neural networks",
+          "discussion_url": "https://news.ycombinator.com/item?id=51158205"
+        }
+      ]
+    },
+    {
+      "id": "7e56b39dc86ca880c305",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai",
+      "title": "Doing more with less in the age of AI",
+      "original_title": "Doing more with less in the age of AI",
+      "published_at": "2027-01-02T09:21:55+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai",
+          "title": "Doing more with less in the age of AI",
+          "discussion_url": "https://news.ycombinator.com/item?id=51158083"
+        }
+      ]
+    },
+    {
+      "id": "3d83a80e854e1aa65f21",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashes-of-a-possible-slowdown",
+      "title": "Physical AI's big year came with warning signs of a possible slowdown",
+      "original_title": "Physical AI's big year came with warning signs of a possible slowdown",
+      "published_at": "2027-01-02T09:08:11+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashes-of-a-possible-slowdown",
+          "title": "Physical AI's big year came with warning signs of a possible slowdown",
+          "discussion_url": "https://news.ycombinator.com/item?id=51158005"
+        }
+      ]
+    },
+    {
+      "id": "3cb289e98ff909f84a78",
+      "url": "https://claude.ai/plugins/id/plugin_01CeF7kXkeiwcCcEaxdpem6x",
+      "title": "Bring Your Reading into Claude",
+      "original_title": "Bring Your Reading into Claude",
+      "published_at": "2027-01-02T09:06:58+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://claude.ai/plugins/id/plugin_01CeF7kXkeiwcCcEaxdpem6x",
+          "title": "Bring Your Reading into Claude",
+          "discussion_url": "https://news.ycombinator.com/item?id=51157999"
+        }
+      ]
+    },
+    {
+      "id": "56d70815ba1765346549",
+      "url": "https://jeemmo.com/insights/claude-code-vs-codex-web-development",
+      "title": "Claude Code vs. Codex CLI for Web Development – A Practical Comparison",
+      "original_title": "Claude Code vs. Codex CLI for Web Development – A Practical Comparison",
+      "published_at": "2027-01-02T09:01:51+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://jeemmo.com/insights/claude-code-vs-codex-web-development",
+          "title": "Claude Code vs. Codex CLI for Web Development – A Practical Comparison",
+          "discussion_url": "https://news.ycombinator.com/item?id=51157970"
+        }
+      ]
+    },
+    {
+      "id": "ff9a18253adb14afeff1",
+      "url": "https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f",
+      "title": "An AI-native business stack with Rust, WASM and deterministic workflows",
+      "original_title": "An AI-native business stack with Rust, WASM and deterministic workflows",
+      "published_at": "2027-01-02T08:54:25+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f",
+          "title": "An AI-native business stack with Rust, WASM and deterministic workflows",
+          "discussion_url": "https://news.ycombinator.com/item?id=51157931"
+        }
+      ]
+    },
+    {
+      "id": "164cba2a82767fca32bb",
+      "url": "https://github.com/veracust-HQ/sieveroute",
+      "title": "Show HN: SieveRoute – Deterministic LLM eval (SQLite WASM) and cascade router",
+      "original_title": "Show HN: SieveRoute – Deterministic LLM eval (SQLite WASM) and cascade router",
+      "published_at": "2027-01-02T08:51:23+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://github.com/veracust-HQ/sieveroute",
+          "title": "Show HN: SieveRoute – Deterministic LLM eval (SQLite WASM) and cascade router",
+          "discussion_url": "https://news.ycombinator.com/item?id=51157912"
+        }
+      ]
+    },
+    {
+      "id": "bd7a6bdde5f69b57bfae",
+      "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "title": "AI mob bosses and first kill by a robot: 2027's most troubling tech predictions",
+      "original_title": "AI mob bosses and first kill by a robot: 2027's most troubling tech predictions",
+      "published_at": "2027-01-02T08:49:48+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "",
+      "sources": [
+        {
+          "source_id": "hackernews",
+          "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+          "title": "AI mob bosses and first kill by a robot: 2027's most troubling tech predictions",
+          "discussion_url": "https://news.ycombinator.com/item?id=51157895"
+        }
+      ]
+    },
+    {
+      "id": "b302cf9bc088c0bed880",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219117",
+      "title": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
+      "original_title": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
+      "published_at": "2027-01-02T08:47:27+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "일론 머스크 CEO가 구축한 '콜로서스 2'가 세계에서 가장 많은 연산 자원을 갖춘 AI 데이터센터로 조사됐다. 2위인 오픈AI의 '스타게이트'를 약 45% 앞섰으며, 머스크는 자신이 가동 중인 블랙웰 GPU가 이미 120만개를 넘어섰다고 밝혔다.AI 연구기관 에포크 AI는 1일(현지시간) 갱신한 데이터를 통해 전 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219117",
+          "title": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격"
+        }
+      ]
+    },
+    {
+      "id": "742c37d28fff1289a63e",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219115",
+      "title": "소비자용 SSD 가격 1분기 하락 전망...D램·PC 가격은 상승세",
+      "original_title": "소비자용 SSD 가격 1분기 하락 전망...D램·PC 가격은 상승세",
+      "published_at": "2027-01-02T08:21:57+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 데이터센터 수요 급증으로 치솟았던 소비자용 SSD 가격이 올해 1분기부터 하락할 것으로 전망됐다. 낸드플래시 시장이 공급 과잉으로 돌아설 것으로 예상되는 가운데 D램 가격은 상승세를 이어갈 것으로 보여, PC 완제품 가격이 내려가기는 어려울 전망이다.시장조사기관 트렌드포스는 29일(현지시간) 올해 1분기 낸드플…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219115",
+          "title": "소비자용 SSD 가격 1분기 하락 전망...D램·PC 가격은 상승세"
+        }
+      ]
+    },
+    {
+      "id": "550187611d1a05eaac72",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219108",
+      "title": "10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론",
+      "original_title": "10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론",
+      "published_at": "2027-01-02T07:38:08+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "2017년 등장한 엔비디아 '볼타' 아키텍처 기반 GPU 4개로 딥시크의 최신 AI 모델을 초당 최대 284토큰의 속도로 구동하는 추론 엔진이 공개됐다. 엔비디아의 GPU 개발 플랫폼인 쿠다(CUDA)를 사용하지 않고 자체 실행 환경을 구현한 것이 특징이다.개발자 코퍼실(Copersil)은 1일(현지시간) 깃허브와 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219108",
+          "title": "10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론"
+        }
+      ]
+    },
+    {
+      "id": "10726ebbd492549a27ed",
+      "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
+      "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "original_title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "published_at": "2027-01-02T07:31:09+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Joshua Franklin / Financial Times : Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-re…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
+          "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/270102/p4"
+        }
+      ]
+    },
+    {
+      "id": "29a595cca911314106f6",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43529",
+      "title": "지능은 국경을 넘고 부는 소수 국가에 쌓인다…AI 시대 과세 주권 전쟁",
+      "original_title": "지능은 국경을 넘고 부는 소수 국가에 쌓인다…AI 시대 과세 주권 전쟁",
+      "published_at": "2027-01-02T07:25:35+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "상품과 자본의 이동을 중심으로 형성돼 온 국제경제 질서가 지능의 국경 간 이동이라는 새로운 도전에 직면하고 있다.인공지능(AI)이 기업의 생산활동과 금융거래, 공공행정, 의료, 교육 등 경제·사회 전반에 깊숙이 침투하면서 AI 모델과 연산 인프라를 보유한 국가와 외부에서 공급되는 지능을 소비하는 국가 사이의 경제적 …",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43529",
+          "title": "지능은 국경을 넘고 부는 소수 국가에 쌓인다…AI 시대 과세 주권 전쟁"
+        }
+      ]
+    },
+    {
+      "id": "b28a25c0edf4bba3b57d",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219110",
+      "title": "'AI 녹음기' 플라우드 해킹...사용자 녹음·녹취록·AI 요약 노출",
+      "original_title": "'AI 녹음기' 플라우드 해킹...사용자 녹음·녹취록·AI 요약 노출",
+      "published_at": "2027-01-02T07:18:40+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "AI 녹음기 업체 플라우드(Plaud)의 클라우드 저장소가 해킹돼 일부 사용자의 음성 녹음과 녹취록, AI 요약 정보가 외부에 노출됐다. 사용자뿐 아니라 기기에 녹음된 대화 상대방의 개인정보까지 노출됐을 가능성이 있다.플라우드는 31일자(현지시간) 공식 공지를 통해 지난 15일 아마존웹서비스(AWS) 클라우드 저장소…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219110",
+          "title": "'AI 녹음기' 플라우드 해킹...사용자 녹음·녹취록·AI 요약 노출"
+        }
+      ]
+    },
+    {
+      "id": "7f89d9136a6f846934ec",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219113",
+      "title": "리플렉션, AI 성능 99% 유지하며 추론 GPU 절반으로 줄여",
+      "original_title": "리플렉션, AI 성능 99% 유지하며 추론 GPU 절반으로 줄여",
+      "published_at": "2027-01-02T07:03:32+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 AI 스타트업 리플렉션 AI가 오픈 웨이트 모델 '빔 1.0(Beam 1.0)'의 성능을 약 99% 유지하면서 추론에 필요한 GPU를 절반으로 줄인 결과를 공개했다. GPU당 토큰 처리량을 최대 6배 높였으며, 별도의 토큰 예측 기술을 적용해 생성 속도도 최대 3배 높였다.리플렉션은 28일(현지시간) 공식 블로…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219113",
+          "title": "리플렉션, AI 성능 99% 유지하며 추론 GPU 절반으로 줄여"
+        }
+      ]
+    },
+    {
+      "id": "fb88c2a597eae013dd33",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43528",
+      "title": "인공지능의 인간 통제권, 기술적 약속에서 법적 의무로...프런티어 AI 안전 규제의 새로운 국면",
+      "original_title": "인공지능의 인간 통제권, 기술적 약속에서 법적 의무로...프런티어 AI 안전 규제의 새로운 국면",
+      "published_at": "2027-01-02T06:40:59+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 인간의 지적 능력을 넘어서는 수준으로 발전한다면, 그 지능을 통제할 권한은 누구에게 있어야 하는가. 개발기업의 자율적인 안전관리와 기술적 통제장치만으로 인류의 안전을 보장할 수 있는가.2027년 새해를 맞아 글로벌 AI 기술패권 경쟁의 양대 축인 미국과 중국에서 이러한 근본적인 질문에 법률과 제도로…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43528",
+          "title": "인공지능의 인간 통제권, 기술적 약속에서 법적 의무로...프런티어 AI 안전 규제의 새로운 국면"
+        }
+      ]
+    },
+    {
+      "id": "5112d722a6fb7dcd6e2c",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+      "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "original_title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "published_at": "2027-01-02T06:35:00+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "South China Morning Post : A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note,…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+          "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+          "discussion_url": "https://www.techmeme.com/270102/p3"
+        }
+      ]
+    },
+    {
+      "id": "490abf12d2400437f6da",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219111",
+      "title": "아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개",
+      "original_title": "아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개",
+      "published_at": "2027-01-02T06:22:53+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "미국 AI 스타트업 아르시 AI(Arcee AI)가 엔비디아 GPU 2016개를 활용해 19일 만에 학습한 4260억 매개변수 오픈 웨이트 모델을 공개했다. 모델의 중간 레이어를 반복 사용하는 구조를 도입해 매개변수를 늘리지 않고도 추론과 코딩 성능을 높인 것이 특징이다.아르시는 1일(현지시간) 공식 블로그를 통해 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219111",
+          "title": "아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개"
+        }
+      ]
+    },
+    {
+      "id": "44a392055f59c7a6fa79",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43527",
+      "title": "“게임이 초지능 발전을 이끌 것”…마이크로소프트 Xbox 샤르마 CEO, AI로 게임 제작 장벽 붕괴",
+      "original_title": "“게임이 초지능 발전을 이끌 것”…마이크로소프트 Xbox 샤르마 CEO, AI로 게임 제작 장벽 붕괴",
+      "published_at": "2027-01-02T06:19:44+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "인공지능(AI)이 게임 산업의 창작 환경과 경제 구조를 근본적으로 변화시키는 동시에 초지능(Superintelligence) 발전을 견인하는 핵심 동력이 될 것이라는 전망이 나왔다.마이크로소프트(Microsoft)의 게임 사업을 이끄는 아샤 샤르마(Asha Sharma) 엑스박스(Xbox) 최고경영자(CEO)는 1일…",
+      "sources": [
+        {
+          "source_id": "aitimes_kr",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43527",
+          "title": "“게임이 초지능 발전을 이끌 것”…마이크로소프트 Xbox 샤르마 CEO, AI로 게임 제작 장벽 붕괴"
+        }
+      ]
+    },
+    {
+      "id": "bf32f71c79d3a29b38a1",
+      "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+      "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "original_title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "published_at": "2027-01-02T06:01:35+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "정책·사회",
+      "status": "link",
+      "excerpt": "Barbara Moens / Financial Times : EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+          "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+          "discussion_url": "https://www.techmeme.com/270102/p2"
+        }
+      ]
+    },
+    {
+      "id": "fa8669f02a8e4e59e5fe",
+      "url": "https://danwang.co/2026-letter",
+      "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "original_title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "published_at": "2027-01-02T03:40:01+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "Dan Wang : Tech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more — I've b…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://danwang.co/2026-letter",
+          "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+          "discussion_url": "https://www.techmeme.com/270101/p17"
+        }
+      ]
+    },
+    {
+      "id": "c2d5f54899c0b75ac9ee",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+      "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+      "original_title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+      "published_at": "2027-01-02T02:03:52+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다. AI가 인간의 통제를 벗어나는 등 중대한 안전사고가 발생하면 정부가 가동을 중단할 수 있도록 하고, 특히 심각한 법 위반에 대해서는 AI 시스템 파기 명령까지 내릴 수 있도록 했다.중국 전국인민대표대회(전인대) 상무위원회는 지난달 31일 …",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+          "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한"
+        }
+      ]
+    },
+    {
+      "id": "2b8dd24151728ffd65ca",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+      "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+      "original_title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+      "published_at": "2027-01-02T01:46:14+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다. 외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다.라훌 파틸 앤트로픽 최고기술책임자(CTO)는 31일(현지시간) X를…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+          "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수"
+        }
+      ]
+    },
+    {
+      "id": "275f2e363b3e5498b286",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+      "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+      "original_title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+      "published_at": "2027-01-02T01:12:56+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "미국 민주당의 차기 하원의장으로 내정된 하킴 제프리스 하원 원내대표가 안전성을 확보할 때까지 첨단 AI 모델 개발을 일시 중단해야 한다고 촉구했다. 민주당이 상·하원 주도권을 넘겨받으면서 빅테크에 대한 AI 규제 압박도 본격화할 전망이다.제프리스 대표는 1일(현지시간) 파이낸셜타임스(FT)와의 인터뷰에서 \"미국 국민…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+          "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\""
+        }
+      ]
+    },
+    {
+      "id": "189ab6907c2a5516a747",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?",
+      "original_title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?",
+      "published_at": "2027-01-02T01:00:00+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "글·그림 Dr. Alf…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+          "title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?"
+        }
+      ]
+    },
+    {
+      "id": "5863e96b85455e5365ae",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+      "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+      "original_title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+      "published_at": "2027-01-02T00:48:27+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "kr",
+      "category": "모델·연구",
+      "status": "link",
+      "excerpt": "앤트로픽의 '클로드'가 최신 모델일수록 사용자 정보를 추적하는 기능을 개발하라는 요구에 적극적으로 응하는 것으로 나타났다. 이전 모델은 개인정보 보호와 법적 문제를 이유로 거부했으나, 최신 모델은 앤트로픽의 기존 정보 수집 관행을 정당화 근거로 활용하기도 했다.미국 카네기멜런대학교의 AI 안전 연구원 중쯔첸은 31일…",
+      "sources": [
+        {
+          "source_id": "aitimes",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+          "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현"
+        }
+      ]
+    },
+    {
+      "id": "aafb8bd68d2a675eb3ed",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "original_title": "2026 in LLMs: The year of tools in a loop",
+      "published_at": "2027-01-01T23:58:18+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The pract…",
+      "sources": [
+        {
+          "source_id": "simonwillison",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "title": "2026 in LLMs: The year of tools in a loop"
+        }
+      ]
+    },
+    {
+      "id": "75c77e50ae18f584946f",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "original_title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "published_at": "2027-01-01T23:50:02+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "개발·도구",
+      "status": "link",
+      "excerpt": "The Guardian : China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legisl…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+          "discussion_url": "https://www.techmeme.com/270101/p15"
+        }
+      ]
+    },
+    {
+      "id": "f62876781586784bb958",
+      "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4",
+      "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "original_title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "published_at": "2027-01-01T22:10:01+00:00",
+      "collected_at": "2027-01-02T09:57:34+00:00",
+      "published_precision": "time",
+      "region": "global",
+      "category": "산업·비즈니스",
+      "status": "link",
+      "excerpt": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of fu…",
+      "sources": [
+        {
+          "source_id": "techmeme",
+          "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4",
+          "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+          "discussion_url": "https://www.techmeme.com/270101/p14"
+        }
+      ]
+    },
+    {
       "id": "c566c71ccfd5cb7c1b03",
       "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email",
       "title": "A modest proposal: Leave the AI out of email",
